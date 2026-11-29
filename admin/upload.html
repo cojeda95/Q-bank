@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Add questions</title>
+<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/theme.css">
+<script src="../shared/theme.js"></script>
+<style>
+  /* The shared back-link style is white, for the old navy bar. This header is light. */
+  .topbar .link-btn { color: var(--text); border-color: var(--grey-border); }
+  .topbar .link-btn:hover { background: var(--surface-hover); }
+  .subtitle { line-height: 1.45; }
+  .field { margin: 0 0 14px; }
+  .field > label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 6px; }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--grey-border);
+    border-radius: 10px;
+    background: var(--input-bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 1rem;
+    min-height: 44px;
+  }
+  .field textarea { min-height: 9rem; resize: vertical; line-height: 1.4; }
+  .token-row, .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .token-row input { flex: 1 1 12rem; min-width: 0; width: auto; }
+  .token-row .btn, .actions .btn { min-height: 44px; }
+  .hint { color: var(--grey-text); font-size: 0.88rem; line-height: 1.45; margin: 6px 0 0; }
+  .panel { border-radius: 12px; padding: 12px 14px; margin: 0 0 14px; line-height: 1.45; }
+  .panel[hidden] { display: none; }
+  .panel.bad { background: var(--red-bg); border: 1px solid var(--red); }
+  .panel.good { background: var(--green-bg); border: 1px solid var(--green); }
+  .panel ul { margin: 8px 0 0; padding-left: 1.2rem; }
+  .panel li { margin: 4px 0; }
+  .panel a { overflow-wrap: anywhere; }
+  @media (max-width: 600px) {
+    .token-row .btn { flex: 1 1 auto; }
+    .actions .btn { flex: 1 1 100%; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../index.html" class="link-btn" style="text-decoration:none;">&larr; Question Hub</a>
+      <span class="brand">Add questions</span>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <h1>Add questions</h1>
+    <p class="subtitle">Not linked from the hub. A paste is committed to <code>main</code>, then the rebuild workflow updates the live question files.</p>
+
+    <div class="field">
+      <label for="token">GitHub token</label>
+      <div class="token-row">
+        <input id="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="github_pat_…">
+        <button id="saveToken" class="btn" type="button">Save token</button>
+        <button id="forgetToken" class="btn secondary" type="button">Forget token</button>
+      </div>
+      <p id="tokenState" class="hint"></p>
+    </div>
+
+    <div class="field">
+      <label for="block">Block</label>
+      <select id="block" disabled><option value="">Save a token first</option></select>
+    </div>
+    <div class="field">
+      <label for="exam">Exam</label>
+      <select id="exam" disabled><option value="">Choose a block first</option></select>
+    </div>
+    <div class="field">
+      <label for="sdl">SDL</label>
+      <select id="sdl" disabled><option value="">Choose an exam first</option></select>
+    </div>
+
+    <div id="status" class="panel" hidden></div>
+
+    <div class="field">
+      <label for="paste">Questions (JSON)</label>
+      <textarea id="paste" rows="8" spellcheck="false" placeholder="A JSON array of question objects, or one question object"></textarea>
+      <p class="hint">Required: id, objective (integer), objectiveLabel, batch (integer), stem, choices A–E, correct, explanation, boardPrep, crossRef, isHighYield (true or false). Optional: whyNot, grid, enrichmentSource, bloomLevel.</p>
+    </div>
+
+    <div class="actions">
+      <button id="upload" class="btn" type="button" disabled>Upload</button>
+    </div>
+  </main>
+  <footer class="footer">
+    <p>The token stays in this browser only (localStorage). Nothing else is stored.</p>
+  </footer>
+</div>
+<script src="upload.js"></script>
+</body>
+</html>
