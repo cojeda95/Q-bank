@@ -215,7 +215,8 @@ def check_pin_sync(S, blocks):
         # a shorter existing name must not swallow the new block
         for field, want in (("omm_flags_v1", "omm"), ("omm_final_flags_v1", "omm_final"),
                             ("research_attempts_v1", "research"), ("research_final_settings_v1", "research_final"),
-                            ("obgyn_progress_v1", "obgyn"), ("critical_care_flags_v1", "critical_care")):
+                            ("obgyn_progress_v1", "obgyn"), ("critical_care_flags_v1", "critical_care"),
+                            ("em_progress_v1", "em"), ("peds_flags_v1", "peds")):
             got = pat.match(field)
             if not got or got.group(1) != want:
                 probs.append("%s captured as %s" % (field, got.group(1) if got else None))
@@ -227,7 +228,7 @@ def check_pin_sync(S, blocks):
             probs.append("critical_care captured as %s" % (got.group(1) if got else None))
         if pat.match("critical_flags_v1"):
             probs.append("a critical_ prefix would be treated as its own synced block")
-        for b in ("obgyn", "critical_care"):
+        for b in ("obgyn", "critical_care", "em", "peds"):
             if b in live_named:
                 probs.append("%s is in liveBlock; these blocks have no live session" % b)
     except Exception as e:
@@ -417,7 +418,8 @@ def check_data(A):
             raw = open(os.path.join(ROOT, b, "data.js"), "rb").read()
             if b not in X["src"]: probs.append("%s missing" % b); continue
             if hashlib.sha1(raw).hexdigest()[:10] != X["src"][b]: probs.append("%s/data.js changed since the index was built" % b)
-            if per.get(b) != list(BQ[b].keys()): probs.append("%s: ids differ from data.js" % b)
+            # a block with exams but no SDLs yet (em, peds) has no rows in the index
+            if (per.get(b) or []) != list(BQ[b].keys()): probs.append("%s: ids differ from data.js" % b)
         extra = sorted(set(X["src"]) - set(BQ))
         if extra: probs.append("blocks not on the site: " + ",".join(extra))
         size = os.path.getsize(os.path.join(ROOT, "resources", "qsearch.js"))
