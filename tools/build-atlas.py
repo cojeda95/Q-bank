@@ -476,6 +476,7 @@ print(f"built {TERMS_OUT.relative_to(ROOT)}  —  {sum(len(r[3]) for r in rows)}
 
 SHORT = {"psych": "Psych", "neuro": "Neuro", "endocrine": "Endocrine", "eent": "EENT", "pulm": "Pulm",
          "ortho": "Ortho", "rheum": "Rheum", "nephro": "Nephro", "gi": "GI", "gastro": "Gastro", "omm": "OMM",
+         "omm_final": "OMM Final", "research": "Research", "research_final": "Research Final",
          "geriatrics": "Geri"}
 hub = (ROOT / "index.html").read_text(encoding="utf-8")
 blocks = []
