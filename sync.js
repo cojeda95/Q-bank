@@ -48,10 +48,10 @@ const FIREBASE_CONFIG = {
 // Folder name of each block, which is also its localStorage prefix. A name may
 // contain underscores (omm_final, critical_care). Documents stay syncs/{PIN}_{name};
 // adding a block does not rename an existing block's keys or document id.
-const BLOCK_KEYS = ['neuro', 'pulm', 'eent', 'endocrine', 'ortho', 'rheum', 'psych', 'nephro', 'gastro', 'omm', 'omm_final', 'geriatrics', 'research', 'research_final', 'obgyn', 'critical_care'];
+const BLOCK_KEYS = ['neuro', 'pulm', 'eent', 'endocrine', 'ortho', 'rheum', 'psych', 'nephro', 'gastro', 'omm', 'omm_final', 'geriatrics', 'research', 'research_final', 'obgyn', 'critical_care', 'em', 'peds'];
 // Longest name first, so omm_final is not read as omm, research_final is not read as research,
 // and critical_care is not read as a shorter prefix.
-const BLOCK_KEY_RE = /^(critical_care|research_final|geriatrics|omm_final|endocrine|research|obgyn|gastro|nephro|neuro|ortho|psych|rheum|eent|pulm|omm)_(flags|progress|attempts|settings)_v1$/;
+const BLOCK_KEY_RE = /^(critical_care|research_final|geriatrics|omm_final|endocrine|research|obgyn|gastro|nephro|neuro|ortho|psych|rheum|peds|eent|pulm|omm|em)_(flags|progress|attempts|settings)_v1$/;
 const SUFFIXES = ['flags_v1', 'progress_v1', 'attempts_v1', 'settings_v1'];
 // The Lesion Atlas keeps its review progress (reviewed marks, quiz record and the
 // spaced-review schedule, including question-bank misses) under one key, synced in

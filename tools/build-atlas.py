@@ -477,7 +477,8 @@ print(f"built {TERMS_OUT.relative_to(ROOT)}  —  {sum(len(r[3]) for r in rows)}
 SHORT = {"psych": "Psych", "neuro": "Neuro", "endocrine": "Endocrine", "eent": "EENT", "pulm": "Pulm",
          "ortho": "Ortho", "rheum": "Rheum", "nephro": "Nephro", "gi": "GI", "gastro": "Gastro", "omm": "OMM",
          "omm_final": "OMM Final", "research": "Research", "research_final": "Research Final",
-         "geriatrics": "Geri", "obgyn": "OB/GYN", "critical_care": "Critical Care"}
+         "geriatrics": "Geri", "obgyn": "OB/GYN", "critical_care": "Critical Care",
+         "em": "EM", "peds": "Peds"}
 hub = (ROOT / "index.html").read_text(encoding="utf-8")
 blocks = []
 for b in re.findall(r'href="([a-z0-9_-]+)/index\.html"', hub):
@@ -1129,6 +1130,9 @@ print(f"built {HOME_OUT.relative_to(ROOT)}  —  {len(home_maps)} maps in {len(t
       f"{nlinked} linked questions, {len(sdl_list)} SDLs, {len(abbr)} abbreviations ({HOME_OUT.stat().st_size // 1024} KB)")
 # The hub's hero and block cards quote these two files. Stamp index.html so the
 # no-JS text matches, and a later rebuild cannot leave the hand-typed counts behind.
+# python3 -I does not put this file's directory on sys.path (Python 3.11+).
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
 from stamp_hub import stamp_from_objects
 print("stamped index.html — " + stamp_from_objects(exam_counts, home))
 

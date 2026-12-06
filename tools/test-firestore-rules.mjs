@@ -116,7 +116,7 @@ async function main() {
   await expectStatus('overwrite report denied', 'PATCH', `${docs}/syncs/${reportId}`, report, 403);
   await expectStatus('get report by id', 'GET', `${docs}/syncs/${reportId}`, undefined, 200);
   await expectStatus('delete report by id', 'DELETE', `${docs}/syncs/${reportId}`, undefined, 200);
-  for (const block of ['omm_final', 'research_final', 'obgyn', 'critical_care']) {
+  for (const block of ['omm_final', 'research_final', 'obgyn', 'critical_care', 'em', 'peds']) {
     const id = `QREPORT-${block}-1763000000001-ab12cd`;
     const fields = {
       kind: S('question-report'), block: S(block), qid: S('sdl01_q01'), reason: S('key'),
@@ -261,7 +261,7 @@ async function main() {
 
   await expectStatus('research block doc', 'PATCH', `${docs}/syncs/${pin}_research`, { fields: progressFields('research') }, 200);
   await expectStatus('omm block doc stays separate', 'PATCH', `${docs}/syncs/${pin}_omm`, { fields: progressFields('omm') }, 200);
-  for (const block of ['omm_final', 'research_final', 'obgyn', 'critical_care']) {
+  for (const block of ['omm_final', 'research_final', 'obgyn', 'critical_care', 'em', 'peds']) {
     await expectStatus(`${block} block doc`, 'PATCH', `${docs}/syncs/${pin}_${block}`, { fields: progressFields(block) }, 200);
     const gotBlock = await expectStatus(`get ${block} doc`, 'GET', `${docs}/syncs/${pin}_${block}`, undefined, 200);
     check(`${block} field names round-trip`, gotBlock.text.includes(`${block}_flags_v1`) && gotBlock.text.includes(`${block}_settings_v1`));
@@ -297,6 +297,25 @@ async function main() {
   await expectStatus('legacy non-json critical_care key denied', 'PATCH', `${docs}/syncs/ABC124`, {
     fields: {
       critical_care_flags_v1: S('not-json'),
+      _updatedAt: { timestampValue: ts() },
+    },
+  }, 403);
+  await expectStatus('em keys rejected on the peds doc', 'PATCH', `${docs}/syncs/${pin}_peds`, {
+    fields: progressFields('em'),
+  }, 403);
+  await expectStatus('peds keys rejected on the em doc', 'PATCH', `${docs}/syncs/${pin}_em`, {
+    fields: progressFields('peds'),
+  }, 403);
+  await expectStatus('legacy doc may include em and peds', 'PATCH', `${docs}/syncs/ABC125`, {
+    fields: {
+      em_flags_v1: S('{"1":true}'),
+      peds_progress_v1: S('{}'),
+      _updatedAt: { timestampValue: ts() },
+    },
+  }, 200);
+  await expectStatus('legacy non-json peds key denied', 'PATCH', `${docs}/syncs/ABC126`, {
+    fields: {
+      peds_flags_v1: S('not-json'),
       _updatedAt: { timestampValue: ts() },
     },
   }, 403);
