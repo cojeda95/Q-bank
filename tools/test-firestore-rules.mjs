@@ -116,7 +116,7 @@ async function main() {
   await expectStatus('overwrite report denied', 'PATCH', `${docs}/syncs/${reportId}`, report, 403);
   await expectStatus('get report by id', 'GET', `${docs}/syncs/${reportId}`, undefined, 200);
   await expectStatus('delete report by id', 'DELETE', `${docs}/syncs/${reportId}`, undefined, 200);
-  for (const block of ['omm_final', 'research_final']) {
+  for (const block of ['omm_final', 'research_final', 'obgyn', 'critical_care']) {
     const id = `QREPORT-${block}-1763000000001-ab12cd`;
     const fields = {
       kind: S('question-report'), block: S(block), qid: S('sdl01_q01'), reason: S('key'),
@@ -261,7 +261,7 @@ async function main() {
 
   await expectStatus('research block doc', 'PATCH', `${docs}/syncs/${pin}_research`, { fields: progressFields('research') }, 200);
   await expectStatus('omm block doc stays separate', 'PATCH', `${docs}/syncs/${pin}_omm`, { fields: progressFields('omm') }, 200);
-  for (const block of ['omm_final', 'research_final']) {
+  for (const block of ['omm_final', 'research_final', 'obgyn', 'critical_care']) {
     await expectStatus(`${block} block doc`, 'PATCH', `${docs}/syncs/${pin}_${block}`, { fields: progressFields(block) }, 200);
     const gotBlock = await expectStatus(`get ${block} doc`, 'GET', `${docs}/syncs/${pin}_${block}`, undefined, 200);
     check(`${block} field names round-trip`, gotBlock.text.includes(`${block}_flags_v1`) && gotBlock.text.includes(`${block}_settings_v1`));
@@ -274,6 +274,31 @@ async function main() {
   }, 403);
   await expectStatus('unknown underscored block denied', 'PATCH', `${docs}/syncs/${pin}_not_a_block`, {
     fields: progressFields('not_a_block'),
+  }, 403);
+  await expectStatus('critical prefix is not a block doc', 'PATCH', `${docs}/syncs/${pin}_critical`, {
+    fields: progressFields('critical'),
+  }, 403);
+  await expectStatus('truncated critical_care fields denied', 'PATCH', `${docs}/syncs/${pin}_critical_care`, {
+    fields: progressFields('critical'),
+  }, 403);
+  await expectStatus('obgyn keys rejected on the critical_care doc', 'PATCH', `${docs}/syncs/${pin}_critical_care`, {
+    fields: progressFields('obgyn'),
+  }, 403);
+  await expectStatus('critical_care keys rejected on the obgyn doc', 'PATCH', `${docs}/syncs/${pin}_obgyn`, {
+    fields: progressFields('critical_care'),
+  }, 403);
+  await expectStatus('legacy doc may include obgyn and critical_care', 'PATCH', `${docs}/syncs/ABC123`, {
+    fields: {
+      obgyn_flags_v1: S('{"1":true}'),
+      critical_care_progress_v1: S('{}'),
+      _updatedAt: { timestampValue: ts() },
+    },
+  }, 200);
+  await expectStatus('legacy non-json critical_care key denied', 'PATCH', `${docs}/syncs/ABC124`, {
+    fields: {
+      critical_care_flags_v1: S('not-json'),
+      _updatedAt: { timestampValue: ts() },
+    },
   }, 403);
   await expectStatus('legacy doc may include a new block key', 'PATCH', `${docs}/syncs/ABC121`, {
     fields: {

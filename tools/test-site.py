@@ -184,6 +184,9 @@ def check_pin_sync(S, blocks):
         doc_re = re.search(r"function isBlockDoc\(docId\) \{\s*return docId\.matches\('([^']+)'\);", rules).group(1)
         doc_named = set(re.search(r"\(([^)]+)\)\$", doc_re).group(1).split("|"))
         legacy = re.search(r"function legacyKeys\(\) \{([\s\S]*?)\n    \}", rules).group(1)
+        blobs = re.search(r"function legacyBlobs\(d\) \{([\s\S]*?)\n    \}", rules).group(1)
+        live_fn = re.search(r"function liveBlock\(b\) \{([\s\S]*?)\n    \}", rules).group(1)
+        live_named = set(re.findall(r"== '([^']+)'", live_fn))
         storage = {}
         for b in blocks:
             html = open(os.path.join(ROOT, b, "index.html"), encoding="utf-8").read()
@@ -207,14 +210,26 @@ def check_pin_sync(S, blocks):
                     probs.append("BLOCK_KEY_RE reads %s as %s" % (field, got.group(1) if got else None))
                 if ("'%s'" % field) not in legacy:
                     probs.append("legacy keys missing %s" % field)
+                if ("blob(d, '%s')" % field) not in blobs:
+                    probs.append("legacy blobs missing %s" % field)
         # a shorter existing name must not swallow the new block
         for field, want in (("omm_flags_v1", "omm"), ("omm_final_flags_v1", "omm_final"),
-                            ("research_attempts_v1", "research"), ("research_final_settings_v1", "research_final")):
+                            ("research_attempts_v1", "research"), ("research_final_settings_v1", "research_final"),
+                            ("obgyn_progress_v1", "obgyn"), ("critical_care_flags_v1", "critical_care")):
             got = pat.match(field)
             if not got or got.group(1) != want:
                 probs.append("%s captured as %s" % (field, got.group(1) if got else None))
         if pat.match("nephro_griddemo_flags_v1"):
             probs.append("grid-demo storage key would be treated as a synced block")
+        # splitting critical_care on '_' would capture "critical" and miss the block
+        got = pat.match("critical_care_settings_v1")
+        if not got or got.group(1) != "critical_care":
+            probs.append("critical_care captured as %s" % (got.group(1) if got else None))
+        if pat.match("critical_flags_v1"):
+            probs.append("a critical_ prefix would be treated as its own synced block")
+        for b in ("obgyn", "critical_care"):
+            if b in live_named:
+                probs.append("%s is in liveBlock; these blocks have no live session" % b)
     except Exception as e:
         probs.append("parse: %s" % e)
     record(S, "PIN sync allowlists include every block", not probs,

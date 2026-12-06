@@ -611,7 +611,17 @@
     <section class="blocks" id="blocks" aria-labelledby="blocksH">
       <h2 id="blocksH">Practice by block</h2>
       <!-- Card counts and #heroLede are written by tools/build-atlas.py (tools/stamp_hub.py) from resources/qbank-counts.js and resources/atlas-home.js. The same sentences are set again once those files load. -->
+      <!-- Soonest course first. OB/GYN/Breast starts 2027-01-04 (Exam 1 on 2027-01-11).
+           Critical Care starts 2027-02-22 (Exam 1 on 2027-03-01, Final on 2027-03-05). -->
       <div class="block-grid">
+        <a class="block-card" href="obgyn/index.html">
+          <div class="block-title">OB/GYN/Breast</div>
+          <div class="block-desc">1 exam · 12 SDLs · coming soon</div>
+        </a>
+        <a class="block-card" href="critical_care/index.html">
+          <div class="block-title">Critical Care</div>
+          <div class="block-desc">2 exams · 24 SDLs · coming soon</div>
+        </a>
         <a class="block-card" href="geriatrics/index.html">
           <div class="block-title">Geriatrics Block</div>
           <div class="block-desc">1 exam · 24 SDLs · 678 questions</div>
@@ -984,7 +994,9 @@
       endocrine: ['endo', 'endocrine', 'endocrinology'], eent: ['eent', 'ent'], pulm: ['pulm', 'pulmo', 'pulmonary', 'pulmonology'],
       ortho: ['ortho', 'orthopedics', 'orthopaedics', 'orthopedic'], rheum: ['rheum', 'rheumatology'], omm: ['omm'], research: ['research', 'biostats', 'biostatistics'],
       gastro: ['gastro', 'gi', 'gastroenterology'],
-      geriatrics: ['geriatrics', 'geri', 'geriatric'] };
+      geriatrics: ['geriatrics', 'geri', 'geriatric'],
+      obgyn: ['obgyn', 'ob', 'gyn', 'breast', 'obstetrics', 'gynecology'],
+      critical_care: ['critical', 'icu'] };
     var BLOCKS = H.blocks.map(function (b, i) {
       var tile = document.querySelector('.block-card[href="' + b[0] + '/index.html"] .block-title');
       return { i: i, alias: ALIAS[b[0]] || [norm(b[1])], t: tile ? tile.textContent.trim() : b[1] + ' block', s: 'Open the block', h: b[0] + '/index.html' };
