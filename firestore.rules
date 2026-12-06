@@ -72,7 +72,8 @@ service cloud.firestore {
         || block == 'endocrine' || block == 'ortho' || block == 'rheum'
         || block == 'psych' || block == 'nephro' || block == 'gastro'
         || block == 'omm' || block == 'omm_final' || block == 'geriatrics'
-        || block == 'research' || block == 'research_final';
+        || block == 'research' || block == 'research_final'
+        || block == 'obgyn' || block == 'critical_care';
     }
     // A room dated more than a day ago can be deleted without the host token.
     // createdAt is milliseconds. request.time is the commit time.
@@ -113,7 +114,7 @@ service cloud.firestore {
     // syncs/{PIN}                          old combined blob, or a _migratedAt marker
     // syncs/{PIN}_{block}                  one block's flags, scores, attempts, settings
     //                                      the block key is everything after the PIN, so it may
-    //                                      itself contain underscores (omm_final, research_final)
+    //                                      itself contain underscores (omm_final, research_final, critical_care)
     // syncs/{PIN}_atlas                    Lesion Atlas progress (field mla-progress)
     // syncs/QREPORT-{block}-{ms}-{nonce}   a question report; create and delete only
 
@@ -133,6 +134,8 @@ service cloud.firestore {
         'geriatrics_flags_v1', 'geriatrics_progress_v1', 'geriatrics_attempts_v1', 'geriatrics_settings_v1',
         'research_flags_v1', 'research_progress_v1', 'research_attempts_v1', 'research_settings_v1',
         'research_final_flags_v1', 'research_final_progress_v1', 'research_final_attempts_v1', 'research_final_settings_v1',
+        'obgyn_flags_v1', 'obgyn_progress_v1', 'obgyn_attempts_v1', 'obgyn_settings_v1',
+        'critical_care_flags_v1', 'critical_care_progress_v1', 'critical_care_attempts_v1', 'critical_care_settings_v1',
         'mla-progress', '_updatedAt', '_migratedAt'
       ];
     }
@@ -151,6 +154,8 @@ service cloud.firestore {
         && blob(d, 'geriatrics_flags_v1') && blob(d, 'geriatrics_progress_v1') && blob(d, 'geriatrics_attempts_v1') && blob(d, 'geriatrics_settings_v1')
         && blob(d, 'research_flags_v1') && blob(d, 'research_progress_v1') && blob(d, 'research_attempts_v1') && blob(d, 'research_settings_v1')
         && blob(d, 'research_final_flags_v1') && blob(d, 'research_final_progress_v1') && blob(d, 'research_final_attempts_v1') && blob(d, 'research_final_settings_v1')
+        && blob(d, 'obgyn_flags_v1') && blob(d, 'obgyn_progress_v1') && blob(d, 'obgyn_attempts_v1') && blob(d, 'obgyn_settings_v1')
+        && blob(d, 'critical_care_flags_v1') && blob(d, 'critical_care_progress_v1') && blob(d, 'critical_care_attempts_v1') && blob(d, 'critical_care_settings_v1')
         && blob(d, 'mla-progress');
     }
     function validLegacy(d) {
@@ -161,7 +166,8 @@ service cloud.firestore {
       );
     }
     // "{PIN}_{block}". The PIN has no underscore. The block key is the remainder,
-    // so omm_final is not read as omm (split on '_' would do that and reject the write).
+    // so omm_final is not read as omm and critical_care is not read as critical
+    // (split on '_' would do that and reject the write).
     function blockName(docId) {
       return docId.replace('^[A-Z0-9]{6}_', '');
     }
@@ -187,7 +193,7 @@ service cloud.firestore {
         && jsonBlob(d['mla-progress']);
     }
     function isBlockDoc(docId) {
-      return docId.matches('^[A-Z0-9]{6}_(neuro|pulm|eent|endocrine|ortho|rheum|psych|nephro|gastro|omm_final|omm|geriatrics|research_final|research)$');
+      return docId.matches('^[A-Z0-9]{6}_(critical_care|obgyn|neuro|pulm|eent|endocrine|ortho|rheum|psych|nephro|gastro|omm_final|omm|geriatrics|research_final|research)$');
     }
     function isAtlasDoc(docId) {
       return docId.matches('^[A-Z0-9]{6}_atlas$');
