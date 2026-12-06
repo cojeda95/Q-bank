@@ -165,6 +165,62 @@ def atlas_model():
     return {"html": html, "ids": ids, "stubs": stubs, "les": les, "les_body": lb.group(1) if lb else None}
 
 
+def check_pin_sync(S, blocks):
+    """Every block folder's storage key is on the PIN-sync allowlists, and a key
+    that contains an underscore is captured whole (omm_final, not omm)."""
+    probs = []
+    try:
+        sync = open(os.path.join(ROOT, "sync.js"), encoding="utf-8").read()
+        rules = open(os.path.join(ROOT, "firestore.rules"), encoding="utf-8").read()
+        keys = re.findall(r"'([^']+)'", re.search(r"const BLOCK_KEYS = \[([^\]]+)\]", sync).group(1))
+        cre = re.search(r"const BLOCK_KEY_RE = /(.+)/;", sync)
+        pat = re.compile(cre.group(1))
+        named = set(re.search(r"\(([^)]+)\)_", cre.group(1)).group(1).split("|"))
+        if named != set(keys):
+            probs.append("BLOCK_KEY_RE names %s, BLOCK_KEYS has %s" % (
+                ",".join(sorted(named - set(keys))), ",".join(sorted(set(keys) - named))))
+        sync_fn = re.search(r"function syncBlock\(block\) \{([\s\S]*?)\n    \}", rules).group(1)
+        sync_named = set(re.findall(r"block == '([^']+)'", sync_fn))
+        doc_re = re.search(r"function isBlockDoc\(docId\) \{\s*return docId\.matches\('([^']+)'\);", rules).group(1)
+        doc_named = set(re.search(r"\(([^)]+)\)\$", doc_re).group(1).split("|"))
+        legacy = re.search(r"function legacyKeys\(\) \{([\s\S]*?)\n    \}", rules).group(1)
+        storage = {}
+        for b in blocks:
+            html = open(os.path.join(ROOT, b, "index.html"), encoding="utf-8").read()
+            m = re.search(r"storageKey:\s*'([^']+)'", html)
+            storage[b] = m.group(1) if m else None
+            if storage[b] != b:
+                probs.append("%s storageKey is %r" % (b, storage[b]))
+        if set(storage.values()) != set(keys):
+            probs.append("block storage keys %s vs BLOCK_KEYS %s" % (
+                ",".join(sorted(set(storage.values()) - set(keys))),
+                ",".join(sorted(set(keys) - set(storage.values())))))
+        if sync_named != set(keys):
+            probs.append("firestore syncBlock %s" % ",".join(sorted(sync_named.symmetric_difference(keys))))
+        if doc_named != set(keys):
+            probs.append("firestore isBlockDoc %s" % ",".join(sorted(doc_named.symmetric_difference(keys))))
+        for key in keys:
+            for suf in ("flags", "progress", "attempts", "settings"):
+                field = "%s_%s_v1" % (key, suf)
+                got = pat.match(field)
+                if not got or got.group(1) != key:
+                    probs.append("BLOCK_KEY_RE reads %s as %s" % (field, got.group(1) if got else None))
+                if ("'%s'" % field) not in legacy:
+                    probs.append("legacy keys missing %s" % field)
+        # a shorter existing name must not swallow the new block
+        for field, want in (("omm_flags_v1", "omm"), ("omm_final_flags_v1", "omm_final"),
+                            ("research_attempts_v1", "research"), ("research_final_settings_v1", "research_final")):
+            got = pat.match(field)
+            if not got or got.group(1) != want:
+                probs.append("%s captured as %s" % (field, got.group(1) if got else None))
+        if pat.match("nephro_griddemo_flags_v1"):
+            probs.append("grid-demo storage key would be treated as a synced block")
+    except Exception as e:
+        probs.append("parse: %s" % e)
+    record(S, "PIN sync allowlists include every block", not probs,
+           ("%d blocks" % len(blocks)) if not probs else fmt_errs(probs, 6))
+
+
 def check_data(A):
     S = "data"
     blocks = block_dirs()
@@ -202,6 +258,8 @@ def check_data(A):
         detail = "%d questions" % n if not probs else "; ".join(
             "%s ×%d (e.g. %s)" % (k, len(v), v[0].split(": ", 1)[-1]) if len(v) > 1 else v[0] for k, v in grp.items())
         record(S, b + "/data.js: questions well-formed", not probs, detail, time.time() - t0)
+
+    check_pin_sync(S, blocks)
 
     les = A["les"] or {}
     record(S, "atlas: LES card list parses", bool(les), "%d cards" % len(les))

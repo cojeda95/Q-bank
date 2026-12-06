@@ -71,7 +71,8 @@ service cloud.firestore {
       return block == 'neuro' || block == 'pulm' || block == 'eent'
         || block == 'endocrine' || block == 'ortho' || block == 'rheum'
         || block == 'psych' || block == 'nephro' || block == 'gastro'
-        || block == 'omm' || block == 'geriatrics' || block == 'research';
+        || block == 'omm' || block == 'omm_final' || block == 'geriatrics'
+        || block == 'research' || block == 'research_final';
     }
     // A room dated more than a day ago can be deleted without the host token.
     // createdAt is milliseconds. request.time is the commit time.
@@ -111,6 +112,8 @@ service cloud.firestore {
     // ============================== syncs ==============================
     // syncs/{PIN}                          old combined blob, or a _migratedAt marker
     // syncs/{PIN}_{block}                  one block's flags, scores, attempts, settings
+    //                                      the block key is everything after the PIN, so it may
+    //                                      itself contain underscores (omm_final, research_final)
     // syncs/{PIN}_atlas                    Lesion Atlas progress (field mla-progress)
     // syncs/QREPORT-{block}-{ms}-{nonce}   a question report; create and delete only
 
@@ -126,8 +129,10 @@ service cloud.firestore {
         'nephro_flags_v1', 'nephro_progress_v1', 'nephro_attempts_v1', 'nephro_settings_v1',
         'gastro_flags_v1', 'gastro_progress_v1', 'gastro_attempts_v1', 'gastro_settings_v1',
         'omm_flags_v1', 'omm_progress_v1', 'omm_attempts_v1', 'omm_settings_v1',
+        'omm_final_flags_v1', 'omm_final_progress_v1', 'omm_final_attempts_v1', 'omm_final_settings_v1',
         'geriatrics_flags_v1', 'geriatrics_progress_v1', 'geriatrics_attempts_v1', 'geriatrics_settings_v1',
         'research_flags_v1', 'research_progress_v1', 'research_attempts_v1', 'research_settings_v1',
+        'research_final_flags_v1', 'research_final_progress_v1', 'research_final_attempts_v1', 'research_final_settings_v1',
         'mla-progress', '_updatedAt', '_migratedAt'
       ];
     }
@@ -142,8 +147,10 @@ service cloud.firestore {
         && blob(d, 'nephro_flags_v1') && blob(d, 'nephro_progress_v1') && blob(d, 'nephro_attempts_v1') && blob(d, 'nephro_settings_v1')
         && blob(d, 'gastro_flags_v1') && blob(d, 'gastro_progress_v1') && blob(d, 'gastro_attempts_v1') && blob(d, 'gastro_settings_v1')
         && blob(d, 'omm_flags_v1') && blob(d, 'omm_progress_v1') && blob(d, 'omm_attempts_v1') && blob(d, 'omm_settings_v1')
+        && blob(d, 'omm_final_flags_v1') && blob(d, 'omm_final_progress_v1') && blob(d, 'omm_final_attempts_v1') && blob(d, 'omm_final_settings_v1')
         && blob(d, 'geriatrics_flags_v1') && blob(d, 'geriatrics_progress_v1') && blob(d, 'geriatrics_attempts_v1') && blob(d, 'geriatrics_settings_v1')
         && blob(d, 'research_flags_v1') && blob(d, 'research_progress_v1') && blob(d, 'research_attempts_v1') && blob(d, 'research_settings_v1')
+        && blob(d, 'research_final_flags_v1') && blob(d, 'research_final_progress_v1') && blob(d, 'research_final_attempts_v1') && blob(d, 'research_final_settings_v1')
         && blob(d, 'mla-progress');
     }
     function validLegacy(d) {
@@ -153,8 +160,13 @@ service cloud.firestore {
             && d.keys().size() >= 2 && legacyBlobs(d))
       );
     }
+    // "{PIN}_{block}". The PIN has no underscore. The block key is the remainder,
+    // so omm_final is not read as omm (split on '_' would do that and reject the write).
+    function blockName(docId) {
+      return docId.replace('^[A-Z0-9]{6}_', '');
+    }
     function validBlock(docId, d) {
-      let block = docId.split('_')[1];
+      let block = blockName(docId);
       return syncBlock(block)
         && d.keys().hasOnly([
           block + '_flags_v1', block + '_progress_v1', block + '_attempts_v1',
@@ -175,7 +187,7 @@ service cloud.firestore {
         && jsonBlob(d['mla-progress']);
     }
     function isBlockDoc(docId) {
-      return docId.matches('^[A-Z0-9]{6}_(neuro|pulm|eent|endocrine|ortho|rheum|psych|nephro|gastro|omm|geriatrics|research)$');
+      return docId.matches('^[A-Z0-9]{6}_(neuro|pulm|eent|endocrine|ortho|rheum|psych|nephro|gastro|omm_final|omm|geriatrics|research_final|research)$');
     }
     function isAtlasDoc(docId) {
       return docId.matches('^[A-Z0-9]{6}_atlas$');
@@ -192,7 +204,7 @@ service cloud.firestore {
       );
     }
     function isReportId(docId) {
-      return docId.matches('^QREPORT-[a-z0-9]{1,24}-[0-9]{13}-[a-z0-9]{1,12}$');
+      return docId.matches('^QREPORT-[a-z0-9_]{1,24}-[0-9]{13}-[a-z0-9]{1,12}$');
     }
     function validReport(docId) {
       let d = request.resource.data;
@@ -202,7 +214,7 @@ service cloud.firestore {
         && d.keys().hasOnly(['kind', 'block', 'qid', 'reason', 'note', 'exam', 'sdl', 'picked', 'stem', '_createdAt'])
         && d.kind == 'question-report'
         && d.block == block
-        && d.block.matches('^[a-z0-9]{1,24}$')
+        && d.block.matches('^[a-z0-9_]{1,24}$')
         && d.qid is string && d.qid.size() > 0 && d.qid.size() <= 40
         && (d.reason == 'key' || d.reason == 'explain' || d.reason == 'typo' || d.reason == 'other')
         && d.note is string && d.note.size() <= 600

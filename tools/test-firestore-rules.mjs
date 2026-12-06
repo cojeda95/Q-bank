@@ -116,6 +116,16 @@ async function main() {
   await expectStatus('overwrite report denied', 'PATCH', `${docs}/syncs/${reportId}`, report, 403);
   await expectStatus('get report by id', 'GET', `${docs}/syncs/${reportId}`, undefined, 200);
   await expectStatus('delete report by id', 'DELETE', `${docs}/syncs/${reportId}`, undefined, 200);
+  for (const block of ['omm_final', 'research_final']) {
+    const id = `QREPORT-${block}-1763000000001-ab12cd`;
+    const fields = {
+      kind: S('question-report'), block: S(block), qid: S('sdl01_q01'), reason: S('key'),
+      note: S(''), exam: S('1'), sdl: S('1'), picked: S('B'), stem: S('A short stem'),
+      _createdAt: { timestampValue: ts() },
+    };
+    await expectStatus(`create ${block} report`, 'PATCH', `${docs}/syncs/${id}`, { fields }, 200);
+    await expectStatus(`delete ${block} report`, 'DELETE', `${docs}/syncs/${id}`, undefined, 200);
+  }
   await expectStatus('other collection denied', 'PATCH', `${docs}/notes/x`, { fields: { a: S('b') } }, 403);
 
   // ----- live: create, no token on the room, host proof, join, answer, score -----
@@ -250,6 +260,35 @@ async function main() {
   void me;
 
   await expectStatus('research block doc', 'PATCH', `${docs}/syncs/${pin}_research`, { fields: progressFields('research') }, 200);
+  await expectStatus('omm block doc stays separate', 'PATCH', `${docs}/syncs/${pin}_omm`, { fields: progressFields('omm') }, 200);
+  for (const block of ['omm_final', 'research_final']) {
+    await expectStatus(`${block} block doc`, 'PATCH', `${docs}/syncs/${pin}_${block}`, { fields: progressFields(block) }, 200);
+    const gotBlock = await expectStatus(`get ${block} doc`, 'GET', `${docs}/syncs/${pin}_${block}`, undefined, 200);
+    check(`${block} field names round-trip`, gotBlock.text.includes(`${block}_flags_v1`) && gotBlock.text.includes(`${block}_settings_v1`));
+  }
+  await expectStatus('omm keys rejected on the omm_final doc', 'PATCH', `${docs}/syncs/${pin}_omm_final`, {
+    fields: progressFields('omm'),
+  }, 403);
+  await expectStatus('omm_final keys rejected on the omm doc', 'PATCH', `${docs}/syncs/${pin}_omm`, {
+    fields: progressFields('omm_final'),
+  }, 403);
+  await expectStatus('unknown underscored block denied', 'PATCH', `${docs}/syncs/${pin}_not_a_block`, {
+    fields: progressFields('not_a_block'),
+  }, 403);
+  await expectStatus('legacy doc may include a new block key', 'PATCH', `${docs}/syncs/ABC121`, {
+    fields: {
+      omm_final_flags_v1: S('{"1":true}'),
+      research_final_progress_v1: S('{}'),
+      _updatedAt: { timestampValue: ts() },
+    },
+  }, 200);
+  await expectStatus('legacy doc without the new keys still accepted', 'PATCH', `${docs}/syncs/ABC122`, {
+    fields: {
+      omm_flags_v1: S('{"1":true}'),
+      research_flags_v1: S('{}'),
+      _updatedAt: { timestampValue: ts() },
+    },
+  }, 200);
   await expectStatus('settings updatedAt stays inside the JSON', 'PATCH', `${docs}/syncs/${pin}_research`, {
     fields: {
       research_settings_v1: S('{"hyOnly":false,"updatedAt":' + Date.now() + '}'),

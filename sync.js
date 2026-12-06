@@ -45,7 +45,12 @@ const FIREBASE_CONFIG = {
 };
 // ----------------------------------------------------------------------
 
-const BLOCK_KEYS = ['neuro', 'pulm', 'eent', 'endocrine', 'ortho', 'rheum', 'psych', 'nephro', 'gastro', 'omm', 'geriatrics', 'research'];
+// Folder name of each block, which is also its localStorage prefix. A name may
+// contain underscores (omm_final). Documents stay syncs/{PIN}_{name}; adding a
+// block does not rename an existing block's keys or document id.
+const BLOCK_KEYS = ['neuro', 'pulm', 'eent', 'endocrine', 'ortho', 'rheum', 'psych', 'nephro', 'gastro', 'omm', 'omm_final', 'geriatrics', 'research', 'research_final'];
+// Longest name first, so omm_final is not read as omm and research_final is not read as research.
+const BLOCK_KEY_RE = /^(research_final|geriatrics|omm_final|endocrine|research|gastro|nephro|neuro|ortho|psych|rheum|eent|pulm|omm)_(flags|progress|attempts|settings)_v1$/;
 const SUFFIXES = ['flags_v1', 'progress_v1', 'attempts_v1', 'settings_v1'];
 // The Lesion Atlas keeps its review progress (reviewed marks, quiz record and the
 // spaced-review schedule, including question-bank misses) under one key, synced in
@@ -549,7 +554,6 @@ function getLastSync() {
    block's flags, scores, attempts and settings, plus the Lesion Atlas progress and hub preferences, as one JSON file;
    "Restore" MERGES a file into this browser with the same rules as PIN sync, so an older file never erases newer work. */
 const BACKUP_FORMAT = 'ocom-qhub-backup-v1';
-const BLOCK_KEY_RE = /^([a-z0-9]+)_(flags|progress|attempts|settings)_v1$/;
 function backupKeys() {
   const out = [];
   for (let i = 0; i < localStorage.length; i++) {
@@ -641,7 +645,7 @@ function canAuto() {
 }
 function blockOfKey(key) {
   if (key === ATLAS_KEY) return ATLAS_DOC;
-  const m = /^([a-z0-9]+)_(?:flags|progress|attempts|settings)_v1$/.exec(key);
+  const m = BLOCK_KEY_RE.exec(key);
   return m && BLOCK_KEYS.indexOf(m[1]) !== -1 ? m[1] : null;
 }
 function hashBlob(blob) {
