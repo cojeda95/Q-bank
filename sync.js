@@ -48,6 +48,10 @@ const FIREBASE_CONFIG = {
 // Folder name of each block, which is also its localStorage prefix. A name may
 // contain underscores (omm_final, critical_care). Documents stay syncs/{PIN}_{name};
 // adding a block does not rename an existing block's keys or document id.
+// This list is what the client syncs. firestore.rules do not repeat it: a name
+// matching ^[a-z][a-z0-9]*(_[a-z0-9]+)*$ (1–30 characters) is accepted without
+// editing or republishing the rules. A new block still has to be added here,
+// or its progress will not sync.
 const BLOCK_KEYS = ['neuro', 'pulm', 'eent', 'endocrine', 'ortho', 'rheum', 'psych', 'nephro', 'gastro', 'omm', 'omm_final', 'geriatrics', 'research', 'research_final', 'obgyn', 'critical_care', 'em', 'peds'];
 // Longest name first, so omm_final is not read as omm, research_final is not read as research,
 // and critical_care is not read as a shorter prefix.

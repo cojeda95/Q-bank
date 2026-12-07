@@ -166,8 +166,13 @@ def atlas_model():
 
 
 def check_pin_sync(S, blocks):
-    """Every block folder's storage key is on the PIN-sync allowlists, and a key
-    that contains an underscore is captured whole (omm_final, not omm)."""
+    """Every block folder's storage key is a PIN-sync name, and a key that
+    contains an underscore is captured whole (omm_final, not omm).
+
+    firestore.rules accept any block name matching blockNameOk. They do not
+    list blocks. The legacy combined document keeps a frozen key list, so a
+    new block is not added there. BLOCK_KEYS / BLOCK_KEY_RE stay the client list.
+    """
     probs = []
     try:
         sync = open(os.path.join(ROOT, "sync.js"), encoding="utf-8").read()
@@ -179,12 +184,92 @@ def check_pin_sync(S, blocks):
         if named != set(keys):
             probs.append("BLOCK_KEY_RE names %s, BLOCK_KEYS has %s" % (
                 ",".join(sorted(named - set(keys))), ",".join(sorted(set(keys) - named))))
-        sync_fn = re.search(r"function syncBlock\(block\) \{([\s\S]*?)\n    \}", rules).group(1)
-        sync_named = set(re.findall(r"block == '([^']+)'", sync_fn))
-        doc_re = re.search(r"function isBlockDoc\(docId\) \{\s*return docId\.matches\('([^']+)'\);", rules).group(1)
-        doc_named = set(re.search(r"\(([^)]+)\)\$", doc_re).group(1).split("|"))
+        name_fn = re.search(r"function blockNameOk\(name\) \{([\s\S]*?)\n    \}", rules)
+        block_re = None
+        if not name_fn:
+            probs.append("blockNameOk missing")
+        else:
+            body = name_fn.group(1)
+            got = re.search(r"\.matches\('([^']+)'\)", body)
+            if not got:
+                probs.append("blockNameOk has no pattern")
+            else:
+                block_re = re.compile(got.group(1))
+            if "size() <= 30" not in body:
+                probs.append("blockNameOk missing max length 30")
+            if "size() >= 1" not in body:
+                probs.append("blockNameOk missing min length 1")
+        sync_fn = re.search(r"function syncBlock\(block\) \{([\s\S]*?)\n    \}", rules)
+        if not sync_fn:
+            probs.append("syncBlock missing")
+        else:
+            if "block == '" in sync_fn.group(1):
+                probs.append("syncBlock still allowlists block names")
+            if "blockNameOk(block)" not in sync_fn.group(1):
+                probs.append("syncBlock does not use blockNameOk")
+        doc_fn = re.search(r"function isBlockDoc\(docId\) \{([\s\S]*?)\n    \}", rules)
+        if not doc_fn:
+            probs.append("isBlockDoc missing")
+        else:
+            doc_body = doc_fn.group(1)
+            doc_m = re.search(r"docId\.matches\('([^']+)'\)", doc_body)
+            if not doc_m or block_re is None:
+                probs.append("isBlockDoc has no doc id pattern")
+            else:
+                want = "^[A-Z0-9]{6}_" + block_re.pattern[1:]
+                if doc_m.group(1) != want:
+                    probs.append("isBlockDoc pattern %s" % doc_m.group(1))
+            if "syncBlock(blockName(docId))" not in doc_body:
+                probs.append("isBlockDoc does not validate the extracted block name")
+            if "!isAtlasDoc(docId)" not in doc_body:
+                probs.append("isBlockDoc does not reserve the atlas id")
+        report_fn = re.search(r"function isReportId\(docId\) \{([\s\S]*?)\n    \}", rules)
+        if not report_fn or block_re is None:
+            probs.append("isReportId missing")
+        else:
+            rep = report_fn.group(1)
+            rm = re.search(r"docId\.matches\('([^']+)'\)", rep)
+            block_pat = block_re.pattern[1:-1]
+            if not rm or block_pat not in rm.group(1):
+                probs.append("report id does not use the block pattern")
+            if "syncBlock(" not in rep:
+                probs.append("report id does not length-check the block")
+        valid_report = re.search(r"function validReport\(docId\) \{([\s\S]*?)\n    \}", rules)
+        if not valid_report or "syncBlock(d.block)" not in valid_report.group(1):
+            probs.append("validReport does not constrain d.block with syncBlock")
+        if valid_report and re.search(r"a-z0-9_]\{1,24\}", valid_report.group(1)):
+            probs.append("validReport still uses the loose block class")
+        valid_block = re.search(r"function validBlock\(docId, d\) \{([\s\S]*?)\n    \}", rules)
+        if not valid_block:
+            probs.append("validBlock missing")
+        else:
+            vb = valid_block.group(1)
+            for suf in ("flags_v1", "progress_v1", "attempts_v1", "settings_v1"):
+                if "block + '_%s'" % suf not in vb:
+                    probs.append("validBlock does not bind %s to that block" % suf)
+            if "!isAtlasDoc(docId)" not in vb:
+                probs.append("validBlock does not reserve the atlas id")
+        # Blocks that already had combined-document keys when per-block docs
+        # landed. A later BLOCK_KEYS entry does not have to appear here.
+        frozen = [
+            "neuro", "pulm", "eent", "endocrine", "ortho", "rheum", "psych", "nephro",
+            "gastro", "omm", "omm_final", "geriatrics", "research", "research_final",
+            "obgyn", "critical_care", "em", "peds",
+        ]
         legacy = re.search(r"function legacyKeys\(\) \{([\s\S]*?)\n    \}", rules).group(1)
         blobs = re.search(r"function legacyBlobs\(d\) \{([\s\S]*?)\n    \}", rules).group(1)
+        legacy_fields = set(re.findall(r"'([^']+)'", legacy))
+        expect_fields = {"mla-progress", "_updatedAt", "_migratedAt"}
+        for key in frozen:
+            for suf in ("flags", "progress", "attempts", "settings"):
+                expect_fields.add("%s_%s_v1" % (key, suf))
+        if legacy_fields != expect_fields:
+            probs.append("legacy keys drifted: extra %s missing %s" % (
+                ",".join(sorted(legacy_fields - expect_fields)) or "-",
+                ",".join(sorted(expect_fields - legacy_fields)) or "-"))
+        for field in sorted(expect_fields - {"_updatedAt", "_migratedAt"}):
+            if ("blob(d, '%s')" % field) not in blobs:
+                probs.append("legacy blobs missing %s" % field)
         live_fn = re.search(r"function liveBlock\(b\) \{([\s\S]*?)\n    \}", rules).group(1)
         live_named = set(re.findall(r"== '([^']+)'", live_fn))
         storage = {}
@@ -194,24 +279,30 @@ def check_pin_sync(S, blocks):
             storage[b] = m.group(1) if m else None
             if storage[b] != b:
                 probs.append("%s storageKey is %r" % (b, storage[b]))
+            if block_re is not None and (not storage[b] or not block_re.match(storage[b]) or len(storage[b]) > 30):
+                probs.append("%s storageKey is not a rules block name" % b)
         if set(storage.values()) != set(keys):
             probs.append("block storage keys %s vs BLOCK_KEYS %s" % (
                 ",".join(sorted(set(storage.values()) - set(keys))),
                 ",".join(sorted(set(keys) - set(storage.values())))))
-        if sync_named != set(keys):
-            probs.append("firestore syncBlock %s" % ",".join(sorted(sync_named.symmetric_difference(keys))))
-        if doc_named != set(keys):
-            probs.append("firestore isBlockDoc %s" % ",".join(sorted(doc_named.symmetric_difference(keys))))
+        if block_re is not None:
+            for bad in ("Cardio", "1cardio", "cardio_", "new__block", "a_", "_cardio",
+                        "cardio.x", "a/b", "..", "atlas/x"):
+                if block_re.match(bad):
+                    probs.append("block pattern accepts %r" % bad)
+            if not block_re.match("a" * 30):
+                probs.append("block pattern rejects a 30-character name")
+            if not block_re.match("a" * 31):
+                probs.append("length cap should be size(), not a shorter regex")
+            for good in ("cardio", "new_block", "critical_care", "em", "a"):
+                if not block_re.match(good):
+                    probs.append("block pattern rejects %s" % good)
         for key in keys:
             for suf in ("flags", "progress", "attempts", "settings"):
                 field = "%s_%s_v1" % (key, suf)
                 got = pat.match(field)
                 if not got or got.group(1) != key:
                     probs.append("BLOCK_KEY_RE reads %s as %s" % (field, got.group(1) if got else None))
-                if ("'%s'" % field) not in legacy:
-                    probs.append("legacy keys missing %s" % field)
-                if ("blob(d, '%s')" % field) not in blobs:
-                    probs.append("legacy blobs missing %s" % field)
         # a shorter existing name must not swallow the new block
         for field, want in (("omm_flags_v1", "omm"), ("omm_final_flags_v1", "omm_final"),
                             ("research_attempts_v1", "research"), ("research_final_settings_v1", "research_final"),
@@ -233,7 +324,7 @@ def check_pin_sync(S, blocks):
                 probs.append("%s is in liveBlock; these blocks have no live session" % b)
     except Exception as e:
         probs.append("parse: %s" % e)
-    record(S, "PIN sync allowlists include every block", not probs,
+    record(S, "PIN sync names every block; rules use a pattern", not probs,
            ("%d blocks" % len(blocks)) if not probs else fmt_errs(probs, 6))
 
 
