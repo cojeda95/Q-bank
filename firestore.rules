@@ -17,6 +17,14 @@ rules_version = '2';
 // guessing. App Check would slow scripted guessing and report spam; it is
 // not required for the checks below and is not enabled here.
 //
+// Block names are a pattern, not a list: ^[a-z][a-z0-9]*(_[a-z0-9]+)*$
+// and 1–30 characters (neuro, omm_final, critical_care). syncs/{PIN}_{block}
+// and QREPORT-<block>-... both use it. After this file is published once,
+// adding a block folder does not require another rules edit or publish.
+// Live-session blocks stay on the liveBlock list. The old combined
+// syncs/{PIN} document keeps the key list it already had; new blocks are
+// written to syncs/{PIN}_{block} and are not added there.
+//
 // Host (and player) secrets never sit on a world-readable document.
 // `live_sessions/{code}/private/host` holds only the current host token and
 // cannot be read or listed. Each host commit replaces that token with
@@ -67,14 +75,18 @@ service cloud.firestore {
         || b == 'pulm' || b == 'ortho' || b == 'rheum' || b == 'nephro'
         || b == 'gastro' || b == 'omm' || b == 'research';
     }
+    // Block folder name. Lowercase, starts with a letter, words joined by one
+    // underscore (neuro, omm_final, critical_care), 1–30 characters.
+    // Not an allowlist: a new folder whose storage key matches is accepted
+    // without editing these rules or publishing them again.
+    function blockNameOk(name) {
+      return name is string
+        && name.size() >= 1
+        && name.size() <= 30
+        && name.matches('^[a-z][a-z0-9]*(_[a-z0-9]+)*$');
+    }
     function syncBlock(block) {
-      return block == 'neuro' || block == 'pulm' || block == 'eent'
-        || block == 'endocrine' || block == 'ortho' || block == 'rheum'
-        || block == 'psych' || block == 'nephro' || block == 'gastro'
-        || block == 'omm' || block == 'omm_final' || block == 'geriatrics'
-        || block == 'research' || block == 'research_final'
-        || block == 'obgyn' || block == 'critical_care'
-        || block == 'em' || block == 'peds';
+      return blockNameOk(block);
     }
     // A room dated more than a day ago can be deleted without the host token.
     // createdAt is milliseconds. request.time is the commit time.
@@ -113,12 +125,21 @@ service cloud.firestore {
 
     // ============================== syncs ==============================
     // syncs/{PIN}                          old combined blob, or a _migratedAt marker
-    // syncs/{PIN}_{block}                  one block's flags, scores, attempts, settings
-    //                                      the block key is everything after the PIN, so it may
-    //                                      itself contain underscores (omm_final, research_final, critical_care)
-    // syncs/{PIN}_atlas                    Lesion Atlas progress (field mla-progress)
-    // syncs/QREPORT-{block}-{ms}-{nonce}   a question report; create and delete only
+    // syncs/{PIN}_{block}                  one block's flags, scores, attempts, settings.
+    //                                      The block is everything after the PIN (blockName),
+    //                                      so it may contain underscores (omm_final, critical_care).
+    //                                      It must pass blockNameOk. Not an allowlist.
+    // syncs/{PIN}_atlas                    Lesion Atlas progress (field mla-progress).
+    //                                      "atlas" matches the name pattern but is not a block doc.
+    // syncs/QREPORT-{block}-{ms}-{nonce}   a question report; create and delete only.
+    //                                      {block} is the same pattern as blockNameOk.
 
+    // Frozen key list for the old combined document only. Rules cannot walk a
+    // map's keys, so "every key matches {block}_{field}_v1 for a pattern-valid
+    // block, and each value is a JSON blob" cannot be said without dropping
+    // the key allowlist or the per-field type check. Current clients write
+    // syncs/{PIN}_{block}. A block added later is not stored on this document
+    // and must not be added here.
     function legacyKeys() {
       return [
         'neuro_flags_v1', 'neuro_progress_v1', 'neuro_attempts_v1', 'neuro_settings_v1',
@@ -178,7 +199,11 @@ service cloud.firestore {
     }
     function validBlock(docId, d) {
       let block = blockName(docId);
+      // Keys are built from that same block, so a neuro_* field cannot be
+      // written onto syncs/{PIN}_cardio (and atlas cannot be overwritten
+      // with block-shaped fields).
       return syncBlock(block)
+        && !isAtlasDoc(docId)
         && d.keys().hasOnly([
           block + '_flags_v1', block + '_progress_v1', block + '_attempts_v1',
           block + '_settings_v1', '_updatedAt'
@@ -197,8 +222,12 @@ service cloud.firestore {
         && d._updatedAt is timestamp
         && jsonBlob(d['mla-progress']);
     }
+    // Doc id is {PIN}_{block}. The block half is blockNameOk, including the
+    // 30-character cap. syncs/{PIN}_atlas stays the Lesion Atlas document.
     function isBlockDoc(docId) {
-      return docId.matches('^[A-Z0-9]{6}_(critical_care|peds|em|obgyn|neuro|pulm|eent|endocrine|ortho|rheum|psych|nephro|gastro|omm_final|omm|geriatrics|research_final|research)$');
+      return docId.matches('^[A-Z0-9]{6}_[a-z][a-z0-9]*(_[a-z0-9]+)*$')
+        && syncBlock(blockName(docId))
+        && !isAtlasDoc(docId);
     }
     function isAtlasDoc(docId) {
       return docId.matches('^[A-Z0-9]{6}_atlas$');
@@ -215,7 +244,8 @@ service cloud.firestore {
       );
     }
     function isReportId(docId) {
-      return docId.matches('^QREPORT-[a-z0-9_]{1,24}-[0-9]{13}-[a-z0-9]{1,12}$');
+      return docId.matches('^QREPORT-[a-z][a-z0-9]*(_[a-z0-9]+)*-[0-9]{13}-[a-z0-9]{1,12}$')
+        && syncBlock(docId.split('-')[1]);
     }
     function validReport(docId) {
       let d = request.resource.data;
@@ -225,7 +255,7 @@ service cloud.firestore {
         && d.keys().hasOnly(['kind', 'block', 'qid', 'reason', 'note', 'exam', 'sdl', 'picked', 'stem', '_createdAt'])
         && d.kind == 'question-report'
         && d.block == block
-        && d.block.matches('^[a-z0-9_]{1,24}$')
+        && syncBlock(d.block)
         && d.qid is string && d.qid.size() > 0 && d.qid.size() <= 40
         && (d.reason == 'key' || d.reason == 'explain' || d.reason == 'typo' || d.reason == 'other')
         && d.note is string && d.note.size() <= 600

@@ -861,7 +861,7 @@ maximum allowed size". Now:
   written every block, it is emptied to a `_migratedAt` marker. A device still running an
   older cached `sync.js` can write it again; the next push folds that back in.
 
-A new block needs its storage key in `BLOCK_KEYS` in `sync.js`, or its progress won't sync.
+A new block needs its storage key in `BLOCK_KEYS` in `sync.js`, or its progress won't sync. `firestore.rules` does not list blocks: `syncs/{PIN}_{block}` and question reports accept any block name matching `^[a-z][a-z0-9]*(_[a-z0-9]+)*$` (1–30 characters). After that ruleset is published once, a new block does not require editing or republishing the rules. The old combined document `syncs/{PIN}` keeps a frozen key list (legacy data only); new blocks are written to their own documents and are not added there. Live-session blocks stay on the separate `liveBlock` list.
 
 **Lesion Atlas progress** (`mla-progress`: reviewed marks, quiz record, the spaced-review
 schedule and question-bank misses) syncs in its own document, `syncs/{PIN}_atlas`, through

@@ -57,6 +57,18 @@ function progressFields(block) {
     _updatedAt: { timestampValue: ts() },
   };
 }
+function reportBody(block) {
+  return { fields: {
+    kind: S('question-report'), block: S(block), qid: S('sdl01_q01'), reason: S('key'),
+    note: S(''), exam: S('1'), sdl: S('1'), picked: S('B'), stem: S('A short stem'),
+    _createdAt: { timestampValue: ts() },
+  } };
+}
+async function expectDenied(name, method, url, body) {
+  const res = await call(method, url, body);
+  check(name, res.status === 400 || res.status === 403, `got ${res.status} ${res.text.slice(0, 300)}`);
+  return res;
+}
 
 async function main() {
   console.log('emulator', emu);
@@ -126,6 +138,21 @@ async function main() {
     await expectStatus(`create ${block} report`, 'PATCH', `${docs}/syncs/${id}`, { fields }, 200);
     await expectStatus(`delete ${block} report`, 'DELETE', `${docs}/syncs/${id}`, undefined, 200);
   }
+  for (const block of ['cardio', 'new_block']) {
+    const id = `QREPORT-${block}-1763000000002-zz9`;
+    await expectStatus(`create ${block} report`, 'PATCH', `${docs}/syncs/${id}`, reportBody(block), 200);
+    await expectStatus(`get ${block} report`, 'GET', `${docs}/syncs/${id}`, undefined, 200);
+    await expectStatus(`delete ${block} report`, 'DELETE', `${docs}/syncs/${id}`, undefined, 200);
+  }
+  const report30 = 'c'.repeat(30);
+  const report30Id = `QREPORT-${report30}-1763000000003-zz9`;
+  await expectStatus('30-char report accepted', 'PATCH', `${docs}/syncs/${report30Id}`, reportBody(report30), 200);
+  await expectStatus('delete 30-char report', 'DELETE', `${docs}/syncs/${report30Id}`, undefined, 200);
+  await expectStatus('too-long report denied', 'PATCH', `${docs}/syncs/QREPORT-${'d'.repeat(31)}-1763000000004-zz9`, reportBody('d'.repeat(31)), 403);
+  await expectStatus('uppercase report denied', 'PATCH', `${docs}/syncs/QREPORT-Cardio-1763000000004-zz9`, reportBody('Cardio'), 403);
+  await expectStatus('leading digit report denied', 'PATCH', `${docs}/syncs/QREPORT-1cardio-1763000000004-zz9`, reportBody('1cardio'), 403);
+  await expectStatus('trailing underscore report denied', 'PATCH', `${docs}/syncs/QREPORT-cardio_-1763000000004-zz9`, reportBody('cardio_'), 403);
+  await expectStatus('report block mismatch denied', 'PATCH', `${docs}/syncs/QREPORT-cardio-1763000000004-zz9`, reportBody('new_block'), 403);
   await expectStatus('other collection denied', 'PATCH', `${docs}/notes/x`, { fields: { a: S('b') } }, 403);
 
   // ----- live: create, no token on the room, host proof, join, answer, score -----
@@ -272,11 +299,70 @@ async function main() {
   await expectStatus('omm_final keys rejected on the omm doc', 'PATCH', `${docs}/syncs/${pin}_omm`, {
     fields: progressFields('omm_final'),
   }, 403);
-  await expectStatus('unknown underscored block denied', 'PATCH', `${docs}/syncs/${pin}_not_a_block`, {
+  await expectStatus('unseen block cardio', 'PATCH', `${docs}/syncs/${pin}_cardio`, { fields: progressFields('cardio') }, 200);
+  const cardio = await expectStatus('get unseen cardio', 'GET', `${docs}/syncs/${pin}_cardio`, undefined, 200);
+  check('cardio round-trips', cardio.text.includes('cardio_flags_v1') && cardio.text.includes('cardio_settings_v1'));
+  await expectStatus('unseen block new_block', 'PATCH', `${docs}/syncs/${pin}_new_block`, { fields: progressFields('new_block') }, 200);
+  const newBlockDoc = await expectStatus('get unseen new_block', 'GET', `${docs}/syncs/${pin}_new_block`, undefined, 200);
+  check('new_block round-trips', newBlockDoc.text.includes('new_block_flags_v1') && newBlockDoc.text.includes('new_block_settings_v1'));
+  await expectStatus('unseen underscored block accepted', 'PATCH', `${docs}/syncs/${pin}_not_a_block`, {
     fields: progressFields('not_a_block'),
-  }, 403);
-  await expectStatus('critical prefix is not a block doc', 'PATCH', `${docs}/syncs/${pin}_critical`, {
+  }, 200);
+  // "critical" matches the name pattern, so it is its own document. It must
+  // not be parsed as a prefix of critical_care (asserted just below).
+  await expectStatus('critical is its own block doc', 'PATCH', `${docs}/syncs/${pin}_critical`, {
     fields: progressFields('critical'),
+  }, 200);
+  await expectStatus('cross-block fields on cardio denied', 'PATCH', `${docs}/syncs/${pin}_cardio`, {
+    fields: progressFields('new_block'),
+  }, 403);
+  await expectStatus('uppercase block denied', 'PATCH', `${docs}/syncs/${pin}_Cardio`, {
+    fields: progressFields('Cardio'),
+  }, 403);
+  await expectStatus('get uppercase block denied', 'GET', `${docs}/syncs/${pin}_Cardio`, undefined, 403);
+  await expectStatus('leading digit block denied', 'PATCH', `${docs}/syncs/${pin}_1cardio`, {
+    fields: progressFields('1cardio'),
+  }, 403);
+  await expectStatus('trailing underscore denied', 'PATCH', `${docs}/syncs/${pin}_cardio_`, {
+    fields: progressFields('cardio_'),
+  }, 403);
+  await expectStatus('double underscore denied', 'PATCH', `${docs}/syncs/${pin}_new__block`, {
+    fields: progressFields('new__block'),
+  }, 403);
+  await expectStatus('too-long block denied', 'PATCH', `${docs}/syncs/${pin}_${'a'.repeat(31)}`, {
+    fields: progressFields('a'.repeat(31)),
+  }, 403);
+  const name30 = 'b'.repeat(30);
+  await expectStatus('30-char block accepted', 'PATCH', `${docs}/syncs/${pin}_${name30}`, {
+    fields: progressFields(name30),
+  }, 200);
+  await expectStatus('get 30-char block', 'GET', `${docs}/syncs/${pin}_${name30}`, undefined, 200);
+  await expectStatus('lowercase pin denied', 'PATCH', `${docs}/syncs/${pin.toLowerCase()}_cardio`, {
+    fields: progressFields('cardio'),
+  }, 403);
+  await expectDenied('empty block suffix denied', 'PATCH', `${docs}/syncs/${pin}_`, {
+    fields: progressFields('x'),
+  });
+  await expectDenied('dot in block denied', 'PATCH', `${docs}/syncs/${pin}_cardio.x`, {
+    fields: progressFields('cardio.x'),
+  });
+  await expectDenied('dotdot block denied', 'PATCH', `${docs}/syncs/${encodeURIComponent(pin + '_..')}`, {
+    fields: progressFields('..'),
+  });
+  await expectDenied('encoded slash block denied', 'PATCH', `${docs}/syncs/${encodeURIComponent(pin + '_a/b')}`, {
+    fields: progressFields('a'),
+  });
+  await expectDenied('slash path denied', 'PATCH', `${docs}/syncs/${pin}_cardio/evil`, {
+    fields: progressFields('evil'),
+  });
+  await expectDenied('parent-segment write denied', 'POST', `${docs}:commit`, { writes: [
+    { update: {
+      name: docName(`syncs/${pin}_cardio/../${pin}_neuro`),
+      fields: progressFields('cardio'),
+    }, currentDocument: { exists: false } },
+  ]});
+  await expectStatus('atlas doc rejects block-shaped fields', 'PATCH', `${docs}/syncs/${pin}_atlas`, {
+    fields: progressFields('atlas'),
   }, 403);
   await expectStatus('truncated critical_care fields denied', 'PATCH', `${docs}/syncs/${pin}_critical_care`, {
     fields: progressFields('critical'),
@@ -316,6 +402,12 @@ async function main() {
   await expectStatus('legacy non-json peds key denied', 'PATCH', `${docs}/syncs/ABC126`, {
     fields: {
       peds_flags_v1: S('not-json'),
+      _updatedAt: { timestampValue: ts() },
+    },
+  }, 403);
+  await expectStatus('legacy doc rejects a block outside the frozen list', 'PATCH', `${docs}/syncs/ABC127`, {
+    fields: {
+      cardio_flags_v1: S('{}'),
       _updatedAt: { timestampValue: ts() },
     },
   }, 403);
