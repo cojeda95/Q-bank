@@ -2703,7 +2703,7 @@ hypertg:{n:"Hypertriglyceridemia (type IV)",k:"dz",p:"lipoprotein",enz:"Hepatic 
  src:["Katzung ch 35 — Agents Used in Dyslipidemia","Marks ch 32 — Cholesterol Absorption, Synthesis, Metabolism, and Fate","OCOM Gastro — SDL 20 pharmacology reading"],
  tx:["Fibrate (PPAR-α agonist), omega-3 acids, treat the secondary cause"]},
 
-abeta:{n:"Abetalipoproteinemia",k:"dz",p:"lipoprotein",enz:"Microsomal triglyceride transfer protein (MTP)",inh:"—",gen:"Autosomal recessive",fa:"92",hi:1,
+abeta:{n:"Abetalipoproteinemia",k:"dz",p:"lipoprotein",q:["failure of chylomicron assembly","chylomicron assembly"],enz:"Microsomal triglyceride transfer protein (MTP)",inh:"—",gen:"Autosomal recessive",fa:"92",hi:1,
  mech:"Without MTP, enterocytes and hepatocytes cannot load lipid onto apoB, so chylomicrons (apoB-48) and VLDL (apoB-100) are never assembled. Dietary fat and fat-soluble vitamins stay trapped in the gut wall.",
  find:["Infancy: steatorrhea, failure to thrive","Later: retinitis pigmentosa, spinocerebellar degeneration and progressive ataxia — from vitamin E deficiency","Acanthocytosis"],
  labs:["Near-absent plasma apoB, LDL, VLDL, chylomicrons; very low triglycerides","Intestinal biopsy: <b>lipid-laden enterocytes</b> with clear foamy cytoplasm"],
@@ -3246,7 +3246,7 @@ vitedef:{n:"Vitamin E deficiency",k:"dz",p:"fatsol",enz:"Tocopherol — membrane
  src:["Robbins ch 9 — Environmental and nutritional diseases"],
  tx:["High-dose oral vitamin E"]},
 
-vitkdef:{n:"Vitamin K deficiency",k:"dz",p:"fatsol",q:["vitamin k is a cofactor", "vitamin k comes from"],enz:"γ-Glutamyl carboxylase (epoxide reductase recycles it)",inh:"Acquired",fa:"69, 419",hi:1,
+vitkdef:{n:"Vitamin K deficiency",k:"dz",p:"fatsol",q:["vitamin k is a cofactor", "vitamin k comes from", "loss of vitamin k"],enz:"γ-Glutamyl carboxylase (epoxide reductase recycles it)",inh:"Acquired",fa:"69, 419",hi:1,
  mech:"γ-Carboxylation adds a calcium-binding group to factors <b>II, VII, IX, X and proteins C and S</b>, letting them anchor to phospholipid membranes. Uncarboxylated factors circulate but cannot work.",
  find:["Neonatal hemorrhage — newborns have sterile guts and breast milk lacks vitamin K, hence the injection at birth","Bleeding, easy bruising, GI hemorrhage in adults","Causes: prolonged broad-spectrum antibiotics, fat malabsorption, cholestasis, warfarin"],
  labs:["<b>↑ PT / INR first</b> (factor VII has the shortest half-life), then ↑ PTT","Normal platelet count and bleeding time"],
@@ -4023,7 +4023,7 @@ celiac:{n:"Celiac disease",k:"dz",p:"gut",q:["celiac disease", "tissue transglut
  src:["Robbins ch 17 — The gastrointestinal tract","Robbins ch 25 — The skin"],
  tx:["Lifelong gluten-free diet; screen for and replace iron, folate, calcium and vitamin D"]},
 
-crohn:{n:"Crohn disease vs ulcerative colitis",k:"dz",p:"gut",q:["crohn disease", "crohns disease", "ulcerative colitis", "inflammatory bowel disease", "ulcerative colitis begins", "gross lesions transmural collagen band many iels", "ibd typically enter surveillance"],enz:"Transmural vs mucosal inflammation",inh:"—",gen:"Multifactorial",fa:"389",hi:1,
+crohn:{n:"Crohn disease vs ulcerative colitis",k:"dz",p:"gut",q:["colonic oxalate absorption", "crohn disease", "crohns disease", "ulcerative colitis", "inflammatory bowel disease", "ulcerative colitis begins", "gross lesions transmural collagen band many iels", "ibd typically enter surveillance"],enz:"Transmural vs mucosal inflammation",inh:"—",gen:"Multifactorial",fa:"389",hi:1,
  mech:"Crohn is transmural and can hit anywhere from mouth to anus with skip lesions — and when it takes the <b>terminal ileum</b>, it takes exactly the two things only that segment absorbs: <b>B12 and bile acids</b>. UC is mucosal, continuous, and confined to the colon starting at the rectum.",
  find:["Crohn: skip lesions, rectal sparing, cobblestone mucosa, creeping fat, strictures, fistulae, perianal disease. Noncaseating granulomas. Smoking is a strong risk factor","UC: continuous from the rectum, pseudopolyps, crypt abscesses, no granulomas; loss of haustra (\"lead pipe\")","Terminal ileal Crohn or resection → B12 deficiency, <b>bile-acid diarrhea</b>, gallstones, calcium oxalate kidney stones"],
  labs:["Crohn: ↑ risk of <b>oxalate stones</b> — unabsorbed fat binds calcium, leaving oxalate free to be absorbed","UC: primary sclerosing cholangitis, MPO-ANCA/p-ANCA; colorectal cancer risk rises with pancolitis. Crohn: may be anti-Saccharomyces cerevisiae antibody (ASCA) positive","Both: erythema nodosum, pyoderma gangrenosum, uveitis, arthritis","Activity markers in both: ↑ ESR/CRP, <b>fecal calprotectin</b> and lactoferrin, reactive thrombocytosis, anemia"],
@@ -4031,7 +4031,7 @@ crohn:{n:"Crohn disease vs ulcerative colitis",k:"dz",p:"gut",q:["crohn disease"
  src:["Robbins ch 17 — The gastrointestinal tract", "Katzung ch 62 — Drugs Used in the Treatment of Gastrointestinal Diseases", "Bootcamp.com Gastroenterology — Large intestine"],
  tx:["5-ASA, steroids for flares, azathioprine, anti-TNF; surgery is curative in UC but not in Crohn"]},
 
-lactose:{n:"Lactose intolerance",k:"dz",p:"gut",q:["lactase splits", "undigested lactose"],enz:"Brush-border lactase",inh:"Acquired (primary) / secondary",fa:"79, 388",hi:1,
+lactose:{n:"Lactose intolerance",k:"dz",p:"gut",q:["lactase splits", "undigested lactose", "=increased stool osmotic gap"],enz:"Brush-border lactase",inh:"Acquired (primary) / secondary",fa:"79, 388",hi:1,
  mech:"Lactase sits at the very tip of the villus, so it is the <b>first enzyme lost</b> to any mucosal injury and the last to recover. Undigested lactose stays in the lumen, pulls water in osmotically, and is fermented by colonic bacteria into gas and short-chain acids.",
  find:["Bloating, cramps, flatulence and watery diarrhea after dairy","<b>Primary</b>: normal age-related decline in lactase, most of the world's adults","Secondary: loss of brush border after gastroenteritis (eg, rotavirus) or autoimmune disease. Congenital lactase deficiency is rare"],
  labs:["↑ Stool osmotic gap; ↓ stool pH from fermentation","Lactose hydrogen breath test: breath hydrogen rises > 20 ppm over baseline after lactose","Biopsy: normal-appearing villi (unless secondary to villous-tip injury)"],
@@ -6194,7 +6194,7 @@ fap:{n:"Familial adenomatous polyposis",alias:"APC gene",k:"dz",p:"wnt",enz:"APC
  labs:["APC gene testing; annual colonoscopy or sigmoidoscopy from puberty"],
  buzz:["APC on chromosome 5 — five letters in 'polyp'"],
  src:["Robbins ch 17 — The gastrointestinal tract","Robbins ch 7 — Neoplasia"],
- tx:["<b>Prophylactic colectomy</b>"],q:["familial adenomatous polyposis", "apc gene", "gardner syndrome", "turcot syndrome", "classic fap", "apc is a key negative regulator", "in fap"]},
+ tx:["<b>Prophylactic colectomy</b>"],q:["loss of the apc suppressor gene", "familial adenomatous polyposis", "apc gene", "gardner syndrome", "turcot syndrome", "classic fap", "apc is a key negative regulator", "in fap"]},
 
 serm:{n:"Tamoxifen & SERMs",alias:"tamoxifen · raloxifene",k:"drug",p:"hormonerec",enz:"Estrogen receptor — agonist in some tissues, antagonist in others",inh:"—",fa:"446, 674",hi:1,
  mech:"SERMs block the estrogen receptor in some tissues and activate it in others. <b>Tamoxifen</b> blocks the breast receptor but stimulates the endometrium and bone; <b>raloxifene</b> blocks breast and endometrium and stimulates bone.",
@@ -9214,7 +9214,7 @@ biliarytree:{n:"Extrahepatic bile ducts — hepatic ducts to the ampulla of Vate
  labs:["—"],
  buzz:["Hepatic ducts + cystic duct → bile duct → ampulla of Vater"],
  src:["Moore ch 5 — Abdomen", "OCOM Gastro — Exam 1 lecture notes"],
- tx:["—"],q:["common hepatic duct", "right and left hepatic ducts", "cystic duct", "hepatopancreatic ampulla", "ampulla of vater", "double duct sign", "sphincter of the bile duct"]},
+ tx:["—"],q:["major duodenal papilla", "common hepatic duct", "right and left hepatic ducts", "cystic duct", "hepatopancreatic ampulla", "ampulla of vater", "double duct sign", "sphincter of the bile duct"]},
 
 
 cholecystitis:{n:"Cholecystitis & biliary colic",alias:"gallstone ileus · porcelain gallbladder",k:"dz",p:"lbili",enz:"A stone blocks the cystic duct",inh:"Gallstones; critical illness (acalculous)",fa:"403",hi:1,
@@ -9532,21 +9532,21 @@ riskreduction:{n:"Attributable risk, risk reduction & NNT",alias:"number needed 
  find:["<b>Attributable risk</b> = risk in exposed − risk in unexposed: a/(a+b) − c/(c+d). Smokers 21% vs nonsmokers 1% lung cancer → AR 20% · AR% = (RR − 1)/RR","<b>Absolute risk reduction</b> = risk in control − risk in treated. Flu 8% with placebo vs 2% with vaccine → ARR 6%","<b>Relative risk reduction</b> = 1 − RR = ARR ÷ control risk. 2%/8% → RR 0.25 → RRR 0.75","<b>NNT = 1/ARR</b> (lower is better) · <b>NNH = 1/AR</b> (higher is safer)","Case fatality rate = deaths ÷ cases · attack rate = ill ÷ exposed"],
  labs:["NNT for the flu vaccine example: 1/0.06 ≈ 17"],
  buzz:["NNT = 1 / ARR","Relative risk reduction always sounds bigger than absolute"],
- tx:["—"],q:["attributable risk","absolute risk reduction","relative risk reduction","number needed to treat","number needed to harm","case fatality rate","attack rate"]},
+ tx:["—"],q:["attributable risk","absolute risk reduction","relative risk reduction","number needed to treat","number needed to harm","case fatality rate","attack rate","nnt"]},
 
 sensspec:{n:"Sensitivity & specificity",k:"reg",p:"bstest",enz:"Fixed properties of the test itself",inh:"—",fa:"260",hi:1,
  mech:"<b>Sensitivity</b> = TP/(TP + FN): of everyone with the disease, the fraction who test positive. <b>Specificity</b> = TN/(TN + FP): of everyone without it, the fraction who test negative. Neither depends on how common the disease is.",
  find:["High sensitivity → few false negatives → a negative result <b>rules OUT</b> (SN-N-OUT) — used for <b>screening</b>","High specificity → few false positives → a positive result <b>rules IN</b> (SP-P-IN) — used to <b>confirm</b> after a positive screen","Sensitivity = 1 − false-negative rate · specificity = 1 − false-positive rate"],
  labs:["Test efficiency = (TP + TN) ÷ everyone tested"],
  buzz:["SN-N-OUT · SP-P-IN","Screen with sensitive, confirm with specific"],
- tx:["—"],q:["sensitivity and specificity","highly sensitive test","highly specific test","snout","false negative rate","false positive rate","true positive rate","true negative rate"]},
+ tx:["—"],q:["decreases sensitivity increases specificity","=high specificity","sensitivity tp","sensitivity and specificity","highly sensitive test","highly specific test","snout","false negative rate","false positive rate","true positive rate","true negative rate"]},
 
 ppvnpv:{n:"Predictive values & prevalence",alias:"positive predictive value · negative predictive value",k:"reg",p:"bstest",enz:"What a result means for this patient",inh:"—",fa:"260",hi:1,
  mech:"<b>PPV</b> = TP/(TP + FP): the chance that a positive result is true. <b>NPV</b> = TN/(TN + FN): the chance that a negative result is true. Unlike sensitivity and specificity, they change with <b>prevalence</b> (pretest probability).",
  find:["<b>Higher prevalence → higher PPV, lower NPV</b>","The same test gives more false positives when used in a low-risk population"],
  labs:["Prevalence = (TP + FN) ÷ everyone tested"],
  buzz:["PPV follows prevalence; NPV moves against it"],
- tx:["—"],q:["positive predictive value","negative predictive value","predictive value","pretest probability","post test probability"]},
+ tx:["—"],q:["ppv increases and npv decreases","positive predictive value","negative predictive value","predictive value","pretest probability","post test probability"]},
 
 cutoff:{n:"Test cutoffs & ROC curves",k:"reg",p:"bstest",enz:"Trading sensitivity against specificity",inh:"—",fa:"260",hi:1,
  mech:"Healthy and diseased values overlap, so any cutoff misclassifies someone. Moving it trades one kind of error for the other. The <b>ROC curve</b> plots sensitivity against 1 − specificity for every possible cutoff.",
@@ -9567,7 +9567,7 @@ incprev:{n:"Incidence vs prevalence",k:"reg",p:"bstest",enz:"New cases vs all ex
  find:["Chronic diseases: prevalence far exceeds incidence (diabetes) · short diseases: prevalence ≈ incidence (common cold)","Longer survival or a new treatment that keeps people alive without curing → prevalence ↑, incidence unchanged","Faster recovery or higher mortality → prevalence ↓","Vaccination, fewer risk factors → incidence ↓ (and prevalence ↓)","A more sensitive diagnostic test → both ↑"],
  labs:["Prevalence ≈ pretest probability"],
  buzz:["Incidence looks at incidents (new cases)","Prevalence = incidence × duration"],
- tx:["—"],q:["incidence and prevalence","incidence vs prevalence","point prevalence","incidence rate","prevalence rate"]},
+ tx:["—"],q:["prevalence incidence duration","incidence remains unchanged","cumulative incidence","period prevalence","incidence and prevalence","incidence vs prevalence","point prevalence","incidence rate","prevalence rate"]},
 
 precacc:{n:"Precision vs accuracy",k:"reg",p:"bstest",enz:"Random error vs systematic error",inh:"—",fa:"261",hi:1,
  mech:"<b>Precision</b> (reliability) is reproducibility — the absence of <b>random</b> error. <b>Accuracy</b> (validity) is closeness to the true value — the absence of <b>systematic</b> error (bias).",
@@ -9654,7 +9654,7 @@ stattests:{n:"Choosing a statistical test",k:"reg",p:"bsstat",enz:"Means vs prop
  find:["t-test: tea is meant for 2 · ANOVA: 3 words · chi-square: chi-tegorical","Pearson r runs from −1 to +1; <b>r²</b> (coefficient of determination) = the share of variance explained; correlation is not causation"],
  labs:["Kaplan-Meier survival differences: log rank test or Cox regression"],
  buzz:["Two means → t-test; three or more → ANOVA; proportions → chi-square"],
- tx:["—"],q:["t test","anova","analysis of variance","chi square","chi square test","fisher exact test","pearson correlation","correlation coefficient","coefficient of determination"]},
+ tx:["—"],q:["fishers exact test","t test","anova","analysis of variance","chi square","chi square test","fisher exact test","pearson correlation","correlation coefficient","coefficient of determination"]},
 
 bioavail:{n:"Bioavailability & first-pass metabolism",k:"reg",p:"pkabs",enz:"Fraction of a dose that reaches the systemic circulation",inh:"—",fa:"229",hi:1,
  mech:"<b>Bioavailability (F)</b> is the fraction of an administered dose that reaches the systemic circulation unchanged. IV dosing is 100% by definition. Oral doses lose some to incomplete absorption and to <b>first-pass metabolism</b> in the gut wall and liver before the drug ever reaches the systemic circulation.",
@@ -11075,7 +11075,7 @@ appendicitis:{n:"Appendicitis",k:"dz",p:"gicolon",enz:"Obstructed appendix",inh:
  labs:["Neutrophil-predominant leukocytosis, ↑ ESR/CRP; confirm with CT or ultrasound"],
  buzz:["Pain started at the navel and moved to the right lower quadrant"],
  src:["Robbins ch 17 — The gastrointestinal tract", "Moore ch 5 — Abdomen", "Bootcamp.com Gastroenterology — Large intestine"],
- tx:["<b>Appendectomy</b>"],q:["appendicitis", "mcburney point", "rovsing sign", "psoas sign", "obturator sign", "appendectomy", "most conspicuous feature of the appendix", "appendiceal mucinous neoplasm"]},
+ tx:["<b>Appendectomy</b>"],q:["lymphoid hyperplasia", "appendicitis", "mcburney point", "rovsing sign", "psoas sign", "obturator sign", "appendectomy", "most conspicuous feature of the appendix", "appendiceal mucinous neoplasm"]},
 
 diverticular:{n:"Diverticulosis & diverticulitis",k:"dz",p:"gicolon",enz:"False diverticula where vasa recta pierce the muscularis",inh:"Age over 60, low fiber, obesity",fa:"390",hi:1,
  mech:"High pressure inside the colon pushes mucosa and submucosa through weak points where vessels enter the wall — <b>false</b> diverticula, mostly in the <b>sigmoid</b>.",
@@ -11397,7 +11397,7 @@ atresia:{n:"Intestinal atresia",alias:"duodenal atresia · jejunal atresia",k:"d
  labs:["Abdominal x-ray"],
  buzz:["Newborn with Down syndrome, bilious vomiting and a double bubble"],
  src:["Robbins ch 17 — The gastrointestinal tract","Langman ch 15 — Digestive System","OCOM Gastro — Exam 1 lecture notes"],
- tx:["—"],q:["duodenal atresia", "jejunal atresia", "ileal atresia", "intestinal atresia", "double bubble", "triple bubble", "duodenal web", "duodenal stenosis", "failed recanalization", "duodenal obstruction", "atresias and stenoses", "apple peel atresia", "atresias distal to the duodenum", "hox genes and fgf", "problems with gut differentiation"]},
+ tx:["—"],q:["recanalization of the duodenal lumen", "duodenal atresia", "jejunal atresia", "ileal atresia", "intestinal atresia", "double bubble", "triple bubble", "duodenal web", "duodenal stenosis", "failed recanalization", "duodenal obstruction", "atresias and stenoses", "apple peel atresia", "atresias distal to the duodenum", "hox genes and fgf", "problems with gut differentiation"]},
 
 walldefects:{n:"Gastroschisis & omphalocele",alias:"ventral wall defects",k:"dz",p:"embgut",enz:"Failed lateral body-fold closure",inh:"—",gen:"Gastroschisis: not usually chromosomal · omphalocele: trisomy 13/18, Beckwith-Wiedemann",fa:"365, 501",hi:1,
  mech:"Lateral fold closure normally seals the abdominal wall around the umbilical ring. Failure lets abdominal contents out — through a separate defect (gastroschisis) or through the umbilical ring itself (omphalocele).",
@@ -13003,7 +13003,7 @@ elderabuse:{n:"Elder abuse",k:"dz",p:"agsyn",enz:"Physical or financial abuse �
  labs:["—"],
  buzz:["Bruises, dehydration and missed medications in a dependent older adult"],
  src:["Katzung ch 60 — Special Aspects of Geriatric Pharmacology","Foundations of Osteopathic Medicine ch 69 — Osteopathic Considerations in Geriatric Medicine"],
- tx:["Abuse of older adults is an exception to confidentiality"],q:["elder abuse","elder mistreatment","elder neglect","abuse of older adults"]},
+ tx:["Abuse of older adults is an exception to confidentiality"],q:["financial exploitation","caregiver neglect","emotional mistreatment","self neglect","elder abuse","elder mistreatment","elder neglect","abuse of older adults"]},
 
 fourms:{n:"The 4Ms of age-friendly care",k:"reg",p:"agcare",enz:"What Matters · Medication · Mentation · Mobility",inh:"—",hi:0,
  mech:"An age-friendly health systems framework, assessed and acted on at the Medicare Annual Wellness Visit. Care of older adults is interprofessional and aims at prevention, health maintenance and function.",
@@ -13913,7 +13913,7 @@ pancsec:{n:"Pancreatic secretions",k:"reg",p:"ghpanc",enz:"Acinar enzymes · duc
  labs:["—"],
  buzz:["Enterokinase lights the trypsin fuse"],
  src:["OCOM Gastro — Exam 1 lecture notes","Costanzo ch 8 — Gastrointestinal physiology","Guyton ch 65 — Secretory Functions of the Alimentary Tract"],
- tx:["—"],q:["pancreatic secretion", "pancreatic secretions", "enterokinase", "enteropeptidase", "trypsinogen", "zymogen", "zymogens", "pancreatic proteases", "pancreatic juice", "centroacinar", "carboxypeptidase", "colipase", "=sodium bicarbonate symport", "=it becomes more acidic", "phospholipase a2 cleaves fatty acids", "pancreatic amylase hydrolyzes", "limit dextrins", "elastase", "without the pancreas", "pancreatic lipase secreted in active form", "phospholipase a2", "blocking lipase", "lingual and gastric lipases", "cholesterol ester hydrolase", "lactose digestion sucrose digestion starch digestion"]},
+ tx:["—"],q:["pancreatic secretion", "pancreatic secretions", "enterokinase", "enteropeptidase", "trypsinogen", "zymogen", "zymogens", "pancreatic proteases", "pancreatic juice", "centroacinar", "carboxypeptidase", "colipase", "=sodium bicarbonate fluid", "=it becomes more acidic", "phospholipase a2 cleaves fatty acids", "pancreatic amylase hydrolyzes", "limit dextrins", "elastase", "without the pancreas", "pancreatic lipase secreted in active form", "phospholipase a2", "blocking lipase", "lingual and gastric lipases", "cholesterol ester hydrolase", "lactose digestion sucrose digestion starch digestion"]},
 
 renalclear:{n:"Renal clearance",k:"reg",p:"rpclear",enz:"Cx = Ux × V / Px",inh:"—",fa:"600",hi:1,
  mech:"Clearance is the volume of plasma completely cleared of a substance per unit time. Comparing it with GFR shows what the tubule did to that substance.",
@@ -14367,7 +14367,7 @@ diarrheaapproach:{n:"Approach to diarrhea",k:"reg",p:"dxapp",enz:"Watery, bloody
  labs:["↑ Stool osmotic gap in osmotic diarrhea (lactose intolerance)","D-xylose test: abnormal in mucosal disease (celiac), normal in pancreatic insufficiency"],
  buzz:["Diarrhea that continues while fasting = secretory (or exudative)","Stops with fasting = osmotic or malabsorptive"],
  src:["Robbins ch 17 — The gastrointestinal tract"],
- tx:["—"],q:["approach to diarrhea", "secretory diarrhea", "osmotic diarrhea", "exudative diarrhea", "dietary fluid plus about 7 l", "epithelial cells lining the crypts secrete", "crypt cells have a basolateral", "cl is secreted through apical channels", "diarrheal fluid", "about 7 l of salivary", "apical cl channels in crypt cells", "diarrhea loses extracellular", "classifies diarrhea", "9 l that enters the lumen", "loss of extracellular type fluid", "plasma aldosterone serum k+ serum hco3"]},
+ tx:["—"],q:["stool osmotic gap", "approach to diarrhea", "secretory diarrhea", "osmotic diarrhea", "exudative diarrhea", "dietary fluid plus about 7 l", "epithelial cells lining the crypts secrete", "crypt cells have a basolateral", "cl is secreted through apical channels", "diarrheal fluid", "about 7 l of salivary", "apical cl channels in crypt cells", "diarrhea loses extracellular", "classifies diarrhea", "9 l that enters the lumen", "loss of extracellular type fluid", "plasma aldosterone serum k+ serum hco3"]},
 
 hematuriaapproach:{n:"Approach to hematuria & proteinuria",k:"reg",p:"huapp",enz:"Read the urine: casts, red cell shape, protein",inh:"—",fa:"112, 428, 465, 566, 612, 613, 616, 617, 619, 624",hi:1,
  mech:"Casts mean the red or white cells came from the glomeruli or tubules; blood without casts comes from elsewhere in the urinary tract — a stone, a bladder tumor. Glomerular inflammation (nephritic) bleeds; podocyte injury (nephrotic) leaks protein.",
@@ -19743,7 +19743,7 @@ smallmucosa:{n:"Small-bowel mucosa — villi, crypts, Paneth cells & Peyer patch
  labs:["—"],
  buzz:["Paneth cells at the crypt base; Peyer patches in the ileum"],
  src:["Pawlina ch 17 — Digestive System II: Esophagus and Gastrointestinal Tract"],
- tx:["—"],q:["paneth cells", "paneth cell", "peyer patches", "peyer patch", "crypts of lieberkuhn", "goblet cells increase in number from the duodenum", "plicae circulares", "jejunum is about 2.5 m", "duodenum is about 25 cm", "open enteroendocrine cells", "stem cells sit at the base of the intestinal gland", "absorptive and goblet cells in the human small intestine", "small intestinal absorptive and goblet cells", "flattened lateral processes", "goblet cell mucinogen", "inhibiting the secretory transcription factor", "villi extend", "amplifying compartment", "layer of lymphatic nodules", "fenestrated capillaries under the epithelium"]},
+ tx:["—"],q:["paneth cells", "paneth cell", "peyer patches", "peyer patch", "crypts of lieberkuhn", "goblet cells increase in number from the duodenum", "plicae circulares", "jejunum is about 2.5 m", "duodenum is about 25 cm", "open enteroendocrine cells", "stem cells sit at the base of the intestinal gland", "absorptive and goblet cells in the human small intestine", "small intestinal absorptive and goblet cells", "flattened lateral processes", "goblet cell mucinogen", "inhibiting the secretory transcription factor", "villi extend", "amplifying compartment", "layer of lymphatic nodules", "fenestrated capillaries under the epithelium", "=m cell"]},
 
 alf:{n:"Acute liver failure",k:"dz",p:"liEnd",enz:"Encephalopathy + coagulopathy within 26 weeks, no prior liver disease",inh:"—",fa:"168, 397, 402",hi:0,
  mech:"Acute liver illness with <b>encephalopathy and coagulopathy within 26 weeks</b> of the first injury, without preexisting liver disease. Usually <b>massive hepatic necrosis</b> (acetaminophen ≈ half of US adult cases; also hepatitis viruses, autoimmune hepatitis, other drugs); rarely microvesicular fat without necrosis (fatty liver of pregnancy, valproate, tetracycline). About 80–90% of functional capacity is lost before failure shows.",
@@ -19775,7 +19775,7 @@ foregutdev:{n:"Foregut development — stomach rotation, mesogastria & duodenum"
  labs:["—"],
  buzz:["Left vagus anterior, right vagus posterior"],
  src:["Langman ch 15 — Digestive System"],
- tx:["—"],q:["90 degree clockwise rotation", "original posterior wall", "dorsal mesogastrium", "terminal part of the foregut", "liver bud", "solid stage", "rotation of the stomach", "=duodenal rotation", "=anteroposterior axis", "vagus nerves run along the left and right sides of the stomach", "retinoic acid gradient"]},
+ tx:["—"],q:["septum transversum", "90 degree clockwise rotation", "original posterior wall", "dorsal mesogastrium", "terminal part of the foregut", "liver bud", "solid stage", "rotation of the stomach", "=duodenal rotation", "=anteroposterior axis", "vagus nerves run along the left and right sides of the stomach", "retinoic acid gradient"]},
 
 islets:{n:"Pancreas histology — acini, ducts & islet cells",k:"reg",p:"psPanc",enz:"Serous acini · centroacinar cells · islets of Langerhans",inh:"—",fa:"331",hi:1,
  mech:"The exocrine pancreas is a <b>compound tubuloacinar serous gland</b>: pyramidal acinar cells with basophilic bases and apical zymogen granules, and <b>centroacinar cells</b> inside the acinus that begin the intercalated duct — a feature unique to the pancreas. The <b>islets of Langerhans</b> (about 1–3 million) are only 1–2% of the organ, most numerous in the tail, and are threaded by fenestrated capillaries.",
@@ -19807,7 +19807,7 @@ les:{n:"Lower esophageal sphincter — tone & the antireflux barrier",k:"reg",p:
  labs:["Manometry: a zone of pressure higher than the esophagus and the stomach"],
  buzz:["Tonic LES plus crura plus the abdominal segment keep acid down"],
  src:["Guyton ch 64 — Propulsion and Mixing of Food in the Alimentary Tract","Costanzo ch 8 — Gastrointestinal physiology","Pawlina ch 17 — Digestive System II: Esophagus and Gastrointestinal Tract","Moore ch 5 — Abdomen","Robbins ch 17 — The gastrointestinal tract"],
- tx:["—"],q:["lower esophageal sphincter","diaphragmatic crura","resting les","antireflux barrier","=distal esophageal segment","abdominal segment","=tonic circular contraction","=about 3 cm"]},
+ tx:["—"],q:["lower esophageal sphincter","diaphragmatic crura","resting les","antireflux barrier","=distal esophageal segment","abdominal segment","=tonic circular contraction"]},
 
 /* ── seizures, anticonvulsants & headache (m14) ─────────────────────── */
 seizure:{n:"Seizures: phases & causes by age",k:"reg",p:"szclass",enz:"Synchronized, high-frequency neuronal firing",inh:"—",fa:"531",hi:1,
