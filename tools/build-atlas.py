@@ -380,26 +380,51 @@ if "function lesLoad(" in built:
                  f"const LES_BODY = {json.dumps(les_name)};   /* the card text (tools/build-atlas.py) */\n" + built[lb:])
 # keep the card text the last commit's page names too: a browser still holding that page (HTTP cache, no service worker)
 # asks for it for a while after a deploy; anything older goes. Skipped when the page itself is left untouched.
+def les_file_named(html, boot_text=""):
+    """atlas-les.<hash>.js named by a built page. The program may be inline or in atlas-boot.<hash>.js."""
+    if not html and not boot_text:
+        return None
+    m = re.search(r'const LES_BODY = "(atlas-les\.[0-9a-f]+\.js)"', html or "")
+    if m:
+        return m.group(1)
+    b = re.search(r'src="(atlas-boot\.[0-9a-f]+\.js)"', html or "")
+    text = boot_text
+    if b and not text:
+        p = ROOT / "resources" / b.group(1)
+        if p.exists():
+            text = p.read_text(encoding="utf-8")
+        else:
+            text = subprocess.run(["git", "-C", str(ROOT), "show", "HEAD:resources/" + b.group(1)],
+                                  capture_output=True, text=True).stdout
+    m = re.search(r'const LES_BODY = "(atlas-les\.[0-9a-f]+\.js)"', text or "")
+    return m.group(1) if m else None
+
 if write_page:
     try:
         _prev = subprocess.run(["git", "-C", str(ROOT), "show", "HEAD:resources/metabolic-atlas.html"], capture_output=True, text=True).stdout
-        _m = re.search(r'const LES_BODY = "(atlas-les\.[0-9a-f]+\.js)"', _prev); _keep_prev = _m.group(1) if _m else None
+        _keep_prev = les_file_named(_prev)
     except Exception:
         _keep_prev = None
     for f in (ROOT / "resources").glob("atlas-les.*.js"):
         if f.name not in (les_name, _keep_prev):
             f.unlink()
+    # The program is a parser-blocking inline script, which holds the first paint until all of it
+    # has arrived. Move it to a deferred, content-hashed file so the shell paints first.
+    if str(TOOLS) not in sys.path:
+        sys.path.insert(0, str(TOOLS))
+    from atlas_boot import externalize_atlas_boot
+    built = externalize_atlas_boot(built)
     write_text_atomic(out, built)
     print(f"built {out.relative_to(out.parents[1])}  —  {maps} maps, {cards} cards, {len(built):,} bytes")
     if les_name:
         print(f"built resources/{les_name}  —  the text of {len(les_text)} cards, {len(les_body.encode('utf-8')):,} bytes moved out of the page")
 else:
-    # The page on disk still names its card-text file. Keep that name so atlas-home.js
-    # (the hub's Save all) stays pointed at it, and do not delete the file.
+    # The page on disk still names its card-text file (inline, or inside atlas-boot.<hash>.js).
+    # Keep that name so atlas-home.js (the hub's Save all) stays pointed at it, and do not delete the file.
     if out.exists():
-        _m = re.search(r'const LES_BODY = "(atlas-les\.[0-9a-f]+\.js)"', out.read_text(encoding="utf-8"))
-        if _m:
-            les_name = _m.group(1)
+        named = les_file_named(out.read_text(encoding="utf-8"))
+        if named:
+            les_name = named
     print(f"left {out.relative_to(ROOT)} unchanged")
 print(f"built resources/dyn/  —  {len(keep)} moving-map drawings, {moved:,} bytes moved out of the page")
 

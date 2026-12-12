@@ -25,6 +25,33 @@
 
   apply(saved());
 
+  // Pages that use shared/style.css need IBM Plex. Loading it from theme.js, instead of
+  // an @import inside style.css, lets it start with the other files and does not block
+  // the first paint: the preload becomes a stylesheet when it arrives (display=swap).
+  // The hub and the atlas already load these faces themselves.
+  if (document.querySelector('link[rel="stylesheet"][href$="style.css"]') &&
+      !document.querySelector('link[href*="fonts.googleapis.com/css2"]')) {
+    function preconnect(href, cross) {
+      if (document.querySelector('link[rel="preconnect"][href="' + href + '"]')) return;
+      var p = document.createElement('link');
+      p.rel = 'preconnect';
+      p.href = href;
+      if (cross) p.crossOrigin = 'anonymous';
+      document.head.appendChild(p);
+    }
+    preconnect('https://fonts.googleapis.com', false);
+    preconnect('https://fonts.gstatic.com', true);
+    var fl = document.createElement('link');
+    fl.rel = 'preload';
+    fl.as = 'style';
+    // optional: if the faces are not already cached they are not swapped in on this
+    // view, so a slow first load stays on the system font instead of jumping when
+    // Plex arrives. A later visit uses the cached faces with no shift.
+    fl.href = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600&display=optional';
+    fl.onload = function () { this.onload = null; this.rel = 'stylesheet'; };
+    document.head.appendChild(fl);
+  }
+
   window.addEventListener('storage', function (e) {
     if (e.key === KEY) apply(saved());
   });

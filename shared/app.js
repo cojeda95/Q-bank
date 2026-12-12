@@ -878,10 +878,13 @@ const ECHO_WAVES = 5;            // Echo arrives in bursts, not one even spray
 const ECHO_PER_WAVE = 11;
 
 // Warm the cache so the first wrong answer of a session is not the one that
-// misses its own animation window.
+// misses its own animation window. After the first screen: these two images are
+// only shown on a wrong answer, and fetching them during boot competes with the
+// scripts that draw that screen.
 (function preloadWrongFlash() {
-  try { WRONG_FLASH_IMAGES.forEach(src => { const i = new Image(); i.src = src; }); }
-  catch (e) { /* non-fatal */ }
+  const go = () => { try { WRONG_FLASH_IMAGES.forEach(src => { const i = new Image(); i.src = src; }); } catch (e) { /* non-fatal */ } };
+  if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 4000 });
+  else setTimeout(go, 1200);
 })();
 
 function triggerWrongFlash() {
