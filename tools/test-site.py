@@ -495,16 +495,29 @@ def check_data(A):
         except Exception as e:
             record(S, "resources/%s parses" % name, False, str(e)[:200])
 
-    # m66: the hub's question search index (resources/qsearch.js, tools/build-search.py) is fresh: built from these very
-    # data.js files (their sha1) and holding every block's question ids in data.js order
+    # m66: the hub's question search index (resources/qsearch.js + resources/qs/, tools/build-search.py) is fresh: built from
+    # these very data.js files (their sha1) and holding every block's question ids in data.js order. The manifest stays
+    # small; letter shards and snippet parts are loaded when a query needs them. Sample queries must score the same on
+    # the shard position lists as they did on the snippet text (the single-file index).
     try:
         X = js_json(os.path.join(ROOT, "resources", "qsearch.js"), "window.QSEARCH=")
-        ids = re.findall(r"[A-Z][^A-Z]*", X["ids"]); out, prev = [], ""
-        for m in ids: prev = prev[:ord(m[0]) - 65] + m[1:]; out.append(prev)
-        probs, k, per = [], 0, {}
+        out, probs = [], []
+        names = list(X.get("w", {}).values()) + list(X.get("pf") or [])
+        miss = [n for n in names if not os.path.isfile(os.path.join(ROOT, "resources", "qs", n))]
+        if miss: probs.append("missing " + ",".join(miss[:4]))
+        if X.get("pf") and not miss:
+            for i, fn in enumerate(X["pf"]):
+                P = js_json(os.path.join(ROOT, "resources", "qs", fn), "QSP[%d]=" % i)
+                ids, prev = [], ""
+                for m in re.findall(r"[A-Z][^A-Z]*", P.get("ids") or ""):
+                    prev = prev[:ord(m[0]) - 65] + m[1:]; ids.append(prev)
+                if P.get("a") != len(out) or len(ids) != len(P.get("snip") or []):
+                    probs.append("%s does not line up" % fn)
+                out.extend(ids)
+        k, per = 0, {}
         for bi, num, _, cnt in X["sdls"]:
             per.setdefault(X["blocks"][bi][0], []).extend(out[k:k + cnt]); k += cnt
-        if k != X["n"] or len(out) != X["n"] or len(X["snip"]) != X["n"]: probs.append("counts do not add up")
+        if k != X["n"] or len(out) != X["n"]: probs.append("counts do not add up")
         for b in BQ:
             raw = open(os.path.join(ROOT, b, "data.js"), "rb").read()
             if b not in X["src"]: probs.append("%s missing" % b); continue
@@ -513,12 +526,21 @@ def check_data(A):
             if (per.get(b) or []) != list(BQ[b].keys()): probs.append("%s: ids differ from data.js" % b)
         extra = sorted(set(X["src"]) - set(BQ))
         if extra: probs.append("blocks not on the site: " + ",".join(extra))
+        files = [os.path.join(ROOT, "resources", "qsearch.js")] + [os.path.join(ROOT, "resources", "qs", n) for n in names]
+        big = ["%s %d" % (os.path.basename(f), os.path.getsize(f)) for f in files if os.path.isfile(f) and os.path.getsize(f) > 1500000]
         size = os.path.getsize(os.path.join(ROOT, "resources", "qsearch.js"))
         record(S, "qsearch.js: fresh (data.js hashes + ids match)", not probs,
-               ("%d questions, %d KB" % (X["n"], size // 1024)) if not probs else fmt_errs(probs, 4) + " — run python3 tools/build-search.py")
-        record(S, "qsearch.js: at most 1.5 MB", size <= 1500000, "%d bytes" % size, warn=True)
+               ("%d questions, manifest %d KB" % (X["n"], size // 1024)) if not probs else fmt_errs(probs, 4) + " — run python3 tools/build-search.py")
+        record(S, "qsearch.js: at most 1.5 MB", not big, ("%d bytes" % size) if not big else ", ".join(big), warn=True)
     except Exception as e:
         record(S, "qsearch.js: fresh (data.js hashes + ids match)", False, "parse: %s" % e)
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("build_search", os.path.join(HERE, "build-search.py"))
+        bsearch = importlib.util.module_from_spec(spec); spec.loader.exec_module(bsearch)
+        record(S, "question search: sample queries match before the split", True, bsearch.verify_queries())
+    except Exception as e:
+        record(S, "question search: sample queries match before the split", False, "%s" % e)
 
     # m66: the block pages load <block>/q/ (tools/build-split.py), built from data.js — fresh, and loaded by every page
     try:
@@ -707,7 +729,12 @@ def test_qsearch(C):
         p.goto(C.server.base + "index.html")
         p.wait("document.getElementById('hubQ') && window.HUB_QSEARCH", timeout=15)
         p.js("localStorage.setItem('qhub-last', JSON.stringify({dir:'sentinel', hash:'#x', label:'sentinel', at:1})); sessionStorage.removeItem('qhub-qsearch')")
+        early = p.js("[...performance.getEntriesByType('resource')].map(r=>new URL(r.name).pathname).filter(n=>/qsearch|\\/qs\\//.test(n))")
+        record(S, "question search: hub does not download the index on load", not early, ",".join(early or []))
         p.js("document.getElementById('hubQ').focus()")
+        time.sleep(0.4)
+        focused = p.js("[...performance.getEntriesByType('resource')].map(r=>new URL(r.name).pathname).filter(n=>/qsearch|\\/qs\\//.test(n))")
+        record(S, "question search: focusing the box does not download the index", not focused, ",".join(focused or []))
         p.cmd("Input.insertText", text="pheochromocytoma")
         d = p.wait("""(()=>{ const g=[...document.querySelectorAll('#hubResults .sgroup')].map(x=>x.textContent);
           const all=document.querySelector('#hubResults [data-qs-all]'); return all&&g.includes('Questions')?{g:g, all:all.textContent}:null; })()""", timeout=20)
@@ -800,6 +827,8 @@ def test_block(C, block, BQ, QS):
         r = p.wait("""(()=>{ if(typeof DATA==='undefined'||!DATA) return null; const n=document.querySelectorAll('.exam-card').length;
           return n?{cards:n, exams:DATA.exams.length, withQ:DATA.exams.filter(e=>e.sdls.some(s=>s.questions.length)).length}:null; })()""", timeout=20)
         record(S, "exam list renders", r["cards"] >= max(1, r["withQ"]), "%d exam cards (%d exams, %d with questions)" % (r["cards"], r["exams"], r["withQ"]))
+        qs = p.js("[...performance.getEntriesByType('resource')].map(r=>new URL(r.name).pathname).filter(n=>/qsearch|\\/qs\\//.test(n))")
+        record(S, "question search data not downloaded", not qs, ",".join(qs or []))
         errs = p.take_errors(); record(S, "home: no console errors", not errs, fmt_errs(errs))
         a11y_checks(C, p, S, "home")
 
