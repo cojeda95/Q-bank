@@ -26,8 +26,11 @@ const CORE = ['./', 'index.html', 'shared/theme.css', 'shared/theme.js', 'shared
 // resources/atlas-home.js is the hub's own map list (index.html loads it on every visit).
 // The atlas page, atlas-les.<hash>.js (pairLes, name changes every build) and
 // atlas-terms/cards/practice/qlinks/qstates are saved when they are actually fetched.
-// resources/qsearch.js (m66, the hub's question search index, ~1.4 MB) is not in CORE: the hub loads it the first time a search
-// box is focused, and networkFirst saves it then (and the hub's Save all saves it), so question search works offline after one use
+// resources/qsearch.js and resources/qs/ (m66, the hub's question search) are not in CORE. qsearch.js is a small manifest;
+// resources/qs/ is one posting shard per first letter plus snippet parts. The hub fetches the manifest and the shards a
+// query needs the first time someone types a search (not on page load), then the rest in the background. networkFirst
+// saves each file as it arrives, and the hub's Save all saves the manifest and every shard it names, so question search
+// works offline after that.
 
 const ATLAS = /\/resources\/metabolic-atlas\.html$/;
 const LESF = /\/resources\/atlas-les\.[0-9a-f]+\.js$/;

@@ -572,7 +572,7 @@
     </div>
   </section>
 
-  <!-- m66: question search — every block's questions (resources/qsearch.js, loaded on first use; the script after the atlas search) -->
+  <!-- m66: question search — every block's questions (resources/qsearch.js + resources/qs/, loaded when a query is typed) -->
   <section class="wrap qs-panel" id="qsearch" aria-labelledby="qsH" hidden>
     <div class="qs-card">
       <div class="qs-head">
@@ -1164,8 +1164,11 @@
 </script>
 <script>
   /* m66 — Question search: every block's questions, from the hub, without loading any block's data.js.
-     resources/qsearch.js (built by tools/build-search.py; ~1.4 MB, one inverted index of the stem, keyed answer and the
-     explanation's first sentence of all questions) is loaded the first time either search box is focused. The hero search
+     resources/qsearch.js (tools/build-search.py) is a small manifest. resources/qs/ holds one posting shard per first letter
+     and snippet parts of 400 questions. Nothing here is fetched when the hub loads or when a search box is only focused:
+     the manifest and the letter shards a query needs load the first time a query is typed or question search is opened
+     with one, then the snippet parts for the rows on screen. The other shards follow in the background, so a later search
+     still works offline (Save all caches every shard the manifest names). The hero search
      list gets a "Questions" group (its top 3 and "All N questions matching …"); the panel (#qsearch) lists every match,
      grouped by block and SDL, 50 at a time, with a block filter. A result opens <block>/index.html#q/<id> — that question
      alone as a review run (renderOneQuestion in shared/app.js), whose back link returns here (#qsearch).
@@ -1180,9 +1183,9 @@
     var qi = document.getElementById('qsQ'), form = document.getElementById('qsForm'), sum = document.getElementById('qsSum'),
       list = document.getElementById('qsList'), more = document.getElementById('qsMore'), filt = document.getElementById('qsFilter'), atl = document.getElementById('qsAtlas');
     var esc = U.esc, norm = U.norm, PAGE = 50, KEY = 'qhub-qsearch';
-    var IDX = null, loading = null, failed = false;
+    var IDX = null, loading = null, failed = false, letterP = {}, partP = {}, runGen = 0, warmed = false;
 
-    /* ── the index ── */
+    /* ── the index: manifest, then one letter shard per word the query actually uses ── */
     var ALPHA = []; for (var c = 0x23; c < 0x7F; c++) if (c !== 0x5C) ALPHA.push(c);
     var CODE = new Int8Array(128).fill(-1); ALPHA.slice(0, 90).forEach(function (ch, i) { CODE[ch] = i; });   // 0-44 last digit, 45-89 more to come
     function dec(s) {
@@ -1194,55 +1197,171 @@
       }
       return out;
     }
+    /* snippet positions: a question delta (dec), then one terminal char per position, then '~' */
+    function decPos(s) {
+      var map = new Map(), prev = -1, v = 0, i = 0;
+      while (i < s.length) {
+        var d = CODE[s.charCodeAt(i++)];
+        if (d >= 45) { v = v * 45 + d - 45; continue; }
+        v = v * 45 + d; prev += 1 + v; v = 0;
+        var ps = [];
+        while (i < s.length && s.charCodeAt(i) !== 126) ps.push(CODE[s.charCodeAt(i++)]);
+        i++;
+        map.set(prev, ps);
+      }
+      return map;
+    }
     function unfront(s) {   // tools/build-search.py front_code(): a capital letter = how much of the word before to keep
       var out = [], prev = '';
       (s.match(/[A-Z][^A-Z]*/g) || []).forEach(function (m) { prev = prev.slice(0, m.charCodeAt(0) - 65) + m.slice(1); out.push(prev); });
       return out;
     }
     function prep(X) {
-      var I = { n: X.n, blocks: X.blocks, sdls: X.sdls, snip: X.snip, ids: unfront(X.ids), words: unfront(X.words), post: X.post.split(' '),
-        stop: new Set(X.stop.split(' ')), qsdl: new Uint16Array(X.n), lists: new Map(), snipN: [], sdlN: [] };
+      var I = { n: X.n, blocks: X.blocks, sdls: X.sdls, stop: new Set(X.stop.split(' ')), w: X.w, pf: X.pf, parts: X.parts,
+        by: {}, qsdl: new Uint16Array(X.n), ids: new Array(X.n), snip: new Array(X.n), gotPart: {}, sdlN: [] };
       var k = 0; X.sdls.forEach(function (s, si) { for (var j = 0; j < s[3]; j++) I.qsdl[k++] = si; });
-      if (k !== X.n || I.ids.length !== X.n || I.words.length !== I.post.length) throw new Error('question index does not add up');
+      if (k !== X.n || !X.w || !X.pf || X.pf.length !== X.parts.length) throw new Error('question index does not add up');
       return I;
     }
-    function load() {
-      if (IDX || loading) return loading;
-      failed = false;
-      loading = new Promise(function (res) {
-        function done() {
-          try { IDX = window.QSEARCH ? prep(window.QSEARCH) : null; } catch (e) { IDX = null; }
-          if (!IDX) failed = true;
-          loading = IDX ? loading : null;
-          res(IDX); U.refresh();
-          if (!panel.hidden) { run(true); if (wantPlace !== null && IDX) place(wantPlace); wantPlace = null; }
-        }
-        if (window.QSEARCH) return done();
-        var s = document.createElement('script'); s.src = 'resources/qsearch.js';
-        s.onload = done; s.onerror = function () { failed = true; loading = null; res(null); U.refresh(); if (!panel.hidden) run(true); };
+    function inject(src) {
+      return new Promise(function (res, rej) {
+        var s = document.createElement('script'); s.src = src; s.onload = function () { res(); }; s.onerror = function () { rej(new Error(src)); };
         document.head.appendChild(s);
       });
+    }
+    function loadManifest() {
+      if (IDX || loading) return loading || Promise.resolve(IDX);
+      failed = false;
+      loading = inject('resources/qsearch.js').then(function () {
+        try { IDX = window.QSEARCH ? prep(window.QSEARCH) : null; } catch (e) { IDX = null; }
+        if (!IDX) { failed = true; loading = null; throw new Error('index'); }
+        return IDX;
+      }, function (e) { failed = true; loading = null; throw e; });
       return loading;
     }
-    function lists(wi) {   // [stem/answer questions, explanation-only questions] for word wi
-      var l = IDX.lists.get(wi);
-      if (!l) { var p = IDX.post[wi].split('!'); l = [dec(p[0]), p[1] ? dec(p[1]) : []]; IDX.lists.set(wi, l); }
+    function loadLetter(ch) {
+      if (!IDX.w[ch]) return Promise.resolve();
+      if (IDX.by[ch]) return Promise.resolve();
+      if (!letterP[ch]) letterP[ch] = inject('resources/qs/' + IDX.w[ch]).then(function () {
+        var X = window.QSW && window.QSW[ch];
+        if (!X) throw new Error('shard');
+        var words = unfront(X.w || ''), post = X.p ? X.p.split(' ') : [], sw = unfront(X.sw || ''), sp = X.sp ? X.sp.split(' ') : [];
+        if (words.length !== post.length || sw.length !== sp.length) throw new Error('shard');
+        IDX.by[ch] = { id: ch, words: words, post: post, sw: sw, sp: sp, cache: [], posDecoded: new Map() };
+      }, function (e) { letterP[ch] = null; throw e; });
+      return letterP[ch];
+    }
+    /* letters whose posting lists this query (and its spelled-out abbreviations) reads. A stop word's letter is
+       needed only when the phrase check looks at it — a query of two or more real words. */
+    function lettersFor(raw) {
+      var qn = norm(raw || ''), texts = [qn].concat(U.variants(qn) || []), set = {};
+      texts.forEach(function (t) {
+        var words = t.split(' ').filter(Boolean), content = [];
+        words.forEach(function (w) { if (!IDX.stop.has(w) && content.indexOf(w) < 0) content.push(w); });
+        var phrase = content.length >= 2;
+        words.forEach(function (w) { if (!IDX.stop.has(w) || phrase) set[w.charAt(0)] = 1; });
+      });
+      return Object.keys(set);
+    }
+    function queryReady(raw) {
+      if (!IDX) return false;
+      var ls = lettersFor(raw);
+      for (var i = 0; i < ls.length; i++) if (IDX.w[ls[i]] && !IDX.by[ls[i]]) return false;
+      return true;
+    }
+    function need(raw) { return loadManifest().then(function () { return Promise.all(lettersFor(raw).map(loadLetter)); }); }
+    function partFor(q) {
+      var p = IDX.parts, lo = 0, hi = p.length;
+      while (lo < hi) { var m = (lo + hi) >> 1; if (p[m][0] + p[m][1] <= q) lo = m + 1; else hi = m; }
+      return lo;
+    }
+    function loadPart(p) {
+      if (IDX.gotPart[p]) return Promise.resolve();
+      if (!partP[p]) partP[p] = inject('resources/qs/' + IDX.pf[p]).then(function () {
+        var P = window.QSP && window.QSP[p];
+        if (!P) throw new Error('part');
+        var ids = unfront(P.ids || '');
+        if (ids.length !== P.snip.length) throw new Error('part');
+        for (var j = 0; j < ids.length; j++) { IDX.ids[P.a + j] = ids[j]; IDX.snip[P.a + j] = P.snip[j]; }
+        IDX.gotPart[p] = 1;
+      }, function (e) { partP[p] = null; throw e; });
+      return partP[p];
+    }
+    function partsReady(ids) { for (var i = 0; i < ids.length; i++) if (!IDX.gotPart[partFor(ids[i])]) return false; return true; }
+    function ensureParts(ids) {
+      var needp = {};
+      ids.forEach(function (i) { var p = partFor(i); if (!IDX.gotPart[p]) needp[p] = 1; });
+      return Promise.all(Object.keys(needp).map(function (p) { return loadPart(+p); }));
+    }
+    /* after the first results are up, fetch the shards this search did not need so the next query — and offline — is local */
+    function warm() {
+      if (warmed || !IDX) return;
+      warmed = true;
+      var jobs = [];
+      Object.keys(IDX.w).forEach(function (ch) { if (!IDX.by[ch]) jobs.push(function () { return loadLetter(ch); }); });
+      for (var i = 0; i < IDX.parts.length; i++) if (!IDX.gotPart[i]) jobs.push(function (i) { return function () { return loadPart(i); }; }(i));
+      var k = 0, ric = window.requestIdleCallback || function (f) { setTimeout(f, 40); };
+      function step() {
+        if (k >= jobs.length) return;
+        jobs[k++]().then(function () { ric(step); }, function () { ric(step); });
+      }
+      setTimeout(function () { ric(step); }, 800);
+    }
+    function lower(words, w) { var a = 0, b = words.length; while (a < b) { var m = (a + b) >> 1; if (words[m] < w) a = m + 1; else b = m; } return a; }
+    function find(w) {
+      var sh = w && IDX.by[w.charAt(0)];
+      if (!sh) return null;
+      var i = lower(sh.words, w);
+      return sh.words[i] === w ? { sh: sh, i: i } : null;
+    }
+    function lists(sh, i) {   // [stem/answer questions, explanation-only questions]
+      var l = sh.cache[i];
+      if (!l) { var p = sh.post[i].split('!'); l = sh.cache[i] = [dec(p[0]), p[1] ? dec(p[1]) : []]; }
       return l;
     }
-    function lower(w) { var a = 0, b = IDX.words.length; while (a < b) { var m = (a + b) >> 1; if (IDX.words[m] < w) a = m + 1; else b = m; } return a; }
-    function find(w) { var i = lower(w); return IDX.words[i] === w ? i : -1; }
     /* the index words a query word matches: itself 1, a plural or singular form 0.95, a longer word it starts (3+ letters) 0.75 */
     function matches(w) {
       var out = [], seen = {};
-      function add(i, q) { if (i >= 0 && !seen[i]) { seen[i] = 1; out.push([i, q]); } }
+      function add(loc, q) { if (!loc) return; var key = loc.sh.id + ':' + loc.i; if (seen[key]) return; seen[key] = 1; out.push({ sh: loc.sh, i: loc.i, q: q }); }
       add(find(w), 1);
       [w + 's', w + 'es', /ies$/.test(w) ? w.slice(0, -3) + 'y' : '', /y$/.test(w) ? w.slice(0, -1) + 'ies' : '',
         w.length > 3 && /s$/.test(w) ? w.slice(0, -1) : '', w.length > 4 && /es$/.test(w) ? w.slice(0, -2) : '']
         .forEach(function (f) { if (f) add(find(f), 0.95); });
-      if (w.length >= 3) for (var i = lower(w), n = 0; i < IDX.words.length && IDX.words[i].indexOf(w) === 0 && n < 120; i++, n++) add(i, 0.75);
+      if (w.length >= 3) {
+        var sh = IDX.by[w.charAt(0)];
+        if (sh) for (var i = lower(sh.words, w), n = 0; i < sh.words.length && sh.words[i].indexOf(w) === 0 && n < 120; i++, n++) add({ sh: sh, i: i }, 0.75);
+      }
       return out;
     }
-    function snipN(i) { return IDX.snipN[i] || (IDX.snipN[i] = ' ' + norm(IDX.snip[i]) + ' '); }
+    function posMap(w) {
+      var sh = w && IDX.by[w.charAt(0)];
+      if (!sh) return null;
+      if (sh.posDecoded.has(w)) return sh.posDecoded.get(w);
+      var i = lower(sh.sw, w), map = sh.sw[i] === w ? decPos(sh.sp[i]) : null;
+      sh.posDecoded.set(w, map);
+      return map;
+    }
+    /* the old check was the phrase as a substring of the stem opening; positions rebuild that opening word for word */
+    function hasPhrase(qn, i) {
+      var ws = qn.split(' ').filter(Boolean);
+      if (ws.length < 2) return false;
+      var lists = [];
+      for (var k = 0; k < ws.length; k++) {
+        var m = posMap(ws[k]), ps = m && m.get(i);
+        if (!ps || !ps.length) return false;
+        lists.push(ps);
+      }
+      for (var s = 0; s < lists[0].length; s++) {
+        var p = lists[0][s], ok = true;
+        for (var t = 1; t < lists.length; t++) {
+          var row = lists[t], found = false;
+          for (var u = 0; u < row.length; u++) if (row[u] === p + t) { found = true; break; }
+          if (!found) { ok = false; break; }
+        }
+        if (ok) return true;
+      }
+      return false;
+    }
 
     /* ── search: one normalized query → Map(question number → score) ── */
     var MEMO = { q: null, r: null };
@@ -1253,13 +1372,13 @@
       ws.forEach(function (w) {
         best.fill(0);
         matches(w).forEach(function (m) {
-          var l = lists(m[0]);
-          l[0].forEach(function (i) { if (m[1] > best[i]) best[i] = m[1]; });
-          l[1].forEach(function (i) { var v = m[1] * 0.6; if (v > best[i]) best[i] = v; });
+          var l = lists(m.sh, m.i);
+          l[0].forEach(function (i) { if (m.q > best[i]) best[i] = m.q; });
+          l[1].forEach(function (i) { var v = m.q * 0.6; if (v > best[i]) best[i] = v; });
         });
         for (var i = 0; i < n; i++) if (best[i]) { cnt[i]++; tot[i] += best[i]; }
       });
-      var need = strict || k === 1 ? k : Math.max(1, k - 1), pad = ' ' + qn + ' ', titled = {};
+      var need = strict || k === 1 ? k : Math.max(1, k - 1), titled = {};
       /* an SDL whose title names every word ("Adrenal Medulla: Catecholamines & Pheochromocytoma") goes first among equals */
       function inTitle(si) {
         if (titled[si] === undefined) {
@@ -1271,7 +1390,7 @@
       for (var i = 0; i < n; i++) {
         if (cnt[i] < need) continue;
         var all = cnt[i] === k, avg = tot[i] / k;
-        var phrase = all && (k === 1 ? avg >= 0.95 : snipN(i).indexOf(pad) >= 0);
+        var phrase = all && (k === 1 ? avg >= 0.95 : hasPhrase(qn, i));
         var s = (phrase ? 3000 : all ? 2000 : 1000) + avg * 100 + (inTitle(IDX.qsdl[i]) ? 40 : 0) - cut;
         if (!(out.get(i) >= s)) out.set(i, s);
       }
@@ -1307,7 +1426,7 @@
       }).join('');
     }
     function where(i, words) {   // which part matched, when the snippet does not show it
-      var inP = words.some(function (w) { return matches(w).some(function (m) { return lists(m[0])[0].indexOf(i) >= 0; }); });
+      var inP = words.some(function (w) { return matches(w).some(function (m) { return lists(m.sh, m.i)[0].indexOf(i) >= 0; }); });
       return inP ? 'Matched in the question or its answer' : 'Matched in the explanation';
     }
     function href(i) { var s = IDX.sdls[IDX.qsdl[i]], b = IDX.blocks[s[0]]; return b[0] + '/index.html#q/' + encodeURIComponent(IDX.ids[i]); }
@@ -1315,16 +1434,31 @@
     function count(n) { return n.toLocaleString('en-US') + ' question' + (n === 1 ? '' : 's'); }
 
     /* ── the hero list's "Questions" group (index.html's atlas search calls this) ── */
+    var dropWait = null, dropGaveUp = null;
+    function dropItems(raw, r) {
+      var items = r.order.slice(0, 3).map(function (i) {
+        var s = IDX.sdls[IDX.qsdl[i]];
+        return { t: marked(i, r.words), s: IDX.blocks[s[0]][1] + ' · ' + sdlLabel(s), h: href(i) };
+      });
+      if (r.order.length) items.push({ all: true, t: 'All ' + count(r.full || r.order.length) + ' matching “' + esc(raw.trim()) + '”', s: 'Grouped by block and SDL', h: '#qsearch' });
+      warm();
+      return items;
+    }
     window.HUB_QSEARCH = {
       dropdown: function (raw) {
-        if (!norm(raw || '')) return null;
-        if (!IDX) { load(); return { items: [], loading: !failed }; }
-        var r = search(raw), items = r.order.slice(0, 3).map(function (i) {
-          var s = IDX.sdls[IDX.qsdl[i]];
-          return { t: marked(i, r.words), s: IDX.blocks[s[0]][1] + ' · ' + sdlLabel(s), h: href(i) };
-        });
-        if (r.order.length) items.push({ all: true, t: 'All ' + count(r.full || r.order.length) + ' matching “' + esc(raw.trim()) + '”', s: 'Grouped by block and SDL', h: '#qsearch' });
-        return { items: items };
+        var qn = norm(raw || '');
+        if (!qn) return null;
+        if (dropGaveUp === qn) return { items: [], loading: false };
+        if (!queryReady(raw) || !IDX) {
+          if (!dropWait) dropWait = need(raw).then(function () { dropWait = null; dropGaveUp = null; U.refresh(); }, function () { dropWait = null; dropGaveUp = qn; U.refresh(); });
+          return { items: [], loading: true };
+        }
+        var r = search(raw), top = r.order.slice(0, 3);
+        if (!partsReady(top)) {
+          if (!dropWait) dropWait = ensureParts(top).then(function () { dropWait = null; dropGaveUp = null; U.refresh(); }, function () { dropWait = null; dropGaveUp = qn; U.refresh(); });
+          return { items: [], loading: true };
+        }
+        return { items: dropItems(raw, r) };
       },
       open: function (raw) { open(raw, true); },
       refresh: function () { if (!panel.hidden) drawAtlas(); }
@@ -1338,20 +1472,43 @@
       if (!keep) { st.shown = PAGE; }
       st.q = qi.value; save();
       drawAtlas();
-      if (!norm(st.q)) { sum.textContent = ''; list.innerHTML = ''; filt.hidden = true; more.hidden = true; return; }
-      if (!IDX) {
-        sum.textContent = failed ? 'The question index could not be loaded — check your connection and try again.' : 'Loading the question index…';
-        list.innerHTML = ''; filt.hidden = true; more.hidden = true;
-        if (!failed) load(); return;
+      var seq = ++runGen;
+      if (!norm(st.q)) { sum.textContent = ''; list.innerHTML = ''; filt.hidden = true; more.hidden = true; finishPlace(); return Promise.resolve(); }
+      function go() {
+        if (seq !== runGen || !IDX) return;
+        var r = search(st.q);
+        if (r.stopOnly) {
+          sum.textContent = 'Those words are in almost every question — add a more specific word.';
+          list.innerHTML = ''; filt.hidden = true; more.hidden = true; finishPlace(); return;
+        }
+        var per = {};
+        r.order.forEach(function (i) { var b = IDX.sdls[IDX.qsdl[i]][0]; per[b] = (per[b] || 0) + 1; });
+        if (st.b >= 0 && !per[st.b]) st.b = -1;
+        var shownList = st.b < 0 ? r.order : r.order.filter(function (i) { return IDX.sdls[IDX.qsdl[i]][0] === st.b; });
+        var page = shownList.slice(0, st.shown);
+        if (!partsReady(page)) {
+          sum.textContent = 'Loading the question index…';
+          return ensureParts(page).then(function () { if (seq === runGen) paint(r, per, shownList, page); }, function () {
+            if (seq !== runGen) return;
+            failed = true;
+            sum.textContent = 'The question index could not be loaded — check your connection and try again.';
+          });
+        }
+        paint(r, per, shownList, page);
       }
-      var r = search(st.q);
-      if (r.stopOnly) { sum.textContent = 'Those words are in almost every question — add a more specific word.'; list.innerHTML = ''; filt.hidden = true; more.hidden = true; return; }
-      var per = {};
-      r.order.forEach(function (i) { var b = IDX.sdls[IDX.qsdl[i]][0]; per[b] = (per[b] || 0) + 1; });
+      if (!queryReady(st.q)) {
+        sum.textContent = 'Loading the question index…';
+        list.innerHTML = ''; filt.hidden = true; more.hidden = true;
+        return need(st.q).then(go, function () {
+          if (seq !== runGen) return;
+          failed = true;
+          sum.textContent = 'The question index could not be loaded — check your connection and try again.';
+        });
+      }
+      return Promise.resolve(go());
+    }
+    function paint(r, per, shownList, page) {
       var bs = Object.keys(per).map(Number).sort(function (a, b) { return per[b] - per[a] || a - b; });
-      if (st.b >= 0 && !per[st.b]) st.b = -1;
-      var shownList = st.b < 0 ? r.order : r.order.filter(function (i) { return IDX.sdls[IDX.qsdl[i]][0] === st.b; });
-      var page = shownList.slice(0, st.shown);
       var some = r.order.length - r.full;
       sum.textContent = r.order.length ? (r.full ? count(r.full) + ' match “' + st.q.trim() + '”' + (some ? ', ' + some + ' more have some of its words' : '')
         : count(r.order.length) + ' have some of the words in “' + st.q.trim() + '”') + (bs.length > 1 ? ' — ' + bs.length + ' blocks' : ' — ' + IDX.blocks[bs[0]][1]) +
@@ -1380,6 +1537,7 @@
       var left = shownList.length - page.length;
       more.hidden = left <= 0;
       more.textContent = 'Show ' + Math.min(PAGE, left) + ' more (' + left + ' left)';
+      warm(); finishPlace();
     }
     /* m67: "In the Lesion Atlas" above the results — redrawn alone once the atlas cards arrive, so the results (and the
        focus on one of them) are left as they are */
@@ -1390,16 +1548,20 @@
         return '<a class="qs-atl-a" href="' + esc(a.h) + '"><b>' + esc(a.t) + '</b><span>' + esc(a.s) + '</span></a>'; }).join('') : '';
     }
     function hits() { return [].slice.call(list.querySelectorAll('.qs-hit')); }
-    var wantPlace = null;   // where focus goes once the index has loaded (open() before it is in)
+    var wantPlace = null;   // where focus goes once this open's results are on screen
+    function finishPlace() {
+      if (wantPlace === null) return;
+      var f = wantPlace; wantPlace = null; place(f);
+    }
     function open(raw, focusHead) {
       restore();
       if (raw != null && norm(raw) !== norm(st.q)) { st.q = raw; st.b = -1; st.shown = PAGE; st.last = ''; }
       panel.hidden = false; qi.value = st.q || '';
       if (location.hash !== '#qsearch') try { history.replaceState(null, '', '#qsearch'); } catch (e) {}
-      wantPlace = null;
-      if (IDX) { run(true); place(focusHead); return; }
+      wantPlace = !!focusHead;
+      if (!norm(qi.value) || queryReady(qi.value)) { run(true); return; }
       panel.scrollIntoView({ block: 'start' }); document.getElementById('qsH').focus({ preventScroll: true });
-      wantPlace = !!focusHead; run(true); load();
+      run(true);
     }
     /* focus: back from a result → that result; from the hero list → the panel's heading; nothing typed yet → the box */
     function place(focusHead) {
@@ -1415,9 +1577,7 @@
     }
     var timer = 0;
     qi.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { st.b = -1; st.last = ''; run(); }, 120); });
-    qi.addEventListener('focus', load);
-    hubQ.addEventListener('focus', load);
-    form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(timer); run(); var h = hits()[0]; if (h) h.focus(); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(timer); run().then(function () { var h = hits()[0]; if (h) h.focus(); }); });
     qi.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown') { var h = hits()[0]; if (h) { e.preventDefault(); h.focus(); } } else if (e.key === 'Escape' && !qi.value) close(); });
     list.addEventListener('keydown', function (e) {   // arrow keys move through the results; Escape goes back to the box
       var hs = hits(), i = hs.indexOf(document.activeElement);
@@ -1429,12 +1589,13 @@
     list.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('.qs-hit'); if (a) { st.last = a.dataset.id; save(); } });
     filt.addEventListener('click', function (e) {
       var b = e.target.closest && e.target.closest('button[data-b]'); if (!b) return;
-      st.b = Number(b.dataset.b); st.shown = PAGE; run(true);
-      var nb = filt.querySelector('button[data-b="' + st.b + '"]'); if (nb) nb.focus();
+      st.b = Number(b.dataset.b); st.shown = PAGE;
+      var which = st.b;
+      run(true).then(function () { var nb = filt.querySelector('button[data-b="' + which + '"]'); if (nb) nb.focus(); });
     });
     more.addEventListener('click', function () {
-      var from = hits().length; st.shown += PAGE; run(true);
-      var h = hits()[from]; if (h) h.focus();
+      var from = hits().length; st.shown += PAGE;
+      run(true).then(function () { var h = hits()[from]; if (h) h.focus(); });
     });
     document.getElementById('qsClose').addEventListener('click', close);
     /* the hero list's "All N questions matching …" */
@@ -1628,10 +1789,21 @@
      match sw.js). Works even before the service worker controls this tab. The time of the
      last full save is kept on this device ('qhub-offline-at').
      A block's questions (m66) are <block>/q/manifest.js plus the part files it names
-     (q/<part>.<hash>.js, tools/build-split.py) — qhubParts() reads those names. */
+     (q/<part>.<hash>.js, tools/build-split.py) — qhubParts() reads those names.
+     Question search is resources/qsearch.js plus the letter shards and snippet parts it names
+     (resources/qs/, tools/build-search.py) — qsearchFiles() reads those names. */
   window.qhubParts = function (manifest) {
     var m = String(manifest || '').match(/"chunks":(\[[^\]]*\])/);
     try { return m ? JSON.parse(m[1]) : []; } catch (e) { return []; }
+  };
+  window.qsearchFiles = function (text) {
+    var i = String(text || '').indexOf('window.QSEARCH='); if (i < 0) return [];
+    var body = text.slice(i + 'window.QSEARCH='.length).replace(/;\s*$/, ''), X;
+    try { X = JSON.parse(body); } catch (e) { return []; }
+    var out = [];
+    Object.keys(X.w || {}).sort().forEach(function (k) { out.push('resources/qs/' + X.w[k]); });
+    (X.pf || []).forEach(function (f) { out.push('resources/qs/' + f); });
+    return out;
   };
   (function () {
     var CACHE = 'qhub-v3', KEY = 'qhub-offline-at';
@@ -1672,7 +1844,11 @@
           return fetch(new URL(dir + 'q/manifest.js', location.href).href, { cache: 'reload' })
             .then(function (r) { return r.ok ? r.text() : ''; })
             .then(function (t) { window.qhubParts(t).forEach(function (n) { urls.push(dir + 'q/' + n); }); }, function () {});
-        })).then(function () { return cache; });
+        })).then(function () {
+          return fetch(new URL('resources/qsearch.js', location.href).href, { cache: 'reload' })
+            .then(function (r) { return r.ok ? r.text() : ''; })
+            .then(function (t) { window.qsearchFiles(t).forEach(function (n) { urls.push(n); }); }, function () {});
+        }).then(function () { return cache; });
       }).then(function (cache) {
         return Promise.all(urls.map(function (u) {
           var url = new URL(u, location.href).href;
@@ -1877,16 +2053,18 @@
       el._files = files; el.textContent = label; el.classList.toggle('quiet', label === 'Save offline');
       el.title = label === 'Update' ? 'Download the newer version of this block to this device' : 'Save just this block on this device so it works without signal';
     }
-    /* fetch and save `urls`; a block's q/manifest.js brings the question parts it names, saved before it */
+    /* fetch and save `urls`. A block's q/manifest.js brings the question parts it names, and resources/qsearch.js
+       brings the letter shards and snippet parts it names (resources/qs/), saved before the file that lists them. */
     function saveFiles(cache, urls) {
       return Promise.all(urls.map(function (u) {
         var url = abs(u);
         return fetch(url, { cache: 'reload' }).then(function (res) {
           if (!res.ok) throw new Error(res.status);
-          if (!/\/q\/manifest\.js$/.test(url)) return cache.put(url, res);
+          if (!/\/q\/manifest\.js$/.test(url) && !/\/resources\/qsearch\.js$/.test(url)) return cache.put(url, res);
           return res.clone().text().then(function (t) {
-            var parts = window.qhubParts(t).map(function (n) { return url.replace(/manifest\.js$/, n); });
-            return saveFiles(cache, parts.filter(function (p) { return urls.map(abs).indexOf(p) < 0; })).then(function () { return cache.put(url, res); });
+            var more = /\/resources\/qsearch\.js$/.test(url) ? window.qsearchFiles(t) : window.qhubParts(t).map(function (n) { return url.replace(/manifest\.js$/, n); });
+            var have = urls.map(abs);
+            return saveFiles(cache, more.map(function (p) { return abs(p); }).filter(function (p) { return have.indexOf(p) < 0; })).then(function () { return cache.put(url, res); });
           });
         });
       }));

@@ -793,6 +793,20 @@ block page) still works: `app.js` uses `window.QUIZ_DATA` when present and falls
 loading `data.js` when `q/manifest.js` is missing. The new-block scaffold should load
 `q/manifest.js` instead of `data.js`, then run `build-split.py`.
 
+**Question search (m66).** The hub does not search by loading `data.js`. `tools/build-search.py`
+(also run at the end of `tools/build-atlas.py`) writes `resources/qsearch.js` and `resources/qs/`.
+The manifest is small: blocks, SDL titles, the stop-word list, and the shard names. `resources/qs/`
+is one posting shard per first letter of a word (`w-a.js`, …, `w-plus.js` for "+") plus snippet
+parts of 400 questions (`p0.js`, …) carrying each question's id and the stem opening the result
+shows. A query loads the manifest and only the letter shards it needs, then the snippet parts for
+the rows on screen — not when the hub or a block page loads, and not when a search box is merely
+focused. The other shards are fetched in the background after that, and Save all caches the manifest
+plus every shard it names (they are not in `sw.js` `CORE`). `tools/test-site.py` fails while the
+manifest's `data.js` hashes or question ids disagree, and checks that a fixed set of queries
+returns the same hits from the shard position lists as from the snippet text. Run
+`python3 -I tools/build-search.py` after any `data.js` change that does not already go through
+`build-atlas.py`.
+
 **Exam readiness.** Under the progress chip, each tile shows one chip per exam you have
 started: "Exam N · X% seen · Y% right" — questions answered (latest try per question, read
 from the same attempt log; every attempt record carries `examNumber`) over that exam's
