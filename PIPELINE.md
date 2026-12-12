@@ -90,7 +90,7 @@ runtime, so the build **refuses** rather than warns:
 - **Duplicate keys.** A JavaScript object keeps the *last* of two identical keys without a
   word, so a pasted-in duplicate card, map or pathway silently replaces the original.
 - **Broken wiring**, found by `tools/atlas-check.js`, which the build runs under
-  JavaScriptCore (`jsc`, built into macOS — no Node needed) against the real data: edges
+  JavaScriptCore (`jsc`, built into macOS) or Node (`node`) against the real data: edges
   that end at a missing node, duplicate node ids, unknown pathway keys, ghost nodes that
   point at a missing map, maps with no tab, nodes or boxes off the canvas, unbalanced or
   stray tags in the HTML fields.

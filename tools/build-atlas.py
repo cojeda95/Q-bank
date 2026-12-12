@@ -10,7 +10,10 @@ after every atlas edit:
     python3 tools/build-atlas.py --accept-homes       # after deliberately moving a card's home
 
 Counts in the meta and og tags are derived from the artifact, so they never
-drift from what the page actually contains. It also writes
+drift from what the page actually contains. Splitting each card's text out of
+the page needs JavaScriptCore (jsc) or Node; with neither, the existing
+resources/metabolic-atlas.html is left untouched instead of being rewritten
+with an unparsed LES. It also writes
 resources/atlas-terms.js, which the question bank uses to link each answered
 question to the matching atlas card, and resources/atlas-practice.js, which
 counts those questions per card and block for the cards' Practice buttons —
@@ -137,29 +140,66 @@ def validate(art):
 
 # ── deep check ────────────────────────────────────────────────────────────
 # The regexes above cannot see inside the data. tools/atlas-check.js evaluates
-# the real PATHS / LES / MAPS / VIEWS objects under JavaScriptCore (macOS ships
-# it; this Mac has no Node) and checks the wiring: every edge ends on a real
-# node, every pathway has a colour, ghost nodes point at real maps, card HTML
-# is balanced, nothing sits off the canvas. See that file for the full list.
+# the real PATHS / LES / MAPS / VIEWS objects under a JavaScript engine and
+# checks the wiring: every edge ends on a real node, every pathway has a colour,
+# ghost nodes point at real maps, card HTML is balanced, nothing sits off the
+# canvas. See that file for the full list.
+#
+# macOS ships JavaScriptCore (jsc). Linux and CI usually have Node and not jsc.
+# Either engine can evaluate the atlas object literals. With neither, the deep
+# check is skipped and the card-text split below leaves the built page alone.
 
 JSC_PATHS = ["/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc",
              "/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc"]
 
-def deep_check(art):
+# node has no print(), and console.log rewrites "%s" / "%d" in its first argument.
+# A raw write matches jsc's print, which atlas-check.js and the card-text split use.
+_NODE_PRINT = "function print(s){process.stdout.write(String(s)+'\\n')}\n"
+
+def js_runtime():
+    """(kind, executable) for JavaScriptCore or Node, or None when neither is installed."""
     jsc = shutil.which("jsc") or next((p for p in JSC_PATHS if pathlib.Path(p).exists()), None)
-    if not jsc:
-        print("  ! deep check skipped — JavaScriptCore (jsc) not found", file=sys.stderr)
+    if jsc:
+        return ("jsc", jsc)
+    node = shutil.which("node") or shutil.which("nodejs")
+    if node:
+        return ("node", node)
+    return None
+
+def run_js(code, timeout=120):
+    """Evaluate code under jsc or node. None when no JavaScript runtime is installed."""
+    rt = js_runtime()
+    if not rt:
+        return None
+    kind, exe = rt
+    if kind == "node":
+        code = _NODE_PRINT + code
+    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
+        f.write(code)
+        name = f.name
+    try:
+        return subprocess.run([exe, name], capture_output=True, text=True, timeout=timeout)
+    finally:
+        pathlib.Path(name).unlink(missing_ok=True)
+
+def write_text_atomic(path, text):
+    """Replace path only after the new text is fully on disk, so a crash cannot leave a truncated page."""
+    tmp = path.with_name(path.name + ".tmp")
+    try:
+        tmp.write_text(text, encoding="utf-8")
+        tmp.replace(path)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+def deep_check(art):
+    if not js_runtime():
+        print("  ! deep check skipped — no JavaScript runtime (jsc or node) found", file=sys.stderr)
         return [], [], None
     start = art.index("<script>") + len("<script>")
     end = art.index("/* \u2550", art.index("const VIEWS"))   # the ENGINE banner after VIEWS
     code = art[start:end] + "\n" + (TOOLS / "atlas-check.js").read_text(encoding="utf-8")
-    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
-        f.write(code)
-    try:
-        r = subprocess.run([jsc, f.name], capture_output=True, text=True, timeout=120)
-    finally:
-        pathlib.Path(f.name).unlink(missing_ok=True)
-    lines = [l for l in r.stdout.strip().splitlines() if l.startswith("{")]
+    r = run_js(code)
+    lines = [l for l in (r.stdout or "").strip().splitlines() if l.startswith("{")]
     if r.returncode or not lines:
         return [f"deep check crashed — the atlas data does not evaluate: {(r.stderr or r.stdout).strip()[:400]}"], [], None
     res = json.loads(lines[-1])
@@ -305,50 +345,63 @@ if not keep:
 #    the Index, the rail, search by name / alias / match term, #card links, homes and the quiz pickers work before it arrives;
 #    opening a card waits for it ("Loading card…"). The name carries a hash of the content, so a page served from the offline
 #    copy (sw.js) always asks for the card text of its own build; the previous file is deleted (a build artifact). LES is a JS
-#    literal (unquoted keys), so JavaScriptCore evaluates it, as in the deep check. No jsc, or a kit without lesLoad → no split.
+#    literal (unquoted keys), so a JS engine evaluates it, as in the deep check (jsc, else node). A kit without lesLoad keeps
+#    the whole LES. With lesLoad but no runtime, the page on disk is left untouched: inserting LES_BODY = null used to write
+#    the multi-line literal through, which tools/test-site.py cannot parse, and people were restoring the file from git.
 LES_TEXT = ("mech", "find", "labs", "buzz", "src", "tx", "inh", "gen", "ref")
 les_name = None
-_jsc = shutil.which("jsc") or next((p for p in JSC_PATHS if pathlib.Path(p).exists()), None)
-if "function lesLoad(" in built and _jsc:
+les_text = {}
+les_body = ""
+write_page = True
+if "function lesLoad(" in built:
     la = built.index("const LES = {"); lb = built.index("\n};\n", la) + 4
-    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
-        f.write(built[la:lb] + "\nprint(JSON.stringify(LES));\n")
-    try:
-        r = subprocess.run([_jsc, f.name], capture_output=True, text=True, timeout=120)
-    finally:
-        pathlib.Path(f.name).unlink(missing_ok=True)
-    if r.returncode:
+    r = run_js(built[la:lb] + "\nprint(JSON.stringify(LES));\n")
+    if r is None:
+        write_page = False
+        print("  ! card text not split — no JavaScript runtime (jsc or node). "
+              "Leaving resources/metabolic-atlas.html untouched.", file=sys.stderr)
+    elif r.returncode:
+        # Do not write the page. A failed evaluation must not replace a good file.
         sys.exit(f"card text split: LES does not evaluate — {(r.stderr or r.stdout).strip()[:400]}")
-    les_all = json.loads(r.stdout)
-    skel = {cid: {k: v for k, v in L.items() if k not in LES_TEXT} for cid, L in les_all.items()}
-    les_text = {cid: {k: v for k, v in L.items() if k in LES_TEXT} for cid, L in les_all.items()}
-    les_text = {cid: t for cid, t in les_text.items() if t}
-    js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
-    les_body = ("/* Built by tools/build-atlas.py — do not edit. The text of every Lesion Atlas card (" + ", ".join(LES_TEXT) +
-            "), merged into the page's LES when it loads. */\nwindow.LESBODY=" + js(les_text) + ";\n")
-    les_name = f"atlas-les.{hashlib.sha1(les_body.encode('utf-8')).hexdigest()[:10]}.js"
-    (ROOT / "resources" / les_name).write_text(les_body, encoding="utf-8")
-    built = (built[:la] + "const LES = " + js(skel).replace("</", "<\\/") + ";\n" +
-             f"const LES_BODY = {json.dumps(les_name)};   /* the card text (tools/build-atlas.py) */\n" + built[lb:])
-elif "function lesLoad(" in built:   # no jsc: the page keeps the whole LES, and LES_BODY = null tells the kit so (it still loads atlas-qlinks.js)
-    print("  ! card text not split — JavaScriptCore (jsc) not found", file=sys.stderr)
-    lb = built.index("\n};\n", built.index("const LES = {")) + 4
-    built = built[:lb] + "const LES_BODY = null;   /* the card text is inline (tools/build-atlas.py) */\n" + built[lb:]
+    else:
+        lines = [l for l in r.stdout.splitlines() if l.startswith("{")]
+        if not lines:
+            sys.exit(f"card text split: LES produced no JSON — {(r.stderr or r.stdout).strip()[:400]}")
+        les_all = json.loads(lines[-1])
+        skel = {cid: {k: v for k, v in L.items() if k not in LES_TEXT} for cid, L in les_all.items()}
+        les_text = {cid: {k: v for k, v in L.items() if k in LES_TEXT} for cid, L in les_all.items()}
+        les_text = {cid: t for cid, t in les_text.items() if t}
+        js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+        les_body = ("/* Built by tools/build-atlas.py — do not edit. The text of every Lesion Atlas card (" + ", ".join(LES_TEXT) +
+                "), merged into the page's LES when it loads. */\nwindow.LESBODY=" + js(les_text) + ";\n")
+        les_name = f"atlas-les.{hashlib.sha1(les_body.encode('utf-8')).hexdigest()[:10]}.js"
+        (ROOT / "resources" / les_name).write_text(les_body, encoding="utf-8")
+        built = (built[:la] + "const LES = " + js(skel).replace("</", "<\\/") + ";\n" +
+                 f"const LES_BODY = {json.dumps(les_name)};   /* the card text (tools/build-atlas.py) */\n" + built[lb:])
 # keep the card text the last commit's page names too: a browser still holding that page (HTTP cache, no service worker)
-# asks for it for a while after a deploy; anything older goes
-try:
-    _prev = subprocess.run(["git", "-C", str(ROOT), "show", "HEAD:resources/metabolic-atlas.html"], capture_output=True, text=True).stdout
-    _m = re.search(r'const LES_BODY = "(atlas-les\.[0-9a-f]+\.js)"', _prev); _keep_prev = _m.group(1) if _m else None
-except Exception:
-    _keep_prev = None
-for f in (ROOT / "resources").glob("atlas-les.*.js"):
-    if f.name not in (les_name, _keep_prev):
-        f.unlink()
-out.write_text(built, encoding="utf-8")
-print(f"built {out.relative_to(out.parents[1])}  —  {maps} maps, {cards} cards, {len(built):,} bytes")
+# asks for it for a while after a deploy; anything older goes. Skipped when the page itself is left untouched.
+if write_page:
+    try:
+        _prev = subprocess.run(["git", "-C", str(ROOT), "show", "HEAD:resources/metabolic-atlas.html"], capture_output=True, text=True).stdout
+        _m = re.search(r'const LES_BODY = "(atlas-les\.[0-9a-f]+\.js)"', _prev); _keep_prev = _m.group(1) if _m else None
+    except Exception:
+        _keep_prev = None
+    for f in (ROOT / "resources").glob("atlas-les.*.js"):
+        if f.name not in (les_name, _keep_prev):
+            f.unlink()
+    write_text_atomic(out, built)
+    print(f"built {out.relative_to(out.parents[1])}  —  {maps} maps, {cards} cards, {len(built):,} bytes")
+    if les_name:
+        print(f"built resources/{les_name}  —  the text of {len(les_text)} cards, {len(les_body.encode('utf-8')):,} bytes moved out of the page")
+else:
+    # The page on disk still names its card-text file. Keep that name so atlas-home.js
+    # (the hub's Save all) stays pointed at it, and do not delete the file.
+    if out.exists():
+        _m = re.search(r'const LES_BODY = "(atlas-les\.[0-9a-f]+\.js)"', out.read_text(encoding="utf-8"))
+        if _m:
+            les_name = _m.group(1)
+    print(f"left {out.relative_to(ROOT)} unchanged")
 print(f"built resources/dyn/  —  {len(keep)} moving-map drawings, {moved:,} bytes moved out of the page")
-if les_name:
-    print(f"built resources/{les_name}  —  the text of {len(les_text)} cards, {len(les_body.encode('utf-8')):,} bytes moved out of the page")
 
 if homes_now is not None:
     snap = json.dumps(dict(sorted(homes_now.items())), indent=0, ensure_ascii=False) + "\n"
