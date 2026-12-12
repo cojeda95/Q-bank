@@ -1,8 +1,8 @@
 /* Lesion Atlas data check — run by build-atlas.py, never by hand.
 
    build-atlas.py concatenates the atlas's data section (PATHS, MK, LES, MAPS,
-   VIEWS) in front of this file and runs the result under JavaScriptCore, the
-   engine macOS ships with (no Node on this Mac). Evaluating the real objects
+   VIEWS) in front of this file and runs the result under JavaScriptCore
+   (jsc, shipped with macOS) or Node. Evaluating the real objects
    catches what a regex over the source cannot: an edge naming a node that does
    not exist, a duplicate node id, a pathway key with no colour, a ghost node
    pointing at a missing map, unbalanced <b> tags that bleed bold down a card.
