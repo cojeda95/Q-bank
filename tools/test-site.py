@@ -149,19 +149,24 @@ def block_dirs():
 
 
 def atlas_model():
-    """Read MAPS ids, moving-map stubs, LES ids and LES_BODY from the built atlas page."""
+    """Read MAPS ids, moving-map stubs, LES ids and LES_BODY from the built atlas page.
+    The program lives in resources/atlas-boot.<hash>.js (deferred); the page names that file."""
     html = open(os.path.join(ROOT, "resources", "metabolic-atlas.html"), encoding="utf-8").read()
-    ids = re.findall(r"^MAPS\.([A-Za-z0-9_]+) = \{", html, re.M)
+    src = html
+    boot = re.search(r'src="(atlas-boot\.[0-9a-f]+\.js)"', html)
+    if boot:
+        src = open(os.path.join(ROOT, "resources", boot.group(1)), encoding="utf-8").read()
+    ids = re.findall(r"^MAPS\.([A-Za-z0-9_]+) = \{", src, re.M)
     stubs = {}
-    for m in re.finditer(r'^ dyn:(\{"lazy":)', html, re.M):
+    for m in re.finditer(r'^ dyn:(\{"lazy":)', src, re.M):
         start = m.start(1)
         # which map: the last MAPS.<id> = { before this point
-        mid = re.findall(r"^MAPS\.([A-Za-z0-9_]+) = \{", html[:start][-400000:], re.M)[-1]
-        stub, _ = json.JSONDecoder().raw_decode(html, start)
+        mid = re.findall(r"^MAPS\.([A-Za-z0-9_]+) = \{", src[:start][-400000:], re.M)[-1]
+        stub, _ = json.JSONDecoder().raw_decode(src, start)
         stubs[mid] = stub
-    les_line = re.search(r"^const LES = (\{.*\});$", html, re.M)
+    les_line = re.search(r"^const LES = (\{.*\});$", src, re.M)
     les = json.loads(les_line.group(1)) if les_line else None
-    lb = re.search(r'^const LES_BODY = "([^"]+)";', html, re.M)
+    lb = re.search(r'^const LES_BODY = "([^"]+)";', src, re.M)
     return {"html": html, "ids": ids, "stubs": stubs, "les": les, "les_body": lb.group(1) if lb else None}
 
 

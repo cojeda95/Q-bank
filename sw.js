@@ -5,14 +5,15 @@
    signal. If the network is slow and a saved copy exists, the saved copy is
    shown when the whole file has not arrived after a few seconds, and the fresh
    one replaces it in the background.
-   Install precaches only the hub shell (CORE). The Lesion Atlas is about 2.5 MB
-   on the wire, so it is not in that list: the page, its card text and its scripts
-   are saved when the atlas is opened (atlasPage / cardText / networkFirst, and
-   catchOpenAtlas when that open is what installed this worker). Once a copy is
+   Install precaches only the hub shell (CORE). The Lesion Atlas is large, so it
+   is not in that list: the page, its program (resources/atlas-boot.<hash>.js, deferred
+   so the shell can paint first), its card text and its scripts are saved when the
+   atlas is opened (atlasPage / cardText / questionPart for the program / networkFirst,
+   and catchOpenAtlas when that open is what installed this worker). Once a copy is
    saved it is shown at once and refreshed in the background; when that refresh
    brings a new build, the open atlas is told (postMessage "atlas-updated") and
-   offers a reload. Its card text (resources/atlas-les.<hash>.js) and the moving-map
-   drawings (resources/dyn/<map>.js?v=<hash>) are named by their content, so a
+   offers a reload. Its card text (resources/atlas-les.<hash>.js), its program, and the
+   moving-map drawings (resources/dyn/<map>.js?v=<hash>) are named by their content, so a
    saved copy of the same name is served as is. A block's questions (m66) are
    <block>/q/manifest.js (network first, like a page) and the part files it names,
    <block>/q/<part>.<hash>.js, also named by their content and so served from the
@@ -34,6 +35,7 @@ const CORE = ['./', 'index.html', 'shared/theme.css', 'shared/theme.js', 'shared
 
 const ATLAS = /\/resources\/metabolic-atlas\.html$/;
 const LESF = /\/resources\/atlas-les\.[0-9a-f]+\.js$/;
+const BOOT = /\/resources\/atlas-boot\.[0-9a-f]{10}\.js$/;
 const DYN = /\/resources\/dyn\/[^/]+\.js$/;
 const QPART = /\/q\/e\d+[a-z]?\.[0-9a-f]{10}\.js$/;
 const SLOW = 4000;
@@ -71,13 +73,18 @@ async function catchOpenAtlas() {
   if (!wins.some(w => ATLAS.test(new URL(w.url).pathname))) return;
   const c = await caches.open(CACHE);
   const key = at('resources/metabolic-atlas.html');
+  let html = null;
   if (!(await c.match(key))) {
     const res = await fetch(key, { cache: 'no-cache' });
     if (res.ok && res.type === 'basic') {
-      await pairLes(c, await res.clone().text()).catch(() => {});
+      html = await res.clone().text();
+      await pairLes(c, html).catch(() => {});
       await c.put(key, res);
     }
-  }
+  } else html = await (await c.match(key)).text();
+  // the program is a separate content-hashed file; the page names it. Save that build's file.
+  const boot = html && (String(html).match(/src="(atlas-boot\.[0-9a-f]+\.js)"/) || [])[1];
+  if (boot && !(await c.match(at('resources/' + boot)))) await c.add(at('resources/' + boot)).catch(() => {});
   for (const u of ['resources/atlas-practice.js', 'resources/atlas-qlinks.js']) {
     if (!(await c.match(at(u)))) await c.add(u).catch(() => {});
   }
@@ -200,5 +207,5 @@ self.addEventListener('fetch', e => {
   if (url.origin !== self.location.origin) return;
   const p = url.pathname;
   e.respondWith(ATLAS.test(p) ? atlasPage(e) : LESF.test(p) ? cardText(e) : DYN.test(p) ? drawing(e)
-    : QPART.test(p) ? questionPart(e) : networkFirst(e));
+    : QPART.test(p) || BOOT.test(p) ? questionPart(e) : networkFirst(e));
 });

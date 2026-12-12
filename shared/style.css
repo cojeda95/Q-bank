@@ -1,5 +1,6 @@
-/* IBM Plex, as on the hub's home page and in the Lesion Atlas (design E) */
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600&display=swap");
+/* IBM Plex, as on the hub's home page and in the Lesion Atlas (design E).
+   theme.js loads the stylesheet (preload, then rel=stylesheet, display=optional).
+   An @import here is discovered only after this file arrives, so it held the first paint. */
 
 :root {
   --navy: #1f4e79;
@@ -112,6 +113,10 @@ html, body {
   font-size: 0.8rem;
   color: var(--text-muted);
 }
+/* Scripts are deferred, so "Loading…" paints before the bank does. The footer would
+   then jump from under that line to the bottom of the home screen. Leave it out of
+   the layout until the placeholder is gone. */
+#app:has(#main > .loading) > .footer { display: none; }
 
 .loading { text-align: center; color: var(--text-muted); padding: 40px 0; }
 
