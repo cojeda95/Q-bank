@@ -55,3 +55,9 @@ button:disabled{cursor:default;opacity:.72}
 
 .topbar-inner a{display:inline-flex;align-items:center;min-height:32px}
 @media(pointer:coarse),(max-width:650px){#searchBtn kbd{display:none}}
+
+#activity[data-round-id] .lc-head-actions button,
+#activity[data-round-id] [aria-live] > button {display:none}
+#bar progress {accent-color:var(--accent);max-width:100%}
+#fiveResult:not(:empty){position:sticky;bottom:8px;z-index:4}
+#fiveResult .panel{justify-content:space-between;box-shadow:0 4px 20px #1528441c}

@@ -44,6 +44,7 @@ function library(group){
  bar.innerHTML='<div class="eyebrow">OCOM &nbsp; / &nbsp; Board practice</div><h1>'+(group||'Study Lab')+'</h1>'+
  '<nav class="tabs">'+[null,...groups].map(g=>'<a class="pill" '+(group===g?'aria-current="page"':'')+' href="'+(g?groupHash(g):'#library')+'">'+(g||'All')+'</a>').join('')+'</nav>';
  content.innerHTML='<input id="find" type="search" aria-label="Search study activities, maps and cards" placeholder="Find a case, simulation, map or card…"><div id="results"></div>';
+ if(!group&&location.hash!=='#search')bar.insertAdjacentHTML('beforeend','<div class="panel row"><a class="pill primary" href="#quick-five">Start Quick Five →</a><span>3 clinical cases · 2 confusion pairs · Retry your misses</span></div>');
  const input=$('#find');
  function filter(){
   const term=input.value.trim().toLowerCase(), match=x=>x.toLowerCase().includes(term);
@@ -211,7 +212,47 @@ function notebook(){
  const filter=()=>{$('#notes').innerHTML=grid(notes.filter(n=>n.join(' ').toLowerCase().includes($('#find').value.toLowerCase())).map(([dir,name,q,n])=>tile('../'+dir+'/index.html?study='+encodeURIComponent(location.hash.slice(1))+'#q/'+encodeURIComponent(q),name+' · '+q,n)))};
  $('#find').oninput=filter;filter();
 }
-content.addEventListener('lab-answer',e=>write('study-rounds',[{id:location.hash,ok:e.detail.ok,at:Date.now()},...read('study-rounds')].slice(0,100)));
+function quickFive(retry){
+ function sample(items,n){
+  const pool=items.slice();
+  return Array.from({length:n},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0]);
+ }
+ const cases=sample(window.labCases,3),pairs=sample(window.labPairs,2);
+ const deck=retry||[cases[0],pairs[0],cases[1],pairs[1],cases[2]].map(item=>({item,variant:Math.floor(Math.random()*2)}));
+ const missed=[];
+ let index=0;
+ function draw(){
+  const entry=deck[index];
+  bar.innerHTML='<a href="#library">← Study Lab</a><h1 tabindex="-1">'+(retry?'Retry':'Quick Five')+'</h1>';
+  if(!entry){
+   const summary=deck.length-missed.length+' / '+deck.length+' correct';
+   content.innerHTML='<section class="panel"><h2>'+summary+'</h2><div class="row">'+
+    (missed.length?'<button class="primary" id="retryFive">Retry missed ('+missed.length+')</button>':'')+
+    '<button id="newFive">New five</button></div></section>'+
+    (missed.length?'<h2>Review missed concepts</h2>'+grid(missed.map(({item})=>savedTile('map:'+item.map))):'');
+   if(missed.length)$('#retryFive').onclick=()=>quickFive(missed);
+   $('#newFive').onclick=()=>quickFive();
+  }else{
+   const {item,variant}=entry;
+   bar.innerHTML+='<div class="row"><progress max="'+deck.length+'" value="'+index+'" aria-label="Completed"></progress><b>Question '+(index+1)+' of '+deck.length+'</b> · '+esc(item.group)+'</div>';
+   content.innerHTML='<div id="activity"></div><div id="fiveResult" aria-live="polite"></div>';
+   const root=$('#activity');
+   root.dataset.roundId='#'+item.id;
+   item.render(root,variant);
+   root.addEventListener('lab-answer',e=>{
+    if(!e.detail.ok)missed.push(entry);
+    index++;
+    $('#bar progress').value=index;
+    $('#fiveResult').innerHTML='<div class="panel row"><strong>'+(index-missed.length)+' / '+index+' correct</strong><button class="primary">'+(index===deck.length?'See results':'Next question →')+'</button></div>';
+    $('#fiveResult button').onclick=draw;
+   },{once:true});
+  }
+  $('#bar h1').focus({preventScroll:true});
+  scrollTo(0,0);
+ }
+ draw();
+}
+content.addEventListener('lab-answer',e=>write('study-rounds',[{id:e.target.dataset.roundId||location.hash,ok:e.detail.ok,at:Date.now()},...read('study-rounds')].slice(0,100)));
 function route(){
  $('#activity')?.__lpCleanup?.();
  $('#activity')?._ommOff?.();
@@ -220,7 +261,8 @@ function route(){
  const a=byId(id);
  $('[data-reference]').hidden=!a;
  if(!a&&document.body.classList.contains('with-reference'))$('.reference-pane button').click();
- if(a)activity(a);
+ if(id==='quick-five')quickFive();
+ else if(a)activity(a);
  else if(id==='saved')notebook();
  else if(id==='mixup')personalPair(args);
  else if(id==='review'){

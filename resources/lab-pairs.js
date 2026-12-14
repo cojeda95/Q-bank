@@ -32,8 +32,8 @@ window.labPairs = [
  ['Partial hydatidiform mole','Some fetal tissue is present','Genotyping shows diandric triploidy.','Two paternal sets and one maternal set typically retain p57 expression.']]
 ].map(([map,prompt,...sides],i)=>({
  id:'pair-'+i,title:sides.map(s=>s[0]).join(' vs. '),group:'Confusion pairs',map,prompt,
- render(root){
-  let target=Math.floor(Math.random()*2),step=0;
+ render(root,variant){
+  let target=variant??Math.floor(Math.random()*2),step=0;
   function draw(){
    const answer=sides[target];
    root.innerHTML='<div class="panel"><div class="eyebrow">Which fits better?</div><h2>'+prompt+'</h2><p>'+answer[1]+'</p>'+

@@ -164,6 +164,33 @@ try:
             assert set(page.js("Array.from(document.querySelectorAll('.tab[data-v]'),b=>b.dataset.v)")) <= sets[kind]
             assert not page.take_errors()
         assert sets["visual"].isdisjoint(sets["static"])
+        page.goto(server.base+'resources/study.html')
+        page.wait("!!document.querySelector('#find')")
+        page.js("document.querySelector('a[href=\"#quick-five\"]').click()")
+        page.wait("!!document.querySelector('#fiveResult')")
+        assert page.js("""(()=>{
+          const click=s=>document.querySelector(s).click();
+          for(let i=0;i<5;i++){
+            if(document.querySelector('.lc-opt')){
+              click('.lc-opt');
+              [...document.querySelectorAll('.lc-btn')].find(b=>b.innerText==='Reveal all tests').click();
+              [...document.querySelectorAll('.lc-opt[aria-pressed]')].at(-1).click();
+              click('.lc-opt[role=radio]');
+              click('.lc-btn-primary');
+            }else{
+              click('#clue');
+              click('[data-choice]');
+            }
+            if(document.documentElement.scrollWidth>innerWidth)return false;
+            click('#fiveResult button');
+          }
+          const rounds=JSON.parse(localStorage.getItem('study-rounds')).slice(0,5);
+          const score=rounds.filter(r=>r.ok).length;
+          if(new Set(rounds.map(r=>r.id)).size!==5 || !document.querySelector('#content').innerText.includes(score+' / 5 correct'))return false;
+          click(score===5?'#newFive':'#retryFive');
+          return !!document.querySelector('#activity[data-round-id]');
+        })()""")
+        assert not page.take_errors()
         page.close()
 finally:
     browser.close()
