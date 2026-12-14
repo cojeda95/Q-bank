@@ -1747,6 +1747,8 @@ def test_keys(C):
             return
         p.js("location.hash='practice/%d/all/new'" % sdl)
         p.wait("typeof session!=='undefined' && session && session.mode==='practice' && document.querySelectorAll('.choice[data-letter]').length", timeout=20)
+        hint = p.js("(document.querySelector('.q-keys') || {}).textContent || ''")
+        record(S, "practice: keyboard note is on the question", "A–E" in hint and "F flags" in hint and "Enter" in hint, hint)
 
         s0 = read(); blur()
         press(p, "a"); a = read()
@@ -1773,6 +1775,7 @@ def test_keys(C):
         t = read(); note = p.js("document.getElementById('rfNote').value")
         record(S, "practice: typing in a text field picks nothing",
                note == "a2f" and t["sel"] is None and not t["conf"] and not t["flagged"] and t["i"] == 1, "note %r; %s" % (note, json.dumps(t)))
+        p.js("document.getElementById('rfCancel') && document.getElementById('rfCancel').click(), 1")
         C.shot(p, "keys-practice")
 
         BANK = """const f = findSdl(%d); window.__bank = session.questions.slice(0, 2)
@@ -1781,6 +1784,8 @@ def test_keys(C):
         p.js("""(()=>{ saveSettings(Object.assign(loadSettings(), {examInstantFeedback: true}));
           beginExamSession(findSdl(%d).examNumber, __bank, {timed: false}); return 1; })()""" % sdl)
         p.wait("session.mode==='exam' && document.querySelectorAll('.choice[data-letter]').length", timeout=5)
+        hint = p.js("(document.querySelector('.q-keys') || {}).textContent || ''")
+        record(S, "exam: keyboard note is on the question", "A–E" in hint and "F flags" in hint, hint)
         blur()
         press(p, "b"); x1 = read()
         press(p, "Enter"); x2 = read()
@@ -1808,6 +1813,8 @@ def test_keys(C):
             p.js("(()=>{ %s return 1; })()" % setup)
             p.wait("session.mode!=='exam' && session.questions[0].id===__bank[0].id && session.questions.length===%d && !session.records[0]"
                    " && document.querySelectorAll('.choice[data-letter]:not([disabled])').length" % (2 if more else 1), timeout=10)
+            hint = p.js("(document.querySelector('.q-keys') || {}).textContent || ''")
+            record(S, "%s: keyboard note is on the question" % name, "A–E" in hint and "F flags" in hint, hint)
             blur(); v0 = read()
             press(p, "b"); v1 = read()
             press(p, "1"); v2 = read()
@@ -1822,6 +1829,8 @@ def test_keys(C):
                   and v5["i"] == (1 if more else 0) and v6["flagged"] != v5["flagged"] and v7["flagged"] == v5["flagged"])
             record(S, "%s: B, then 1, pick; Enter waits for Confident%s; F flags" % (name, ", then goes on" if more else ""), ok,
                    json.dumps([v1, v2, v3, v4, v5, v6]) if not ok else "")
+        p.js("localStorage.setItem('qbank_wrongflash_v1', '0'), 1")
+        p.wait("!document.querySelector('.wrong-flash-overlay')", timeout=8)
         C.shot(p, "keys-q")
         errs = p.take_errors()
         record(S, "keys: no console errors", not errs, fmt_errs(errs))

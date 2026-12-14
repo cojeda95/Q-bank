@@ -3567,6 +3567,9 @@ function refreshRailWhenReady(q, picked) {
 /* Next stays on screen the whole time. Until the question is answered it skips:
    the record stays empty, so no attempt, confidence, weak spot, or spaced-review
    entry is written. After an answer, the label and the click do what they did before. */
+function quizKeysHintHtml() {
+  return '<p class="q-keys">Keyboard: A–E or 1–5 pick a choice, F flags it, Enter continues after you answer, and the arrow keys move between questions.</p>';
+}
 function quizNextButton(index, total, answered, answeredLabel) {
   const last = index + 1 >= total;
   const label = last ? 'Finish' : (answered ? answeredLabel : 'Next &rarr;');
@@ -3667,6 +3670,7 @@ function renderPracticeQuestion() {
           <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for review'}</button></span>
         </div>
         <div class="q-stem">${escapeHtml(q.stem)}</div>
+        ${quizKeysHintHtml()}
         ${choiceListOpen(q)}${gridHeaderHtml(q, !answered)}${choicesHtml}</div>
         ${confidenceHtml}
         ${feedbackHtml}
@@ -4035,6 +4039,7 @@ function renderExamQuestion() {
         <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for later'}</button></span>
       </div>
       <div class="q-stem">${escapeHtml(q.stem)}</div>
+      ${quizKeysHintHtml()}
       ${choiceListOpen(q)}${gridHeaderHtml(q, !locked)}${choicesHtml}</div>
       ${feedbackHtml}
       <div class="next-row" style="justify-content: space-between;">
@@ -4401,6 +4406,7 @@ function renderFlaggedQuestion() {
         <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn flagged" id="flagBtn">&#9733; Flagged</button></span>
       </div>
       <div class="q-stem">${escapeHtml(q.stem)}</div>
+      ${quizKeysHintHtml()}
       ${choiceListOpen(q)}${gridHeaderHtml(q, !answered)}${choicesHtml}</div>
       ${confidenceHtml}
       ${feedbackHtml}
@@ -5135,6 +5141,7 @@ function renderReviewQuestion() {
         <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for review'}</button></span>
       </div>
       <div class="q-stem">${escapeHtml(q.stem)}</div>
+      ${quizKeysHintHtml()}
       ${choiceListOpen(q)}${gridHeaderHtml(q, !answered)}${choicesHtml}</div>
       ${confidenceHtml}
       ${feedbackHtml}
