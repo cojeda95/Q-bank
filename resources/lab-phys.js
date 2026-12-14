@@ -1955,7 +1955,7 @@
       svg1.appendChild(svgEl("text", { x: 60, y: 48, "text-anchor": "middle", fill: "var(--lp-amber)", "font-size": 8.5, "font-weight": 700, text: isEx ? "Z1↓" : "Zone 1" }));
       svg1.appendChild(svgEl("text", { x: 60, y: 100, "text-anchor": "middle", fill: "var(--lp-blue)", "font-size": 8.5, "font-weight": 700, text: "Zone 2" }));
       svg1.appendChild(svgEl("text", { x: 60, y: 200, "text-anchor": "middle", fill: "var(--lp-teal)", "font-size": 8.5, "font-weight": 700, text: "Zone 3" }));
-      svg1.appendChild(svgEl("text", { x: 60, y: 272, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 9.5, "font-weight": 600, text: "Apex ↑  ·  base / diaphragm" }));
+      svg1.appendChild(svgEl("text", { x: 60, y: 272, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 9.5, "font-weight": 600, text: "Apex ↑ · Base ↓" }));
 
       var gx0 = 128, gx1 = 286, gy0 = 36, gy1 = 248;
       svg1.appendChild(svgEl("rect", { x: gx0, y: gy0, width: gx1 - gx0, height: gy1 - gy0, fill: "var(--lp-surf2)", stroke: "var(--lp-line)", rx: 4 }));
