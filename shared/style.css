@@ -1446,3 +1446,14 @@ mark.stem-hl { background: #fef08a; color: #1a1a1a; padding: 0 2px; border-radiu
 .calc-formulas summary { cursor: pointer; font-weight: 600; color: var(--navy); }
 .calc-formulas ul { margin: 8px 0 0; padding-left: 18px; line-height: 1.5; color: var(--text-strong); }
 @media print { .tool-btn, .exam-nav-wrap, .q-note-box, .tool-modal-backdrop { display: none !important; } }
+
+.study-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:12px 0; }
+.study-actions a { color:var(--navy); text-decoration:underline; text-underline-offset:3px; }
+.study-side { position:fixed; inset:0 0 0 50%; z-index:100; display:flex; flex-direction:column; background:var(--card-bg); border-left:1px solid var(--grey-border); }
+.study-side iframe { width:100%; flex:1; border:none; }
+body.studying-side { margin-right:50%; }
+.studying-side .qlayout { display:block; }
+@media(max-width:850px) {
+  .study-side { inset:50% 0 0; }
+  body.studying-side { margin-right:0; padding-bottom:52vh; }
+}

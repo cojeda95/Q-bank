@@ -47452,6 +47452,7 @@ window.addEventListener("afterprint",()=>{ document.body.classList.remove("print
    switch), so the card joins the hash only when it lives on this view. */
 const livesOn=(id,v)=>v==="index"||(LOC[id]||[]).some(l=>l.v===v);
 function writeHash(){
+  window.dispatchEvent(new CustomEvent("study-map",{detail:state.view}));
   const card=state.sel&&!drawer.hidden&&livesOn(state.sel,state.view);
   const m=MAPS[state.view], ds=m&&m.art==="kit"?dynStateStr(state.view):"";
   const h="#"+state.view+(card?"/"+state.sel:"")+(ds?"/~"+ds:"");
@@ -48057,18 +48058,25 @@ function whatsNewHtml(){
     ${notes.length?`<ul class="wnlist">${notes.map(([,t])=>`<li>${t}</li>`).join("")}</ul>`:""}</details>`;
 }
 function renderNav(){
+  const visual=MAPS[state.view]?.art==="kit";
+  const inLibrary=v=>v==="index"||((MAPS[v]?.art==="kit")===visual);
+  const library=TOPICS.map(([id,label,ids])=>[id,label,ids.filter(inLibrary)]).filter(row=>row[2].length);
   const t=TOPIC_OF[state.view]; lastInTopic[t]=state.view;
-  topicsEl.innerHTML=TOPICS.map(([id,l,vs])=>`<button class="tab" role="tab" data-t="${id}" aria-selected="${id===t}">${esc(l)}${vs.some(isNewMap)?'<span class="newdot" title="New maps inside"></span>':""}</button>`).join("");
-  topicsEl.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
-    const vs=TOPICS.find(x=>x[0]===b.dataset.t)[2];
-    setView(lastInTopic[b.dataset.t]||vs[0]);
+  document.querySelectorAll("[data-library-link]").forEach(a=>{
+    if(a.dataset.libraryLink===(visual?"visual":"static")&&state.view!=="index") a.setAttribute("aria-current","page");
+    else a.removeAttribute("aria-current");
   });
-  const vs=(TOPICS.find(x=>x[0]===t)||[0,0,[]])[2];
+  topicsEl.innerHTML=library.map(([id,l,vs])=>`<button class="tab" role="tab" data-t="${id}" aria-selected="${id===t}">${esc(l)}${vs.some(isNewMap)?'<span class="newdot" title="New maps inside"></span>':""}</button>`).join("");
+  topicsEl.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
+    const vs=library.find(x=>x[0]===b.dataset.t)[2];
+    setView(vs.includes(lastInTopic[b.dataset.t])?lastInTopic[b.dataset.t]:vs[0]);
+  });
+  const vs=(library.find(x=>x[0]===t)||[0,0,[]])[2];
   subbar.hidden=vs.length<2;
   /* filters: kind (TIERF), topic group (GRPF[system]) and block (BLKF). The open map is always shown — arriving at a map the
      filters would hide (search, See also, a link) clears the ones that hide it. A reference map and its moving twin share a tab. */
   const save=()=>{ try{ localStorage.setItem("mla-tier",TIERF); localStorage.setItem("mla-grp",JSON.stringify(GRPF)); localStorage.setItem("mla-blk",BLKF); }catch(e){} };
-  const groups=GROUPS[t]||[], BM=BLKF==="all"?null:blkMaps(BLKF);
+  const groups=(GROUPS[t]||[]).map(([name,ids])=>[name,ids.filter(inLibrary)]).filter(x=>x[1].length), BM=BLKF==="all"?null:blkMaps(BLKF);
   const twin=v=>PAIR_OF[v]&&vs.includes(PAIR_OF[v])?PAIR_OF[v]:null;
   const slotOf=v=>{ const o=twin(v); return o?(PAIR[v]?[v,o]:[o,v]):[v]; };
   const inGrp=v=>{ const g=GRPF[t]&&groups.find(x=>x[0]===GRPF[t]); return !g||g[1].includes(v); };

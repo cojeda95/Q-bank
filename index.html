@@ -54,9 +54,13 @@
   .topbar { background: var(--bg); }
   .topbar-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
   .brand { font-family: var(--serif); font-weight: 600; font-size: 1.25rem; color: var(--text); text-decoration: none; }
-  .mainnav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 0.95rem; font-weight: 500; margin-left: auto; }
+  .mainnav { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.91rem; font-weight: 500; margin-left: auto; }
   .mainnav a { color: var(--text); text-decoration: none; padding: 6px 0; }
   .mainnav a:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 5px; }
+  @media(max-width:1230px){.mainnav{order:3;flex-basis:100%;justify-content:flex-start}}
+  .atlas-select {display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+  .atlas-select button {padding:8px 12px;border:1px solid var(--grey-border);font:inherit;border-radius:9px;background:var(--bg);color:var(--text);cursor:pointer}
+  .atlas-select button[aria-pressed=true] {background:var(--navy-fill);color:white}
   .mainnav a.primary { color: var(--navy); font-weight: 600; }
   .topbar .theme-btn { border-color: var(--grey-border); color: var(--text); }
   .topbar .theme-btn:hover { background: var(--line-soft); }
@@ -490,12 +494,37 @@
 </style>
 <link rel="stylesheet" href="shared/theme.css">
 <script src="shared/theme.js"></script>
+<script src="shared/study-tools.js" defer></script>
+<script>
+  window.studyFiles = [
+    'resources/visual-lesion-atlas.html', 'resources/static-lesion-atlas.html', 'resources/atlas-library.js', 'resources/local-reference.js',
+    'shared/study-tools.js', 'resources/study.html', 'resources/study.css', 'resources/study.js',
+    'resources/lab-images/Basal_cell_carcinoma.jpg',
+    'resources/lab-images/Blausen_0463_HeartAttack.png',
+    'resources/lab-images/Melanoma.jpg',
+    'resources/lab-images/Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg',
+    'resources/lab-images/Pneumothorax_CXR.jpg',
+    'resources/lab-images/Psoriasis.jpg',
+    'resources/lab-images/Staphylococcus_aureus_Gram.jpg',
+    'resources/lab-photos.js',
+    'resources/photos/phil-10131.jpg',
+    'resources/photos/phil-14471.jpg',
+    'resources/photos/phil-15018.jpg',
+    'resources/photos/phil-16399.jpg',
+    'resources/photos/phil-16749.jpg',
+    'resources/photos/phil-20478.jpg',
+    'resources/lab-specimens.js', 'resources/specimens/cdc5850.jpg', 'resources/specimens/cdc11690.jpg',
+    'resources/lab-pairs.js', 'resources/lab-phys.js', 'resources/lab-omm.js', 'resources/lab-cases.js',
+    'resources/lab-visual.js', 'resources/atlas-qlinks.js'
+  ];
+</script>
 </head>
 <body>
   <header class="topbar"><div class="topbar-inner">
     <a class="brand" href="./">OCOM Question Hub</a>
     <nav class="mainnav" aria-label="Main">
-      <a class="primary" href="resources/metabolic-atlas.html">Lesion Atlas</a>
+      <a class="primary" href="resources/visual-lesion-atlas.html">Visual Lesion Atlas</a><a href="resources/static-lesion-atlas.html">Static Lesion Atlas</a>
+      <a href="resources/study.html">Study Lab</a>
       <a href="resources/cardiac-axis.html">Cardiac axis</a>
       <a href="resources/sacral-omm-explorer.html">Sacral OMM</a>
       <a href="#blocks">Blocks</a>
@@ -733,6 +762,10 @@
           <h2 id="sysH">Browse by system</h2>
           <a href="resources/metabolic-atlas.html#index" id="azLink">A–Z index of every card →</a>
         </div>
+        <div class="atlas-select" aria-label="Map library" role="group">
+          <button data-kind="visual" aria-pressed="true">Visual Lesion Atlas</button>
+          <button data-kind="static" aria-pressed="false">Static Lesion Atlas</button>
+        </div>
         <div class="systems" id="systems"></div>
       </section>
     </div>
@@ -845,12 +878,21 @@
       .map(function (c) { return '<a href="' + topicHref(TOP[c[0]]) + '">' + esc(c[1]) + '</a>'; }).join('');
 
     /* Browse by system — most maps first. OMM also carries the sacrum explorer; Cardiac carries the axis trainer. */
-    document.getElementById('systems').innerHTML = H.topics.slice().sort(function (a, b) { return b[2].length - a[2].length; }).map(function (t) {
-      return '<div class="sys" style="--c:' + (COLOR[t[0]] || '#1f4e79') + '"><a class="sys-main" href="' + topicHref(t) + '"><b>' + esc(t[1]) + '</b><span>' +
+    var movingMaps = new Set(H.dyn.map(function (f) { return f.replace(/\.js$/, ''); }));
+    function showLibrary(kind) {
+      document.querySelectorAll('.atlas-select button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.kind === kind)); });
+      document.getElementById('systems').innerHTML = H.topics.map(function(t) {
+        return [t[0], t[1], t[2].filter(function(id) { return movingMaps.has(id) === (kind === 'visual'); })];
+      }).filter(function(t){return t[2].length;}).sort(function (a, b) { return b[2].length - a[2].length; }).map(function (t) {
+      return '<div class="sys" style="--c:' + (COLOR[t[0]] || '#1f4e79') + '"><a class="sys-main" href="resources/' + kind + '-lesion-atlas.html#' + t[0] + '"><b>' + esc(t[1]) + '</b><span>' +
         t[2].length + (t[2].length === 1 ? ' map' : ' maps') + '</span></a>' +
         (t[0] === 'omm' ? '<a class="sys-x" href="resources/sacral-omm-explorer.html">+ 3D sacrum explorer</a>' : '') +
         (t[0] === 'cardio' ? '<a class="sys-x" href="resources/cardiac-axis.html">+ Cardiac axis trainer</a>' : '') + '</div>';
     }).join('');
+
+    }
+    showLibrary('visual');
+    document.querySelectorAll('.atlas-select button').forEach(function(b) { b.onclick = function(){ showLibrary(b.dataset.kind); }; });
 
     /* the Moving-map mix tile: how many moving maps, and your Name-it score (atlas progress, synced with the PIN) */
     (function () {
@@ -1000,7 +1042,8 @@
     }
     /* m66: the question search (next script) shares this normalizing and these abbreviations; refresh() redraws an open list */
     window.HUB_NORM = { norm: norm, variants: variants, esc: esc, refresh: function () { if (q.value.trim() && !box.hidden) show(); } };
-    var MAPS = Object.keys(H.maps).map(function (v) { var m = H.maps[v]; return { n: norm(m[0]), ab: acr(m[0]), t: m[0], s: (TOPN[m[1]] ? TOPN[m[1]] + ' · ' : '') + m[2] + ' cards', h: ATLAS + '#' + v }; });
+    var visualIds = new Set(H.dyn.map(function(file) { return file.replace(/\.js$/, ''); }));
+    var MAPS = Object.keys(H.maps).map(function (v) { var m = H.maps[v]; return { n: norm(m[0]), ab: acr(m[0]), t: m[0], s: (visualIds.has(v) ? 'Visual · ' : 'Static · ') + (TOPN[m[1]] ? TOPN[m[1]] + ' · ' : '') + m[2] + ' cards', h: ATLAS + '#' + v }; });
     var GRAPHS = H.graphs.map(function (g) { return { n: norm(g[2]), ab: acr(g[2]), t: g[2], s: 'Graph on ' + ((H.maps[g[0]] || [g[0]])[0]), h: ATLAS + '#graph/' + g[0] + '/' + g[1] }; });
     /* a moving map with one switch on — "hemophilia" → Coagulation Cascade in Motion with Hemophilia A */
     var MOVES = (H.moves || []).map(function (x) { return { n: norm(x[2]), ab: acr(x[2]), t: x[2], s: 'Moving map · ' + x[3], h: ATLAS + '#' + x[0] + '/~' + x[1] }; });
@@ -1610,7 +1653,7 @@
     });
     document.getElementById('navQs').addEventListener('click', function (e) { e.preventDefault(); open(hubQ.value.trim() ? hubQ.value : null, false); });
     /* index.html#qsearch (a result's back link, a reload) opens the panel with the last search of this tab */
-    function fromHash() { if (location.hash === '#qsearch') open(null, false); }
+    function fromHash() { if (location.hash === '#qsearch') open(new URLSearchParams(location.search).get('questions') || null, false); }
     window.addEventListener('hashchange', fromHash);
     fromHash();
     }
@@ -1797,6 +1840,17 @@
      (q/<part>.<hash>.js, tools/build-split.py) — qhubParts() reads those names.
      Question search is resources/qsearch.js plus the letter shards and snippet parts it names
      (resources/qs/, tools/build-search.py) — qsearchFiles() reads those names. */
+  // Cache the exact program referenced by the fetched Atlas shell before replacing that shell.
+  window.saveAtlasShell = async function (cache, url, res) {
+    var html = await res.clone().text();
+    var boot = html.match(/src="(atlas-boot\.[a-f0-9]+\.js)"/);
+    if (!boot) throw new Error('Atlas program not found');
+    var script = new URL(boot[1], url).href;
+    var program = await fetch(script, {cache:'reload'});
+    if (!program.ok) throw new Error('Atlas program unavailable');
+    await cache.put(script, program);
+    await cache.put(url, res);
+  };
   window.qhubParts = function (manifest) {
     var m = String(manifest || '').match(/"chunks":(\[[^\]]*\])/);
     try { return m ? JSON.parse(m[1]) : []; } catch (e) { return []; }
@@ -1830,7 +1884,7 @@
       var urls = ['./', 'index.html', 'announcements.js', 'sync.js', 'shared/theme.css', 'shared/theme.js', 'shared/style.css', 'shared/app.js',
         'shared/images/wrong-flash-1.png', 'shared/images/wrong-flash-2.png',
         'resources/metabolic-atlas.html', 'resources/atlas-terms.js', 'resources/atlas-practice.js', 'resources/atlas-qlinks.js', 'resources/qbank-counts.js',
-        'resources/atlas-home.js', 'resources/atlas-cards.js', 'resources/atlas-qstates.js', 'resources/qsearch.js'];
+        'resources/atlas-home.js', 'resources/atlas-cards.js', 'resources/atlas-qstates.js', 'resources/qsearch.js'].concat(window.studyFiles);
       // the atlas's card text (its name changes with every build) and the moving maps' drawings load only after the page
       // or when a map opens — save them all here (names from atlas-home.js)
       if (window.ATLAS_HOME && window.ATLAS_HOME.les) urls.push('resources/' + window.ATLAS_HOME.les);
@@ -1859,6 +1913,7 @@
           var url = new URL(u, location.href).href;
           return fetch(url, { cache: 'reload' }).then(function (res) {
             if (!res.ok) throw new Error(res.status);
+            if (url.endsWith('/resources/metabolic-atlas.html')) return window.saveAtlasShell(cache, url, res);
             return cache.put(url, res);
           }).catch(function () { failed++; }).then(function () {
             done++; fill.style.width = Math.round(100 * done / urls.length) + '%';
@@ -2038,7 +2093,7 @@
        needs, into the same cache — without saving everything. */
     var SHARED = ['./', 'index.html', 'announcements.js', 'sync.js', 'shared/theme.css', 'shared/theme.js', 'shared/style.css', 'shared/app.js',
       'shared/images/wrong-flash-1.png', 'shared/images/wrong-flash-2.png', 'resources/atlas-terms.js', 'resources/atlas-practice.js', 'resources/atlas-home.js', 'resources/atlas-cards.js',
-      'resources/atlas-qstates.js'];
+      'resources/atlas-qstates.js'].concat(window.studyFiles);
     function saveBtn(a, files, show, label) {
       var m = meta(a), el = m.querySelector('[data-k="save"]');
       if (!show || !navigator.onLine) { if (el) el.remove(); return; }
@@ -2050,7 +2105,7 @@
           if (el.getAttribute('aria-disabled') === 'true') return;
           el.setAttribute('aria-disabled', 'true'); el.textContent = 'Saving…';
           var urls = SHARED.concat(el._files);
-          caches.open(CACHE).then(function (cache) { return saveFiles(cache, urls); }).then(function () { el.remove(); run(); }, function () { el.removeAttribute('aria-disabled'); el.textContent = 'Retry save'; });
+          caches.open(CACHE).then(function (cache) { return saveFiles(cache, urls); }).then(function () { el.remove(); refreshAfterSave(); }, function () { el.removeAttribute('aria-disabled'); el.textContent = 'Retry save'; });
         };
         el.addEventListener('click', go);
         el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') go(e); });
@@ -2065,6 +2120,7 @@
         var url = abs(u);
         return fetch(url, { cache: 'reload' }).then(function (res) {
           if (!res.ok) throw new Error(res.status);
+          if (url.endsWith('/resources/metabolic-atlas.html')) return window.saveAtlasShell(cache, url, res);
           if (!/\/q\/manifest\.js$/.test(url) && !/\/resources\/qsearch\.js$/.test(url)) return cache.put(url, res);
           return res.clone().text().then(function (t) {
             var more = /\/resources\/qsearch\.js$/.test(url) ? window.qsearchFiles(t) : window.qhubParts(t).map(function (n) { return url.replace(/manifest\.js$/, n); });
@@ -2118,7 +2174,11 @@
       }).catch(function () {}).then(function () { running = null; });
       return running;
     }
-    window.qhubOfflineCheck = run;
+    // A scan begun before the write can still be painting stale badges.
+    function refreshAfterSave() {
+      return running ? running.then(run) : run();
+    }
+    window.qhubOfflineCheck = refreshAfterSave;
     var start = function () { run(); };
     if ('requestIdleCallback' in window) requestIdleCallback(start, { timeout: 2500 }); else setTimeout(start, 800);
     window.addEventListener('online', start);

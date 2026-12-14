@@ -732,7 +732,8 @@ def test_qsearch(C):
     with matches from >= 2 blocks, marked; a result opens that very question in its block (#q/<id>) without touching
     "Continue where you left off"; its back link returns to the panel, results still there."""
     S, t0 = "hub", time.time()
-    p = C.page()
+    # Other block tests update qhub-last concurrently. Keep this sentinel private.
+    p = C.page(isolated=True)
     try:
         p.goto(C.server.base + "index.html")
         p.wait("document.getElementById('hubQ') && window.HUB_QSEARCH", timeout=15)
@@ -1512,6 +1513,10 @@ def test_saveall(C):
         miss = [x for x in want if x not in have]
         record(S, "Save all: every block's page, manifest and question parts saved", str(st).isdigit() and not miss,
                ("%d block files" % len(want)) if not miss else "status %s; missing %s" % (str(st)[:60], ", ".join(miss[:5])), time.time() - t0)
+        with open(os.path.join(ROOT, "resources", "metabolic-atlas.html")) as atlas:
+            boot = re.search(r'src="(atlas-boot\.[a-f0-9]+\.js)"', atlas.read()).group(1)
+        lab = ["/resources/" + boot] + ["/"+u for u in p.js("window.studyFiles")]
+        record(S, "Save all: Atlas program and Study Lab cached before first visit", set(lab) <= have, str(set(lab)-have))
         # the block tiles then read "Saved offline" (their check reads the parts from the saved manifests)
         chips = p.wait("""(()=>{ const c=[...document.querySelectorAll('.block-grid a.block-card [data-k="off"]')]; 
           return c.length && c.every(x=>/Saved offline/.test(x.textContent)) ? c.length : null; })()""", timeout=60)

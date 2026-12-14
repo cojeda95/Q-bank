@@ -300,7 +300,9 @@ img{{max-width:100%}}
 TOPBAR = ('<header class="ocom-topbar"><div class="ocom-topbar-inner">'
           '<a class="ocom-brand" href="../index.html">OCOM Question Hub</a>'
           '<nav class="ocom-nav" aria-label="Main">'
-          '<a href="metabolic-atlas.html" aria-current="page">Lesion Atlas</a>'
+          '<a data-library-link="visual" href="visual-lesion-atlas.html">Visual Lesion Atlas</a><a data-library-link="static" href="static-lesion-atlas.html">Static Lesion Atlas</a>'
+          '<a href="study.html">Study Lab</a>'
+          '<a href="study.html#saved">Notebook</a>'
           '<a href="../index.html#blocks">Blocks</a>'
           '<a href="../live.html">Live Session</a>'
           '<a href="../index.html#sync">Sync</a>'
@@ -311,7 +313,7 @@ styled = artifact[:last_style_close] + OCOM_CSS + artifact[last_style_close:]
 # the artifact's markup starts right after its stylesheet block
 marker = '<div class="app">'
 i = styled.index(marker)
-built = head + styled[:i] + "\n</head>\n<body>\n" + TOPBAR + styled[i:] + "\n</body>\n</html>\n"
+built = head + styled[:i] + "\n</head>\n<body>\n" + TOPBAR + '<script src="../shared/study-tools.js" defer></script>' + styled[i:] + "\n</body>\n</html>\n"
 # the Google Fonts stylesheet must not hold up the first paint (or the page's script, which waits for every stylesheet above
 # it): load it as a preload that turns into a stylesheet when it arrives; the fonts swap in (display=swap), and the kit
 # re-fits its labels on the FontFaceSet's loadingdone (assemble.py #23). Without JS, the plain stylesheet.
