@@ -1392,6 +1392,7 @@ function renderJoinRoom() {
         ${errHtml}
         <div class="host-meta">Room ${state.code} &middot; Question ${s.currentIndex + 1} of ${s.questionIds.length}</div>
         <h2 class="q-stem">${esc(q ? q.stem : '')}</h2>
+        ${!s.revealed ? '<p class="q-keys">Keyboard: A–E or 1–5 pick a choice.</p>' : ''}
         ${q ? choiceListOpen(q) : '<div class="choice-list">'}
           ${q ? gridHeadHtml(q, 0) : ''}
           ${q ? Object.keys(q.choices).sort().map(letter => {
@@ -1608,7 +1609,36 @@ function render() {
   else if (state.screen === 'joinRoom') renderJoinRoom();
 }
 
+function bindLiveKeys() {
+  document.addEventListener('keydown', (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+    if (document.querySelector('dialog[open]')) return;
+    const s = state.session;
+    if (!s || s.status !== 'active') return;
+    if (state.screen === 'joinRoom' && !s.revealed) {
+      const k = e.key.length === 1 ? e.key.toUpperCase() : '';
+      const idx = 'ABCDE'.indexOf(k);
+      const digit = '12345'.indexOf(e.key);
+      const letter = idx >= 0 ? 'ABCDE'[idx] : digit >= 0 ? 'ABCDE'[digit] : '';
+      if (!letter) return;
+      const btn = root().querySelector(`.choice[data-letter="${letter}"]:not([disabled])`);
+      if (btn) { e.preventDefault(); btn.click(); }
+    } else if (state.screen === 'hostRoom') {
+      if (e.key === 'ArrowRight') {
+        const next = document.getElementById('nextBtn');
+        if (next && !next.disabled) { e.preventDefault(); next.click(); }
+      } else if (e.key === 'ArrowLeft') {
+        const prev = document.getElementById('prevBtn');
+        if (prev && !prev.disabled) { e.preventDefault(); prev.click(); }
+      }
+    }
+  });
+}
+
 function boot() {
+  bindLiveKeys();
   const params = new URLSearchParams(location.search);
   const join = params.get('join');
   if (join) setState({ screen: 'joinEntry', code: join.toUpperCase() });

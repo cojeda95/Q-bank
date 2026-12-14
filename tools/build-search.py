@@ -11,10 +11,12 @@ query is typed (or question search is opened with a query) it loads resources/qs
 letter shards that query needs. Snippet text for the rows on screen comes from a second set of parts. The rest is fetched
 in the background afterwards, so a later search still works offline. The ~20 MB of data.js files are never loaded on the hub.
 
-What is searchable: the stem, the keyed answer and the explanation's first sentence, normalized like the hub's atlas search
-(norm() in index.html = atlas_norm in build-atlas.py) and split into words. Two inverted lists per word:
-  P  the questions whose stem or keyed answer has the word   (ranked higher)
-  S  the questions that have it only in the explanation's first sentence
+What is searchable: the stem, the keyed answer, the explanation's first sentence and the rest of the explanation/boardPrep,
+normalized like the hub's atlas search (norm() in index.html = atlas_norm in build-atlas.py) and split into words.
+Three inverted lists per word:
+  P  the questions whose stem or keyed answer has the word   (ranked highest)
+  S  the questions that have it in the explanation's first sentence (but not P)
+  E  the questions that have it only later in the explanation or boardPrep (ranked lowest)
 Each list is the ascending question numbers, delta-encoded in base 45 with a terminal/continuation alphabet (see enc()),
 so no separators and most gaps are one character. Stop words, the question template's words ("best", "explains") and words
 in more than DROP_DF of all questions are left out of P/S (listed in `stop`, so the hub ignores them in a query instead of
@@ -240,7 +242,7 @@ def logical():
     """The index the hub scores against, before it is split into shards. Same postings as the old single file."""
     blocks = blocks_in_hub()
     sdls, qs, src = [], [], {}
-    texts = []      # (primary words, secondary words) per question
+    texts = []      # (primary words, first-sentence words, later-explanation words) per question
     for bi, (b, _, _) in enumerate(blocks):
         raw, data = load_block(b)
         src[b] = hashlib.sha1(raw.encode("utf-8")).hexdigest()[:10]
@@ -250,36 +252,48 @@ def logical():
                 sdls.append([bi, sdl.get("sdlNumber"), sdl.get("title") or "", len(sdl["questions"])])
                 for q in sdl["questions"]:
                     qs.append([si, q["id"], snippet(q.get("stem"))])
+                    expl = q.get("explanation") or ""
+                    lead = expl_lead(expl)
+                    rest = expl[len(lead):] + " " + (q.get("boardPrep") or "")
                     prim = set(norm(q.get("stem", "") + " " + answer_text(q)).split())
-                    sec = set(norm(expl_lead(q.get("explanation", ""))).split()) - prim
-                    texts.append((prim, sec))
+                    sec = set(norm(lead).split()) - prim
+                    tert = set(norm(rest).split()) - prim - sec
+                    texts.append((prim, sec, tert))
     n = len(qs)
     df = {}
-    for p, s in texts:
-        for w in p | s:
+    for p, s, e in texts:
+        for w in p | s | e:
             df[w] = df.get(w, 0) + 1
     drop = {w for w, c in df.items() if c > DROP_DF * n} | (STOP & set(df))
-    P, S = {}, {}
+    P, S, E = {}, {}, {}
     pos = defaultdict(list)     # word -> [(question, position in the normalized snippet)]
-    for i, (p, s) in enumerate(texts):
+    for i, (p, s, e) in enumerate(texts):
         for w in p:
             if w not in drop:
                 P.setdefault(w, []).append(i)
         for w in s:
             if w not in drop:
                 S.setdefault(w, []).append(i)
+        for w in e:
+            if w not in drop:
+                E.setdefault(w, []).append(i)
         for j, w in enumerate(norm(qs[i][2]).split()):
             pos[w].append((i, j))
-    words = sorted(set(P) | set(S))
+    words = sorted(set(P) | set(S) | set(E))
     post = []
     for w in words:
-        a, b2 = enc(P.get(w, [])), enc(S.get(w, []))
-        post.append(a + ("!" + b2 if b2 else ""))
+        parts = [enc(P.get(w, [])), enc(S.get(w, [])), enc(E.get(w, []))]
+        while len(parts) > 1 and not parts[-1]:
+            parts.pop()
+        post.append("!".join(parts))
     fc = front_code(words)
     assert unfront(fc) == words
     for w, x in zip(words, post):
-        a, _, b2 = x.partition("!")
-        assert dec(a) == P.get(w, []) and dec(b2) == S.get(w, []), w
+        parts = x.split("!")
+        a = parts[0]
+        b2 = parts[1] if len(parts) > 1 else ""
+        c2 = parts[2] if len(parts) > 2 else ""
+        assert dec(a) == P.get(w, []) and dec(b2) == S.get(w, []) and dec(c2) == E.get(w, []), w
     # positions rebuild every stem opening, so a phrase check on them equals a substring check on the snippet
     got = [[] for _ in range(n)]
     pos_enc = {}
@@ -423,8 +437,11 @@ def _loc(ix, w):
 
 def _lists(sh, i):
     if sh["cache"][i] is None:
-        a, _, b = sh["post"][i].partition("!")
-        sh["cache"][i] = (dec(a), dec(b) if b else [])
+        parts = sh["post"][i].split("!")
+        a = parts[0]
+        b = parts[1] if len(parts) > 1 else ""
+        c = parts[2] if len(parts) > 2 else ""
+        sh["cache"][i] = (dec(a), dec(b) if b else [], dec(c) if c else [])
     return sh["cache"][i]
 
 
@@ -545,12 +562,16 @@ def rank(ix, raw, phrase, abbr):
         for w in ws:
             best = [0.0] * n
             for qual, sh, wi in _matches(ix, w):
-                prim, sec = _lists(sh, wi)
+                prim, sec, tert = _lists(sh, wi)
                 for i in prim:
                     if qual > best[i]:
                         best[i] = f32(qual)
                 for i in sec:
                     v = qual * 0.6
+                    if v > best[i]:
+                        best[i] = f32(v)
+                for i in tert:
+                    v = qual * 0.35
                     if v > best[i]:
                         best[i] = f32(v)
             for i in range(n):

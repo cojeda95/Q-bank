@@ -4,47 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Live Session — OCOM Question Hub</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="shared/style.css">
 <style>
-  :root {
-    --navy: #1f4e79;
-    --navy-dark: #163a5a;
-    --green: #2e7d32;
-    --green-bg: #e8f5e9;
-    --red: #c0392b;
-    --red-bg: #fdecea;
-    --sky-bg: #e8f4f8;
-    --purple-bg: #f3e5f5;
-    --blue-bg: #e3f2fd;
-    --grey-text: #555555;
-    --grey-border: #dddddd;
-    --bg: #fafafa;
-    --card-bg: #ffffff;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
-  .topbar { background: var(--topbar-bg); color: #fff; padding: 14px 16px; }
-  .topbar-inner { max-width: 700px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .brand { font-weight: 700; font-size: 1.1rem; }
-  .link-btn { background: none; border: 1px solid rgba(255,255,255,0.6); color: #fff; padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; cursor: pointer; text-decoration: none; display: inline-block; }
-  .link-btn:hover { background: rgba(255,255,255,0.15); }
-  .container { max-width: 700px; margin: 0 auto; padding: 24px 16px 60px; }
-
-  .live-card { background: var(--card-bg); border: 1px solid var(--grey-border); border-radius: 12px; padding: 24px 22px; }
-  .live-card .link-btn { background: none; border: none; color: var(--navy); padding: 0; margin-bottom: 10px; }
+  .live-main { max-width: 740px; }
+  .live-card { background: var(--card-bg); border: 1px solid var(--grey-border); border-radius: 14px; padding: 24px 22px; }
+  .live-card .link-btn { background: none; border: none; color: var(--navy); padding: 0; margin-bottom: 10px; font-weight: 600; }
   .live-card .link-btn:hover { text-decoration: underline; background: none; }
-  h1 { font-size: 1.4rem; color: var(--navy); margin: 4px 0 6px; }
-  h2 { font-size: 1.1rem; color: var(--navy); margin: 4px 0 10px; }
+  h1, h2 { font-family: var(--serif); color: var(--navy); margin: 4px 0 6px; }
+  h1 { font-size: 1.55rem; }
+  h2 { font-size: 1.15rem; margin-bottom: 10px; }
   .subtitle { color: var(--grey-text); margin-top: 0; line-height: 1.5; }
 
   .live-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-  .live-btn { background: var(--navy-fill); color: #fff; border: none; padding: 12px 18px; border-radius: 8px; font-size: 0.98rem; cursor: pointer; }
+  .live-btn { background: var(--navy-fill); color: #fff; border: none; padding: 12px 18px; border-radius: 10px; font: inherit; font-weight: 600; font-size: 0.96rem; cursor: pointer; }
   .live-btn:hover { background: var(--navy-dark); }
   .live-btn:disabled { opacity: 0.45; cursor: default; }
   .live-btn.secondary { background: var(--input-bg); color: var(--navy); border: 1px solid var(--navy); }
 
   .live-label { display: block; font-size: 0.85rem; font-weight: 700; color: var(--grey-text); margin: 10px 0 6px; }
-  .live-select { width: 100%; padding: 10px 12px; border: 1px solid var(--grey-border); border-radius: 8px; font-size: 0.98rem; background: var(--input-bg); color: var(--text); }
+  .live-select { width: 100%; padding: 10px 12px; border: 1px solid var(--grey-border); border-radius: 8px; font: inherit; font-size: 0.98rem; background: var(--input-bg); color: var(--text); }
   .live-status { font-size: 0.88rem; color: var(--grey-text); margin-top: 10px; min-height: 1.2em; }
   .live-error { color: var(--red); font-size: 0.9rem; }
   .loading { text-align: center; color: var(--text-muted); padding: 20px 0; }
@@ -53,7 +32,7 @@
   .sdl-row { display: flex; align-items: flex-start; gap: 8px; font-size: 0.9rem; padding: 4px 2px; cursor: pointer; }
   .sdl-row .q-count { color: var(--text-faint); }
 
-  .room-code { font-size: 2.6rem; font-weight: 800; letter-spacing: 0.14em; color: var(--navy); text-align: center; margin: 10px 0 14px; }
+  .room-code { font-size: 2.6rem; font-weight: 800; letter-spacing: 0.14em; color: var(--navy); text-align: center; margin: 10px 0 14px; font-variant-numeric: tabular-nums; }
   .join-url { font-weight: 700; word-break: break-all; }
   .participant-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
   .chip { background: var(--sky-bg); color: var(--navy); padding: 6px 12px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; }
@@ -61,12 +40,12 @@
   .host-meta { font-size: 0.85rem; color: var(--grey-text); margin-bottom: 10px; }
   .link-btn-inline { background: none; border: 1px solid var(--grey-border); color: var(--navy); padding: 2px 8px; border-radius: 6px; font-size: 0.78rem; cursor: pointer; margin-left: 8px; }
   .link-btn-inline:hover { background: var(--sky-bg); }
-  .q-stem { line-height: 1.4; }
+  .q-stem { font-family: var(--sans); font-size: 1.05rem; font-weight: 600; color: var(--text); line-height: 1.45; margin: 4px 0 8px; }
 
   .choice-list { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
   .choice {
     display: flex; align-items: center; gap: 10px;
-    border: 1px solid var(--grey-border); border-radius: 8px;
+    border: 1px solid var(--grey-border); border-radius: 10px;
     padding: 10px 12px; background: var(--input-bg); color: var(--text); font-size: 0.96rem; line-height: 1.4; text-align: left;
   }
   button.choice { font: inherit; width: 100%; cursor: pointer; }
@@ -133,16 +112,29 @@
 </style>
 <link rel="stylesheet" href="shared/theme.css">
 <script src="shared/theme.js"></script>
+<script src="shared/study-tools.js" defer></script>
 </head>
 <body>
-  <div class="topbar">
-    <div class="topbar-inner">
-      <a href="index.html" class="link-btn">&larr; All Blocks</a>
-      <span class="brand">🎮 Live Session</span>
-    </div>
-  </div>
-  <div class="container">
-    <div id="liveRoot"><p class="loading">Loading…</p></div>
+  <div id="app">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="hub-brand" href="index.html">OCOM Question Hub</a>
+        <nav class="hub-nav" aria-label="Main">
+          <a href="resources/visual-lesion-atlas.html">Visual Lesion Atlas</a>
+          <a href="resources/static-lesion-atlas.html">Static Lesion Atlas</a>
+          <a href="resources/study.html">Study Lab</a>
+          <a href="resources/cardiac-axis.html">Cardiac axis</a>
+          <a href="resources/sacral-omm-explorer.html">Sacral OMM</a>
+          <a href="index.html#blocks">Blocks</a>
+          <a href="index.html#qsearch">Search questions</a>
+          <a href="live.html" aria-current="page">Live Session</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container live-main">
+      <p class="crumbs"><a href="index.html">← Question hub</a></p>
+      <div id="liveRoot"><p class="loading">Loading…</p></div>
+    </main>
   </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" integrity="sha384-3zSEDfvllQohrq0PHL1fOXJuC/jSOO34H46t6UQfobFOmxE5BpjjaIJY5F2/bMnU" crossorigin="anonymous"></script>
 <script src="live.js"></script>

@@ -719,6 +719,37 @@ def test_hub(C):
         record(S, "block links", set(exp) <= set(got), "%d linked" % len(got) + ("" if set(exp) <= set(got) else "; missing " + ",".join(sorted(set(exp) - set(got)))))
         C.shot(p, "hub")
         a11y_checks(C, p, "hub", "hub")
+        # Hub progress summary (#statsCard): hidden with 0 attempts, populates when attempts exist
+        p2 = C.page(isolated=True)
+        try:
+            p2.goto(C.server.base + "index.html")
+            p2.wait("document.getElementById('statsCard') && document.querySelectorAll('#systems .sys').length", timeout=15)
+            empty_hidden = p2.js("document.getElementById('statsCard').hidden")
+            p2.js("""(()=>{ const now=Date.now();
+              localStorage.setItem('gastro_attempts_v1', JSON.stringify([
+                {id:'q1', correct:true, ts:now}, {id:'q2', correct:false, ts:now}, {id:'q3', correct:true, ts:now-86400000}
+              ])); return 1; })()""")
+            p2.goto(C.server.base + "index.html")
+            st = p2.wait("""(()=>{ const c=document.getElementById('statsCard');
+              return c && !c.hidden ? {t:document.getElementById('statsTitle').textContent, g:document.getElementById('statsGrid').innerText} : null; })()""", timeout=15)
+            record(S, "hub progress summary card", empty_hidden is True and st and "3 unique answered" in st["t"] and "67% right" in st["t"] and "2 days" in st["g"],
+                   json.dumps(st) if st else "hidden")
+        finally:
+            p2.close()
+        # Live Session & Sacral OMM Explorer: shared hub header, zero console errors, zero overflow
+        for label, path, ready, extra in [
+            ("live.html", "live.html", "!!document.querySelector('#liveRoot [data-view]') || !!document.getElementById('hostBtn')", "!!document.querySelector('.topbar .hub-nav') && !!document.getElementById('themeToggle')"),
+            ("sacral-omm-explorer.html", "resources/sacral-omm-explorer.html", "typeof THREE==='object' && !!document.querySelector('#canvas-wrap canvas')", "(()=>{ document.querySelector('.preset-btn[data-p=\"lol\"]').click(); return /Left-on-left/.test(document.getElementById('findings-panel').textContent); })()")
+        ]:
+            px = C.page(isolated=True)
+            try:
+                px.goto(C.server.base + path)
+                ok = px.wait(ready + " && (" + extra + ")", timeout=15)
+                errs_x = px.take_errors()
+                record(S, "%s: hub shell + renders cleanly" % label, bool(ok) and not errs_x, fmt_errs(errs_x))
+                a11y_checks(C, px, S, label, ring=False)
+            finally:
+                px.close()
         errs = p.take_errors()
         record(S, "no console errors", not errs, fmt_errs(errs))
     except Exception as e:
@@ -789,6 +820,11 @@ def test_qsearch(C):
         b = p.wait("""(()=>{ const pn=document.getElementById('qsearch'); if(!pn||pn.hidden) return null; const hs=document.querySelectorAll('#qsearch .qs-hit');
           return hs.length?{n:hs.length, q:document.getElementById('qsQ').value, focus:(document.activeElement||{}).dataset?document.activeElement.dataset.id||'':''}:null; })()""", timeout=20)
         record(S, "question search: back link returns to the results", b["q"] == "pheochromocytoma" and b["n"] == r["n"] and b["focus"] == qid, "%d results, focus on %s" % (b["n"], b["focus"] or "-"))
+        # Later-explanation search: a term appearing only after the first sentence still matches
+        p.js("(()=>{ const qi=document.getElementById('qsQ'); qi.value='abacavir'; qi.dispatchEvent(new Event('input',{bubbles:true})); return 1; })()")
+        later = p.wait("""(()=>{ const hs=[...document.querySelectorAll('#qsearch .qs-hit')];
+          return hs.some(a=>a.getAttribute('href')==='gastro/index.html#q/sdl38_q09') ? hs.map(a=>a.getAttribute('href')) : null; })()""", timeout=15)
+        record(S, "question search: later-explanation match", bool(later), ", ".join((later or [])[:3]))
         errs = p.take_errors(); record(S, "question search: back, no console errors", not errs, fmt_errs(errs))
     except Exception as e:
         record(S, "question search run", False, "%s" % e)
@@ -1515,8 +1551,10 @@ def test_saveall(C):
                ("%d block files" % len(want)) if not miss else "status %s; missing %s" % (str(st)[:60], ", ".join(miss[:5])), time.time() - t0)
         with open(os.path.join(ROOT, "resources", "metabolic-atlas.html")) as atlas:
             boot = re.search(r'src="(atlas-boot\.[a-f0-9]+\.js)"', atlas.read()).group(1)
-        lab = ["/resources/" + boot] + ["/"+u for u in p.js("window.studyFiles")]
-        record(S, "Save all: Atlas program and Study Lab cached before first visit", set(lab) <= have, str(set(lab)-have))
+        lab = ["/resources/" + boot] + ["/"+u for u in p.js("window.studyFiles")] + [
+            "/resources/cardiac-axis.html", "/resources/sacral-omm-explorer.html", "/resources/three.min.js", "/live.html", "/live.js"
+        ]
+        record(S, "Save all: Atlas program, Study Lab, and extra tools cached before first visit", set(lab) <= have, str(set(lab)-have))
         # the block tiles then read "Saved offline" (their check reads the parts from the saved manifests)
         chips = p.wait("""(()=>{ const c=[...document.querySelectorAll('.block-grid a.block-card [data-k="off"]')]; 
           return c.length && c.every(x=>/Saved offline/.test(x.textContent)) ? c.length : null; })()""", timeout=60)

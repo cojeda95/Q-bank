@@ -170,7 +170,11 @@
   .side-title { font-size: 1rem; font-weight: 600; line-height: 1.35; }
   .side-desc { font-size: 0.88rem; color: var(--grey-text); line-height: 1.45; }
   .side-go { font-size: 0.92rem; font-weight: 600; color: var(--navy); }
-  .continue-card[hidden] { display: none; }
+  .continue-card[hidden], .stats-card[hidden] { display: none; }
+  .stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 4px; }
+  .stats-cell { background: var(--bg); border: 1px solid var(--line-soft); border-radius: 10px; padding: 8px 10px; }
+  .stats-cell b { display: block; font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text); }
+  .stats-cell span { display: block; font-size: 0.74rem; color: var(--grey-text); }
   /* "Questions due" (spaced review of missed questions, m54): one row per block with questions due today */
   .col-main .due-card { gap: 6px; border-left: 5px solid var(--teal); }
   .due-card[hidden] { display: none; }
@@ -617,7 +621,7 @@
         <label class="sr" for="qsQ">Search every block’s questions</label>
         <input id="qsQ" type="search" placeholder="Search every block’s questions, e.g. pheochromocytoma" spellcheck="false" aria-describedby="qsHelp">
       </form>
-      <p class="qs-help" id="qsHelp">Matches the question, its answer and the first line of its explanation. Results open in their block as a one-question review.</p>
+      <p class="qs-help" id="qsHelp">Matches the question, its answer, and the full explanation. Results open in their block as a one-question review.</p>
       <div class="qs-atl" id="qsAtlas" hidden></div>
       <p class="qs-sum" id="qsSum" role="status" aria-live="polite"></p>
       <div class="qs-filter" id="qsFilter" role="group" aria-label="Show results from" hidden></div>
@@ -777,6 +781,12 @@
         <span class="side-desc" id="continueDesc"></span>
         <span class="side-go">Resume →</span>
       </a>
+      <section class="side-card stats-card" id="statsCard" aria-labelledby="statsTitle" hidden>
+        <span class="kicker">Your progress</span>
+        <span class="side-title" id="statsTitle"></span>
+        <div class="stats-grid" id="statsGrid"></div>
+        <span class="side-desc" id="statsDesc"></span>
+      </section>
       <section class="news" aria-labelledby="newsH">
         <div class="news-head"><h2 id="newsH">Announcements</h2></div>
         <div id="newsList"></div>
@@ -1362,9 +1372,9 @@
       var i = lower(sh.words, w);
       return sh.words[i] === w ? { sh: sh, i: i } : null;
     }
-    function lists(sh, i) {   // [stem/answer questions, explanation-only questions]
+    function lists(sh, i) {   // [stem/answer questions, explanation first sentence, later explanation/boardPrep]
       var l = sh.cache[i];
-      if (!l) { var p = sh.post[i].split('!'); l = sh.cache[i] = [dec(p[0]), p[1] ? dec(p[1]) : []]; }
+      if (!l) { var p = sh.post[i].split('!'); l = sh.cache[i] = [dec(p[0]), p[1] ? dec(p[1]) : [], p[2] ? dec(p[2]) : []]; }
       return l;
     }
     /* the index words a query word matches: itself 1, a plural or singular form 0.95, a longer word it starts (3+ letters) 0.75 */
@@ -1423,6 +1433,7 @@
           var l = lists(m.sh, m.i);
           l[0].forEach(function (i) { if (m.q > best[i]) best[i] = m.q; });
           l[1].forEach(function (i) { var v = m.q * 0.6; if (v > best[i]) best[i] = v; });
+          l[2].forEach(function (i) { var v = m.q * 0.35; if (v > best[i]) best[i] = v; });
         });
         for (var i = 0; i < n; i++) if (best[i]) { cnt[i]++; tot[i] += best[i]; }
       });
@@ -1474,8 +1485,15 @@
       }).join('');
     }
     function where(i, words) {   // which part matched, when the snippet does not show it
-      var inP = words.some(function (w) { return matches(w).some(function (m) { return lists(m.sh, m.i)[0].indexOf(i) >= 0; }); });
-      return inP ? 'Matched in the question or its answer' : 'Matched in the explanation';
+      var inP = false, inS = false;
+      words.forEach(function (w) {
+        matches(w).forEach(function (m) {
+          var l = lists(m.sh, m.i);
+          if (l[0].indexOf(i) >= 0) inP = true;
+          else if (l[1].indexOf(i) >= 0) inS = true;
+        });
+      });
+      return inP ? 'Matched in the question or its answer' : inS ? 'Matched in the first line of the explanation' : 'Matched in the explanation';
     }
     function href(i) { var s = IDX.sdls[IDX.qsdl[i]], b = IDX.blocks[s[0]]; return b[0] + '/index.html#q/' + encodeURIComponent(IDX.ids[i]); }
     function sdlLabel(s) { return /^sdl\s*\d/i.test(s[2]) ? s[2] : 'SDL ' + s[1] + (s[2] ? ' · ' + s[2] : ''); }
@@ -1881,9 +1899,10 @@
     }
     showSaved();
     btn.addEventListener('click', function () {
-      var urls = ['./', 'index.html', 'announcements.js', 'sync.js', 'shared/theme.css', 'shared/theme.js', 'shared/style.css', 'shared/app.js',
+      var urls = ['./', 'index.html', 'favicon.svg', 'announcements.js', 'sync.js', 'live.html', 'live.js', 'shared/theme.css', 'shared/theme.js', 'shared/style.css', 'shared/app.js',
         'shared/images/wrong-flash-1.png', 'shared/images/wrong-flash-2.png',
-        'resources/metabolic-atlas.html', 'resources/atlas-terms.js', 'resources/atlas-practice.js', 'resources/atlas-qlinks.js', 'resources/qbank-counts.js',
+        'resources/metabolic-atlas.html', 'resources/cardiac-axis.html', 'resources/sacral-omm-explorer.html', 'resources/three.min.js',
+        'resources/atlas-terms.js', 'resources/atlas-practice.js', 'resources/atlas-qlinks.js', 'resources/qbank-counts.js',
         'resources/atlas-home.js', 'resources/atlas-cards.js', 'resources/atlas-qstates.js', 'resources/qsearch.js'].concat(window.studyFiles);
       // the atlas's card text (its name changes with every build) and the moving maps' drawings load only after the page
       // or when a map opens — save them all here (names from atlas-home.js)
@@ -1972,14 +1991,32 @@
       var t = new Date(+m[1], +m[2] - 1, +m[3]), now = new Date(); now.setHours(0, 0, 0, 0);
       return Math.round((t - now) / 86400000);
     }
+    function localDayKey(ts) {
+      var d = new Date(ts);
+      return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+    }
     function progress() {
       loadDates(); NEXT = null;
+      var totalSeen = 0, totalRight = 0, totalBank = 0, totalBankSeen = 0, weekN = 0, weekOk = 0, todayN = 0, todayOk = 0, activeDays = {};
+      var now = new Date();
+      var todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+      var weekStart = todayStart - 6 * 86400000;
       blocks.forEach(function (a) {
         var dir = a.getAttribute('href').replace(/\/index\.html$/, ''), list = [];
         try { list = JSON.parse(localStorage.getItem(dir + '_attempts_v1')) || []; } catch (e) { list = []; }
         var last = {};
-        (Array.isArray(list) ? list : []).forEach(function (x) { if (x && x.id != null) last[x.id] = x; });
+        (Array.isArray(list) ? list : []).forEach(function (x) {
+          if (!x || x.id == null) return;
+          last[x.id] = x;
+          var ts = Number(x.ts);
+          if (ts > 0) {
+            activeDays[localDayKey(ts)] = 1;
+            if (ts >= weekStart) { weekN++; if (x.correct) weekOk++; }
+            if (ts >= todayStart) { todayN++; if (x.correct) todayOk++; }
+          }
+        });
         var ids = Object.keys(last), ok = ids.filter(function (id) { return last[id].correct; }).length;
+        totalSeen += ids.length; totalRight += ok;
         chip(a, 'prog', 'prog', ids.length ? ids.length.toLocaleString() + ' answered · ' + Math.round(100 * ok / ids.length) + '% right' : '',
           'Questions you have answered in this block on this device, and the share right on your latest try');
         /* exam readiness: share of each exam's questions seen, and right on the latest try
@@ -1987,8 +2024,10 @@
         var C = window.QBANK_COUNTS && window.QBANK_COUNTS[dir];
         if (C) C.exams.forEach(function (e) {
           if (!e[1]) return; // exam published with no questions yet
+          totalBank += e[1];
           var seen = 0, right = 0;
           ids.forEach(function (id) { var x = last[id]; if (x.examNumber === e[0] && C.trial.indexOf(x.batch) < 0) { seen++; if (x.correct) right++; } });
+          totalBankSeen += Math.min(e[1], seen);
           chip(a, 'ex' + e[0], 'exr', seen && e[1] ? 'Exam ' + e[0] + ' · ' + Math.min(100, Math.round(100 * seen / e[1])) + '% seen · ' + Math.round(100 * right / seen) + '% right' : '',
             'Exam ' + e[0] + ': ' + seen + ' of its ' + e[1] + ' questions answered on this device; share right on your latest try');
           /* exam countdown: days to the date you set, and new questions a day to see the rest */
@@ -1999,6 +2038,28 @@
           if (when && (!NEXT || d < NEXT.d)) NEXT = { d: d, text: name(a) + ' · Exam ' + e[0] + ' ' + when + (left ? ' — ' + left + ' new questions left' + (d > 0 ? ', about ' + pace + ' a day' : '') : ' — every question seen') };
         });
       });
+      var sc = document.getElementById('statsCard');
+      if (sc) {
+        if (!totalSeen) { sc.hidden = true; }
+        else {
+          var acc = Math.round(100 * totalRight / totalSeen);
+          document.getElementById('statsTitle').textContent = totalSeen.toLocaleString() + ' unique answered · ' + acc + '% right';
+          var streak = 0, cur = activeDays[localDayKey(todayStart)] ? todayStart : (activeDays[localDayKey(todayStart - 86400000)] ? todayStart - 86400000 : 0);
+          while (cur && activeDays[localDayKey(cur)]) { streak++; cur -= 86400000; }
+          var cells = [
+            ['<b>' + (weekN ? Math.round(100 * weekOk / weekN) + '%</b>' : '—</b>'), '7-day accuracy' + (weekN ? ' (' + weekN + ')' : '')],
+            ['<b>' + todayN + '</b>', todayN ? 'Today (' + Math.round(100 * todayOk / todayN) + '%)' : 'Today'],
+            ['<b>' + streak + (streak === 1 ? ' day</b>' : ' days</b>'), 'Study streak']
+          ];
+          document.getElementById('statsGrid').innerHTML = cells.map(function (c) {
+            return '<div class="stats-cell">' + c[0] + '<span>' + c[1] + '</span></div>';
+          }).join('');
+          document.getElementById('statsDesc').textContent = totalBank
+            ? Math.min(100, Math.round(100 * totalBankSeen / totalBank)) + '% of ' + totalBank.toLocaleString() + ' bank questions seen on this device.'
+            : 'Progress across all blocks on this device.';
+          sc.hidden = false;
+        }
+      }
     }
     /* the countdown card: one date field per exam, from resources/qbank-counts.js */
     var CD_EMPTY = 'Add your exam dates to see the days left and how many new questions a day finish each exam.';
