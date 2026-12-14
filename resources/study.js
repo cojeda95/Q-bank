@@ -242,6 +242,7 @@ function quickFive(retry){
   const pool=items.slice();
   return Array.from({length:n},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0]);
  }
+ function begin(){
  const cases=sample(window.labCases,3),pairs=sample(window.labPairs,2);
  const deck=retry||[cases[0],pairs[0],cases[1],pairs[1],cases[2]].map(item=>({item,variant:Math.floor(Math.random()*2)}));
  const missed=[];
@@ -276,6 +277,10 @@ function quickFive(retry){
   scrollTo(0,0);
  }
  draw();
+ }
+ const ready=window.labCases&&window.labCases[0]&&window.labCases[0].render&&window.labPairs&&window.labPairs[0]&&window.labPairs[0].render;
+ if(ready) begin();
+ else Promise.all([loadScript('lab-cases.js'),loadScript('lab-pairs.js')]).then(begin);
 }
 content.addEventListener('lab-answer',e=>write('study-rounds',[{id:e.target.dataset.roundId||location.hash,ok:e.detail.ok,at:Date.now()},...read('study-rounds')].slice(0,100)));
 function route(){

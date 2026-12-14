@@ -84,26 +84,506 @@
     return a;
   }
 
-  function diagram(inner) {
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Schematic diagram">' + inner + '</svg>';
+  function diagram(inner, vb, label) {
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + (vb || '0 0 100 100') + '" role="img" aria-label="' + (label || 'Schematic diagram') + '">' + inner + '</svg>';
   }
 
-  function ecgPaper() {
-    var s = '<rect width="100" height="100" fill="#fafafa"/>';
-    for (var i = 0; i <= 10; i++) {
-      s += '<line x1="' + (i * 10) + '" y1="0" x2="' + (i * 10) + '" y2="100" stroke="#ece8df" stroke-width="0.35"/>';
-      s += '<line x1="0" y1="' + (i * 10) + '" x2="100" y2="' + (i * 10) + '" stroke="#ece8df" stroke-width="0.35"/>';
+  function chip(x, y, text) {
+    var w = Math.max(16, text.length * 1.72 + 2.4);
+    return '<g font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif">' +
+      '<rect x="' + x + '" y="' + (y - 3.15) + '" width="' + w.toFixed(1) + '" height="4.5" rx="1.15" fill="#1F6F68"/>' +
+      '<text x="' + (x + 1.2) + '" y="' + (y + 0.15) + '" fill="#FAF8F3" font-size="2.55" font-weight="600">' + text + '</text></g>';
+  }
+
+  function sideMarks() {
+    return '<text x="3.2" y="6.2" fill="#22241F" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="3.15" font-weight="600" stroke="#FAF8F3" stroke-width="0.55" paint-order="stroke">Pt R</text>' +
+      '<text x="96.8" y="6.2" text-anchor="end" fill="#22241F" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="3.15" font-weight="600" stroke="#FAF8F3" stroke-width="0.55" paint-order="stroke">Pt L</text>';
+  }
+
+  function plate() {
+    return '<rect width="100" height="100" fill="#FAF8F3"/>';
+  }
+
+  var RBC_POS = [
+    [14, 14], [28, 16], [44, 14], [58, 18], [74, 14], [88, 20],
+    [12, 32], [46, 30], [60, 34], [86, 36],
+    [14, 48], [48, 46], [64, 52], [84, 50],
+    [16, 66], [34, 68], [52, 70], [68, 66], [86, 68],
+    [22, 84], [40, 86], [58, 84], [74, 86], [90, 82],
+    [36, 36], [70, 44]
+  ];
+
+  function rbcGradient(id, pallorFrac) {
+    var p = Math.round(pallorFrac * 100);
+    return '<radialGradient id="' + id + '" cx="50%" cy="50%" r="50%">' +
+      '<stop offset="0%" stop-color="#F6D5D5"/>' +
+      '<stop offset="' + p + '%" stop-color="#F6D5D5"/>' +
+      '<stop offset="' + Math.min(100, p + 16) + '%" stop-color="#E8A4A4"/>' +
+      '<stop offset="100%" stop-color="#E8A4A4"/></radialGradient>';
+  }
+
+  function rbc(cx, cy, r, gid) {
+    var j = ((((cx * 7 + cy * 3) % 5) - 2) * 0.12);
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r + j).toFixed(2) + '" fill="url(#' + gid + ')" stroke="#B86B6B" stroke-width="0.3"/>';
+  }
+
+  function lymphocyte(cx, cy) {
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="7.5" fill="#BFD8F0" stroke="#7E9BB8" stroke-width="0.35"/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="6.7" fill="#5B3F8C"/>';
+  }
+
+  function neutrophil(cx, cy) {
+    var lobes = [[-3.2, -1.2, 2.5], [0.2, -2.4, 2.3], [3.4, -0.6, 2.4], [1.2, 2.2, 2.1]];
+    var s = '<circle cx="' + cx + '" cy="' + cy + '" r="10" fill="#F4D5D8" stroke="#C48A90" stroke-width="0.35"/>';
+    lobes.forEach(function (L) {
+      s += '<ellipse cx="' + (cx + L[0]) + '" cy="' + (cy + L[1]) + '" rx="' + L[2] + '" ry="' + (L[2] * 0.82) + '" fill="#5B3F8C"/>';
+    });
+    return s;
+  }
+
+  function platelets(pts) {
+    return pts.map(function (p) {
+      return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + p[2] + '" fill="#8E6BB8"/>';
+    }).join('');
+  }
+
+  function fieldCells(gid, skipNear) {
+    var s = '';
+    RBC_POS.forEach(function (p) {
+      var blocked = skipNear.some(function (q) {
+        var dx = p[0] - q[0], dy = p[1] - q[1];
+        return dx * dx + dy * dy < q[2] * q[2];
+      });
+      if (!blocked) s += rbc(p[0], p[1], 7, gid);
+    });
+    return s;
+  }
+
+  function sicklePath(x, y, rot) {
+    return '<path d="M -7,0 C -4,-2.3 4,-2.3 7,0 C 4,1.15 -4,1.15 -7,0 Z" fill="#A33B3B" transform="translate(' + x + ' ' + y + ') rotate(' + rot + ')"/>';
+  }
+
+  function targetCell(cx, cy) {
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="7" fill="#E8A4A4" stroke="#B86B6B" stroke-width="0.45"/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="4.3" fill="#F6D5D5"/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="1.45" fill="#A33B3B"/>';
+  }
+
+  function malariaRing(cx, cy, angles) {
+    var s = '<circle cx="' + cx + '" cy="' + cy + '" r="2.5" fill="none" stroke="#6B3FA0" stroke-width="0.5"/>';
+    angles.forEach(function (a) {
+      var rad = a * Math.PI / 180;
+      s += '<circle cx="' + (cx + Math.cos(rad) * 2.5).toFixed(2) + '" cy="' + (cy + Math.sin(rad) * 2.5).toFixed(2) + '" r="0.62" fill="#6B3FA0"/>';
+    });
+    return s;
+  }
+
+  function ecgGrid() {
+    var s = '<rect width="125" height="40" fill="#FFF6F7"/>';
+    var x, y;
+    for (x = 0; x <= 125; x++) {
+      var major = x % 5 === 0;
+      s += '<line x1="' + x + '" y1="0" x2="' + x + '" y2="40" stroke="' + (major ? '#E8919B' : '#F5C6CB') + '" stroke-width="' + (major ? 0.25 : 0.1) + '"/>';
+    }
+    for (y = 0; y <= 40; y++) {
+      var majorY = y % 5 === 0;
+      s += '<line x1="0" y1="' + y + '" x2="125" y2="' + y + '" stroke="' + (majorY ? '#E8919B' : '#F5C6CB') + '" stroke-width="' + (majorY ? 0.25 : 0.1) + '"/>';
     }
     return s;
   }
 
-  function chestBase() {
-    return '<rect width="100" height="100" fill="#14181c"/>' +
-      '<text x="6" y="11" font-size="5.5" fill="#d5d8dc" font-family="sans-serif">R</text>' +
-      '<ellipse cx="32" cy="46" rx="22" ry="30" fill="#2c3136"/>' +
-      '<ellipse cx="70" cy="46" rx="20" ry="28" fill="#2c3136"/>' +
-      '<ellipse cx="55" cy="56" rx="13" ry="15" fill="#3c4148"/>' +
-      '<circle cx="78" cy="84" r="5.5" fill="#0e1114"/>';
+  function leadLabel(text) {
+    return '<text x="1.4" y="3.5" fill="#1A1A1A" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="3.5" font-weight="600">' + text + '</text>';
+  }
+
+  function calPulse() {
+    return 'M 1.5,25 L 1.5,15 L 6.5,15 L 6.5,25 ';
+  }
+
+  function nsrBeat(x0) {
+    return 'M ' + x0 + ',25 Q ' + (x0 + 1.25) + ',23.5 ' + (x0 + 2.5) + ',25 L ' + (x0 + 4) + ',25 L ' + (x0 + 4.4) + ',26 L ' + (x0 + 5) + ',13 L ' + (x0 + 5.6) + ',28 L ' + (x0 + 6) + ',25 L ' + (x0 + 8) + ',25 C ' + (x0 + 9.5) + ',25 ' + (x0 + 10.6) + ',22 ' + (x0 + 11) + ',22 C ' + (x0 + 11.4) + ',22 ' + (x0 + 11.8) + ',25 ' + (x0 + 12) + ',25 L ' + (x0 + 20) + ',25';
+  }
+
+  function trace(d) {
+    return '<path d="' + d + '" fill="none" stroke="#1A1A1A" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>';
+  }
+
+  function normalEcg() {
+    var d = calPulse();
+    [10, 30, 50, 70, 90].forEach(function (x0) { d += nsrBeat(x0); });
+    d += ' L 123,25';
+    return ecgGrid() + leadLabel('II') + trace(d);
+  }
+
+  function afibWave(x) {
+    var a = 0.55 + 0.35 * Math.sin(x * 0.63);
+    return 25 + a * Math.sin(x * 1.75) + 0.32 * Math.sin(x * 2.85 + 0.8);
+  }
+
+  function afibEcg() {
+    var starts = [11, 25, 47, 58, 76, 102];
+    var pts = [];
+    var x;
+    for (x = 8; x <= 123; x += 0.45) {
+      var onQrs = false;
+      var y = afibWave(x);
+      for (var i = 0; i < starts.length; i++) {
+        var x0 = starts[i];
+        if (x >= x0 + 4 && x <= x0 + 6.05) {
+          onQrs = true;
+          var u = x - x0;
+          if (u < 4.4) y = 25 + (u - 4) / 0.4 * 1;
+          else if (u < 5) y = 26 + (u - 4.4) / 0.6 * (13 - 26);
+          else if (u < 5.6) y = 13 + (u - 5) / 0.6 * (28 - 13);
+          else y = 28 + (u - 5.6) / 0.4 * (25 - 28);
+        }
+      }
+      pts.push(x.toFixed(2) + ',' + y.toFixed(2));
+    }
+    var d = calPulse() + 'L 8,25 L ' + pts.join(' L ');
+    return ecgGrid() + leadLabel('II') + trace(d);
+  }
+
+  function stemiBeat(x0) {
+    return 'M ' + x0 + ',25 Q ' + (x0 + 1.1) + ',23.8 ' + (x0 + 2.2) + ',25 L ' + (x0 + 3.8) + ',25 L ' + (x0 + 4.35) + ',21.6 L ' + (x0 + 5.05) + ',22 C ' + (x0 + 6.3) + ',16.6 ' + (x0 + 8.6) + ',16.4 ' + (x0 + 10.4) + ',17.6 C ' + (x0 + 12.4) + ',19 ' + (x0 + 14.2) + ',25 ' + (x0 + 15.4) + ',25 L ' + (x0 + 20) + ',25';
+  }
+
+  function stemiEcg() {
+    var d = calPulse();
+    [12, 32, 52, 72].forEach(function (x0) { d += stemiBeat(x0); });
+    d += ' L 122,25';
+    return ecgGrid() + leadLabel('V3') + trace(d);
+  }
+
+  function chestFilm(kind) {
+    var s = '<rect width="100" height="100" fill="#050607"/>' +
+      '<defs>' +
+      '<filter id="' + kind + '-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.25"/></filter>' +
+      '</defs>' +
+      '<path d="M8,20 C6,28 6,48 8,72 C12,88 24,94 50,94 C76,94 88,88 92,72 C94,48 94,28 92,20 C78,14 68,12 60,14 L56,10 L44,10 L40,14 C32,12 22,14 8,20 Z" fill="#6B6E72"/>' +
+      '<path d="M16,30 C14,40 14,54 16,66 C18,74 26,78 36,76 C42,74 44,64 44,52 C44,40 40,32 32,28 C24,26 18,26 16,30 Z" fill="#1C1E21"/>' +
+      '<path d="M56,30 C58,40 56,52 56,64 C56,74 64,80 74,78 C82,76 86,68 86,56 C86,42 82,32 74,28 C66,26 58,26 56,30 Z" fill="#1C1E21"/>' +
+      '<path d="M18,74 C24,70 32,69 40,72" fill="none" stroke="#6B6E72" stroke-width="1.1"/>' +
+      '<path d="M60,76 C68,72 78,72 86,78" fill="none" stroke="#6B6E72" stroke-width="1.1"/>' +
+      '<rect x="48" y="16" width="4" height="16" rx="1.2" fill="#141618"/>' +
+      '<path d="M48,32 L42,36 M52,32 L58,36" fill="none" stroke="#141618" stroke-width="1.1" stroke-linecap="round"/>';
+    var rib;
+    for (rib = 0; rib < 8; rib++) {
+      var y = 36 + rib * 5.2;
+      s += '<path d="M16,' + (y + 3).toFixed(1) + ' C24,' + (y - 2).toFixed(1) + ' 34,' + (y - 1).toFixed(1) + ' 43,' + (y + 2).toFixed(1) + '" fill="none" stroke="#B9BCC0" stroke-width="0.85" stroke-linecap="round"/>';
+      s += '<path d="M57,' + (y + 2.4).toFixed(1) + ' C66,' + (y - 1.4).toFixed(1) + ' 76,' + (y - 2).toFixed(1) + ' 86,' + (y + 2.6).toFixed(1) + '" fill="none" stroke="#B9BCC0" stroke-width="0.85" stroke-linecap="round"/>';
+    }
+    s += '<path d="M18,26 C28,20 40,19 46,22" fill="none" stroke="#B9BCC0" stroke-width="1.15" stroke-linecap="round"/>' +
+      '<path d="M54,22 C62,19 74,20 84,26" fill="none" stroke="#B9BCC0" stroke-width="1.15" stroke-linecap="round"/>' +
+      '<path d="M30,40 C26,46 24,52 28,58 M32,42 C36,48 34,54 30,60 M34,44 L30,56" fill="none" stroke="#4A4D52" stroke-width="0.45" stroke-linecap="round"/>' +
+      '<path d="M70,40 C74,48 76,54 72,60 M68,42 C64,50 66,56 70,62 M66,44 L70,56" fill="none" stroke="#4A4D52" stroke-width="0.45" stroke-linecap="round"/>' +
+      '<path d="M40,50 C40,44 46,42 50,46 C56,42 64,46 68,54 C72,64 70,76 64,82 C56,88 46,84 42,76 C38,68 38,58 40,50 Z" fill="#CFD1D4"/>' +
+      '<circle cx="74" cy="86" r="3.6" fill="#050607"/>' +
+      '<text x="8" y="16" fill="#E8E6E1" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="3.3" font-weight="600">Pt R</text>' +
+      '<text x="92" y="16" text-anchor="end" fill="#E8E6E1" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="3.3" font-weight="600">Pt L</text>';
+    if (kind === 'pna') {
+      s += '<g filter="url(#pna-blur)">' +
+        '<path d="M17,58 C20,54 30,53 36,58 C38,66 36,74 30,77 C22,79 16,74 16,66 Z" fill="#A8ABAF"/>' +
+        '</g>' +
+        '<path d="M22,62 C26,66 24,72 28,76 M20,68 C24,70 27,66 32,70 M24,64 L27,74" fill="none" stroke="#2A2C30" stroke-width="0.8" stroke-linecap="round"/>';
+    } else {
+      s += '<g filter="url(#tb-blur)">' +
+        '<circle cx="18" cy="30" r="4.2" fill="#8E9298"/>' +
+        '<circle cx="27" cy="24" r="2.6" fill="#9AA0A6"/>' +
+        '<circle cx="16" cy="22" r="2.2" fill="#8B9096"/>' +
+        '<circle cx="74" cy="22" r="3.4" fill="#A8ABAF"/>' +
+        '<circle cx="80" cy="28" r="2.4" fill="#969BA2"/>' +
+        '</g>' +
+        '<circle cx="22" cy="26" r="5" fill="#1C1E21" stroke="#F2F3F4" stroke-width="1.2"/>' +
+        '<circle cx="22" cy="26" r="3.1" fill="#0A0C0E"/>';
+    }
+    return s;
+  }
+
+  function vesselArc(d, color, w) {
+    return '<path d="' + d + '" fill="none" stroke="' + color + '" stroke-width="' + w + '" stroke-linecap="round" stroke-linejoin="round"/>';
+  }
+
+  function fundusBase(id) {
+    return '<defs>' +
+      '<radialGradient id="' + id + '-bg" cx="62%" cy="50%" r="68%">' +
+      '<stop offset="0%" stop-color="#D2643C"/><stop offset="100%" stop-color="#9E3A20"/></radialGradient>' +
+      '<filter id="' + id + '-soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="0.7"/></filter>' +
+      '</defs>' +
+      '<circle cx="50" cy="50" r="46" fill="url(#' + id + '-bg)"/>' +
+      '<circle cx="30" cy="50" r="7" fill="#F4D29A"/>' +
+      '<circle cx="30" cy="50" r="2.5" fill="#FBEFD6"/>' +
+      vesselArc('M30,50 C34,42 40,34 48,28 C54,24 58,30 52,36', '#7D1F1F', 1.3) +
+      vesselArc('M30,50 C36,44 44,36 52,32', '#C7372F', 0.9) +
+      vesselArc('M30,50 C36,56 44,66 54,74 C60,78 66,70 58,64', '#7D1F1F', 1.3) +
+      vesselArc('M30,50 C38,58 46,66 56,70', '#C7372F', 0.9) +
+      vesselArc('M30,50 C26,42 20,36 16,32', '#7D1F1F', 1.3) +
+      vesselArc('M30,50 C24,44 18,40 14,38', '#C7372F', 0.9) +
+      vesselArc('M30,50 C26,58 20,66 16,72', '#7D1F1F', 1.3) +
+      vesselArc('M30,50 C24,60 18,66 14,70', '#C7372F', 0.9) +
+      '<circle cx="62" cy="50" r="8" fill="#A8452E"/>' +
+      '<circle cx="62" cy="50" r="1.15" fill="#F8E7C0"/>';
+  }
+
+  function dot(cx, cy, r, fill) {
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + fill + '"/>';
+  }
+
+  function fundusDr() {
+    var exud = [[58, 44], [60, 42], [63, 43], [66, 46], [68, 50], [67, 54], [64, 56], [60, 55], [57, 52], [56, 48]];
+    var s = fundusBase('dr');
+    s += '<g filter="url(#dr-soft)">' +
+      dot(48, 36, 2.8, '#F7F4EF') +
+      dot(70, 58, 2.6, '#F4F1EA') +
+      dot(40, 66, 2.4, '#F7F4EF') +
+      '</g>';
+    [[52, 64, 1.35], [46, 60, 0.9], [58, 68, 1.15], [44, 72, 0.85], [66, 62, 1.05], [38, 58, 0.8]].forEach(function (h) {
+      s += dot(h[0], h[1], h[2], '#7A1A12');
+    });
+    [[40, 46], [36, 42], [48, 40], [34, 56], [55, 38], [28, 44]].forEach(function (m) {
+      s += dot(m[0], m[1], 0.5, '#E23B32');
+    });
+    exud.forEach(function (e) { s += dot(e[0], e[1], 0.85, '#F2E08A'); });
+    s += '<path d="M30,46 C32,42 34,44 33,48 C36,44 38,47 34,50" fill="none" stroke="#F6D2CC" stroke-width="0.7"/>' +
+      '<path d="M74,34 C78,30 82,33 79,37 C83,34 86,30 82,28 C80,34 76,36 74,34 Z" fill="#F3C2BA" stroke="#E7B0A8" stroke-width="0.35"/>';
+    return s;
+  }
+
+  function brainOutline(side) {
+    var d = side === 'L'
+      ? 'M49.2,11 C40,8 30,11 22,18 C16,14 12,18 10,24 C8,32 8,40 11,46 C9,50 8,54 11,58 C9,64 10,72 16,78 C22,84 32,84 38,78 C42,74 44,68 42,62 C36,60 28,62 22,66 C16,64 12,56 14,50 C18,46 24,46 28,50 C34,46 40,40 44,34 C46,28 48,22 49.2,18 Z'
+      : 'M50.8,11 C60,8 70,11 78,18 C84,14 88,18 90,24 C92,32 92,40 89,46 C91,50 92,54 89,58 C91,64 90,72 84,78 C78,84 68,84 62,78 C58,74 56,68 58,62 C64,60 72,62 78,66 C84,64 88,56 86,50 C82,46 76,46 72,50 C66,46 60,40 56,34 C54,28 52,22 50.8,18 Z';
+    return '<path d="' + d + '" fill="#F4EDE4" stroke="#C7B3A6" stroke-width="3.1" stroke-linejoin="round"/>';
+  }
+
+  function curl(cx, cy, flip) {
+    var s = flip ? -1 : 1;
+    return '<path d="M ' + cx + ',' + cy + ' C ' + (cx + 3 * s) + ',' + (cy - 3) + ' ' + (cx + 5 * s) + ',' + (cy + 1) + ' ' + (cx + 2 * s) + ',' + (cy + 2) + ' C ' + (cx + 1 * s) + ',' + (cy + 1) + ' ' + (cx + 2 * s) + ',' + (cy - 1) + ' ' + (cx + 3 * s) + ',' + cy + '" fill="none" stroke="#8A7268" stroke-width="0.45"/>';
+  }
+
+  function brainCoronalArt() {
+    return plate() + sideMarks() + chip(58, 5.2, 'Coronal') +
+      brainOutline('L') + brainOutline('R') +
+      '<path d="M49.4,11 L49.4,30 M50.6,11 L50.6,30" stroke="#FAF8F3" stroke-width="1.3"/>' +
+      '<path d="M14,50 C20,48 26,50 28,54" fill="none" stroke="#8A7268" stroke-width="0.45"/>' +
+      '<path d="M86,50 C80,48 74,50 72,54" fill="none" stroke="#8A7268" stroke-width="0.45"/>' +
+      '<path d="M32,33.2 C42,30.2 58,30.2 68,33.2 L68,35.2 C58,33.4 42,33.4 32,35.2 Z" fill="#F7F3EE" stroke="#C7B3A6" stroke-width="0.35"/>' +
+      '<path d="M40,34.2 C46,33.6 49.2,36 49.2,39.5 C49.2,42.2 46,41.4 42.5,40.6 C39,39.6 38,37 40,34.2 Z" fill="#CFE3F2"/>' +
+      '<path d="M60,34.2 C54,33.6 50.8,36 50.8,39.5 C50.8,42.2 54,41.4 57.5,40.6 C61,39.6 62,37 60,34.2 Z" fill="#CFE3F2"/>' +
+      '<path d="M49.6,34 L49.6,42" stroke="#E7D5CC" stroke-width="0.35"/>' +
+      '<ellipse cx="38" cy="40" rx="3" ry="2.6" fill="#B9A396"/>' +
+      '<ellipse cx="62" cy="40" rx="3" ry="2.6" fill="#B9A396"/>' +
+      '<path d="M34,43 C36,48 36,54 34,58 L39,56 C37.5,51 37.5,47 39,43 Z" fill="#F4EDE4"/>' +
+      '<path d="M66,43 C64,48 64,54 66,58 L61,56 C62.5,51 62.5,47 61,43 Z" fill="#F4EDE4"/>' +
+      '<path d="M26,44 L33,42 L33,58 L26,55 Z" fill="#B9A396"/>' +
+      '<path d="M30,43 L33,42.4 L33,57.4 L30,56 Z" fill="#D9C8BC"/>' +
+      '<path d="M67,44 L74,42 L74,55 L67,58 Z" fill="#B9A396"/>' +
+      '<path d="M67,43 L70,43.4 L70,56 L67,57 Z" fill="#D9C8BC"/>' +
+      '<ellipse cx="45" cy="50" rx="4" ry="6" fill="#C7B3A6" stroke="#A8988C" stroke-width="0.3"/>' +
+      '<ellipse cx="55" cy="50" rx="4" ry="6" fill="#C7B3A6" stroke="#A8988C" stroke-width="0.3"/>' +
+      '<rect x="49.3" y="44" width="1.4" height="14" rx="0.4" fill="#CFE3F2"/>' +
+      curl(30, 66, 1) + curl(70, 66, -1) +
+      '<path d="M44,62 C45,68 46,74 47,78 L49,76 C48,70 47,66 47,62 Z" fill="#C7B3A6"/>' +
+      '<path d="M56,62 C55,68 54,74 53,78 L51,76 C52,70 53,66 53,62 Z" fill="#C7B3A6"/>';
+  }
+
+  function brainSagArt() {
+    return plate() +
+      '<text x="4" y="6.2" fill="#22241F" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="3.05" font-weight="600" stroke="#FAF8F3" stroke-width="0.5" paint-order="stroke">Frontal</text>' +
+      '<text x="96" y="6.2" text-anchor="end" fill="#22241F" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="3.05" font-weight="600" stroke="#FAF8F3" stroke-width="0.5" paint-order="stroke">Occipital</text>' +
+      chip(34, 97, 'Median sagittal') +
+      '<path d="M8,46 C10,32 20,16 34,11 C46,7 60,8 72,14 C82,20 90,32 92,46 C93,54 86,58 76,56 C68,54 62,56 58,58 C48,62 34,60 22,56 C14,52 8,50 8,46 Z" fill="#F4EDE4" stroke="#C7B3A6" stroke-width="3" stroke-linejoin="round"/>' +
+      '<path d="M18,40 C28,28 40,24 52,26 C64,28 74,36 80,46" fill="none" stroke="#C7B3A6" stroke-width="2.2" stroke-linecap="round"/>' +
+      '<path d="M16,34 C26,24 44,20 58,24" fill="none" stroke="#B7A496" stroke-width="0.4"/>' +
+      '<path d="M22,48 C34,42 48,40 60,44" fill="none" stroke="#B7A496" stroke-width="0.35"/>' +
+      '<path d="M28,42 C24,36 27,30 34,29 C46,27 58,28.5 66,33 C74,37 73,45 66,46 C56,42 46,40 38,42 C32,44 30,44 28,42 Z" fill="#F7F3EE" stroke="#C7B3A6" stroke-width="0.4"/>' +
+      '<path d="M36,44 C44,50 52,50 58,45" fill="none" stroke="#A8988C" stroke-width="0.7" stroke-linecap="round"/>' +
+      '<ellipse cx="54" cy="46" rx="6" ry="4" fill="#C7B3A6" stroke="#A8988C" stroke-width="0.35"/>' +
+      '<path d="M50,50 C46,56 44,62 42,66" fill="none" stroke="#C7B3A6" stroke-width="1.1" stroke-linecap="round"/>' +
+      '<ellipse cx="40" cy="68" rx="3.2" ry="2.1" fill="#E7C8BE" stroke="#C7B3A6" stroke-width="0.35"/>' +
+      '<path d="M62,56 L92,58" fill="none" stroke="#8A7A5C" stroke-width="0.7"/>' +
+      '<path d="M54,54 C52,58 50,60 52,62 C56,66 62,66 64,62 C66,58 62,54 58,54 Z" fill="#C7B3A6"/>' +
+      '<path d="M50,62 C46,64 46,70 52,72 L62,69 C66,66 64,60 58,59 Z" fill="#D7B5A8" stroke="#C49A8C" stroke-width="0.35"/>' +
+      '<path d="M54,71 C52,78 54,84 58,88 L63,84 C64,78 62,72 59,70 Z" fill="#C7B3A6" stroke="#A8988C" stroke-width="0.35"/>' +
+      '<path d="M60,62 L68,67 L60,71 Z" fill="#CFE3F2"/>' +
+      '<path d="M66,62 C64,70 66,80 76,84 C88,87 96,78 94,68 C92,60 82,57 72,59 C68,60 66,60 66,62 Z" fill="#EAD6C8" stroke="#C7B3A6" stroke-width="0.7"/>' +
+      '<path d="M78,64 L78,80 M78,70 L70,75 M78,70 L88,76 M78,76 L72,81 M78,76 L88,82 M74,68 L82,66" fill="none" stroke="#C7B3A6" stroke-width="0.45" stroke-linecap="round"/>';
+  }
+
+  function heartArt() {
+    return plate() + sideMarks() + chip(62, 5.2, 'Anterior') +
+      '<path d="M26,8 H34 V34 H26 Z" fill="#2E5EAA"/>' +
+      '<path d="M24,78 H31 V94 H24 Z" fill="#2E5EAA"/>' +
+      '<path d="M42,40 L42,22 C42,14 50,9 58,10 C68,11 76,16 78,24 L78,36 L72,36 L72,26 C70,20 64,16 56,16 C50,16 47,20 47,26 L47,40 Z" fill="#C0392B"/>' +
+      '<path d="M52,12 L47,3 M60,11 L63,2 M69,14 L78,4" fill="none" stroke="#C0392B" stroke-width="1.5" stroke-linecap="round"/>' +
+      '<path d="M58,32 C48,34 38,36 30,38" fill="none" stroke="#2E5EAA" stroke-width="2.6" stroke-linecap="round"/>' +
+      '<path d="M66,30 C76,28 84,32 90,36" fill="none" stroke="#2E5EAA" stroke-width="2.6" stroke-linecap="round"/>' +
+      '<path d="M52,42 C55,32 58,26 58,24 L66,24 C66,28 64,34 60,42 Z" fill="#2E5EAA"/>' +
+      '<path d="M24,40 C16,48 16,64 22,74 C28,82 36,80 38,72 C36,60 34,50 36,44 C32,36 28,34 24,40 Z" fill="#D4897C" stroke="#A85A4E" stroke-width="0.4"/>' +
+      '<path d="M28,36 C22,30 30,26 38,33 C34,38 30,40 28,36 Z" fill="#E0988C"/>' +
+      '<path d="M34,46 C36,38 48,34 58,42 L62,56 C66,68 70,76 74,82 C62,90 44,88 34,78 C26,68 26,54 34,46 Z" fill="#C9705F" stroke="#A85A4E" stroke-width="0.45"/>' +
+      '<path d="M56,46 C64,40 74,46 78,58 C80,70 78,80 72,84 L66,80 C62,70 58,58 56,50 Z" fill="#B85C4E"/>' +
+      '<path d="M60,38 C62,32 72,31 74,38 C70,43 64,43 60,38 Z" fill="#E0988C"/>' +
+      '<path d="M24,52 C36,46 50,44 66,46" fill="none" stroke="#F3E1A6" stroke-width="2.2" stroke-linecap="round"/>' +
+      '<path d="M26,53 C34,49 42,50 48,54" fill="none" stroke="#C0392B" stroke-width="0.7" stroke-linecap="round"/>' +
+      '<path d="M54,44 C58,56 64,68 72,80" fill="none" stroke="#F3E1A6" stroke-width="2.3" stroke-linecap="round"/>' +
+      '<path d="M55,46 C59,58 65,70 71,78" fill="none" stroke="#C0392B" stroke-width="0.75" stroke-linecap="round"/>';
+  }
+
+  function hilumArt() {
+    return plate() + chip(4, 6.2, 'Right lung, medial') +
+      '<path d="M68,12 C86,16 94,34 92,52 C90,72 82,90 66,96 C44,102 24,90 18,72 C14,56 16,36 26,24 C36,14 52,10 68,12 Z" fill="#F0D2C6" stroke="#8A5A4A" stroke-width="0.7"/>' +
+      '<path d="M28,22 C36,18 42,16 46,18" fill="none" stroke="#2E5EAA" stroke-width="1.6" stroke-linecap="round"/>' +
+      '<path d="M24,28 C34,24 40,26 44,32" fill="none" stroke="#2E5EAA" stroke-width="1.1" stroke-linecap="round"/>' +
+      '<path d="M62,48 C78,46 88,52 90,60" fill="none" stroke="#C4A090" stroke-width="0.55"/>' +
+      '<path d="M58,62 C74,78 82,86 78,92" fill="none" stroke="#C4A090" stroke-width="0.55"/>' +
+      '<circle cx="40" cy="34" r="4.6" fill="#FAF8F3" stroke="#EFE6D2" stroke-width="1.5"/>' +
+      '<path d="M40,29.6 A4.6,4.6 0 1 1 36.2,37.2" fill="none" stroke="#8A7A5C" stroke-width="0.45"/>' +
+      '<circle cx="44" cy="48" r="4.2" fill="#FAF8F3" stroke="#EFE6D2" stroke-width="1.35"/>' +
+      '<circle cx="38" cy="50" r="4.3" fill="#2E5EAA"/>' +
+      '<circle cx="34" cy="62" r="3.3" fill="#C0392B"/>' +
+      '<circle cx="42" cy="66" r="3.6" fill="#C0392B"/>' +
+      '<text x="4" y="96" fill="#22241F" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="2.7" font-weight="600" stroke="#FAF8F3" stroke-width="0.45" paint-order="stroke">Ant</text>' +
+      '<text x="78" y="96" fill="#22241F" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="2.7" font-weight="600" stroke="#FAF8F3" stroke-width="0.45" paint-order="stroke">Post</text>';
+  }
+
+  function pyloricArt() {
+    return plate() + chip(4, 6.2, 'Longitudinal') +
+      '<defs><pattern id="pyl-hatch" width="2.4" height="2.4" patternUnits="userSpaceOnUse"><path d="M0,2.4 L2.4,0" stroke="#8E4A3E" stroke-width="0.28"/></pattern></defs>' +
+      '<path d="M4,42 C8,28 22,26 36,30 L44,40 L44,60 L36,70 C22,74 8,72 4,58 Z" fill="#E9A9A0" stroke="#C4847C" stroke-width="0.45"/>' +
+      '<path d="M8,46 C18,43 30,45 46,49.4 L46,50.6 C30,55 18,57 8,54 Z" fill="#FAF6F1"/>' +
+      '<path d="M8,40 C16,36 26,38 34,42 M8,46 C18,42 28,44 36,48 M8,54 C18,58 28,56 36,52 M10,62 C20,66 30,64 38,58" fill="none" stroke="#C4847C" stroke-width="0.45"/>' +
+      '<path d="M40,34 C48,24 72,24 80,36 C86,46 86,54 80,64 C72,76 48,76 40,66 C34,56 34,44 40,34 Z" fill="#C9705F"/>' +
+      '<path d="M40,34 C48,24 72,24 80,36 C86,46 86,54 80,64 C72,76 48,76 40,66 C34,56 34,44 40,34 Z" fill="url(#pyl-hatch)"/>' +
+      '<path d="M46,49.4 L74,49.4 L74,50.6 L46,50.6 Z" fill="#FAF6F1"/>' +
+      '<path d="M74,46 C82,40 94,42 96,50 C94,58 82,60 74,54 Z" fill="#E9A9A0" stroke="#C4847C" stroke-width="0.4"/>' +
+      '<path d="M4,36 C10,32 20,32 28,36" fill="none" stroke="#A86A62" stroke-width="0.7"/>' +
+      '<path d="M4,64 C12,70 24,70 34,64" fill="none" stroke="#A86A62" stroke-width="0.7"/>';
+  }
+
+  function skinEpidermis() {
+    return '<rect width="100" height="100" fill="#F7E4EA"/>' +
+      '<path d="M0,8 C12,5 20,12 28,8 C36,4 44,11 52,7 C62,3 70,10 78,6 C88,3 94,8 100,6 L100,26 C90,30 80,22 70,28 C60,32 50,24 40,30 C28,34 16,26 8,30 C4,28 0,30 0,28 Z" fill="#F2C4CF"/>' +
+      '<path d="M0,6 C16,3 24,9 36,5 C48,2 58,8 70,4 C84,1 92,6 100,4 L100,8 C88,11 76,6 64,10 C52,13 40,7 28,11 C16,14 8,8 0,10 Z" fill="#F8E0D4"/>' +
+      '<path d="M0,24 C10,28 18,22 28,27 C38,31 46,24 56,28 C68,32 76,24 86,28 C92,30 100,26 100,26" fill="none" stroke="#4B2C82" stroke-width="1.15"/>';
+  }
+
+  function collagen() {
+    var s = '', i;
+    for (i = 0; i < 9; i++) {
+      var y = 38 + i * 6.4;
+      s += '<path d="M4,' + y + ' C20,' + (y - 2) + ' 36,' + (y + 2) + ' 52,' + y + ' C68,' + (y - 2) + ' 84,' + (y + 2) + ' 98,' + y + '" fill="none" stroke="#E7B0C0" stroke-width="0.45"/>';
+    }
+    return s;
+  }
+
+  function palisade(cx, cy, rx, ry, n, a0, a1) {
+    var s = '', i;
+    for (i = 0; i < n; i++) {
+      var a = a0 + (n === 1 ? 0 : (i / (n - 1)) * (a1 - a0));
+      var x = cx + Math.cos(a) * rx;
+      var y = cy + Math.sin(a) * ry;
+      var deg = (a * 180 / Math.PI);
+      s += '<ellipse cx="' + x.toFixed(2) + '" cy="' + y.toFixed(2) + '" rx="0.72" ry="1.65" fill="#2A1848" transform="rotate(' + deg.toFixed(1) + ' ' + x.toFixed(2) + ' ' + y.toFixed(2) + ')"/>';
+    }
+    return s;
+  }
+
+  function bccArt() {
+    return skinEpidermis() + collagen() +
+      '<ellipse cx="36" cy="58" rx="9.2" ry="11" fill="#FFFDF8"/>' +
+      '<ellipse cx="50" cy="56" rx="14.5" ry="16.2" fill="#FFFDF8"/>' +
+      '<path d="M44,26 C46,34 47,40 46,46 L56,46 C55,40 56,34 58,26 Z" fill="#4B2C82"/>' +
+      '<ellipse cx="50" cy="56" rx="12" ry="14" fill="#4B2C82"/>' +
+      '<path d="M32,26 C34,36 34,46 33,52 L40,50 C40,42 38,34 36,26 Z" fill="#4B2C82"/>' +
+      '<ellipse cx="36" cy="58" rx="6.2" ry="8" fill="#4B2C82"/>' +
+      palisade(50, 56, 10.6, 12.4, 18, Math.PI * 0.15, Math.PI * 1.85) +
+      palisade(36, 58, 5.2, 6.8, 10, 0.2, Math.PI * 1.7);
+  }
+
+  function melanomaArt() {
+    var s = skinEpidermis() + collagen();
+    var basals = [[34, 28, 2.1, '#4A2E18'], [42, 28, 2.5, '#6B3A1B'], [50, 27.5, 2.2, '#3B2412'], [66, 28, 1.8, '#8B5A2B']];
+    basals.forEach(function (c) {
+      s += '<ellipse cx="' + c[0] + '" cy="' + c[1] + '" rx="' + c[2] + '" ry="' + (c[2] * 0.85) + '" fill="' + c[3] + '"/>';
+    });
+    [[48, 16, 1.7, '#5A2E14'], [58, 12, 2.05, '#3B2412'], [70, 18, 1.6, '#8B5A2B'], [38, 14, 1.5, '#6B3A1B']].forEach(function (c) {
+      s += '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="' + c[2] + '" fill="' + c[3] + '"/>';
+    });
+    s += '<ellipse cx="48" cy="52" rx="9" ry="7.2" fill="#5C3317"/>' +
+      '<circle cx="43" cy="49" r="1.5" fill="#C4A574"/>' +
+      '<circle cx="51" cy="55" r="1.7" fill="#3B2412"/>' +
+      '<circle cx="54" cy="48" r="1.1" fill="#8B5A2B"/>' +
+      '<circle cx="46" cy="56" r="1.2" fill="#A97848"/>' +
+      '<ellipse cx="70" cy="66" rx="4.2" ry="3.2" fill="#6B3A1B"/>';
+    return s;
+  }
+
+  function gramArt() {
+    var s = '<rect width="100" height="100" fill="#F5E6EA"/>';
+    var seed = 11;
+    function rnd() {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      return seed / 4294967296;
+    }
+    var rods = [[26, 40, 18]];
+    var i;
+    for (i = 0; i < 48; i++) {
+      var x = 8 + rnd() * 84;
+      var y = 8 + rnd() * 84;
+      var a = rnd() * 180;
+      rods.push([x, y, a]);
+      if (rnd() < 0.28) {
+        var rad = a * Math.PI / 180;
+        rods.push([x + Math.cos(rad) * 3.3, y + Math.sin(rad) * 3.3, a]);
+      }
+    }
+    rods.forEach(function (p) {
+      s += '<ellipse cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" rx="1.5" ry="0.6" fill="#D9567A" transform="rotate(' + p[2].toFixed(0) + ' ' + p[0].toFixed(1) + ' ' + p[1].toFixed(1) + ')"/>';
+    });
+    return s;
+  }
+
+  function normalSmearArt() {
+    var skip = [[31, 50, 10], [18, 30, 12], [72, 24, 13], [47, 78, 4]];
+    return '<rect width="100" height="100" fill="#F7EFEA"/><defs>' + rbcGradient('rbcN', 0.33) + '</defs>' +
+      fieldCells('rbcN', skip) +
+      rbc(31, 50, 7, 'rbcN') + rbc(62, 38, 7, 'rbcN') + rbc(78, 68, 7, 'rbcN') +
+      lymphocyte(18, 30) + neutrophil(72, 24) +
+      platelets([[47, 78, 1.4], [53, 74, 1.15], [44, 84, 1.3], [58, 80, 1.2], [40, 76, 1.05]]);
+  }
+
+  function sickleSmearArt() {
+    var s = '<rect width="100" height="100" fill="#F7EFEA"/><defs>' + rbcGradient('rbcS', 0.33) + '</defs>';
+    [[16, 24], [84, 76], [55, 18], [12, 84], [88, 48]].forEach(function (p) { s += rbc(p[0], p[1], 7, 'rbcS'); });
+    [[40, 51, -18], [58, 68, 24], [22, 48, -40], [74, 36, 12], [48, 28, 36], [30, 78, -8], [66, 84, 50], [18, 62, 16]].forEach(function (c) {
+      s += sicklePath(c[0], c[1], c[2]);
+    });
+    s += targetCell(24, 66);
+    s += '<circle cx="70" cy="40" r="8" fill="#C5D0E4" stroke="#7E8EAE" stroke-width="0.35"/>';
+    return s;
+  }
+
+  function malariaSmearArt() {
+    var s = '<rect width="100" height="100" fill="#F7EFEA"/><defs>' + rbcGradient('rbcM', 0.33) + '</defs>';
+    var skip = [[32, 40, 10], [62, 52, 10], [42, 76, 10], [72, 28, 10]];
+    s += fieldCells('rbcM', skip);
+    s += rbc(32, 40, 7, 'rbcM') + malariaRing(32, 38, [-40]);
+    s += rbc(62, 52, 7, 'rbcM') + malariaRing(57, 48, [-30]) + malariaRing(66, 55, [20]);
+    s += rbc(42, 76, 7, 'rbcM') + malariaRing(47, 71, [210]);
+    s += rbc(72, 28, 7, 'rbcM') + malariaRing(72, 28, [-20, 160]);
+    return s;
+  }
+
+  function ironSmearArt() {
+    var s = '<rect width="100" height="100" fill="#F7EFEA"/><defs>' + rbcGradient('rbcI', 0.5) + rbcGradient('rbcIn', 0.33) + '</defs>';
+    var micros = [[28, 50], [50, 48], [16, 62], [38, 22], [64, 30], [22, 40], [58, 58], [40, 74], [80, 58], [12, 28], [34, 88], [70, 78], [88, 40], [46, 14], [60, 88], [18, 88], [82, 18], [90, 70], [8, 48], [52, 36]];
+    micros.forEach(function (p) { s += rbc(p[0], p[1], 5.5, 'rbcI'); });
+    s += rbc(86, 86, 7, 'rbcIn');
+    s += '<ellipse cx="74" cy="70" rx="8" ry="2" fill="#E8A4A4" stroke="#B86B6B" stroke-width="0.3"/>';
+    s += '<ellipse cx="30" cy="16" rx="8" ry="2" transform="rotate(-28 30 16)" fill="#E8A4A4" stroke="#B86B6B" stroke-width="0.3"/>';
+    s += lymphocyte(14, 74);
+    return s;
   }
 
   var CC0 = 'https://creativecommons.org/publicdomain/zero/1.0/';
@@ -181,192 +661,27 @@
   };
 
   var SVG = {
-    normalSmear: diagram(
-      '<rect width="100" height="100" fill="#f4efe6"/>' +
-      '<circle cx="31" cy="50" r="11" fill="#e7b4b4" stroke="#a85858" stroke-width="0.8"/>' +
-      '<circle cx="31" cy="50" r="4" fill="#f6efe6"/>' +
-      '<circle cx="62" cy="38" r="10" fill="#e7b4b4" stroke="#a85858" stroke-width="0.7"/>' +
-      '<circle cx="62" cy="38" r="3.4" fill="#f6efe6"/>' +
-      '<circle cx="78" cy="68" r="10" fill="#e7b4b4" stroke="#a85858" stroke-width="0.7"/>' +
-      '<circle cx="78" cy="68" r="3.4" fill="#f6efe6"/>' +
-      '<circle cx="18" cy="30" r="7" fill="#e4d4f4" stroke="#6b4a9e" stroke-width="0.7"/>' +
-      '<circle cx="18" cy="30" r="3.6" fill="#6b4a9e"/>' +
-      '<circle cx="47" cy="78" r="2.2" fill="#9a6a9a"/>' +
-      '<circle cx="53" cy="74" r="1.8" fill="#9a6a9a"/>'
-    ),
-    sickleSmear: diagram(
-      '<rect width="100" height="100" fill="#f4efe6"/>' +
-      '<circle cx="16" cy="24" r="7" fill="#e7b4b4" stroke="#a85858" stroke-width="0.6"/>' +
-      '<circle cx="16" cy="24" r="2.4" fill="#f6efe6"/>' +
-      '<circle cx="84" cy="76" r="7" fill="#e7b4b4" stroke="#a85858" stroke-width="0.6"/>' +
-      '<circle cx="84" cy="76" r="2.4" fill="#f6efe6"/>' +
-      '<path d="M32,40 Q46,52 34,62" fill="none" stroke="#8d3030" stroke-width="4.2" stroke-linecap="round"/>' +
-      '<circle cx="40" cy="51" r="2.2" fill="#8d3030"/>' +
-      '<path d="M58,58 Q74,66 60,78" fill="none" stroke="#8d3030" stroke-width="3.6" stroke-linecap="round"/>' +
-      '<circle cx="24" cy="66" r="8" fill="#e7b4b4" stroke="#a85858" stroke-width="0.7"/>' +
-      '<circle cx="24" cy="66" r="3.2" fill="#f6efe6"/>' +
-      '<circle cx="24" cy="66" r="1.5" fill="#a85858"/>' +
-      '<circle cx="70" cy="40" r="9" fill="#b7c3dc" stroke="#5d6e92" stroke-width="0.7"/>' +
-      '<circle cx="55" cy="28" r="7" fill="#e7b4b4" stroke="#a85858" stroke-width="0.6"/>' +
-      '<circle cx="57" cy="27" r="1.1" fill="#3a2a55"/>'
-    ),
-    malariaSmear: diagram(
-      '<rect width="100" height="100" fill="#f6efe4"/>' +
-      '<circle cx="32" cy="40" r="12" fill="#f0c4c4" stroke="#a06060" stroke-width="0.7"/>' +
-      '<circle cx="32" cy="38" r="4" fill="none" stroke="#5c2a6e" stroke-width="1.3"/>' +
-      '<circle cx="35.2" cy="36.2" r="1.15" fill="#5c2a6e"/>' +
-      '<circle cx="62" cy="52" r="12" fill="#f0c4c4" stroke="#a06060" stroke-width="0.7"/>' +
-      '<circle cx="57" cy="47" r="3.2" fill="none" stroke="#5c2a6e" stroke-width="1.1"/>' +
-      '<circle cx="59.2" cy="45.4" r="1" fill="#5c2a6e"/>' +
-      '<circle cx="67" cy="56" r="3.2" fill="none" stroke="#5c2a6e" stroke-width="1.1"/>' +
-      '<circle cx="69" cy="54.4" r="1" fill="#5c2a6e"/>' +
-      '<circle cx="40" cy="76" r="12" fill="#f0c4c4" stroke="#a06060" stroke-width="0.7"/>' +
-      '<circle cx="47" cy="71" r="2.6" fill="none" stroke="#5c2a6e" stroke-width="1.3"/>' +
-      '<circle cx="48.4" cy="69.6" r="1" fill="#5c2a6e"/>'
-    ),
-    bccHisto: diagram(
-      '<rect width="100" height="18" fill="#f2c2b0"/>' +
-      '<rect y="18" width="100" height="82" fill="#f6e3d4"/>' +
-      '<circle cx="28" cy="56" r="4.2" fill="#fffdf8"/>' +
-      '<circle cx="50" cy="56" r="14" fill="#6d4c9a"/>' +
-      '<circle cx="40" cy="44" r="1.5" fill="#2d1b40"/>' +
-      '<circle cx="46" cy="42.5" r="1.5" fill="#2d1b40"/>' +
-      '<circle cx="50" cy="42" r="1.7" fill="#2d1b40"/>' +
-      '<circle cx="55" cy="42.5" r="1.5" fill="#2d1b40"/>' +
-      '<circle cx="60" cy="45" r="1.5" fill="#2d1b40"/>' +
-      '<circle cx="36" cy="56" r="1.5" fill="#2d1b40"/>' +
-      '<circle cx="64" cy="56" r="1.5" fill="#2d1b40"/>' +
-      '<circle cx="42" cy="68" r="1.4" fill="#2d1b40"/>' +
-      '<circle cx="58" cy="68" r="1.4" fill="#2d1b40"/>'
-    ),
-    melanomaHisto: diagram(
-      '<rect width="100" height="30" fill="#f3c8b4"/>' +
-      '<rect y="30" width="100" height="70" fill="#f8e6d8"/>' +
-      '<line x1="0" y1="30" x2="100" y2="30" stroke="#c49a84" stroke-width="0.6"/>' +
-      '<circle cx="30" cy="28" r="2.2" fill="#6b3a1b"/>' +
-      '<circle cx="42" cy="28" r="2.4" fill="#6b3a1b"/>' +
-      '<circle cx="54" cy="28" r="2.2" fill="#6b3a1b"/>' +
-      '<circle cx="48" cy="14" r="2" fill="#5a2e14"/>' +
-      '<circle cx="58" cy="12" r="2.1" fill="#5a2e14"/>' +
-      '<circle cx="48" cy="52" r="8" fill="#6b3a1b"/>' +
-      '<circle cx="45" cy="50" r="1.2" fill="#f0d2b0"/>' +
-      '<circle cx="51" cy="54" r="1.1" fill="#f0d2b0"/>'
-    ),
-    ironSmear: diagram(
-      '<rect width="100" height="100" fill="#f4efe6"/>' +
-      '<circle cx="28" cy="50" r="7" fill="#f3d2d2" stroke="#c08888" stroke-width="0.7"/>' +
-      '<circle cx="28" cy="50" r="4.2" fill="#f7ecec"/>' +
-      '<circle cx="50" cy="48" r="8" fill="#f6dcdc" stroke="#c09090" stroke-width="0.7"/>' +
-      '<circle cx="50" cy="48" r="5" fill="#f8f0f0"/>' +
-      '<ellipse cx="74" cy="70" rx="13" ry="3.2" fill="#e7b4b4" stroke="#a85858" stroke-width="0.6"/>' +
-      '<circle cx="18" cy="74" r="6.5" fill="#f3d2d2" stroke="#c08888" stroke-width="0.6"/>' +
-      '<circle cx="18" cy="74" r="3.8" fill="#f7ecec"/>'
-    ),
-    heartAnt: diagram(
-      '<rect width="100" height="100" fill="#f7f1ea"/>' +
-      '<text x="6" y="10" font-size="5" fill="#665" font-family="sans-serif">R</text>' +
-      '<circle cx="50" cy="18" r="6" fill="#c45c4a"/>' +
-      '<path d="M44,18 C44,28 48,32 52,36" fill="none" stroke="#c45c4a" stroke-width="4" stroke-linecap="round"/>' +
-      '<circle cx="30" cy="46" r="9" fill="#d98a86"/>' +
-      '<circle cx="46" cy="60" r="16" fill="#c4564c"/>' +
-      '<circle cx="68" cy="68" r="11" fill="#a33b3b"/>' +
-      '<circle cx="72" cy="76" r="3.2" fill="#a33b3b"/>'
-    ),
-    hilum: diagram(
-      '<rect width="100" height="100" fill="#f6f0e8"/>' +
-      '<ellipse cx="58" cy="52" rx="34" ry="40" fill="#e4c2b2" stroke="#8a5a4a" stroke-width="0.8"/>' +
-      '<circle cx="40" cy="34" r="5.5" fill="#f7f1e8" stroke="#5c4638" stroke-width="1.6"/>' +
-      '<circle cx="38" cy="50" r="5" fill="#c62828"/>' +
-      '<circle cx="42" cy="66" r="5" fill="#1565c0"/>' +
-      '<circle cx="36" cy="62" r="3.4" fill="#1e88c7"/>'
-    ),
-    pyloric: diagram(
-      '<rect width="100" height="100" fill="#f4efe6"/>' +
-      '<ellipse cx="36" cy="54" rx="24" ry="15" fill="#e0a090" stroke="#8a5040" stroke-width="0.7"/>' +
-      '<circle cx="72" cy="52" r="15" fill="#a85a48"/>' +
-      '<circle cx="72" cy="52" r="4" fill="#f4e6dc"/>' +
-      '<circle cx="72" cy="40" r="3" fill="#8d4336"/>'
-    ),
-    pnaFilm: diagram(
-      chestBase() +
-      '<circle cx="26" cy="70" r="11" fill="#d0d0d0"/>' +
-      '<path d="M20,66 L32,74 M23,62 L29,78 M18,72 L30,68" fill="none" stroke="#1a1e22" stroke-width="0.8"/>'
-    ),
-    tbFilm: diagram(
-      chestBase() +
-      '<circle cx="22" cy="26" r="6.2" fill="#0c0e11" stroke="#f2f2f2" stroke-width="1.5"/>' +
-      '<circle cx="76" cy="24" r="5.2" fill="#c8c8c8"/>' +
-      '<circle cx="82" cy="30" r="3.2" fill="#b0b0b0"/>'
-    ),
-    fundusNormal: diagram(
-      '<circle cx="50" cy="50" r="46" fill="#8d3b22"/>' +
-      '<circle cx="36" cy="48" r="9" fill="#f3e6d4"/>' +
-      '<circle cx="36" cy="48" r="3.2" fill="#c9b48a"/>' +
-      '<path d="M36,48 C48,40 58,44 70,36" fill="none" stroke="#f0d0c0" stroke-width="1.1"/>' +
-      '<path d="M36,48 C50,56 60,62 72,70" fill="none" stroke="#e8b8a8" stroke-width="0.9"/>' +
-      '<circle cx="64" cy="48" r="4.5" fill="#6a2416"/>' +
-      '<circle cx="64" cy="48" r="1.1" fill="#f2e2c8"/>'
-    ),
-    fundusDr: diagram(
-      '<circle cx="50" cy="50" r="46" fill="#7a3018"/>' +
-      '<circle cx="36" cy="48" r="9" fill="#f0e0cc"/>' +
-      '<circle cx="36" cy="48" r="3" fill="#bba67e"/>' +
-      '<circle cx="64" cy="48" r="4.2" fill="#5c1e12"/>' +
-      '<circle cx="52" cy="64" r="3.2" fill="#9b0c0c"/>' +
-      '<circle cx="44" cy="72" r="2.4" fill="#f3e29a"/>' +
-      '<circle cx="74" cy="34" r="2.2" fill="#f2c2b8"/>' +
-      '<path d="M74,34 C80,28 84,36 78,42 C86,40 88,30 82,26" fill="none" stroke="#f6d0c8" stroke-width="1.15"/>'
-    ),
-    ecgNormal: diagram(
-      ecgPaper() +
-      '<polyline fill="none" stroke="#0d7a4e" stroke-width="1.5" points="0,58 12,58 18,46 24,58 27,62 31,28 35,74 39,58 46,44 54,58 68,58 74,46 80,58 83,62 87,28 91,74 95,58 100,58"/>' +
-      '<circle cx="18" cy="46" r="1.15" fill="#0d7a4e"/>' +
-      '<circle cx="31" cy="28" r="1.15" fill="#0d7a4e"/>' +
-      '<circle cx="46" cy="44" r="1.15" fill="#0d7a4e"/>'
-    ),
-    ecgAfib: diagram(
-      ecgPaper() +
-      '<polyline fill="none" stroke="#8b6914" stroke-width="1.2" points="0,24 6,16 12,26 18,18 24,28 30,14 36,26 44,18 50,28 58,15 64,26 72,19 80,28 88,16 96,24"/>' +
-      '<circle cx="30" cy="14" r="1.15" fill="#8b6914"/>' +
-      '<polyline fill="none" stroke="#c62828" stroke-width="1.5" points="4,62 8,62 12,42 16,80 20,62 32,62 36,50 40,78 44,62 70,62 78,62 84,36 88,82 92,62 100,62"/>' +
-      '<circle cx="12" cy="42" r="1.15" fill="#c62828"/>'
-    ),
-    ecgStemi: diagram(
-      ecgPaper() +
-      '<polyline fill="none" stroke="#1565c0" stroke-width="1.35" points="0,58 8,58 12,48 16,58 18,62 22,30 26,74 30,58 34,58"/>' +
-      '<polyline fill="none" stroke="#c62828" stroke-width="1.6" points="34,58 38,48 42,58 44,62 48,28 52,72 56,40 65,40 78,40 84,52 90,58 100,58"/>' +
-      '<circle cx="65" cy="40" r="1.25" fill="#c62828"/>'
-    ),
-    gramNeg: diagram(
-      '<rect width="100" height="100" fill="#e7eef8"/>' +
-      '<rect x="8" y="16" width="84" height="68" rx="3" fill="#fff" stroke="#b7c3d4"/>' +
-      '<ellipse cx="26" cy="40" rx="9" ry="2.4" fill="#e07a9a"/>' +
-      '<ellipse cx="48" cy="32" rx="8" ry="2.2" fill="#e07a9a"/>' +
-      '<ellipse cx="62" cy="48" rx="10" ry="2.3" fill="#e07a9a"/>' +
-      '<ellipse cx="38" cy="58" rx="9" ry="2.2" fill="#e07a9a"/>' +
-      '<ellipse cx="70" cy="64" rx="8" ry="2.2" fill="#e07a9a"/>'
-    ),
-    brainSag: diagram(
-      '<rect width="100" height="100" fill="#f7f1ea"/>' +
-      '<ellipse cx="50" cy="48" rx="42" ry="38" fill="#f0d2c4" stroke="#8a6058" stroke-width="0.8"/>' +
-      '<path d="M28,36 Q48,22 70,34" fill="none" stroke="#f7f3ee" stroke-width="5" stroke-linecap="round"/>' +
-      '<circle cx="48" cy="30" r="2.4" fill="#f7f3ee"/>' +
-      '<circle cx="46" cy="48" r="7" fill="#d4c0e4" stroke="#7a6094" stroke-width="0.5"/>' +
-      '<circle cx="74" cy="62" r="12" fill="#e7b8a8" stroke="#8a5048" stroke-width="0.6"/>' +
-      '<path d="M66,56 Q74,62 82,58 M66,64 Q74,70 82,66" fill="none" stroke="#c48878" stroke-width="0.5"/>' +
-      '<ellipse cx="52" cy="72" rx="7" ry="10" fill="#d7c4b4" stroke="#8a6858" stroke-width="0.5"/>'
-    ),
-    brainCoronal: diagram(
-      '<rect width="100" height="100" fill="#f7f1ea"/>' +
-      '<ellipse cx="50" cy="48" rx="42" ry="40" fill="#f0d0c2" stroke="#8a6058" stroke-width="0.8"/>' +
-      '<circle cx="34" cy="32" r="5" fill="#d5e6f5" stroke="#7aa0c4" stroke-width="0.5"/>' +
-      '<circle cx="66" cy="32" r="5" fill="#d5e6f5" stroke="#7aa0c4" stroke-width="0.5"/>' +
-      '<ellipse cx="50" cy="50" rx="2.2" ry="8" fill="#d5e6f5" stroke="#7aa0c4" stroke-width="0.4"/>' +
-      '<circle cx="36" cy="56" r="9" fill="#d4c0e4" stroke="#7a6094" stroke-width="0.5"/>' +
-      '<circle cx="64" cy="56" r="9" fill="#d4c0e4" stroke="#7a6094" stroke-width="0.5"/>' +
-      '<circle cx="50" cy="80" r="8" fill="#c9b09a" stroke="#7a6048" stroke-width="0.5"/>'
-    )
+    normalSmear: diagram(normalSmearArt(), '0 0 100 100', 'Normal peripheral smear'),
+    sickleSmear: diagram(sickleSmearArt(), '0 0 100 100', 'Sickle cell smear'),
+    malariaSmear: diagram(malariaSmearArt(), '0 0 100 100', 'Malaria ring forms'),
+    bccHisto: diagram(bccArt(), '0 0 100 100', 'Basal cell carcinoma histology'),
+    melanomaHisto: diagram(melanomaArt(), '0 0 100 100', 'Melanoma histology'),
+    ironSmear: diagram(ironSmearArt(), '0 0 100 100', 'Iron deficiency smear'),
+    heartAnt: diagram(heartArt(), '0 0 100 100', 'Anterior heart'),
+    hilum: diagram(hilumArt(), '0 0 100 100', 'Right lung hilum'),
+    pyloric: diagram(pyloricArt(), '0 0 100 100', 'Pyloric stenosis, longitudinal section'),
+    pnaFilm: diagram(chestFilm('pna'), '0 0 100 100', 'Schematic chest film, right lower lobe opacity'),
+    tbFilm: diagram(chestFilm('tb'), '0 0 100 100', 'Schematic chest film, apical cavity'),
+    fundusNormal: diagram(fundusBase('fn'), '0 0 100 100', 'Normal fundus'),
+    fundusDr: diagram(fundusDr(), '0 0 100 100', 'Diabetic retinopathy fundus'),
+    ecgNormal: diagram(normalEcg(), '0 0 125 40', 'Normal sinus rhythm'),
+    ecgAfib: diagram(afibEcg(), '0 0 125 40', 'Atrial fibrillation'),
+    ecgStemi: diagram(stemiEcg(), '0 0 125 40', 'Anterior ST elevation, lead V3'),
+    gramNeg: diagram(gramArt(), '0 0 100 100', 'Gram-negative rods'),
+    brainSag: diagram(brainSagArt(), '0 0 100 100', 'Median sagittal brain'),
+    brainCoronal: diagram(brainCoronalArt(), '0 0 100 100', 'Coronal brain at the thalamus')
   };
+
 
   function specimen(id, title, media, opts) {
     opts = opts || {};
@@ -610,8 +925,8 @@
         specimen('e-norm', 'Normal fundus (schematic)', drawn(SVG.fundusNormal), {
           caption: 'Disc and macula lie on one horizontal line. The macula is temporal to the disc. This diagram does not specify which eye.',
           pins: [
-            { id: 'a', x: 36, y: 48, label: 'Optic disc', detail: 'A round disc with a smaller central cup. A healthy cup-to-disc ratio is about 0.3.' },
-            { id: 'b', x: 64, y: 48, label: 'Macula', detail: 'The darker spot temporal to the disc, level with the disc, not below it.' }
+            { id: 'a', x: 30, y: 50, label: 'Optic disc', detail: 'A round disc with a smaller central cup. A healthy cup-to-disc ratio is about 0.3. Arteries are thinner and lighter than veins.' },
+            { id: 'b', x: 62, y: 50, label: 'Macula', detail: 'The darker spot temporal to the disc, level with the disc, with a small bright foveal reflex.' }
           ]
         }),
         specimen('e-dr', 'Diabetic fundus (schematic)', drawn(SVG.fundusDr), {
@@ -643,15 +958,15 @@
       specimens: [
         specimen('c-nsr', 'Normal sinus rhythm (schematic)', drawn(SVG.ecgNormal), {
           pins: [
-            { id: 'a', x: 18, y: 46, label: 'P wave', detail: 'The small bump of atrial depolarization before each QRS.' },
-            { id: 'b', x: 31, y: 28, label: 'QRS complex', detail: 'The tall narrow spike of ventricular depolarization.' },
-            { id: 'c', x: 46, y: 44, label: 'T wave', detail: 'The broader bump of ventricular repolarization after the QRS.' }
+            { id: 'a', x: 41, y: 60.6, label: 'P wave', detail: 'The small rounded bump of atrial depolarization before each QRS. The PR segment is the flat line that follows it.' },
+            { id: 'b', x: 44, y: 32.5, label: 'QRS complex', detail: 'The tall narrow spike of ventricular depolarization. One small square is 1 mm.' },
+            { id: 'c', x: 48.6, y: 55, label: 'T wave', detail: 'The broader asymmetric bump of ventricular repolarization. The ST segment between QRS and T is isoelectric.' }
           ]
         }),
         specimen('c-af', 'Atrial fibrillation (schematic)', drawn(SVG.ecgAfib), {
           pins: [
-            { id: 'a', x: 30, y: 14, label: 'Fibrillatory baseline', detail: 'An undulating line with no discrete P wave.' },
-            { id: 'b', x: 12, y: 42, label: 'Irregular QRS', detail: 'Ventricular spikes separated by unequal intervals.' }
+            { id: 'a', x: 75, y: 62, label: 'Fibrillatory baseline', detail: 'Fine irregular undulations of the baseline itself, with no discrete P wave.' },
+            { id: 'b', x: 24, y: 32.5, label: 'Irregular QRS', detail: 'Ventricular spikes of one morphology, separated by unequal R-R intervals.' }
           ],
           vignette: {
             stem: 'An older adult has palpitations. The pulse is irregularly irregular, and the tracing has no distinct P waves.',
@@ -667,7 +982,7 @@
         }),
         specimen('c-stemi', 'Anterior ST elevation (schematic)', drawn(SVG.ecgStemi), {
           pins: [
-            { id: 'a', x: 65, y: 40, label: 'Elevated ST segment', detail: 'After the QRS, the tracing stays above the baseline instead of returning to it. Contiguous anterior leads suggest LAD occlusion.' }
+            { id: 'a', x: 48, y: 43.5, label: 'Elevated ST segment', detail: 'In V3 the J point sits about 3 mm above the baseline and the ST segment is convex as it merges into a tall T wave. The same pattern in neighboring precordial leads is an anterior STEMI.' }
           ]
         })
       ],
@@ -721,9 +1036,9 @@
         specimen('a-heart', 'Heart — anterior surface (schematic)', drawn(SVG.heartAnt), {
           caption: 'Anterior view. R marks the patient right, on the viewer left. The large central chamber is the sternocostal surface. No chamber names are printed on the drawing.',
           pins: [
-            { id: 'a', x: 46, y: 60, label: 'Right ventricle', detail: 'Forms most of the anterior (sternocostal) surface.' },
-            { id: 'b', x: 68, y: 68, label: 'Left ventricle', detail: 'Forms the left border and the apex, on the viewer right.' },
-            { id: 'c', x: 50, y: 18, label: 'Aorta', detail: 'The great vessel leaving the top of the heart.' }
+            { id: 'a', x: 48, y: 62, label: 'Right ventricle', detail: 'Forms most of the anterior (sternocostal) surface.' },
+            { id: 'b', x: 72, y: 72, label: 'Left ventricle', detail: 'Forms the left border and the apex, on the viewer right.' },
+            { id: 'c', x: 46, y: 22, label: 'Aorta', detail: 'The ascending aorta rises and arches up and back, with the brachiocephalic, left carotid, and left subclavian branches.' }
           ],
           vignette: {
             stem: 'A stab wound at the left sternal border, in the fourth intercostal space, enters the heart.',
@@ -768,7 +1083,7 @@
         specimen('g-pyloric', 'Gastric outlet — thick pyloric muscle (schematic)', drawn(SVG.pyloric), {
           caption: 'Schematic gross specimen. The pin is in the thick muscle ring, not in the central lumen. The diagnosis is not printed on the drawing.',
           pins: [
-            { id: 'a', x: 72, y: 40, label: 'Thick pyloric muscle', detail: 'A hypertrophied pyloric ring. Infants 3 to 12 weeks old can present with projectile nonbilious vomiting and a palpable olive.' }
+            { id: 'a', x: 60, y: 40, label: 'Thick pyloric muscle', detail: 'Hypertrophied circular muscle elongates the pyloric channel into a string-like lumen. Infants 3 to 12 weeks old can present with projectile nonbilious vomiting and a palpable olive.' }
           ],
           vignette: {
             stem: 'A 6-week-old infant has projectile nonbilious vomiting after feeds and a hypochloremic metabolic alkalosis. The gross diagram is shown.',
@@ -800,17 +1115,17 @@
         specimen('b-sag', 'Median sagittal brain (schematic)', drawn(SVG.brainSag), {
           caption: 'Schematic median section. Frontal is to the left of the drawing and the cerebellum is posterior, on the right.',
           pins: [
-            { id: 'a', x: 48, y: 30, label: 'Corpus callosum', detail: 'The arched commissure above the thalamus.' },
-            { id: 'b', x: 46, y: 48, label: 'Thalamus', detail: 'Deep gray matter below the corpus callosum and above the brainstem.' },
-            { id: 'c', x: 74, y: 62, label: 'Cerebellum', detail: 'Posterior fossa structure with folia, behind the brainstem on this view.' }
+            { id: 'a', x: 48, y: 31, label: 'Corpus callosum', detail: 'The arched commissure above the thalamus. Genu is anterior, splenium posterior.' },
+            { id: 'b', x: 54, y: 46, label: 'Thalamus', detail: 'Deep gray matter below the corpus callosum and above the brainstem.' },
+            { id: 'c', x: 80, y: 70, label: 'Cerebellum', detail: 'Posterior fossa structure with an arbor vitae, below the tentorium and behind the brainstem.' }
           ]
         }),
         specimen('b-coronal', 'Coronal section — deep gray (schematic)', drawn(SVG.brainCoronal), {
           caption: 'Coronal schematic. Paired thalami flank a narrow third ventricle. Lateral ventricles are the CSF spaces above them.',
           pins: [
-            { id: 'a', x: 36, y: 56, label: 'Thalamus', detail: 'Paired deep gray beside the third ventricle. It relays sensory pathways to the cortex.' },
-            { id: 'b', x: 64, y: 56, label: 'Opposite thalamus', detail: 'The matching nucleus on the other side of the midline ventricle.' },
-            { id: 'c', x: 50, y: 80, label: 'Midbrain', detail: 'The brainstem at the bottom of this coronal cut.' }
+            { id: 'a', x: 45, y: 50, label: 'Thalamus', detail: 'Paired deep gray beside the third ventricle. It relays sensory pathways to the cortex.' },
+            { id: 'b', x: 55, y: 50, label: 'Opposite thalamus', detail: 'The matching nucleus on the other side of the midline ventricle.' },
+            { id: 'c', x: 30, y: 50, label: 'Putamen', detail: 'The lateral part of the lentiform nucleus. The paler globus pallidus sits medial to it, with the internal capsule between the lentiform and the thalamus.' }
           ],
           vignette: {
             stem: 'Sudden loss of pain and temperature sensation on the opposite side of the body, with strength largely preserved.',
@@ -827,13 +1142,13 @@
         specimen('b-vent', 'Coronal section — ventricles (schematic)', drawn(SVG.brainCoronal), {
           caption: 'Same coronal plane, with pins on CSF spaces rather than on the thalami.',
           pins: [
-            { id: 'a', x: 34, y: 32, label: 'Lateral ventricle', detail: 'The CSF space in the cerebral hemisphere, above the thalamus on this cut.' },
-            { id: 'b', x: 50, y: 50, label: 'Third ventricle', detail: 'The midline slit between the thalami. It drains through the cerebral aqueduct.' }
+            { id: 'a', x: 44, y: 38, label: 'Lateral ventricle', detail: 'The CSF space in the cerebral hemisphere, just under the corpus callosum on this cut.' },
+            { id: 'b', x: 50, y: 51, label: 'Third ventricle', detail: 'The midline slit between the thalami. It drains through the cerebral aqueduct.' }
           ]
         })
       ],
       compares: [
-        ['b-sag', 'b-coronal', 'Sagittal section versus coronal section', 'The sagittal diagram shows corpus callosum, thalamus, and cerebellum in the midline plane. The coronal diagram shows paired thalami, both lateral ventricles, and the third ventricle.']
+        ['b-sag', 'b-coronal', 'Sagittal section versus coronal section', 'The sagittal diagram shows the corpus callosum, thalamus, and the cerebellum below the tentorium. The coronal diagram shows paired thalami, lateral ventricles under the corpus callosum, the third ventricle, and the lentiform nucleus.']
       ]
     }
   };
