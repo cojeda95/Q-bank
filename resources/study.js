@@ -242,6 +242,14 @@ function quickFive(retry){
   const pool=items.slice();
   return Array.from({length:n},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0]);
  }
+ function ready(list){return (list||[]).some(x=>typeof x.render==='function');}
+ // Stubs from the library metadata sit on window.labCases / labPairs until the
+ // activity scripts load. Retry and New five must draw in the same turn once they have.
+ if(!(ready(window.labCases)&&ready(window.labPairs))){
+  Promise.all([loadScript('lab-cases.js'),loadScript('lab-pairs.js')]).then(()=>quickFive(retry));
+  return;
+ }
+ if(location.hash!=='#quick-five')return;
  const cases=sample(window.labCases,3),pairs=sample(window.labPairs,2);
  const deck=retry||[cases[0],pairs[0],cases[1],pairs[1],cases[2]].map(item=>({item,variant:Math.floor(Math.random()*2)}));
  const missed=[];
