@@ -194,7 +194,7 @@
     { id: "cervical", name: "Cervical spine", at: "c7", face: "back", yaw: Math.PI,
       text: "The atlantoaxial joint is tested in rotation and accounts for about half of cervical rotation. C2 through C6 couple sidebending and rotation to the same side whether the neck is flexed, neutral, or extended. C7 has thoracic-type inferior facets and tends to follow Fryette. Head and neck sympathetics come from about T1 to T4 and climb the cervical chain. Most posterior Chapman points for the head and neck sit on C1 or C2." },
     { id: "thorax", name: "Thorax and ribs", at: "t7", face: "back", yaw: Math.PI * 0.92,
-      text: "Foundations describes ribs 2 to 4 as mostly pump handle (the chest deepens), 5 to 7 as mixed, 8 to 10 as mostly bucket handle (the chest widens), and 11 to 12 as caliper. An inhaled rib stops first on exhalation. An exhaled rib stops first on inhalation. The key rib is the bottom of an inhaled group and the top of an exhaled group (BITE). The sympathetic trunk lies just in front of the rib heads. Rib raising briefly stimulates sympathetic firing, then lowers it; a long hold inhibits. Open the thoracic inlet, T1 and the first ribs and the manubrium, before a lymphatic pump." },
+      text: "On boards, ribs 1 to 5 are pump handle (the chest deepens), ribs 6 to 10 are bucket handle (the chest widens), and ribs 11 to 12 are caliper. An inhaled rib stops first on exhalation. An exhaled rib stops first on inhalation. The key rib is the bottom of an inhaled group and the top of an exhaled group (BITE). The sympathetic trunk lies just in front of the rib heads. Rib raising briefly stimulates sympathetic firing, then lowers it; a long hold inhibits. Open the thoracic inlet, T1 and the first ribs and the manubrium, before a lymphatic pump." },
     { id: "lumbar", name: "Lumbar spine", at: "l3", face: "back", yaw: Math.PI,
       text: "In the neutral thoracic and lumbar spine, sidebending and rotation go to opposite sides, usually as a group, with rotation toward the convexity (Type I). A single flexed or extended segment couples them to the same side (Type II). Segments are named for ease: L5 F RR SR is flexed, rotated right, sidebent right. An extended Type II segment can be the mark of a viscerosomatic reflex. In psoas syndrome the key lesion is an L1 or L2 flexed segment rotated toward the tight psoas. Treat that segment or the lower findings return. Acute spasm prefers cold, not heat. Do not use HVLA at an acute disc with radicular pain, a fracture, metastasis, or infection." },
     { id: "pelvis", name: "Sacrum and pelvis", at: "sac", face: "back", yaw: Math.PI * 0.85,
@@ -392,7 +392,7 @@
     { id: "beth", view: "ant", x: 40, y: 34, organ: "BETH: bronchi, esophagus, thyroid, and heart",
       loc: "2nd intercostal space beside the sternum",
       post: "Posterior points cluster at T2 to T3. The heart is often left-sided, T2-T3 intertransverse (Osmosis often says the T3 transverse process).",
-      pearl: "Four organs share this anterior neighborhood. The history and the posterior point separate them. Chest pressure requires clinical assessment regardless of point tenderness." },
+      pearl: "Four organs share this anterior neighborhood. The history and the posterior point separate them. Chest pressure requires clinical assessment even when the point is tender." },
     { id: "lungU", view: "ant", x: 63, y: 41, organ: "Upper lung",
       loc: "3rd intercostal space",
       post: "T3-T4 intertransverse spaces.",
@@ -400,7 +400,7 @@
     { id: "lungL", view: "ant", x: 37, y: 47, organ: "Lower lung",
       loc: "4th intercostal space beside the sternum",
       post: "T4-T5 intertransverse spaces.",
-      pearl: "Do not swap this with the heart point one space above, or with the stomach point one space below on the left." },
+      pearl: "Do not swap this with the upper lung point one space above (3rd intercostal space), the heart point two spaces above (2nd intercostal space), or the stomach point one space below on the left." },
     { id: "stomach", view: "ant", x: 34, y: 54, organ: "Stomach acidity",
       loc: "Left 5th intercostal space, midclavicular line toward the sternum",
       post: "Left T5-T6 intertransverse spaces. Peristalsis is the left 6th intercostal space, T6-T7. The pylorus is on the sternum, posterior at the T10 tip and 10th rib (Osmosis often says T9).",
@@ -1823,7 +1823,7 @@
         { q: "Rib raising held on the order of 90 seconds, rather than a brief 30, is used to:",
           choices: ["Inhibit facilitated sympathetic tone", "Replace the antibiotic", "Thrust an inhaled rib through its barrier", "Produce a sustained rise in sympathetic tone"],
           answer: 0,
-          why: "A short rib raising can stimulate the chain. A longer hold inhibits it. That is the point in a facilitated upper thorax. OMT in pneumonia is an adjunct. The MOPSE trial (Noll and colleagues, JAOA, 2010) reported a shorter hospital stay when OMT was added to usual care in older adults. Antibiotics stay first. She is stable, so this is not an absolute contraindication. HVLA is unnecessary for the plan above." }
+          why: "A short rib raising can stimulate the chain. A longer hold inhibits it. That is the point in a facilitated upper thorax. OMT in pneumonia is an adjunct. The MOPSE trial (Noll and colleagues, 2010) found no length-of-stay difference in the intention-to-treat analysis when OMT was added to usual care in older adults. Only the per-protocol analysis showed a shorter stay. Antibiotics stay first. She is stable, so this is not an absolute contraindication. HVLA is unnecessary for the plan above." }
       ] }
   ];
 

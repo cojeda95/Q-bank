@@ -155,6 +155,9 @@ try:
         sets = {}
         for kind,n in (("visual",205),("static",190)):
             page.goto(server.base+"resources/"+kind+"-lesion-atlas.html")
+            # Tiles are painted by atlas-library.js after the large home script. At 390px that
+            # can finish after load, so wait for the full set (205 visual + 190 static = 395).
+            page.wait("document.querySelectorAll('.tile').length==="+str(n)+" && (document.querySelector('#count')||{}).textContent.indexOf('"+str(n)+" of')===0", timeout=20)
             sets[kind]=set(page.js("Array.from(document.querySelectorAll('.tile'),a=>a.hash.slice(1))"))
             assert len(sets[kind]) == n
             assert page.js("document.documentElement.scrollWidth<=innerWidth")

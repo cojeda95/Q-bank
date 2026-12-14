@@ -745,7 +745,7 @@
             { id: 'c', x: 42, y: 66, label: 'Pulmonary vein', detail: 'The veins are the most inferior hilar structures.' }
           ]
         }),
-        specimen('a-mi', 'Myocardial infarction — illustration', { file: 'Blausen_0463_HeartAttack.png', credit: CREDIT.blausen }, {
+        specimen('a-mi', 'Myocardial infarction — illustration', { file: 'Blausen_0463_HeartAttack.jpg', credit: CREDIT.blausen }, {
           caption: 'Licensed illustration. The magnified inset shows coronary occlusion and injured muscle. The pin is on that injured muscle, not on the yellow caption.',
           pins: [
             { id: 'a', x: 66, y: 22, label: 'Injured myocardium', detail: 'The inset shows muscle damage downstream of a coronary occlusion. Anterior infarcts are often in the LAD territory.' }
@@ -760,7 +760,7 @@
       title: 'Gross Pathology',
       subtitle: 'An infarct illustration, a gastric-outlet schematic, and a clinical skin photograph.',
       specimens: [
-        specimen('g-mi', 'Myocardial infarction (illustration)', { file: 'Blausen_0463_HeartAttack.png', credit: CREDIT.blausen }, {
+        specimen('g-mi', 'Myocardial infarction (illustration)', { file: 'Blausen_0463_HeartAttack.jpg', credit: CREDIT.blausen }, {
           pins: [
             { id: 'a', x: 66, y: 22, label: 'Infarct in the inset', detail: 'The callout shows muscle injury beyond a blocked coronary artery. Complications include arrhythmia, rupture, and shock.' }
           ]
