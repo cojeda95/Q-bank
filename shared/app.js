@@ -5473,19 +5473,29 @@ function renderStudySheet() {
   document.getElementById('printBtn').addEventListener('click', () => window.print());
 }
 
-/* Arrow keys move between questions. Right is Next, and on an unanswered question
-   that skips — the same button, so nothing is recorded. Left is Previous.
-   Search uses Up/Down. Arrows inside a text field are left alone. */
-(function bindQuizNavKeys() {
+(function bindQuizKeys() {
+  const byId = id => () => document.getElementById(id);
+  const choices = {};
+  ['A', 'B', 'C', 'D', 'E'].forEach((L, i) => {
+    choices[L] = choices[L.toLowerCase()] = choices[i + 1] = () => main.querySelector(`.choice[data-letter="${L}"]`);
+  });
+  const always = { ArrowRight: byId('nextBtn'), ArrowLeft: byId('prevBtn'), f: byId('flagBtn'), F: byId('flagBtn') };
+  const open = { ...always, ...choices };
+  const done = { ...always, Enter: byId('nextBtn') };
+  const answered = () => !!main.querySelector('.feedback-banner')
+    || !main.querySelector('.choice[data-letter]:not(:disabled)');
+  const examPicked = () => !!main.querySelector('.choice.selected') && !main.querySelector('.confidence-prompt');
   document.addEventListener('keydown', e => {
-    if (e.repeat || e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    if (e.repeat || e.isComposing || e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
     const t = e.target;
-    if (t && t.closest && t.closest('input, textarea, select, [contenteditable="true"]')) return;
-    const btn = document.getElementById(e.key === 'ArrowRight' ? 'nextBtn' : 'prevBtn');
-    if (!btn || btn.disabled || (main && !main.contains(btn))) return;
+    if (t && t.closest && (t.closest('input, textarea, select, [contenteditable="true"]')
+      || (e.key === 'Enter' && t.closest('a[href], button, [role="button"]')))) return;
+    if (!main.querySelector('.choice[data-letter]')) return;
+    const map = answered() || (e.key === 'Enter' && examPicked()) ? done : open;
+    const find = map[e.key], el = find && find();
+    if (!el || el.disabled || !main.contains(el)) return;
     e.preventDefault();
-    btn.click();
+    el.click();
   });
 })();
 

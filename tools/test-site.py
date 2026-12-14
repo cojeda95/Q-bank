@@ -32,7 +32,10 @@ It serves the repo on a free local port (http.server in a thread), launches head
             #flagged wait ("Loading questions…"); let through, #flagged has every flagged question (3 parts), every part
             arrives, and the first visit saves page + manifest + parts for offline use;
             skip: Next before an answer records nothing (practice, review, flagged, and a timed exam); the summary
-            and exam submit show blanks as unanswered and leave them out of the percent
+            and exam submit show blanks as unanswered and leave them out of the percent;
+            keys (real key presses): A–E / 1–5 pick (2 is still B under the confidence prompt), Enter answers nothing
+            there but goes on after an answer, F flags, typing in a field picks nothing — practice, exam, flagged,
+            review and #q/<id>
   atlas     every map opens via #<id> and draws its SVG with no errors; every moving map loads its drawing, then every
             switch option (data-dyn="o:<sw>:<key>") and toggle is clicked: the state applies, the readouts row renders,
             no errors
@@ -1712,6 +1715,124 @@ def test_skip(C):
     record(S, "total", True, "", time.time() - t0)
 
 
+def press(p, key):
+    """One real key press (CDP Input: a trusted event, so Enter on a focused button still activates it)."""
+    code, vk, text = ("Enter", 13, "\r") if key == "Enter" else (("Digit" if key.isdigit() else "Key") + key.upper(), ord(key.upper()), key)
+    p.cmd("Input.dispatchKeyEvent", type="keyDown", key=key, code=code, windowsVirtualKeyCode=vk, text=text)
+    p.cmd("Input.dispatchKeyEvent", type="keyUp", key=key, code=code, windowsVirtualKeyCode=vk)
+
+
+def test_keys(C):
+    S, t0 = "keys", time.time()
+    p = C.page(isolated=True)
+    STATE = r"""(async () => { await __T.frame();
+      const sel = document.querySelector('.choice.selected'), fl = document.getElementById('flagBtn'), a = document.activeElement;
+      const q = session.questions[session.index];
+      return {i: session.index, sel: sel ? sel.dataset.letter : null, conf: !!document.querySelector('.confidence-prompt'),
+        fb: !!document.querySelector('.feedback-banner'), rec: session.records ? session.records[session.index] : null,
+        ans: session.answers ? session.answers[session.index] : null, n: loadAttempts().length,
+        flagBtn: fl ? fl.classList.contains('flagged') : null, flagged: isFlagged(q.id),
+        focus: a ? (a.id || a.className || a.tagName) : ''}; })()"""
+    read = lambda: p.js(STATE)
+    blur = lambda: p.js("document.activeElement && document.activeElement.blur && document.activeElement.blur(), 1")
+    try:
+        p.goto(C.server.base + "gastro/index.html")
+        p.wait("typeof DATA!=='undefined' && DATA && document.querySelectorAll('.exam-card').length", timeout=20)
+        p.js("loadAllQuestions().then(() => 1)", timeout=30)
+        sdl = p.js("""(()=>{ for (const e of DATA.exams) for (const s of e.sdls)
+            if (s.questions.filter(q => q.batch !== 3 && q.batch !== 4 && q.batch !== 5 && q.stem && q.correct).length >= 3) return s.sdlNumber;
+          return null; })()""")
+        if not sdl:
+            record(S, "keys", False, "no SDL with 3 questions")
+            return
+        p.js("location.hash='practice/%d/all/new'" % sdl)
+        p.wait("typeof session!=='undefined' && session && session.mode==='practice' && document.querySelectorAll('.choice[data-letter]').length", timeout=20)
+
+        s0 = read(); blur()
+        press(p, "a"); a = read()
+        record(S, "practice: A picks A", a["sel"] == "A" and a["conf"] and a["rec"] is None, json.dumps(a))
+        press(p, "2"); b = read()
+        record(S, "practice: 2 picks B while the confidence prompt is up", b["sel"] == "B" and b["conf"] and b["rec"] is None and b["n"] == s0["n"],
+               "focus was on %s" % a["focus"] if b["sel"] == "B" else json.dumps(b))
+        blur(); press(p, "Enter"); e = read()
+        record(S, "practice: Enter while the confidence prompt is up answers nothing",
+               e["sel"] == "B" and e["conf"] and not e["fb"] and e["rec"] is None and e["n"] == s0["n"], json.dumps(e))
+        p.js("document.getElementById('confConfident').focus(), 1"); press(p, "Enter"); ans = read()
+        record(S, "practice: Enter on the focused Confident button answers",
+               ans["fb"] and (ans["rec"] or {}).get("letter") == "B" and ans["rec"]["confidence"] == "confident" and ans["n"] == s0["n"] + 1, json.dumps(ans))
+        press(p, "Enter"); nx = read()
+        record(S, "practice: Enter after the answer goes to the next question",
+               nx["i"] == 1 and nx["rec"] is None and not nx["fb"] and nx["n"] == s0["n"] + 1, "focus was on %s; %s" % (ans["focus"], json.dumps(nx)))
+        press(p, "f"); f1 = read(); press(p, "f"); f2 = read()
+        record(S, "practice: F flags, F again unflags",
+               nx["flagBtn"] is False and f1["flagBtn"] and f1["flagged"] and f2["flagBtn"] is False and not f2["flagged"] and f2["i"] == 1,
+               json.dumps([nx["flagBtn"], f1["flagBtn"], f2["flagBtn"]]))
+        p.js("__T.click('#reportBtn')"); p.wait("document.getElementById('rfNote')", timeout=5)
+        p.js("document.getElementById('rfNote').focus(), 1")
+        for k in ("a", "2", "f"): press(p, k)
+        t = read(); note = p.js("document.getElementById('rfNote').value")
+        record(S, "practice: typing in a text field picks nothing",
+               note == "a2f" and t["sel"] is None and not t["conf"] and not t["flagged"] and t["i"] == 1, "note %r; %s" % (note, json.dumps(t)))
+        C.shot(p, "keys-practice")
+
+        BANK = """const f = findSdl(%d); window.__bank = session.questions.slice(0, 2)
+            .map(q => Object.assign({}, q, {sdlNumber: f.sdl.sdlNumber, sdlTitle: f.sdl.title, examNumber: f.examNumber}));""" % sdl
+        p.js("(()=>{ %s return 1; })()" % BANK)
+        p.js("""(()=>{ saveSettings(Object.assign(loadSettings(), {examInstantFeedback: true}));
+          beginExamSession(findSdl(%d).examNumber, __bank, {timed: false}); return 1; })()""" % sdl)
+        p.wait("session.mode==='exam' && document.querySelectorAll('.choice[data-letter]').length", timeout=5)
+        blur()
+        press(p, "b"); x1 = read()
+        press(p, "Enter"); x2 = read()
+        press(p, "1"); x3 = read()
+        press(p, "f"); x4 = read(); press(p, "f"); x5 = read()
+        ok = (x1["ans"] == "B" and x1["fb"] and x1["i"] == 0 and x2["i"] == 1 and not x2["fb"] and x3["ans"] == "A"
+              and x4["flagged"] != x3["flagged"] and x5["flagged"] == x3["flagged"])
+        record(S, "exam (instant feedback): B answers, Enter goes on, 1 answers, F flags", ok, json.dumps([x1, x2, x3, x4]) if not ok else "")
+        p.js("""(()=>{ saveSettings(Object.assign(loadSettings(), {examInstantFeedback: false}));
+          beginExamSession(findSdl(%d).examNumber, __bank, {timed: false}); return 1; })()""" % sdl)
+        p.wait("session.mode==='exam' && document.querySelectorAll('.choice[data-letter]:not([disabled])').length && !document.querySelector('.feedback-banner')", timeout=5)
+        blur()
+        press(p, "b"); y1 = read()
+        blur(); press(p, "Enter"); y2 = read()
+        ok = y1["ans"] == "B" and not y1["fb"] and y1["i"] == 0 and y2["i"] == 1 and y2["ans"] is None
+        record(S, "exam: B picks, Enter goes to the next question", ok, json.dumps([y1, y2]) if not ok else "")
+        p.js("saveSettings(Object.assign(loadSettings(), {examInstantFeedback: false})), 1")
+
+        views = (
+            ("flagged review", "session = {mode: 'flagged', questions: __bank, index: 0, records: [null, null], pendingLetter: null}; renderFlaggedQuestion();", True),
+            ("review queue", "session = {mode: 'review', queueLabel: 'Review', questions: __bank, index: 0, records: [null, null], pendingLetter: null}; renderReviewQuestion();", True),
+            ("#q/<id>", "location.hash = 'q/' + __bank[0].id;", False),
+        )
+        for name, setup, more in views:
+            p.js("(()=>{ %s return 1; })()" % setup)
+            p.wait("session.mode!=='exam' && session.questions[0].id===__bank[0].id && session.questions.length===%d && !session.records[0]"
+                   " && document.querySelectorAll('.choice[data-letter]:not([disabled])').length" % (2 if more else 1), timeout=10)
+            blur(); v0 = read()
+            press(p, "b"); v1 = read()
+            press(p, "1"); v2 = read()
+            blur(); press(p, "Enter"); v3 = read()
+            p.js("document.getElementById('confConfident').focus(), 1"); press(p, "Enter"); v4 = read()
+            if more: press(p, "Enter")
+            v5 = read()
+            press(p, "f"); v6 = read(); press(p, "f"); v7 = read()
+            ok = (v1["sel"] == "B" and v1["conf"] and v2["sel"] == "A" and v2["conf"] and v2["rec"] is None
+                  and v3["conf"] and v3["rec"] is None and v3["n"] == v0["n"]
+                  and v4["fb"] and (v4["rec"] or {}).get("letter") == "A" and v4["rec"]["confidence"] == "confident" and v4["n"] == v0["n"] + 1
+                  and v5["i"] == (1 if more else 0) and v6["flagged"] != v5["flagged"] and v7["flagged"] == v5["flagged"])
+            record(S, "%s: B, then 1, pick; Enter waits for Confident%s; F flags" % (name, ", then goes on" if more else ""), ok,
+                   json.dumps([v1, v2, v3, v4, v5, v6]) if not ok else "")
+        C.shot(p, "keys-q")
+        errs = p.take_errors()
+        record(S, "keys: no console errors", not errs, fmt_errs(errs))
+    except Exception as e:
+        record(S, "keys (run)", False, "%s" % e)
+        if VERBOSE: traceback.print_exc()
+    finally:
+        p.close()
+    record(S, "total", True, "", time.time() - t0)
+
+
 def navigator_ok(r):
     return isinstance(r, dict) and r.get("scope")
 
@@ -1810,6 +1931,7 @@ def main():
             if "hub" in only and "blocks" in only and WEAK_BLOCK in blocks: test_weakspots(C)
             if "blocks" in only: test_split(C)
             if "blocks" in only: test_skip(C)
+            if "blocks" in only: test_keys(C)
             if "atlas" in only:
                 failed = [r for r in RESULTS if r[0] == "atlas" and r[1].startswith("map ") and r[2] == "FAIL"]
                 record("atlas", "every map opens + renders; moving maps: every switch", not failed and stats["maps"] == len(ids),
