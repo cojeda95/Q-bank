@@ -200,10 +200,11 @@ service cloud.firestore {
     function validBlock(docId, d) {
       let block = blockName(docId);
       // Keys are built from that same block, so a neuro_* field cannot be
-      // written onto syncs/{PIN}_cardio (and atlas cannot be overwritten
+      // written onto syncs/{PIN}_cardio (and atlas/study cannot be overwritten
       // with block-shaped fields).
       return syncBlock(block)
         && !isAtlasDoc(docId)
+        && !isStudyDoc(docId)
         && d.keys().hasOnly([
           block + '_flags_v1', block + '_progress_v1', block + '_attempts_v1',
           block + '_settings_v1', '_updatedAt'
@@ -222,18 +223,28 @@ service cloud.firestore {
         && d._updatedAt is timestamp
         && jsonBlob(d['mla-progress']);
     }
+    function validStudy(d) {
+      return d.keys().hasOnly(['study-data', '_updatedAt'])
+        && d.keys().hasAll(['study-data', '_updatedAt'])
+        && d._updatedAt is timestamp
+        && jsonBlob(d['study-data']);
+    }
     // Doc id is {PIN}_{block}. The block half is blockNameOk, including the
-    // 30-character cap. syncs/{PIN}_atlas stays the Lesion Atlas document.
+    // 30-character cap. syncs/{PIN}_atlas and syncs/{PIN}_study stay separate docs.
     function isBlockDoc(docId) {
       return docId.matches('^[A-Z0-9]{6}_[a-z][a-z0-9]*(_[a-z0-9]+)*$')
         && syncBlock(blockName(docId))
-        && !isAtlasDoc(docId);
+        && !isAtlasDoc(docId)
+        && !isStudyDoc(docId);
     }
     function isAtlasDoc(docId) {
       return docId.matches('^[A-Z0-9]{6}_atlas$');
     }
+    function isStudyDoc(docId) {
+      return docId.matches('^[A-Z0-9]{6}_study$');
+    }
     function isProgressId(docId) {
-      return pinOk(docId) || isBlockDoc(docId) || isAtlasDoc(docId);
+      return pinOk(docId) || isBlockDoc(docId) || isAtlasDoc(docId) || isStudyDoc(docId);
     }
     function validProgress(docId) {
       let d = request.resource.data;
@@ -241,6 +252,7 @@ service cloud.firestore {
         (pinOk(docId) && validLegacy(d))
         || (isBlockDoc(docId) && validBlock(docId, d))
         || (isAtlasDoc(docId) && validAtlas(d))
+        || (isStudyDoc(docId) && validStudy(d))
       );
     }
     function isReportId(docId) {

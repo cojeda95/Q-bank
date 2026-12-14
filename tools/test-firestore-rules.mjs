@@ -96,6 +96,12 @@ async function main() {
   await expectStatus('atlas doc', 'PATCH', `${docs}/syncs/${pin}_atlas`, {
     fields: { 'mla-progress': S('{"rev":{}}'), _updatedAt: { timestampValue: ts() } },
   }, 200);
+  await expectStatus('study doc', 'PATCH', `${docs}/syncs/${pin}_study`, {
+    fields: { 'study-data': S('{"gastro_notes_v1":{"q1":"note"}}'), _updatedAt: { timestampValue: ts() } },
+  }, 200);
+  await expectStatus('study doc bad field denied', 'PATCH', `${docs}/syncs/${pin}_study`, {
+    fields: { evil: S('{}'), _updatedAt: { timestampValue: ts() } },
+  }, 403);
   await expectStatus('legacy marker', 'PATCH', `${docs}/syncs/${pin}`, {
     fields: { _migratedAt: { timestampValue: ts() } },
   }, 200);

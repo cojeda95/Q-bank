@@ -62,6 +62,14 @@ const SUFFIXES = ['flags_v1', 'progress_v1', 'attempts_v1', 'settings_v1'];
 // its own cloud document, syncs/{PIN}_atlas.
 const ATLAS_KEY = 'mla-progress';
 const ATLAS_DOC = 'atlas';
+// Question notes, stem highlights, Study Lab state, and exam dates sync in
+// syncs/{PIN}_study under a single JSON map field (`study-data`).
+const EXTRA_BLOCK_KEY_RE = /^(critical_care|research_final|geriatrics|omm_final|endocrine|research|obgyn|gastro|nephro|neuro|ortho|psych|rheum|peds|eent|pulm|omm|em)_(notes|highlights)_v1$/;
+const EXTRA_SUFFIXES = ['notes_v1', 'highlights_v1'];
+const STUDY_GLOBAL_KEYS = ['study-due', 'study-recent', 'study-favorites', 'study-confusions', 'study-rounds', 'lp-phys-scores-v1', 'qhub-examdates'];
+const STUDY_DOC = 'study';
+const STUDY_FIELD = 'study-data';
+let studyRulesBlocked = false;
 const LS_PIN = 'qbank_sync_pin';
 const LS_LAST_SYNC = 'qbank_sync_last';
 // Missing key means on. '0' is the off switch for this device.
@@ -97,10 +105,18 @@ const syncCounts = { gets: 0, writes: 0 };
 let lifecycleBound = false;
 let storageHooked = false;
 
+function studySyncKeys() {
+  const keys = [];
+  BLOCK_KEYS.forEach(b => EXTRA_SUFFIXES.forEach(s => keys.push(`${b}_${s}`)));
+  STUDY_GLOBAL_KEYS.forEach(k => keys.push(k));
+  return keys;
+}
+
 function allSyncKeys() {
   const keys = [];
   BLOCK_KEYS.forEach(b => SUFFIXES.forEach(s => keys.push(`${b}_${s}`)));
   keys.push(ATLAS_KEY);
+  studySyncKeys().forEach(k => keys.push(k));
   return keys;
 }
 
@@ -253,6 +269,146 @@ function mergeAtlas(a, b) {
   return out;
 }
 
+function mergeNotesMap(a, b) {
+  const out = {};
+  [a, b].forEach(src => {
+    if (!src || typeof src !== 'object' || Array.isArray(src)) return;
+    Object.keys(src).forEach(qid => {
+      const v = typeof src[qid] === 'string' ? src[qid] : '';
+      if (!v.trim()) return;
+      if (!(qid in out)) out[qid] = v;
+      else if (out[qid] !== v) {
+        if (v.length > out[qid].length || (v.length === out[qid].length && v > out[qid])) out[qid] = v;
+      }
+    });
+  });
+  return out;
+}
+
+function mergeHighlightsMap(a, b) {
+  const out = {};
+  const add = (src) => {
+    if (!src || typeof src !== 'object' || Array.isArray(src)) return;
+    Object.keys(src).forEach(qid => {
+      const arr = Array.isArray(src[qid]) ? src[qid] : [];
+      arr.forEach(r => {
+        if (!Array.isArray(r) || r.length !== 2) return;
+        const s = Number(r[0]), e = Number(r[1]);
+        if (!Number.isInteger(s) || !Number.isInteger(e) || e <= s) return;
+        (out[qid] = out[qid] || []).push([s, e]);
+      });
+    });
+  };
+  add(a); add(b);
+  Object.keys(out).forEach(qid => {
+    const sorted = out[qid].sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+    const merged = [];
+    sorted.forEach(([s, e]) => {
+      if (!merged.length || s > merged[merged.length - 1][1]) merged.push([s, e]);
+      else merged[merged.length - 1][1] = Math.max(merged[merged.length - 1][1], e);
+    });
+    out[qid] = merged;
+  });
+  return out;
+}
+
+function mergeStudyKey(key, localVal, remoteVal) {
+  if (key.endsWith('_notes_v1')) return mergeNotesMap(localVal, remoteVal);
+  if (key.endsWith('_highlights_v1')) return mergeHighlightsMap(localVal, remoteVal);
+  if (key === 'study-favorites' || key === 'study-recent') {
+    const out = [], seen = new Set();
+    [].concat(Array.isArray(localVal) ? localVal : [], Array.isArray(remoteVal) ? remoteVal : []).forEach(x => {
+      if (typeof x === 'string' && !seen.has(x)) { seen.add(x); out.push(x); }
+    });
+    return key === 'study-recent' ? out.slice(0, 20) : out;
+  }
+  if (key === 'study-rounds') {
+    const seen = new Set(), out = [];
+    [].concat(Array.isArray(localVal) ? localVal : [], Array.isArray(remoteVal) ? remoteVal : []).forEach(r => {
+      if (!r || typeof r.id !== 'string' || typeof r.ok !== 'boolean' || !Number.isFinite(r.at)) return;
+      const k = `${r.id}|${r.at}`;
+      if (!seen.has(k)) { seen.add(k); out.push({ id: r.id, ok: r.ok, at: r.at }); }
+    });
+    return out.sort((x, y) => y.at - x.at).slice(0, 100);
+  }
+  if (key === 'study-confusions') {
+    const out = {};
+    [localVal, remoteVal].forEach(src => {
+      if (!src || typeof src !== 'object' || Array.isArray(src)) return;
+      Object.keys(src).forEach(k => {
+        const n = Number(src[k]);
+        if (Number.isInteger(n) && n > 0) out[k] = Math.max(out[k] || 0, n);
+      });
+    });
+    return out;
+  }
+  if (key === 'study-due') {
+    const out = {};
+    [localVal, remoteVal].forEach(src => {
+      if (!src || typeof src !== 'object' || Array.isArray(src)) return;
+      Object.keys(src).forEach(k => {
+        const it = src[k];
+        if (!it || typeof it.id !== 'string' || !Number.isFinite(it.at)) return;
+        if (!out[k] || it.at > out[k].at) out[k] = { at: it.at, id: it.id };
+      });
+    });
+    return out;
+  }
+  if (key === 'lp-phys-scores-v1') {
+    const out = {};
+    [localVal, remoteVal].forEach(src => {
+      if (!src || typeof src !== 'object' || Array.isArray(src)) return;
+      Object.keys(src).forEach(k => {
+        const x = src[k];
+        if (!x || !x.done || !Number.isFinite(x.correct) || !Number.isFinite(x.total)) return;
+        if (!out[k] || x.correct > out[k].correct || (x.correct === out[k].correct && x.total > out[k].total)) {
+          out[k] = { done: true, correct: x.correct, total: x.total };
+        }
+      });
+    });
+    return out;
+  }
+  if (key === 'qhub-examdates') {
+    const out = {};
+    [localVal, remoteVal].forEach(src => {
+      if (!src || typeof src !== 'object' || Array.isArray(src)) return;
+      Object.keys(src).forEach(k => {
+        const v = src[k];
+        if (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v)) {
+          if (!out[k] || v > out[k]) out[k] = v;
+        }
+      });
+    });
+    return out;
+  }
+  return remoteVal !== undefined ? remoteVal : localVal;
+}
+
+function mergeStudyBlobs(localBlob, remoteBlob) {
+  const out = {};
+  studySyncKeys().forEach(k => {
+    if (localBlob[k] === undefined && remoteBlob[k] === undefined) return;
+    const lv = safeParse(localBlob[k], undefined);
+    const rv = safeParse(remoteBlob[k], undefined);
+    const m = mergeStudyKey(k, lv, rv);
+    if (m == null) return;
+    if (Array.isArray(m) ? m.length : Object.keys(m).length) out[k] = JSON.stringify(m);
+  });
+  return out;
+}
+
+function cloudStudyBlob(blob) {
+  const map = {};
+  studySyncKeys().forEach(k => {
+    if (blob[k] === undefined) return;
+    const v = safeParse(blob[k], null);
+    if (v && (Array.isArray(v) ? v.length : Object.keys(v).length)) map[k] = v;
+  });
+  if (!Object.keys(map).length) return null;
+  const s = JSON.stringify(map);
+  return utf8Bytes(s) <= DOC_BYTE_BUDGET ? s : null;
+}
+
 // Merge two full blobs (each a map of localStorage-key -> raw JSON string).
 function mergeBlobs(localBlob, remoteBlob, blocks) {
   const out = {};
@@ -270,6 +426,7 @@ function mergeBlobs(localBlob, remoteBlob, blocks) {
   });
   const lAtlas = safeParse(localBlob[ATLAS_KEY], null), rAtlas = safeParse(remoteBlob[ATLAS_KEY], null);
   if (lAtlas || rAtlas) out[ATLAS_KEY] = JSON.stringify(mergeAtlas(lAtlas, rAtlas));
+  if (!blocks) Object.assign(out, mergeStudyBlobs(localBlob, remoteBlob));
   return out;
 }
 
@@ -447,11 +604,31 @@ async function patchDoc(docId, body, updateTime, opts) {
 // progress, so a push knows to empty it.
 async function fetchRemoteBlob(pin, opts) {
   const ids = [pin].concat(BLOCK_KEYS.concat([ATLAS_DOC]).map(b => blockDocId(pin, b)));
-  const docs = await Promise.all(ids.map(id => fetchDoc(id, opts)));
+  const studyId = blockDocId(pin, STUDY_DOC);
+  const docsPromise = Promise.all(ids.map(id => fetchDoc(id, opts)));
+  const studyPromise = fetchDoc(studyId, opts).catch(err => {
+    if (err && err.status === 403) { studyRulesBlocked = true; return null; }
+    throw err;
+  });
+  const [docs, studyDoc] = await Promise.all([docsPromise, studyPromise]);
+  if (studyDoc !== null || !studyRulesBlocked) {
+    // Only reset if fetch succeeded (200 or 404).
+    if (!studyRulesBlocked || studyDoc) studyRulesBlocked = false;
+  }
   const versions = {};
   ids.forEach((id, i) => { versions[id] = (docs[i] && docs[i].updateTime) || null; });
+  versions[studyId] = (studyDoc && studyDoc.updateTime) || null;
   const legacy = fromFirestoreFields(docs[0]);
   const current = Object.assign({}, ...docs.slice(1).map(fromFirestoreFields));
+  if (studyDoc) {
+    const sf = fromFirestoreFields(studyDoc);
+    const parsed = safeParse(sf[STUDY_FIELD], null);
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+      Object.keys(parsed).forEach(k => {
+        if (EXTRA_BLOCK_KEY_RE.test(k) || STUDY_GLOBAL_KEYS.includes(k)) current[k] = JSON.stringify(parsed[k]);
+      });
+    }
+  }
   return { blob: mergeBlobs(legacy, current), hasLegacyData: Object.keys(legacy).length > 0, versions };
 }
 
@@ -467,6 +644,14 @@ async function writeRemoteBlob(pin, blob, clearLegacy, versions, opts) {
   if (atlas && atlas.length > 2) {
     const id = blockDocId(pin, ATLAS_DOC);
     writes.push(patchDoc(id, toFirestoreFields({ [ATLAS_KEY]: atlas }), versions[id], opts));
+  }
+  const studyPayload = cloudStudyBlob(blob);
+  if (studyPayload && !studyRulesBlocked) {
+    const id = blockDocId(pin, STUDY_DOC);
+    writes.push(patchDoc(id, toFirestoreFields({ [STUDY_FIELD]: studyPayload }), versions[id], opts).catch(err => {
+      if (err && err.status === 403) { studyRulesBlocked = true; return; }
+      throw err;
+    }));
   }
   await Promise.all(writes);
   // Only after every block is safely stored: the old document now holds
@@ -559,11 +744,14 @@ function getLastSync() {
    block's flags, scores, attempts and settings, plus the Lesion Atlas progress and hub preferences, as one JSON file;
    "Restore" MERGES a file into this browser with the same rules as PIN sync, so an older file never erases newer work. */
 const BACKUP_FORMAT = 'ocom-qhub-backup-v1';
+function isSyncedStudyKey(k) {
+  return EXTRA_BLOCK_KEY_RE.test(k) || STUDY_GLOBAL_KEYS.includes(k);
+}
 function backupKeys() {
   const out = [];
   for (let i = 0; i < localStorage.length; i++) {
     const k = localStorage.key(i);
-    if (BLOCK_KEY_RE.test(k) || k === ATLAS_KEY || /^(mla-|qhub-)/.test(k)) out.push(k);
+    if (BLOCK_KEY_RE.test(k) || k === ATLAS_KEY || isSyncedStudyKey(k) || /^(mla-|qhub-)/.test(k)) out.push(k);
   }
   return out.sort();
 }
@@ -584,13 +772,15 @@ function restoreBackup(text) {
   Object.keys(file.data).forEach(k => {
     const v = file.data[k];
     if (typeof v !== 'string') return;
-    if (BLOCK_KEY_RE.test(k) || k === ATLAS_KEY) incoming[k] = v; else if (/^(mla-|qhub-)/.test(k)) other[k] = v;
+    if (BLOCK_KEY_RE.test(k) || k === ATLAS_KEY || isSyncedStudyKey(k)) incoming[k] = v; else if (/^(mla-|qhub-)/.test(k)) other[k] = v;
   });
   const blocks = [...new Set(Object.keys(incoming).map(k => (k.match(BLOCK_KEY_RE) || [])[1]).filter(Boolean))];
   const local = {};
   Object.keys(incoming).forEach(k => { const v = localStorage.getItem(k); if (v !== null) local[k] = v; });
   if (localStorage.getItem(ATLAS_KEY) !== null) local[ATLAS_KEY] = localStorage.getItem(ATLAS_KEY);
+  studySyncKeys().forEach(k => { const v = localStorage.getItem(k); if (v !== null) local[k] = v; });
   const merged = mergeBlobs(local, incoming, blocks);
+  Object.assign(merged, mergeStudyBlobs(local, incoming));
   Object.keys(merged).forEach(k => { if (k in incoming || k in local) localStorage.setItem(k, merged[k]); });
   Object.keys(other).forEach(k => { if (localStorage.getItem(k) === null) localStorage.setItem(k, other[k]); });   // never overwrite this browser's own preferences
   let answers = 0;
@@ -650,6 +840,7 @@ function canAuto() {
 }
 function blockOfKey(key) {
   if (key === ATLAS_KEY) return ATLAS_DOC;
+  if (isSyncedStudyKey(key)) return STUDY_DOC;
   const m = BLOCK_KEY_RE.exec(key);
   return m && BLOCK_KEYS.indexOf(m[1]) !== -1 ? m[1] : null;
 }
@@ -694,6 +885,10 @@ function blockCloudCanon(blob, block) {
     if (!raw || raw.length <= 2) return '';
     return canon(safeParse(raw, null));
   }
+  if (block === STUDY_DOC) {
+    const s = cloudStudyBlob(blob);
+    return s ? canon(safeParse(s, null)) : '';
+  }
   let data;
   try { data = cloudBlockBlob(blob, block); }
   catch (e) { return 'TOO_BIG'; }
@@ -709,12 +904,14 @@ function blocksNeedingPush(localBlob, remoteBlob) {
     if (blockCloudCanon(localBlob, block) !== blockCloudCanon(remoteBlob, block)) out.push(block);
   });
   if (blockCloudCanon(localBlob, ATLAS_DOC) !== blockCloudCanon(remoteBlob, ATLAS_DOC)) out.push(ATLAS_DOC);
+  if (!studyRulesBlocked && blockCloudCanon(localBlob, STUDY_DOC) !== blockCloudCanon(remoteBlob, STUDY_DOC)) out.push(STUDY_DOC);
   return out;
 }
 function nonEmptyBlocks(blob) {
   const out = [];
   BLOCK_KEYS.forEach(b => { if (!isEmptyBlock(blob, b)) out.push(b); });
   if (blob[ATLAS_KEY] && blob[ATLAS_KEY].length > 2) out.push(ATLAS_DOC);
+  if (!studyRulesBlocked && cloudStudyBlob(blob)) out.push(STUDY_DOC);
   return out;
 }
 function pickBlock(blob, block) {
@@ -804,7 +1001,13 @@ function flushSoon() {
 async function pushOneBlock(pin, block, opts) {
   const local = readLocalBlob();
   const id = blockDocId(pin, block);
-  const doc = await fetchDoc(id, opts);
+  let doc;
+  try {
+    doc = await fetchDoc(id, opts);
+  } catch (err) {
+    if (block === STUDY_DOC && err && err.status === 403) { studyRulesBlocked = true; return; }
+    throw err;
+  }
   const remoteBlob = fromFirestoreFields(doc);
   const updateTime = (doc && doc.updateTime) || null;
   if (block === ATLAS_DOC) {
@@ -813,6 +1016,24 @@ async function pushOneBlock(pin, block, opts) {
     const atlas = merged[ATLAS_KEY];
     if (!atlas || atlas.length <= 2) return;
     await patchDoc(id, toFirestoreFields({ [ATLAS_KEY]: atlas }), updateTime, opts);
+    return;
+  }
+  if (block === STUDY_DOC) {
+    const remoteStudy = {};
+    const parsed = safeParse(remoteBlob[STUDY_FIELD], null);
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+      Object.keys(parsed).forEach(k => { if (isSyncedStudyKey(k)) remoteStudy[k] = JSON.stringify(parsed[k]); });
+    }
+    const merged = mergeStudyBlobs(local, remoteStudy);
+    if (blockCloudCanon(merged, STUDY_DOC) === blockCloudCanon(remoteStudy, STUDY_DOC)) return;
+    const payload = cloudStudyBlob(merged);
+    if (!payload) return;
+    try {
+      await patchDoc(id, toFirestoreFields({ [STUDY_FIELD]: payload }), updateTime, opts);
+    } catch (err) {
+      if (err && err.status === 403) { studyRulesBlocked = true; return; }
+      throw err;
+    }
     return;
   }
   const merged = mergeBlobs(pickBlock(local, block), remoteBlob, [block]);
@@ -1167,7 +1388,7 @@ function initSyncUI() {
 window.pushToCloud = pushToCloud;
 window.pullFromCloud = pullFromCloud;
 window.getSavedPin = getSavedPin;
-window.__syncInternals = { mergeFlags, mergeProgress, mergeScoreHistory, mergeAttempts, mergeAtlas, mergeSettings, mergeBlobs, readLocalBlob, cloudBlockBlob, fetchRemoteBlob, writeRemoteBlob, patchDoc, hashBlob, syncCounts };
+window.__syncInternals = { mergeFlags, mergeProgress, mergeScoreHistory, mergeAttempts, mergeAtlas, mergeSettings, mergeStudyBlobs, mergeBlobs, readLocalBlob, cloudBlockBlob, cloudStudyBlob, fetchRemoteBlob, writeRemoteBlob, patchDoc, hashBlob, syncCounts };
 
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initSyncUI);

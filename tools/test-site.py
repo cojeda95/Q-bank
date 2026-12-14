@@ -736,10 +736,11 @@ def test_hub(C):
                    json.dumps(st) if st else "hidden")
         finally:
             p2.close()
-        # Live Session & Sacral OMM Explorer: shared hub header, zero console errors, zero overflow
+        # Live Session, Sacral OMM Explorer & Cardiac Axis: shared hub header, zero console errors, zero overflow
         for label, path, ready, extra in [
             ("live.html", "live.html", "!!document.querySelector('#liveRoot [data-view]') || !!document.getElementById('hostBtn')", "!!document.querySelector('.topbar .hub-nav') && !!document.getElementById('themeToggle')"),
-            ("sacral-omm-explorer.html", "resources/sacral-omm-explorer.html", "typeof THREE==='object' && !!document.querySelector('#canvas-wrap canvas')", "(()=>{ document.querySelector('.preset-btn[data-p=\"lol\"]').click(); return /Left-on-left/.test(document.getElementById('findings-panel').textContent); })()")
+            ("sacral-omm-explorer.html", "resources/sacral-omm-explorer.html", "typeof THREE==='object' && !!document.querySelector('#canvas-wrap canvas')", "(()=>{ document.querySelector('.preset-btn[data-p=\"lol\"]').click(); return /Left-on-left/.test(document.getElementById('findings-panel').textContent); })()"),
+            ("cardiac-axis.html", "resources/cardiac-axis.html", "!!document.querySelector('#dialMount svg') && document.querySelectorAll('#leadGrid .ax-lead').length===6", "!!document.querySelector('.topbar .hub-nav a[href=\"study.html\"]') && !!document.getElementById('themeToggle')")
         ]:
             px = C.page(isolated=True)
             try:
@@ -750,6 +751,38 @@ def test_hub(C):
                 a11y_checks(C, px, S, label, ring=False)
             finally:
                 px.close()
+        # sync.js: notes, highlights, exam dates, and Study Lab keys merge and pack for syncs/{PIN}_study
+        sync_ok = p.js("""(()=>{
+          const si = window.__syncInternals;
+          if (!si || !si.mergeBlobs || !si.cloudStudyBlob) return false;
+          const a = {
+            gastro_notes_v1: JSON.stringify({q1: 'short', q2: 'only A'}),
+            gastro_highlights_v1: JSON.stringify({q1: [[0, 4]]}),
+            'study-favorites': JSON.stringify(['map:pheo']),
+            'study-confusions': JSON.stringify({'a/b': 2}),
+            'qhub-examdates': JSON.stringify({'gastro:1': '2027-01-10'})
+          };
+          const b = {
+            gastro_notes_v1: JSON.stringify({q1: 'much longer note', q3: 'only B'}),
+            gastro_highlights_v1: JSON.stringify({q1: [[2, 8]], q3: [[1, 3]]}),
+            'study-favorites': JSON.stringify(['wiggers', 'map:pheo']),
+            'study-confusions': JSON.stringify({'a/b': 4, 'c/d': 1}),
+            'qhub-examdates': JSON.stringify({'nephro:1': '2027-02-01'})
+          };
+          const m = si.mergeBlobs(a, b);
+          const notes = JSON.parse(m.gastro_notes_v1 || '{}');
+          const hl = JSON.parse(m.gastro_highlights_v1 || '{}');
+          const fav = JSON.parse(m['study-favorites'] || '[]');
+          const conf = JSON.parse(m['study-confusions'] || '{}');
+          const dates = JSON.parse(m['qhub-examdates'] || '{}');
+          const packed = JSON.parse(si.cloudStudyBlob(m) || '{}');
+          return notes.q1 === 'much longer note' && notes.q2 === 'only A' && notes.q3 === 'only B'
+            && JSON.stringify(hl.q1) === '[[0,8]]' && JSON.stringify(hl.q3) === '[[1,3]]'
+            && fav.length === 2 && conf['a/b'] === 4 && conf['c/d'] === 1
+            && dates['gastro:1'] === '2027-01-10' && dates['nephro:1'] === '2027-02-01'
+            && !!packed.gastro_notes_v1 && !!packed['study-favorites'];
+        })()""")
+        record(S, "sync.js: merges notes, highlights, exam dates, and Study Lab state", bool(sync_ok))
         errs = p.take_errors()
         record(S, "no console errors", not errs, fmt_errs(errs))
     except Exception as e:
