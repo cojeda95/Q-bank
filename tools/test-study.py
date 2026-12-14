@@ -194,6 +194,44 @@ try:
           return !!document.querySelector('#activity[data-round-id]');
         })()""")
         assert not page.take_errors()
+        # Simulate an unavailable script, then retry on the same page.
+        page.goto(server.base+'resources/study.html')
+        page.wait("!!document.querySelector('#find')")
+        page.js("""(()=>{
+          const append=document.head.appendChild.bind(document.head);
+          document.head.appendChild=node=>{
+            if(node.src?.endsWith('/lab-pairs.js')){
+              document.head.appendChild=append;
+              queueMicrotask(()=>node.onerror());
+              return node;
+            }
+            return append(node);
+          };
+          location.hash='quick-five';
+        })()""")
+        page.wait("!!document.querySelector('#retryLoad')")
+        page.js("document.querySelector('#retryLoad').click()")
+        page.wait("!!document.querySelector('#fiveResult')")
+        assert not page.take_errors()
+        # A late response must not replace the notebook after navigation.
+        page.goto(server.base+'resources/study.html')
+        page.wait("!!document.querySelector('#find')")
+        page.js("""(()=>{
+          const append=document.head.appendChild.bind(document.head);
+          document.head.appendChild=node=>{
+            if(!node.src?.endsWith('/lab-pairs.js'))return append(node);
+            window.releasePairs=()=>append(node);
+            return node;
+          };
+          location.hash='quick-five';
+        })()""")
+        page.wait("!!window.releasePairs")
+        page.js("location.hash='saved'")
+        page.wait("!!document.querySelector('#backup')")
+        page.js("window.releasePairs();void 0")
+        page.wait("typeof labPairs[0].render==='function'")
+        assert page.js("!!document.querySelector('#backup') && !document.querySelector('#fiveResult')")
+        assert not page.take_errors()
         page.close()
 finally:
     browser.close()

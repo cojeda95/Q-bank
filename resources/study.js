@@ -237,19 +237,28 @@ function notebook(){
  const filter=()=>{$('#notes').innerHTML=grid(notes.filter(n=>n.join(' ').toLowerCase().includes($('#find').value.toLowerCase())).map(([dir,name,q,n])=>tile('../'+dir+'/index.html?study='+encodeURIComponent(location.hash.slice(1))+'#q/'+encodeURIComponent(q),name+' · '+q,n)))};
  $('#find').oninput=filter;filter();
 }
-function quickFive(retry){
+async function quickFive(retry){
+ const mine=++nav;
+ // Library metadata has titles but no renderers until both scripts load.
+ const ready=(items,count)=>items?.length>=count&&items.every(item=>typeof item.render==='function');
+ const loaded=()=>ready(window.labCases,3)&&ready(window.labPairs,2);
+ if(!loaded()){
+  bar.innerHTML='<a href="#library">← Study Lab</a><h1>Quick Five</h1>';
+  content.innerHTML='<p role="status">Loading cases and pairs…</p>';
+  try{
+   await Promise.all([loadScript('lab-cases.js'),loadScript('lab-pairs.js')]);
+  }catch(e){ /* The failed script is evicted by loadScript so it can be retried. */ }
+  if(mine!==nav||location.hash!=='#quick-five')return;
+  if(!loaded()){
+   content.innerHTML='<p role="alert">Quick Five could not load. Check your connection and try again.</p><button id="retryLoad">Try again</button>';
+   $('#retryLoad').onclick=()=>quickFive(retry);
+   return;
+  }
+ }
  function sample(items,n){
   const pool=items.slice();
   return Array.from({length:n},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0]);
  }
- function ready(list){return (list||[]).some(x=>typeof x.render==='function');}
- // Stubs from the library metadata sit on window.labCases / labPairs until the
- // activity scripts load. Retry and New five must draw in the same turn once they have.
- if(!(ready(window.labCases)&&ready(window.labPairs))){
-  Promise.all([loadScript('lab-cases.js'),loadScript('lab-pairs.js')]).then(()=>quickFive(retry));
-  return;
- }
- if(location.hash!=='#quick-five')return;
  const cases=sample(window.labCases,3),pairs=sample(window.labPairs,2);
  const deck=retry||[cases[0],pairs[0],cases[1],pairs[1],cases[2]].map(item=>({item,variant:Math.floor(Math.random()*2)}));
  const missed=[];
@@ -287,6 +296,7 @@ function quickFive(retry){
 }
 content.addEventListener('lab-answer',e=>write('study-rounds',[{id:e.target.dataset.roundId||location.hash,ok:e.detail.ok,at:Date.now()},...read('study-rounds')].slice(0,100)));
 function route(){
+ ++nav; // Invalidate outstanding activity loads even when leaving for the library.
  $('#activity')?.__lpCleanup?.();
  $('#activity')?._ommOff?.();
  document.body.classList.remove('focus');
