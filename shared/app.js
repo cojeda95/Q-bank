@@ -23,7 +23,7 @@ const BLOCK_SHORT = { nephro: 'Nephro', psych: 'Psych', neuro: 'Neuro', endocrin
   const bar = document.querySelector('.topbar-inner');
   if (!bar) return;
   bar.innerHTML = `<a class="hub-brand" href="../index.html">OCOM Question Hub</a>
-    <nav class="hub-nav" aria-label="Main"><a href="../resources/metabolic-atlas.html">Lesion Atlas</a><a href="../index.html#blocks" aria-current="page">Blocks</a><a href="../live.html">Live Session</a><a href="../index.html#sync">Sync</a><a href="../index.html#offline">Offline</a></nav>`;
+    <nav class="hub-nav" aria-label="Main"><a href="../resources/metabolic-atlas.html">Lesion Atlas</a><a href="../resources/cardiac-axis.html">Cardiac axis</a><a href="../resources/sacral-omm-explorer.html">Sacral OMM</a><a href="../index.html#blocks" aria-current="page">Blocks</a><a href="../index.html#qsearch">Search questions</a><a href="../live.html">Live Session</a><a href="../index.html#sync">Sync</a><a href="../index.html#offline">Offline</a></nav>`;
   if (homeBtn) bar.appendChild(homeBtn);
 })();
 // "Nephro" — the block's short name, for breadcrumbs
@@ -50,6 +50,8 @@ const LS_ATTEMPTS = QUIZ_CONFIG.storageKey + '_attempts_v1';
 const LS_SETTINGS = QUIZ_CONFIG.storageKey + '_settings_v1';
 const LS_EXAM_SESSION = QUIZ_CONFIG.storageKey + '_examsession_v1';
 const LS_PRACTICE_SESSION = QUIZ_CONFIG.storageKey + '_practicesession_v1';
+const LS_HIGHLIGHTS = QUIZ_CONFIG.storageKey + '_highlights_v1';
+const LS_NOTES = QUIZ_CONFIG.storageKey + '_notes_v1';
 // Site-wide, not per block: turning the wrong-answer flash off in one block
 // turns it off everywhere.
 const LS_WRONG_FLASH = 'qbank_wrongflash_v1';
@@ -435,6 +437,456 @@ function toggleFlag(id) {
   if (flags[id]) delete flags[id]; else flags[id] = true;
   saveFlags(flags);
   return !!flags[id];
+}
+
+/* ── Exam-day tools: Stem Highlights, Question Notes, Lab Values, Calculator ── */
+let stemHighlightMode = false;
+
+function loadHighlights() {
+  try { return JSON.parse(localStorage.getItem(LS_HIGHLIGHTS)) || {}; }
+  catch (e) { return {}; }
+}
+function saveHighlights(map) {
+  try { localStorage.setItem(LS_HIGHLIGHTS, JSON.stringify(map)); } catch (e) {}
+}
+function getQuestionHighlights(id) {
+  const map = loadHighlights();
+  return Array.isArray(map[id]) ? map[id] : [];
+}
+function addQuestionHighlight(id, start, end) {
+  if (end <= start) return;
+  const map = loadHighlights();
+  const ranges = (Array.isArray(map[id]) ? map[id].slice() : []).concat([[start, end]])
+    .sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const merged = [];
+  for (const r of ranges) {
+    if (!merged.length || r[0] > merged[merged.length - 1][1]) merged.push([r[0], r[1]]);
+    else merged[merged.length - 1][1] = Math.max(merged[merged.length - 1][1], r[1]);
+  }
+  map[id] = merged;
+  saveHighlights(map);
+}
+function removeQuestionHighlight(id, idx) {
+  const map = loadHighlights();
+  const ranges = Array.isArray(map[id]) ? map[id].slice() : [];
+  if (idx >= 0 && idx < ranges.length) ranges.splice(idx, 1);
+  if (ranges.length) map[id] = ranges; else delete map[id];
+  saveHighlights(map);
+}
+function clearQuestionHighlights(id) {
+  const map = loadHighlights();
+  if (!map[id]) return;
+  delete map[id];
+  saveHighlights(map);
+}
+function stemHtmlWithHighlights(q) {
+  const text = String(q.stem || '');
+  const ranges = getQuestionHighlights(q.id);
+  if (!ranges.length) return escapeHtml(text);
+  let out = '';
+  let pos = 0;
+  ranges.forEach(([s, e], idx) => {
+    const start = Math.max(pos, Math.min(s, text.length));
+    const end = Math.max(start, Math.min(e, text.length));
+    if (start > pos) out += escapeHtml(text.slice(pos, start));
+    if (end > start) {
+      out += `<mark class="stem-hl" data-hl-idx="${idx}" title="Click to remove highlight">${escapeHtml(text.slice(start, end))}</mark>`;
+    }
+    pos = end;
+  });
+  if (pos < text.length) out += escapeHtml(text.slice(pos));
+  return out;
+}
+
+function loadNotes() {
+  try { return JSON.parse(localStorage.getItem(LS_NOTES)) || {}; }
+  catch (e) { return {}; }
+}
+function saveNotes(map) {
+  try { localStorage.setItem(LS_NOTES, JSON.stringify(map)); } catch (e) {}
+}
+function getQuestionNote(id) {
+  return loadNotes()[id] || '';
+}
+function setQuestionNote(id, text) {
+  const map = loadNotes();
+  const trimmed = String(text || '').trim();
+  if (trimmed) map[id] = String(text);
+  else delete map[id];
+  saveNotes(map);
+}
+function questionNoteHtml(q) {
+  const note = getQuestionNote(q.id);
+  const hasNote = !!note.trim();
+  return `<details class="q-note-box"${hasNote ? ' open' : ''}>
+    <summary class="q-note-sum">${hasNote ? '📝 Personal Note (saved)' : '📝 Add a personal note'}</summary>
+    <div class="q-note-body">
+      <textarea id="qNoteInput" class="q-note-input" rows="3" placeholder="Jot a mnemonic, rule, or takeaway for this question (saved on this device)...">${escapeHtml(note)}</textarea>
+      <div class="q-note-foot"><span id="qNoteStatus" class="q-note-status">${hasNote ? 'Saved on this device' : ''}</span></div>
+    </div>
+  </details>`;
+}
+function bindQuestionNote(q) {
+  const ta = document.getElementById('qNoteInput');
+  const st = document.getElementById('qNoteStatus');
+  if (!ta) return;
+  let timer = null;
+  const saveNow = () => {
+    setQuestionNote(q.id, ta.value);
+    if (st) st.textContent = ta.value.trim() ? 'Saved on this device' : 'Note cleared';
+  };
+  ta.addEventListener('input', () => {
+    if (st) st.textContent = 'Saving…';
+    clearTimeout(timer);
+    timer = setTimeout(saveNow, 250);
+  });
+  ta.addEventListener('blur', saveNow);
+}
+
+const LAB_VALUES_DATA = [
+  {
+    id: 'serum', label: 'Serum / BMP',
+    rows: [
+      ['Sodium (Na⁺)', '136 – 145 mEq/L'],
+      ['Potassium (K⁺)', '3.5 – 5.0 mEq/L'],
+      ['Chloride (Cl⁻)', '95 – 105 mEq/L'],
+      ['Bicarbonate (HCO₃⁻)', '22 – 28 mEq/L'],
+      ['BUN', '7 – 18 mg/dL'],
+      ['Creatinine (Cr)', '0.6 – 1.2 mg/dL'],
+      ['Glucose (fasting)', '70 – 100 mg/dL'],
+      ['Calcium (total)', '8.4 – 10.2 mg/dL'],
+      ['Magnesium (Mg²⁺)', '1.5 – 2.0 mEq/L'],
+      ['Phosphorus (PO₄³⁻)', '3.0 – 4.5 mg/dL'],
+      ['Serum Osmolality', '275 – 295 mOsm/kg'],
+      ['Anion Gap', '8 – 12 mEq/L'],
+      ['Uric Acid', '3.0 – 8.2 mg/dL'],
+    ],
+  },
+  {
+    id: 'heme', label: 'Heme / Coag',
+    rows: [
+      ['WBC count', '4,500 – 11,000 /mm³'],
+      ['Hemoglobin (Male / Female)', '13.5–17.5 / 12.0–16.0 g/dL'],
+      ['Hematocrit (Male / Female)', '41–53% / 36–46%'],
+      ['MCV', '80 – 100 fL'],
+      ['Platelets', '150,000 – 400,000 /mm³'],
+      ['Reticulocyte count', '0.5% – 1.5%'],
+      ['PT / INR', '11 – 15 sec / 0.8 – 1.1'],
+      ['aPTT', '25 – 40 sec'],
+      ['D-dimer', '< 500 ng/mL (< 0.5 µg/mL)'],
+      ['Ferritin (Male / Female)', '20–250 / 10–120 ng/mL'],
+      ['Serum Iron', '50 – 170 µg/dL'],
+      ['TIBC', '250 – 400 µg/dL'],
+      ['ESR (Male / Female)', '0–15 / 0–20 mm/hr'],
+    ],
+  },
+  {
+    id: 'lft', label: 'LFTs / GI',
+    rows: [
+      ['AST (SGOT)', '12 – 38 U/L'],
+      ['ALT (SGPT)', '10 – 40 U/L'],
+      ['Alkaline Phosphatase (ALP)', '25 – 100 U/L'],
+      ['Total Bilirubin', '0.1 – 1.0 mg/dL'],
+      ['Direct Bilirubin', '0.0 – 0.3 mg/dL'],
+      ['Albumin', '3.5 – 5.5 g/dL'],
+      ['Total Protein', '6.0 – 7.8 g/dL'],
+      ['Amylase', '25 – 125 U/L'],
+      ['Lipase', '13 – 60 U/L'],
+      ['Ammonia (NH₃)', '15 – 45 µg/dL'],
+      ['LDH', '45 – 200 U/L'],
+    ],
+  },
+  {
+    id: 'abg', label: 'ABG / Pulm',
+    rows: [
+      ['Arterial pH', '7.35 – 7.45'],
+      ['PaCO₂', '33 – 45 mm Hg'],
+      ['PaO₂', '75 – 105 mm Hg'],
+      ['HCO₃⁻ (arterial)', '22 – 28 mEq/L'],
+      ['SaO₂', '95% – 100%'],
+      ['A–a Gradient (young adult)', '< 15 mm Hg (or Age/4 + 4)'],
+      ['Lactate', '0.5 – 2.2 mEq/L'],
+    ],
+  },
+  {
+    id: 'endo', label: 'Endo / Lipids',
+    rows: [
+      ['TSH', '0.5 – 5.0 µU/mL'],
+      ['Free T4', '0.9 – 1.7 ng/dL'],
+      ['HbA1c', '< 5.7% (DM ≥ 6.5%)'],
+      ['Cortisol (AM / PM)', '5–23 / 3–15 µg/dL'],
+      ['Total Cholesterol', '< 200 mg/dL'],
+      ['LDL Cholesterol', '< 100 mg/dL'],
+      ['HDL Cholesterol', '> 40 (M) / > 50 (F) mg/dL'],
+      ['Triglycerides', '< 150 mg/dL'],
+      ['PTH (intact)', '10 – 65 pg/mL'],
+    ],
+  },
+  {
+    id: 'csf', label: 'CSF / Urine',
+    rows: [
+      ['CSF Opening Pressure', '70 – 180 mm H₂O'],
+      ['CSF WBC (lymphocytes)', '0 – 5 /mm³'],
+      ['CSF Protein', '15 – 45 mg/dL'],
+      ['CSF Glucose', '40 – 70 mg/dL (~2/3 serum)'],
+      ['Urine Specific Gravity', '1.003 – 1.030'],
+      ['Urine pH', '4.5 – 8.0'],
+      ['Urine Osmolality', '50 – 1,200 mOsm/kg'],
+      ['Urine Sodium (spot)', 'Varies (FENa < 1% prerenal)'],
+    ],
+  },
+];
+
+function closeToolModal() {
+  const existing = document.querySelector('.tool-modal-backdrop');
+  if (existing) existing.remove();
+}
+
+function openLabValuesModal() {
+  closeToolModal();
+  let activeCat = LAB_VALUES_DATA[0].id;
+  const backdrop = document.createElement('div');
+  backdrop.className = 'tool-modal-backdrop';
+  backdrop.innerHTML = `
+    <div class="tool-modal lab-modal" role="dialog" aria-modal="true" aria-labelledby="labModalTitle">
+      <div class="tool-modal-head">
+        <h2 id="labModalTitle">Normal Lab Values</h2>
+        <button type="button" class="tool-modal-x" id="toolModalClose" aria-label="Close lab values">&times;</button>
+      </div>
+      <div class="lab-search-wrap">
+        <input type="search" id="labSearchInput" class="lab-search-input" placeholder="Filter labs (e.g., potassium, MCV, TSH, anion gap)..." autocomplete="off">
+      </div>
+      <div class="lab-tabs" role="tablist" id="labTabs">
+        ${LAB_VALUES_DATA.map(c => `<button type="button" role="tab" class="lab-tab${c.id === activeCat ? ' active' : ''}" data-cat="${c.id}" aria-selected="${c.id === activeCat}">${escapeHtml(c.label)}</button>`).join('')}
+      </div>
+      <div class="lab-table-wrap" id="labTableWrap"></div>
+    </div>`;
+  document.body.appendChild(backdrop);
+
+  const searchEl = backdrop.querySelector('#labSearchInput');
+  const tableWrap = backdrop.querySelector('#labTableWrap');
+  const tabsEl = backdrop.querySelector('#labTabs');
+
+  function renderLabs() {
+    const q = (searchEl.value || '').trim().toLowerCase();
+    const cats = q ? LAB_VALUES_DATA : LAB_VALUES_DATA.filter(c => c.id === activeCat);
+    let html = '';
+    cats.forEach(c => {
+      const matched = q ? c.rows.filter(([n, v]) => n.toLowerCase().includes(q) || v.toLowerCase().includes(q)) : c.rows;
+      if (!matched.length) return;
+      if (q) html += `<div class="lab-cat-hdr">${escapeHtml(c.label)}</div>`;
+      html += '<table class="lab-table"><tbody>' + matched.map(([n, v]) => `<tr><th>${escapeHtml(n)}</th><td>${escapeHtml(v)}</td></tr>`).join('') + '</tbody></table>';
+    });
+    tableWrap.innerHTML = html || '<p class="lab-empty">No matching lab values.</p>';
+  }
+
+  tabsEl.addEventListener('click', e => {
+    const btn = e.target.closest('.lab-tab');
+    if (!btn) return;
+    activeCat = btn.dataset.cat;
+    tabsEl.querySelectorAll('.lab-tab').forEach(b => {
+      const on = b.dataset.cat === activeCat;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+    searchEl.value = '';
+    renderLabs();
+  });
+  searchEl.addEventListener('input', renderLabs);
+  renderLabs();
+
+  const onKey = e => {
+    if (e.key === 'Escape') { e.preventDefault(); cleanup(); }
+  };
+  const cleanup = () => {
+    document.removeEventListener('keydown', onKey);
+    closeToolModal();
+  };
+  backdrop.querySelector('#toolModalClose').addEventListener('click', cleanup);
+  backdrop.addEventListener('click', e => { if (e.target === backdrop) cleanup(); });
+  document.addEventListener('keydown', onKey);
+  setTimeout(() => searchEl.focus(), 20);
+}
+
+function openCalcModal() {
+  closeToolModal();
+  let expr = '0';
+  let justEvaled = false;
+  const backdrop = document.createElement('div');
+  backdrop.className = 'tool-modal-backdrop';
+  backdrop.innerHTML = `
+    <div class="tool-modal calc-modal" role="dialog" aria-modal="true" aria-labelledby="calcModalTitle">
+      <div class="tool-modal-head">
+        <h2 id="calcModalTitle">Calculator</h2>
+        <button type="button" class="tool-modal-x" id="toolModalClose" aria-label="Close calculator">&times;</button>
+      </div>
+      <div class="calc-display" id="calcDisplay" aria-live="polite">0</div>
+      <div class="calc-grid">
+        <button type="button" class="calc-btn fn" data-k="C">C</button>
+        <button type="button" class="calc-btn fn" data-k="BS">⌫</button>
+        <button type="button" class="calc-btn fn" data-k="SQRT">√</button>
+        <button type="button" class="calc-btn op" data-k="/">÷</button>
+        <button type="button" class="calc-btn" data-k="7">7</button>
+        <button type="button" class="calc-btn" data-k="8">8</button>
+        <button type="button" class="calc-btn" data-k="9">9</button>
+        <button type="button" class="calc-btn op" data-k="*">×</button>
+        <button type="button" class="calc-btn" data-k="4">4</button>
+        <button type="button" class="calc-btn" data-k="5">5</button>
+        <button type="button" class="calc-btn" data-k="6">6</button>
+        <button type="button" class="calc-btn op" data-k="-">−</button>
+        <button type="button" class="calc-btn" data-k="1">1</button>
+        <button type="button" class="calc-btn" data-k="2">2</button>
+        <button type="button" class="calc-btn" data-k="3">3</button>
+        <button type="button" class="calc-btn op" data-k="+">+</button>
+        <button type="button" class="calc-btn fn" data-k="NEG">±</button>
+        <button type="button" class="calc-btn" data-k="0">0</button>
+        <button type="button" class="calc-btn" data-k=".">.</button>
+        <button type="button" class="calc-btn eq" data-k="=">=</button>
+      </div>
+      <details class="calc-formulas">
+        <summary>Quick Clinical Formulas</summary>
+        <ul>
+          <li><b>Anion Gap:</b> Na − (Cl + HCO₃)</li>
+          <li><b>Corrected Na:</b> Na + 0.016 × (Glucose − 100)</li>
+          <li><b>Corrected Ca:</b> Ca + 0.8 × (4.0 − Albumin)</li>
+          <li><b>Winter’s:</b> Expected PaCO₂ = 1.5 × HCO₃ + 8 ± 2</li>
+          <li><b>A–a Gradient:</b> (150 − PaCO₂/0.8) − PaO₂</li>
+          <li><b>NNT / NNH:</b> 1 / |ARR|</li>
+        </ul>
+      </details>
+    </div>`;
+  document.body.appendChild(backdrop);
+
+  const disp = backdrop.querySelector('#calcDisplay');
+  const update = () => { disp.textContent = expr; };
+  const safeEval = s => {
+    if (!/^[0-9+\-*/.() ]+$/.test(s)) return null;
+    try {
+      const val = Function('"use strict"; return (' + s + ')')();
+      if (typeof val !== 'number' || !isFinite(val)) return 'Error';
+      return String(Math.round(val * 1e8) / 1e8);
+    } catch (e) { return 'Error'; }
+  };
+  const press = k => {
+    if (expr === 'Error' && k !== 'C') expr = '0';
+    if (k === 'C') { expr = '0'; justEvaled = false; }
+    else if (k === 'BS') { expr = expr.length > 1 ? expr.slice(0, -1) : '0'; justEvaled = false; }
+    else if (k === '=') { const r = safeEval(expr); if (r !== null) { expr = r; justEvaled = true; } }
+    else if (k === 'SQRT') {
+      const r = safeEval(expr);
+      if (r && r !== 'Error' && Number(r) >= 0) { expr = String(Math.round(Math.sqrt(Number(r)) * 1e8) / 1e8); justEvaled = true; }
+      else expr = 'Error';
+    } else if (k === 'NEG') {
+      const r = safeEval(expr);
+      if (r && r !== 'Error') { expr = String(-Number(r)); }
+    } else if ('+-*/'.includes(k)) {
+      justEvaled = false;
+      if (/[+\-*/]$/.test(expr)) expr = expr.slice(0, -1) + k;
+      else expr += k;
+    } else {
+      if (justEvaled) { expr = k === '.' ? '0.' : k; justEvaled = false; }
+      else if (expr === '0' && k !== '.') expr = k;
+      else expr += k;
+    }
+    update();
+  };
+
+  backdrop.querySelector('.calc-grid').addEventListener('click', e => {
+    const btn = e.target.closest('.calc-btn');
+    if (btn) press(btn.dataset.k);
+  });
+  const onKey = e => {
+    if (e.key === 'Escape') { e.preventDefault(); cleanup(); return; }
+    if (/^[0-9+\-*/.]$/.test(e.key)) { e.preventDefault(); press(e.key); }
+    else if (e.key === 'Enter' || e.key === '=') { e.preventDefault(); press('='); }
+    else if (e.key === 'Backspace') { e.preventDefault(); press('BS'); }
+    else if (e.key === 'c' || e.key === 'C') { e.preventDefault(); press('C'); }
+  };
+  const cleanup = () => {
+    document.removeEventListener('keydown', onKey);
+    closeToolModal();
+  };
+  backdrop.querySelector('#toolModalClose').addEventListener('click', cleanup);
+  backdrop.addEventListener('click', e => { if (e.target === backdrop) cleanup(); });
+  document.addEventListener('keydown', onKey);
+  setTimeout(() => backdrop.querySelector('#toolModalClose').focus(), 20);
+}
+
+function examToolsHtml(q) {
+  const hasHl = getQuestionHighlights(q.id).length > 0;
+  return `<button type="button" class="tool-btn" id="labsToolBtn" title="Normal Lab Values">🧪 Labs</button>` +
+    `<button type="button" class="tool-btn" id="calcToolBtn" title="Calculator & Formulas">🧮 Calc</button>` +
+    `<button type="button" class="tool-btn${stemHighlightMode ? ' active' : ''}" id="hlToolBtn" aria-pressed="${stemHighlightMode}" title="Toggle highlight mode or highlight selected stem text">🖍 Highlight</button>` +
+    (hasHl ? `<button type="button" class="tool-btn" id="clearHlBtn" title="Clear highlights on this question">Clear</button>` : '');
+}
+
+function getStemSelectionOffsets(stemEl) {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed || !sel.rangeCount) return null;
+  const range = sel.getRangeAt(0);
+  if (!stemEl.contains(range.commonAncestorContainer)) return null;
+  const preStart = document.createRange();
+  preStart.selectNodeContents(stemEl);
+  preStart.setEnd(range.startContainer, range.startOffset);
+  const start = preStart.toString().length;
+  const preEnd = document.createRange();
+  preEnd.selectNodeContents(stemEl);
+  preEnd.setEnd(range.endContainer, range.endOffset);
+  const end = preEnd.toString().length;
+  return end > start ? [start, end] : null;
+}
+
+function bindExamTools(q, rerender) {
+  const labsBtn = document.getElementById('labsToolBtn');
+  if (labsBtn) labsBtn.addEventListener('click', openLabValuesModal);
+  const calcBtn = document.getElementById('calcToolBtn');
+  if (calcBtn) calcBtn.addEventListener('click', openCalcModal);
+
+  const stemEl = main.querySelector('.q-stem');
+  const hlBtn = document.getElementById('hlToolBtn');
+  if (hlBtn) {
+    hlBtn.addEventListener('click', () => {
+      const off = stemEl && getStemSelectionOffsets(stemEl);
+      if (off) {
+        addQuestionHighlight(q.id, off[0], off[1]);
+        window.getSelection().removeAllRanges();
+        rerender();
+        return;
+      }
+      stemHighlightMode = !stemHighlightMode;
+      hlBtn.classList.toggle('active', stemHighlightMode);
+      hlBtn.setAttribute('aria-pressed', String(stemHighlightMode));
+      if (stemEl) stemEl.classList.toggle('hl-mode', stemHighlightMode);
+    });
+  }
+  const clearBtn = document.getElementById('clearHlBtn');
+  if (clearBtn) {
+    clearBtn.addEventListener('click', () => {
+      clearQuestionHighlights(q.id);
+      rerender();
+    });
+  }
+  if (stemEl) {
+    if (stemHighlightMode) stemEl.classList.add('hl-mode');
+    const applySelection = () => {
+      if (!stemHighlightMode) return;
+      const off = getStemSelectionOffsets(stemEl);
+      if (!off) return;
+      addQuestionHighlight(q.id, off[0], off[1]);
+      window.getSelection().removeAllRanges();
+      rerender();
+    };
+    stemEl.addEventListener('mouseup', applySelection);
+    stemEl.addEventListener('touchend', () => setTimeout(applySelection, 30));
+    stemEl.addEventListener('click', e => {
+      const mark = e.target.closest('mark.stem-hl');
+      if (!mark) return;
+      const sel = window.getSelection();
+      if (sel && !sel.isCollapsed) return;
+      removeQuestionHighlight(q.id, Number(mark.dataset.hlIdx));
+      rerender();
+    });
+  }
 }
 
 function loadProgress() {
@@ -3667,13 +4119,14 @@ function renderPracticeQuestion() {
       <div class="q-card">
         <div class="q-meta-row">
           <span class="q-objective">Objective ${q.objective ?? ''} ${q.isHighYield ? '<span class="hy-badge">&#9889; HIGH YIELD</span>' : ''} ${q.bloomLevel ? `<span class="bloom-badge">${escapeHtml(q.bloomLevel)}</span>` : ''} ${q.enrichmentSource ? `<span class="tb-badge" title="Detail from ${escapeHtml(q.enrichmentSource)}; not in this SDL's lecture notes">📚 ${escapeHtml(q.enrichmentSource)}</span>` : ''}</span>
-          <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for review'}</button></span>
+          <span class="q-meta-btns">${examToolsHtml(q)}${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for review'}</button></span>
         </div>
-        <div class="q-stem">${escapeHtml(q.stem)}</div>
+        <div class="q-stem">${stemHtmlWithHighlights(q)}</div>
         ${quizKeysHintHtml()}
         ${choiceListOpen(q)}${gridHeaderHtml(q, !answered)}${choicesHtml}</div>
         ${confidenceHtml}
         ${feedbackHtml}
+        ${answered ? questionNoteHtml(q) : ''}
       </div>
       <aside class="q-rail" id="qRail" data-q="${escapeHtml(String(q.id))}" aria-label="On the Lesion Atlas">${answered ? atlasRailHtml(q, picked)
         : '<div class="rail-wait"><span class="kicker">On the Lesion Atlas</span><p>Answer to see where this question lives on the atlas — its card, its map and its graph.</p></div>'}</aside>
@@ -3685,6 +4138,8 @@ function renderPracticeQuestion() {
   `;
   if (answered && !(window.ATLAS_CARDS && ATLAS_INDEX && window.ATLAS_PRACTICE)) refreshRailWhenReady(q, picked);
 
+  bindExamTools(q, renderPracticeQuestion);
+  if (answered) bindQuestionNote(q);
   bindReportBtn(q, answered ? record.letter : null);
   if (answered) bindMissWhy(q, record, renderPracticeQuestion);
   document.getElementById('flagBtn').addEventListener('click', () => {
@@ -4022,26 +4477,39 @@ function renderExamQuestion() {
   }
 
   const answeredCount = session.answers.filter(a => a !== null).length;
+  const flagsMap = loadFlags();
+  const navGridHtml = session.questions.map((qq, idx) => {
+    const isCurr = idx === session.index;
+    const isAns = session.answers[idx] != null;
+    const isFlg = !!flagsMap[qq.id];
+    const cls = ['exnav-btn', isCurr ? 'current' : '', isAns ? 'answered' : '', isFlg ? 'flagged' : ''].filter(Boolean).join(' ');
+    return `<button type="button" class="${cls}" data-nav-idx="${idx}" aria-label="Question ${idx + 1}${isAns ? ', answered' : ', unanswered'}${isFlg ? ', flagged' : ''}">${idx + 1}${isFlg ? '<span class="exnav-star" aria-hidden="true">★</span>' : ''}</button>`;
+  }).join('');
 
   main.innerHTML = `
     <div class="quiz-header">
       <span class="quiz-progress">${escapeHtml(examSessionLabel(session))} — Question ${session.index + 1} of ${total}${instantFeedback ? ' · 📝 Instant Feedback' : ''}</span>
-      <span class="timer-row"><span id="examTimer" class="timer">${session.timed ? formatTime(session.remainingSeconds) : 'Untimed'}</span><button type="button" class="btn secondary pause-btn" id="pauseBtn" title="Pause the exam — stops the clock">❚❚ Pause</button></span>
+      <span class="timer-row"><span id="examTimer" class="timer">${session.timed ? formatTime(session.remainingSeconds) : 'Untimed'}</span><button type="button" class="btn secondary pause-btn" id="pauseBtn" title="Pause the exam — stops the clock">❚❚ Pause</button><button type="button" class="btn secondary pause-btn" id="endExamEarlyBtn" title="Submit exam now">End Exam</button></span>
     </div>
     <div class="quiz-header">
       <span class="quiz-progress">${q.sdlTitle}</span>
       <span class="quiz-score">Answered: ${answeredCount}/${total}</span>
     </div>
     <div class="progress-bar-outer"><div class="progress-bar-inner" style="width:${(session.index / total) * 100}%"></div></div>
+    <details class="exam-nav-wrap">
+      <summary class="exam-nav-sum">Question Navigator (${answeredCount}/${total} answered)</summary>
+      <div class="exam-nav-grid" role="navigation" aria-label="Exam question navigator">${navGridHtml}</div>
+    </details>
     <div class="q-card">
       <div class="q-meta-row">
         <span class="q-objective">Objective ${q.objective ?? ''}</span>
-        <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for later'}</button></span>
+        <span class="q-meta-btns">${examToolsHtml(q)}${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for later'}</button></span>
       </div>
-      <div class="q-stem">${escapeHtml(q.stem)}</div>
+      <div class="q-stem">${stemHtmlWithHighlights(q)}</div>
       ${quizKeysHintHtml()}
       ${choiceListOpen(q)}${gridHeaderHtml(q, !locked)}${choicesHtml}</div>
       ${feedbackHtml}
+      ${locked ? questionNoteHtml(q) : ''}
       <div class="next-row" style="justify-content: space-between;">
         <button class="btn secondary" id="prevBtn" ${session.index === 0 ? 'disabled' : ''}>Previous</button>
         <div style="display:flex; gap:10px;">
@@ -4053,8 +4521,26 @@ function renderExamQuestion() {
     </div>
   `;
 
+  bindExamTools(q, renderExamQuestion);
+  if (locked) bindQuestionNote(q);
   bindReportBtn(q, null);
   document.getElementById('pauseBtn').addEventListener('click', pauseExam);
+  const confirmSubmit = () => {
+    if (answeredCount < total) {
+      if (!confirm(`You have ${total - answeredCount} unanswered question(s). Submit anyway?`)) return;
+    }
+    finishExamSim(false);
+  };
+  document.getElementById('endExamEarlyBtn').addEventListener('click', confirmSubmit);
+  main.querySelectorAll('.exnav-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.dataset.navIdx);
+      if (idx === session.index) return;
+      flushQuestionTime();
+      session.index = idx;
+      renderExamQuestion();
+    });
+  });
   document.getElementById('flagBtn').addEventListener('click', () => {
     toggleFlag(q.id);
     renderExamQuestion();
@@ -4403,13 +4889,14 @@ function renderFlaggedQuestion() {
     <div class="q-card">
       <div class="q-meta-row">
         <span class="q-objective">${escapeHtml(q.sdlTitle)} · Objective ${q.objective ?? ''} ${q.isHighYield ? '<span class="hy-badge">&#9889; HIGH YIELD</span>' : ''} ${q.enrichmentSource ? `<span class="tb-badge" title="Detail from ${escapeHtml(q.enrichmentSource)}; not in this SDL's lecture notes">📚 ${escapeHtml(q.enrichmentSource)}</span>` : ''}</span>
-        <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn flagged" id="flagBtn">&#9733; Flagged</button></span>
+        <span class="q-meta-btns">${examToolsHtml(q)}${reportBtnHtml(q)}<button class="flag-btn flagged" id="flagBtn">&#9733; Flagged</button></span>
       </div>
-      <div class="q-stem">${escapeHtml(q.stem)}</div>
+      <div class="q-stem">${stemHtmlWithHighlights(q)}</div>
       ${quizKeysHintHtml()}
       ${choiceListOpen(q)}${gridHeaderHtml(q, !answered)}${choicesHtml}</div>
       ${confidenceHtml}
       ${feedbackHtml}
+      ${answered ? questionNoteHtml(q) : ''}
       <div class="next-row" style="justify-content: space-between;">
         <button class="btn secondary" id="prevBtn" ${session.index === 0 ? 'disabled' : ''}>&larr; Previous</button>
         ${quizNextButton(session.index, total, answered, 'Next Question')}
@@ -4418,6 +4905,8 @@ function renderFlaggedQuestion() {
   `;
 
   document.getElementById('backHome').addEventListener('click', () => setRoute(''));
+  bindExamTools(q, renderFlaggedQuestion);
+  if (answered) bindQuestionNote(q);
   bindReportBtn(q, answered ? record.letter : null);
   if (answered) bindMissWhy(q, record, renderFlaggedQuestion);
   document.getElementById('flagBtn').addEventListener('click', () => {
@@ -5138,13 +5627,14 @@ function renderReviewQuestion() {
     <div class="q-card">
       <div class="q-meta-row">
         <span class="q-objective">${escapeHtml(q.sdlTitle)} · Objective ${q.objective ?? ''} ${q.isHighYield ? '<span class="hy-badge">&#9889; HIGH YIELD</span>' : ''} ${q.enrichmentSource ? `<span class="tb-badge" title="Detail from ${escapeHtml(q.enrichmentSource)}; not in this SDL's lecture notes">📚 ${escapeHtml(q.enrichmentSource)}</span>` : ''}</span>
-        <span class="q-meta-btns">${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for review'}</button></span>
+        <span class="q-meta-btns">${examToolsHtml(q)}${reportBtnHtml(q)}<button class="flag-btn ${flagged ? 'flagged' : ''}" id="flagBtn">${flagged ? '★ Flagged' : '☆ Flag for review'}</button></span>
       </div>
-      <div class="q-stem">${escapeHtml(q.stem)}</div>
+      <div class="q-stem">${stemHtmlWithHighlights(q)}</div>
       ${quizKeysHintHtml()}
       ${choiceListOpen(q)}${gridHeaderHtml(q, !answered)}${choicesHtml}</div>
       ${confidenceHtml}
       ${feedbackHtml}
+      ${answered ? questionNoteHtml(q) : ''}
       <div class="next-row" style="justify-content: space-between;">
         <button class="btn secondary" id="prevBtn" ${session.index === 0 ? 'disabled' : ''}>&larr; Previous</button>
         ${quizNextButton(session.index, total, answered, 'Next Question')}
@@ -5153,6 +5643,8 @@ function renderReviewQuestion() {
   `;
 
   document.getElementById('backHome').addEventListener('click', () => setRoute(back ? back.route : ''));
+  bindExamTools(q, renderReviewQuestion);
+  if (answered) bindQuestionNote(q);
   bindReportBtn(q, answered ? record.letter : null);
   if (answered) bindMissWhy(q, record, renderReviewQuestion);
   document.getElementById('flagBtn').addEventListener('click', () => {
@@ -5494,6 +5986,7 @@ function renderStudySheet() {
   const examPicked = () => !!main.querySelector('.choice.selected') && !main.querySelector('.confidence-prompt');
   document.addEventListener('keydown', e => {
     if (e.repeat || e.isComposing || e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    if (document.querySelector('.tool-modal-backdrop')) return;
     const t = e.target;
     if (t && t.closest && (t.closest('input, textarea, select, [contenteditable="true"]')
       || (e.key === 'Enter' && t.closest('a[href], button, [role="button"]')))) return;

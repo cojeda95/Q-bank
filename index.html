@@ -63,17 +63,21 @@
 
   /* hero: search, with the map you were on beside it */
   .hero { background: var(--hero-bg); color: #fff; }
-  .hero-in { max-width: 1200px; margin: 0 auto; padding: 52px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px; }
-  .hero-main { flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
-  .hero .eyebrow { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
-  .hero h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 2.75rem; line-height: 1.1; }
-  .hero .lede { margin: 0; font-size: 1.06rem; line-height: 1.5; opacity: 0.92; }
-  .search { display: flex; flex-wrap: wrap; gap: 10px; }
-  .sbox { position: relative; flex: 1 1 320px; min-width: 0; }
-  .sbox input { width: 100%; height: 56px; padding: 0 20px; border: 0; border-radius: 14px; font: inherit; font-size: 1.06rem; color: #20231f; background: #fff; }
+  .hero-in { max-width: 1200px; margin: 0 auto; padding: 24px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+  .hero-main { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+  .hero .eyebrow { font-size: 0.76rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
+  .hero h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(1.65rem, 2.8vw, 2.2rem); line-height: 1.15; }
+  .hero .lede { margin: 0; font-size: 0.98rem; line-height: 1.45; opacity: 0.92; }
+  .search { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sbox { position: relative; flex: 1 1 280px; min-width: 0; }
+  .sbox input { width: 100%; height: 46px; padding: 0 16px; border: 0; border-radius: 12px; font: inherit; font-size: 1rem; color: #20231f; background: #fff; }
   .sbox input:focus { outline: 3px solid rgba(255, 255, 255, 0.55); outline-offset: 2px; }
-  .search > button { height: 56px; padding: 0 26px; border: 0; border-radius: 14px; background: var(--hero-btn); color: #fff; font: inherit; font-weight: 600; font-size: 1rem; cursor: pointer; }
+  .search > button { height: 46px; padding: 0 22px; border: 0; border-radius: 12px; background: var(--hero-btn); color: #fff; font: inherit; font-weight: 600; font-size: 0.96rem; cursor: pointer; }
   .search > button:hover { filter: brightness(1.25); }
+  @media (max-width: 960px) {
+    .hero-in { padding: 18px 20px; gap: 16px; }
+    .hero-main { gap: 10px; }
+  }
   .sresults { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; right: 0; max-height: min(60vh, 520px); overflow: auto; background: var(--card-bg); color: var(--text); border: 1px solid var(--grey-border); border-radius: 14px; box-shadow: var(--shadow); padding: 6px 0; }
   .sresults[hidden] { display: none; }
   .sgroup { padding: 8px 16px 4px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey-text); }
@@ -86,12 +90,12 @@
   .chips a { padding: 8px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.16); color: #fff; font-size: 0.9rem; text-decoration: none; }
   .chips a:hover { background: rgba(255, 255, 255, 0.28); }
 
-  .pickup { flex: 1 1 420px; min-width: 0; background: var(--card-bg); color: var(--text); border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow); }
+  .pickup { flex: 1 1 380px; min-width: 0; background: var(--card-bg); color: var(--text); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow); }
   .pickup[hidden] { display: none; }
-  #pickupBody { display: flex; flex-direction: column; gap: 12px; }
+  #pickupBody { display: flex; flex-direction: column; gap: 10px; }
   .pk-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
   .pk-meta { font-size: 0.85rem; color: var(--grey-text); }
-  .pk-title { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: var(--text); text-decoration: none; }
+  .pk-title { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--text); text-decoration: none; }
   .pk-title:hover { color: var(--navy); }
   .pk-sketch { display: block; width: 100%; height: auto; background: var(--bg); border-radius: 12px; }
   .pk-sketch .lane-l { font: 600 10.5px var(--sans); letter-spacing: 0.04em; fill: var(--grey-text); }
@@ -493,6 +497,7 @@
     <nav class="mainnav" aria-label="Main">
       <a class="primary" href="resources/metabolic-atlas.html">Lesion Atlas</a>
       <a href="resources/cardiac-axis.html">Cardiac axis</a>
+      <a href="resources/sacral-omm-explorer.html">Sacral OMM</a>
       <a href="#blocks">Blocks</a>
       <a href="#qsearch" id="navQs">Search questions</a>
       <a href="live.html">Live Session</a>
@@ -617,22 +622,6 @@
            Critical Care starts 2027-02-22 (Exam 1 on 2027-03-01, Final on 2027-03-05).
            Pediatrics starts 2027-03-15 (Exam 1 on 2027-03-22, Final on 2027-04-05). -->
       <div class="block-grid">
-        <a class="block-card" href="obgyn/index.html">
-          <div class="block-title">OB/GYN/Breast</div>
-          <div class="block-desc">4 exams · 46 SDLs · coming soon</div>
-        </a>
-        <a class="block-card" href="em/index.html">
-          <div class="block-title">Emergency Medicine</div>
-          <div class="block-desc">2 exams · 0 SDLs · coming soon</div>
-        </a>
-        <a class="block-card" href="critical_care/index.html">
-          <div class="block-title">Critical Care</div>
-          <div class="block-desc">2 exams · 24 SDLs · coming soon</div>
-        </a>
-        <a class="block-card" href="peds/index.html">
-          <div class="block-title">Pediatrics</div>
-          <div class="block-desc">2 exams · 0 SDLs · coming soon</div>
-        </a>
         <a class="block-card" href="geriatrics/index.html">
           <div class="block-title">Geriatrics Block</div>
           <div class="block-desc">1 exam · 24 SDLs · 678 questions</div>
@@ -688,6 +677,22 @@
         <a class="block-card" href="research/index.html">
           <div class="block-title">Research Midterm</div>
           <div class="block-desc">1 exam · 5 SDLs · 50 questions</div>
+        </a>
+        <a class="block-card" href="obgyn/index.html">
+          <div class="block-title">OB/GYN/Breast</div>
+          <div class="block-desc">4 exams · 46 SDLs · coming soon</div>
+        </a>
+        <a class="block-card" href="em/index.html">
+          <div class="block-title">Emergency Medicine</div>
+          <div class="block-desc">2 exams · 0 SDLs · coming soon</div>
+        </a>
+        <a class="block-card" href="critical_care/index.html">
+          <div class="block-title">Critical Care</div>
+          <div class="block-desc">2 exams · 24 SDLs · coming soon</div>
+        </a>
+        <a class="block-card" href="peds/index.html">
+          <div class="block-title">Pediatrics</div>
+          <div class="block-desc">2 exams · 0 SDLs · coming soon</div>
         </a>
       </div>
     </section>
