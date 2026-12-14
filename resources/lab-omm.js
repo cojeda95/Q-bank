@@ -40,6 +40,12 @@
     ".lab-omm .omm-src{font-size:.78rem;opacity:.82;margin-top:.85rem;max-width:78ch}",
     ".lab-omm .omm-kpis{display:flex;flex-wrap:wrap;gap:.7rem;font-size:.85rem}",
     ".lab-omm .omm-cap{font-size:.8rem;opacity:.85;margin:.25rem 0 .5rem}",
+    ".lab-omm .omm-tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}",
+    "@media(max-width:800px){.lab-omm .omm-tally{grid-template-columns:1fr}}",
+    ".lab-omm .omm-tally-col{background:#FAF8F3;color:#22241F;border:1px solid #E4DED3;border-radius:10px;padding:8px 10px;min-height:88px}",
+    ".lab-omm .omm-tally-col h3{margin:0 0 6px;font-size:.92rem;color:#1F6F68}",
+    ".lab-omm .omm-tally-col p{margin:0 0 6px;font-size:.84rem;line-height:1.35}",
+    ".lab-omm .omm-chip{display:inline-block;background:#1F6F68;color:#FAF8F3;font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;margin:0 0 6px}",
     ".lab-omm label.omm-lab{display:flex;flex-direction:column;gap:.15rem;font-size:.85rem;margin:.3rem 0}",
     ".lab-omm input[type=range]{width:100%}",
     ".lab-omm .omm-read{min-height:4.5rem}",
@@ -249,79 +255,151 @@
       return { x1: x1, y: y2, z: z2 };
     }
     function draw() {
-      var box = fitCanvas(canvas);
-      var ctx = box.ctx, w = box.w, hh = box.h;
+      var boxc = fitCanvas(canvas);
+      var ctx = boxc.ctx, w = boxc.w, hh = boxc.h;
       var col = colors(stage);
       ctx.clearRect(0, 0, w, hh);
-      if (col.paper && col.paper !== "transparent") {
-        ctx.fillStyle = col.paper;
-        ctx.fillRect(0, 0, w, hh);
-      }
-      var scale = Math.min(w, hh) * 0.105;
-      var cx = w * 0.5, footY = hh * 0.84;
-      var P = {};
-      JOINTS.forEach(function (j) {
-        var q = project([j[1], j[2], j[3]]);
-        P[j[0]] = { x: cx + q.x1 * scale, y: footY - q.y * scale, z: q.z, lz: j[3] };
-      });
-      var fore = Math.max(0.28, Math.abs(Math.cos(state.yaw)));
-      var ribs = P.t7, pel = P.sac, head = P.head;
+      ctx.fillStyle = "#FAF8F3";
+      ctx.fillRect(0, 0, w, hh);
       ctx.lineCap = "round";
       ctx.lineJoin = "round";
-      var parts = BONES.map(function (b) {
-        return { a: P[b[0]], b: P[b[1]], w: b[2], z: (P[b[0]].z + P[b[1]].z) / 2 };
-      });
-      parts.push({ ellipse: "pelvis", z: pel.z - 0.05 });
-      parts.push({ ellipse: "ribs", z: ribs.z });
-      parts.push({ ellipse: "head", z: head.z + 0.2 });
-      parts.sort(function (a, b) { return a.z - b.z; });
-      parts.forEach(function (part) {
-        ctx.strokeStyle = col.ink;
-        ctx.fillStyle = col.paper;
-        if (part.ellipse === "head") {
+      var gap = 16;
+      var pw = (w - 28 - gap) / 2;
+      var top = 8;
+      var sc = Math.min(pw / 100, (hh - 36) / 176);
+      var panels = [
+        { name: "Anterior", ox: 14 + (pw - 100 * sc) / 2, posterior: false },
+        { name: "Posterior", ox: 14 + pw + gap + (pw - 100 * sc) / 2, posterior: true }
+      ];
+      state.hits = [];
+      function sil(ox) {
+        ctx.save();
+        ctx.translate(ox, top + 8);
+        ctx.scale(sc, sc);
+        ctx.fillStyle = "#EFE6D2";
+        ctx.strokeStyle = "#8A7A5C";
+        ctx.lineWidth = 1.2 / Math.max(sc, 0.2);
+        ctx.beginPath();
+        ctx.ellipse(50, 16, 11, 13.5, 0, 0, Math.PI * 2);
+        ctx.fill(); ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(44, 28);
+        ctx.bezierCurveTo(36, 34, 22, 38, 14, 46);
+        ctx.bezierCurveTo(6, 52, 6, 66, 12, 82);
+        ctx.bezierCurveTo(14, 96, 16, 104, 18, 112);
+        ctx.lineTo(26, 112);
+        ctx.bezierCurveTo(22, 96, 20, 80, 24, 66);
+        ctx.lineTo(32, 54);
+        ctx.bezierCurveTo(34, 72, 34, 90, 32, 106);
+        ctx.bezierCurveTo(28, 116, 26, 122, 30, 128);
+        ctx.lineTo(28, 158);
+        ctx.bezierCurveTo(26, 168, 30, 172, 36, 172);
+        ctx.lineTo(44, 172);
+        ctx.lineTo(46, 150);
+        ctx.lineTo(50, 132);
+        ctx.lineTo(54, 150);
+        ctx.lineTo(56, 172);
+        ctx.lineTo(64, 172);
+        ctx.bezierCurveTo(70, 172, 74, 168, 72, 158);
+        ctx.lineTo(70, 128);
+        ctx.bezierCurveTo(74, 122, 72, 116, 68, 106);
+        ctx.bezierCurveTo(66, 90, 66, 72, 68, 54);
+        ctx.lineTo(76, 66);
+        ctx.bezierCurveTo(80, 80, 78, 96, 74, 112);
+        ctx.lineTo(82, 112);
+        ctx.bezierCurveTo(84, 104, 86, 96, 88, 82);
+        ctx.bezierCurveTo(94, 66, 94, 52, 86, 46);
+        ctx.bezierCurveTo(78, 38, 64, 34, 56, 28);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+        ctx.restore();
+      }
+      function local(ox, x, y) {
+        return { x: ox + x * sc, y: top + 8 + y * sc };
+      }
+      panels.forEach(function (panel) {
+        sil(panel.ox);
+        ctx.save();
+        ctx.translate(panel.ox, top + 8);
+        ctx.scale(sc, sc);
+        ctx.lineWidth = 0.7;
+        if (!panel.posterior) {
+          ctx.strokeStyle = "rgba(138,122,92,0.55)";
+          var i;
+          for (i = 0; i < 12; i++) {
+            var y = 50 + i * 4.15;
+            ctx.beginPath();
+            ctx.moveTo(34, y);
+            ctx.quadraticCurveTo(50, y - 2.2, 66, y);
+            ctx.stroke();
+          }
+          ctx.fillStyle = "#F7F1E4";
+          ctx.strokeStyle = "#8A7A5C";
+          ctx.lineWidth = 0.8;
           ctx.beginPath();
-          ctx.ellipse(head.x, head.y, scale * 0.46 * fore + scale * 0.12, scale * 0.52, 0, 0, Math.PI * 2);
-          ctx.fill(); ctx.stroke();
-        } else if (part.ellipse === "ribs") {
-          ctx.beginPath();
-          ctx.ellipse(ribs.x, ribs.y + scale * 0.15, scale * 0.95 * fore, scale * 1.2, 0, 0, Math.PI * 2);
-          ctx.fill(); ctx.stroke();
-        } else if (part.ellipse === "pelvis") {
-          ctx.beginPath();
-          ctx.ellipse(pel.x, pel.y, scale * 0.72 * fore, scale * 0.38, 0, 0, Math.PI * 2);
+          ctx.rect(47.2, 50, 5.6, 46);
           ctx.fill(); ctx.stroke();
         } else {
-          ctx.lineWidth = Math.max(2, part.w * scale * 0.035);
+          ctx.setLineDash([1.4, 1.2]);
+          ctx.strokeStyle = "#8A7A5C";
           ctx.beginPath();
-          ctx.moveTo(part.a.x, part.a.y);
-          ctx.lineTo(part.b.x, part.b.y);
+          ctx.moveTo(50, 36);
+          ctx.lineTo(50, 124);
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.fillStyle = "rgba(239,230,210,0.2)";
+          ctx.strokeStyle = "#8A7A5C";
+          ctx.beginPath();
+          ctx.moveTo(34, 52);
+          ctx.quadraticCurveTo(28, 70, 36, 86);
+          ctx.quadraticCurveTo(42, 74, 44, 58);
+          ctx.closePath();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(66, 52);
+          ctx.quadraticCurveTo(72, 70, 64, 86);
+          ctx.quadraticCurveTo(58, 74, 56, 58);
+          ctx.closePath();
           ctx.stroke();
         }
+        ctx.restore();
+        ctx.fillStyle = "#1F6F68";
+        ctx.font = "600 12px IBM Plex Sans, ui-sans-serif, system-ui, sans-serif";
+        ctx.fillText(panel.name + " view", panel.ox, top + 6);
+        ctx.fillStyle = "#22241F";
+        ctx.font = "600 12px IBM Plex Sans, ui-sans-serif, system-ui, sans-serif";
+        var ptR = local(panel.ox, panel.posterior ? 82 : 18, 20);
+        var ptL = local(panel.ox, panel.posterior ? 18 : 82, 20);
+        ctx.fillText("Pt R", ptR.x - 12, ptR.y);
+        ctx.fillText("Pt L", ptL.x - 10, ptL.y);
       });
-      state.hits = [];
-      var face = Math.cos(state.yaw);
+      var spots = {
+        cranium: { ant: [50, 16] },
+        cervical: { post: [50, 42] },
+        thorax: { post: [50, 72] },
+        lumbar: { post: [50, 102] },
+        pelvis: { post: [50, 120] },
+        abdomen: { ant: [50, 90] },
+        arm: { ant: [16, 86], post: [16, 86] },
+        leg: { ant: [71, 146], post: [71, 146] }
+      };
       REGIONS.forEach(function (r) {
-        var p = P[r.at];
-        if (!p) return;
-        var show = r.face === "any" || (r.face === "front" && face > 0.15) || (r.face === "back" && face < 0.05);
-        if (!show && r.id !== state.id) return;
-        var on = r.id === state.id;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, on ? 9 : 6, 0, Math.PI * 2);
-        ctx.fillStyle = on ? col.accent : col.paper;
-        ctx.strokeStyle = col.accent;
-        ctx.lineWidth = 2;
-        ctx.fill(); ctx.stroke();
-        state.hits.push({ id: r.id, x: p.x, y: p.y });
+        var spot = spots[r.id];
+        if (!spot) return;
+        ["ant", "post"].forEach(function (side) {
+          if (!spot[side]) return;
+          var panel = panels[side === "post" ? 1 : 0];
+          var p = local(panel.ox, spot[side][0], spot[side][1]);
+          var on = r.id === state.id;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, on ? 9 : 7, 0, Math.PI * 2);
+          ctx.fillStyle = on ? col.accent : "#FAF8F3";
+          ctx.strokeStyle = col.accent;
+          ctx.lineWidth = 2;
+          ctx.fill(); ctx.stroke();
+          state.hits.push({ id: r.id, x: p.x, y: p.y });
+        });
       });
-      ctx.fillStyle = col.ink;
-      ctx.font = "12px ui-sans-serif, system-ui, sans-serif";
-      ctx.globalAlpha = 0.75;
-      var left = project([-1.55, 5.35, 0]);
-      var right = project([1.55, 5.35, 0]);
-      ctx.fillText("L", cx + left.x1 * scale - 8, footY - left.y * scale);
-      ctx.fillText("R", cx + right.x1 * scale - 4, footY - right.y * scale);
-      ctx.globalAlpha = 1;
     }
     canvas.addEventListener("click", function (e) {
       var rect = canvas.getBoundingClientRect();
@@ -370,11 +448,11 @@
       offs.push(function () { ro.disconnect(); });
     }
     root.appendChild(h("h2", {}, ["Regional navigation"]));
-    root.appendChild(h("p", { class: "omm-lead" }, ["Turn the figure and open a region. Patient's left is marked L. The dots are the regions you can select."]));
+    root.appendChild(h("p", { class: "omm-lead" }, ["Anterior and posterior outlines. The rib cage and sternum are on the front; the vertebral column and scapulae are on the back. The dots are the regions you can select."]));
     var grid = h("div", { class: "omm-grid" });
     var left = h("div");
     left.appendChild(stage);
-    left.appendChild(h("p", { class: "omm-cap" }, ["Drag to orbit, or use the arrow keys while the figure is focused."]));
+    left.appendChild(h("p", { class: "omm-cap" }, ["Anterior view on the left, posterior view on the right. In the anterior view, patient right is on your left."]));
     left.appendChild(row);
     grid.appendChild(left);
     var right = h("div");
@@ -505,37 +583,57 @@
     var choices = h("div", { class: "omm-choices" });
     var fb = liveBox();
     var kpis = h("p", { class: "omm-kpis" });
-    var cap = h("p", { class: "omm-cap" }, ["L and R indicate the patient’s sides. Points are schematic."]);
+    var cap = h("p", { class: "omm-cap" }, ["Front (anterior) view · R on viewer left"]);
+    var tipLine = null;
+    var tipText = null;
 
     function pool() {
       return POINTS.filter(function (p) { return p.view === view; });
     }
 
+    function inkShape(tag, attrs) {
+      attrs.style = (attrs.style || "") + ";fill:#EFE6D2;stroke:#8A7A5C;stroke-width:1.1";
+      return svg(tag, attrs);
+    }
+
     function drawTorso() {
       while (picture.firstChild) picture.removeChild(picture.firstChild);
-      picture.appendChild(svg("ellipse", { cx: "50", cy: "14", rx: "10", ry: "11" }));
-      var trunk = view === "ant"
-        ? "M30,32 C26,48 24,78 32,102 L42,112 L58,112 L68,102 C76,78 74,48 70,32 Z"
-        : "M32,32 C30,50 28,78 34,102 L42,112 L58,112 L66,102 C72,78 70,50 68,32 Z";
-      picture.appendChild(svg("path", { d: trunk }));
-      picture.appendChild(svg("path", { d: "M38,110 L30,136 L44,136 L49,112", class: "omm-soft" }));
-      picture.appendChild(svg("path", { d: "M62,110 L70,136 L56,136 L51,112", class: "omm-soft" }));
+      picture.appendChild(svg("rect", { width: "100", height: "140", style: "fill:#FAF8F3;stroke:none" }));
+      var chip = view === "ant" ? "Anterior · Pt R on viewer left" : "Posterior · Pt L on viewer left";
+      picture.appendChild(svg("rect", { x: "18", y: "1.2", width: "64", height: "5.2", rx: "1.4", style: "fill:#1F6F68;stroke:none" }));
+      picture.appendChild(svg("text", { x: "50", y: "5", "text-anchor": "middle", "font-size": "2.7", "font-weight": "600", style: "fill:#FAF8F3;stroke:none" }, [chip]));
+      picture.appendChild(inkShape("ellipse", { cx: "50", cy: "16", rx: "8", ry: "7" }));
+      picture.appendChild(inkShape("path", { d: "M43,21 L41,31 L59,31 L57,21 Z" }));
+      var trunk = "M34,30 C16,36 10,54 12,76 C16,96 28,108 40,114 L60,114 C72,108 88,96 88,76 C90,54 84,36 66,30 C58,26 42,26 34,30 Z";
+      picture.appendChild(inkShape("path", { d: trunk }));
+      picture.appendChild(inkShape("path", { d: "M40,110 C16,108 6,120 8,138 C14,152 30,150 38,138 L48,114 Z" }));
+      picture.appendChild(inkShape("path", { d: "M60,110 C84,108 94,120 92,138 C86,152 70,150 62,138 L52,114 Z" }));
       if (view === "ant") {
-        [36, 44, 52, 60, 68].forEach(function (y) {
-          picture.appendChild(svg("line", { x1: "34", y1: String(y), x2: "66", y2: String(y), class: "omm-soft" }));
+        picture.appendChild(svg("rect", { x: "47", y: "34", width: "6", height: "42", rx: "1", style: "fill:#F7F1E4;stroke:#8A7A5C;stroke-width:0.6" }));
+        ["2nd ICS", "3rd ICS", "4th ICS", "5th ICS", "6th ICS"].forEach(function (name, i) {
+          var y = 36 + i * 8;
+          picture.appendChild(svg("line", { x1: "22", y1: String(y), x2: "78", y2: String(y), style: "stroke:#C4B49A;stroke-width:0.45" }));
+          picture.appendChild(svg("text", { x: "1.2", y: String(y + 1), "font-size": "3.1", "font-weight": "600", style: "fill:#22241F;stroke:#FAF8F3;stroke-width:0.45;paint-order:stroke" }, [name]));
         });
-        picture.appendChild(svg("text", { x: "6", y: "38" }, ["2nd"]));
-        picture.appendChild(svg("text", { x: "6", y: "56" }, ["5th"]));
-        picture.appendChild(svg("text", { x: "6", y: "70" }, ["7th"]));
       } else {
-        picture.appendChild(svg("line", { x1: "50", y1: "34", x2: "50", y2: "112", class: "omm-soft" }));
-        picture.appendChild(svg("text", { x: "53", y: "40" }, ["T2"]));
-        picture.appendChild(svg("text", { x: "53", y: "78" }, ["T11"]));
-        picture.appendChild(svg("text", { x: "53", y: "100" }, ["L3"]));
+        picture.appendChild(svg("line", { x1: "50", y1: "30", x2: "50", y2: "112", "stroke-dasharray": "1.4 1.1", style: "stroke:#8A7A5C;stroke-width:0.7" }));
+        picture.appendChild(svg("path", { d: "M36,46 Q28,62 38,78 Q44,66 46,52 Z", style: "fill:none;stroke:#8A7A5C;stroke-width:0.7" }));
+        picture.appendChild(svg("path", { d: "M64,46 Q72,62 62,78 Q56,66 54,52 Z", style: "fill:none;stroke:#8A7A5C;stroke-width:0.7" }));
+        picture.appendChild(svg("text", { x: "54", y: "40", "font-size": "3.1", "font-weight": "600", style: "fill:#22241F;stroke:#FAF8F3;stroke-width:0.4;paint-order:stroke" }, ["T2"]));
+        picture.appendChild(svg("text", { x: "54", y: "78", "font-size": "3.1", "font-weight": "600", style: "fill:#22241F;stroke:#FAF8F3;stroke-width:0.4;paint-order:stroke" }, ["T11"]));
+        picture.appendChild(svg("text", { x: "54", y: "100", "font-size": "3.1", "font-weight": "600", style: "fill:#22241F;stroke:#FAF8F3;stroke-width:0.4;paint-order:stroke" }, ["L3"]));
       }
-      picture.appendChild(svg("text", { x: "8", y: "22" }, [view === "ant" ? "R" : "L"]));
-      picture.appendChild(svg("text", { x: "86", y: "22" }, [view === "ant" ? "L" : "R"]));
-      picture.appendChild(svg("text", { x: "62", y: "10" }, [view === "ant" ? "Front" : "Back"]));
+      pool().forEach(function (pt) {
+        var xs = pairedPoints.has(pt.id) ? [view === "ant" ? 100 - pt.x : pt.x, view === "ant" ? pt.x : 100 - pt.x] : [view === "ant" ? 100 - pt.x : pt.x];
+        xs.forEach(function (x) {
+          picture.appendChild(svg("circle", { cx: String(x), cy: String(pt.y), r: "2.6", style: "fill:#FAF8F3;stroke:#1F6F68;stroke-width:0.7" }));
+        });
+      });
+      tipLine = svg("line", { x1: "0", y1: "0", x2: "0", y2: "0", visibility: "hidden", style: "stroke:#1F6F68;stroke-width:0.35" });
+      tipText = svg("text", { x: "0", y: "0", "font-size": "3.3", "font-weight": "600", visibility: "hidden", style: "fill:#22241F;stroke:#FAF8F3;stroke-width:0.55;paint-order:stroke" });
+      picture.appendChild(tipLine);
+      picture.appendChild(tipText);
+      cap.textContent = view === "ant" ? "Front (anterior) view · R on viewer left" : "Posterior view · L on viewer left";
     }
 
     function placeHots() {
@@ -555,6 +653,26 @@
             "aria-pressed": mode === "name" && current.id === p.id ? "true" : "false"
           });
           if (mode === "name" && current.id !== p.id) b.hidden = true;
+          b.addEventListener("mouseenter", function () {
+            if (!tipText) return;
+            var ly = Math.max(10, p.y - 7);
+            var lx = position < 55 ? position + 6 : position - 6;
+            tipLine.setAttribute("x1", position);
+            tipLine.setAttribute("y1", p.y);
+            tipLine.setAttribute("x2", lx);
+            tipLine.setAttribute("y2", ly);
+            tipLine.setAttribute("visibility", "visible");
+            tipText.setAttribute("x", lx);
+            tipText.setAttribute("y", ly - 0.6);
+            tipText.setAttribute("text-anchor", position < 55 ? "start" : "end");
+            tipText.textContent = p.organ.length > 22 ? p.organ.slice(0, 20) + "…" : p.organ;
+            tipText.setAttribute("visibility", "visible");
+          });
+          b.addEventListener("mouseleave", function () {
+            if (!tipText) return;
+            tipText.setAttribute("visibility", "hidden");
+            tipLine.setAttribute("visibility", "hidden");
+          });
           b.addEventListener("click", function () { onHot(p); });
           hotLayer.appendChild(b);
         });
@@ -702,7 +820,7 @@
     root.appendChild(h("h2", {}, ["Viscerosomatic drill"]));
     root.appendChild(h("p", { class: "omm-lead" }, ["Visceral afferents and body-wall afferents meet on the same dorsal-horn interneurons. A facilitated segment then fires paraspinal muscles and sympathetic skin change: heat, moisture, and edema. The arrow reverses for a somatovisceral reflex. Two organs can also talk through ganglia with no somatic finding at all."]));
 
-    var diagram = svg("svg", { class: "omm-draw", viewBox: "0 0 320 150", "font-size": "11", role: "img", "aria-label": "Reflex arc diagram" });
+    var diagram = svg("svg", { class: "omm-draw", viewBox: "0 0 360 200", role: "img", "aria-label": "Viscerosomatic reflex arc at T5" });
     var stem = h("p");
     var dirRow = h("div", { class: "omm-row", role: "group", "aria-label": "Direction of the reflex" });
     var paraRow = h("div", { class: "omm-row", role: "group", "aria-label": "Parasympathetic pathway" });
@@ -715,25 +833,51 @@
 
     function paintArc() {
       while (diagram.firstChild) diagram.removeChild(diagram.firstChild);
-      diagram.appendChild(svg("rect", { x: "16", y: "48", width: "78", height: "48", rx: "8" }));
-      diagram.appendChild(svg("ellipse", { cx: "160", cy: "72", rx: "36", ry: "28" }));
-      diagram.appendChild(svg("rect", { x: "226", y: "48", width: "78", height: "48", rx: "8" }));
-      diagram.appendChild(svg("text", { x: "28", y: "76" }, ["Organ"]));
-      diagram.appendChild(svg("text", { x: "142", y: "76" }, ["Cord"]));
-      diagram.appendChild(svg("text", { x: "238", y: "70" }, ["Body"]));
-      diagram.appendChild(svg("text", { x: "238", y: "84" }, ["wall"]));
-      var labels = { vs: "Viscerosomatic: organ to cord to body wall", sv: "Somatovisceral: body wall to cord to organ", vv: "Viscerovisceral: organ to organ, no body wall" };
-      diagram.appendChild(svg("text", { x: "16", y: "24" }, [labels[dir] || "Choose a direction"]));
-      if (dir === "vs") {
-        diagram.appendChild(svg("line", { x1: "94", y1: "72", x2: "124", y2: "72", class: "omm-fill" }));
-        diagram.appendChild(svg("line", { x1: "196", y1: "72", x2: "226", y2: "72", class: "omm-fill" }));
-      } else if (dir === "sv") {
-        diagram.appendChild(svg("line", { x1: "226", y1: "64", x2: "196", y2: "64", class: "omm-fill" }));
-        diagram.appendChild(svg("line", { x1: "124", y1: "64", x2: "94", y2: "64", class: "omm-fill" }));
+      diagram.appendChild(svg("defs", {}, [
+        svg("marker", { id: "arrBlue", viewBox: "0 0 10 10", refX: "9", refY: "5", markerWidth: "7", markerHeight: "7", orient: "auto" }, [
+          svg("path", { d: "M0,1 L10,5 L0,9 Z", style: "fill:#2E5EAA;stroke:none" })
+        ]),
+        svg("marker", { id: "arrRed", viewBox: "0 0 10 10", refX: "9", refY: "5", markerWidth: "7", markerHeight: "7", orient: "auto" }, [
+          svg("path", { d: "M0,1 L10,5 L0,9 Z", style: "fill:#C0392B;stroke:none" })
+        ])
+      ]));
+      diagram.appendChild(svg("rect", { width: "360", height: "200", style: "fill:#FAF8F3;stroke:none" }));
+      var labels = { vs: "Viscerosomatic: organ → cord → body wall", sv: "Somatovisceral: body wall → cord → organ", vv: "Viscerovisceral: organ to organ" };
+      diagram.appendChild(svg("text", { x: "12", y: "18", "font-size": "13", "font-weight": "600", style: "fill:#22241F;stroke:none" }, [labels[dir] || "Choose a direction"]));
+      diagram.appendChild(svg("ellipse", { cx: "86", cy: "108", rx: "48", ry: "54", style: "fill:#F4EDE4;stroke:#C7B3A6;stroke-width:1.5" }));
+      diagram.appendChild(svg("path", { d: "M86,108 C68,82 50,74 48,94 C46,112 66,118 86,112 C106,118 126,112 124,94 C122,74 104,82 86,108 C70,132 54,148 64,158 C76,164 86,146 86,132 C86,146 96,164 108,158 C118,148 102,132 86,108 Z", style: "fill:#C7B3A6;stroke:#8A7268;stroke-width:0.8" }));
+      diagram.appendChild(svg("circle", { cx: "86", cy: "114", r: "2.4", style: "fill:#CFE3F2;stroke:none" }));
+      diagram.appendChild(svg("text", { x: "86", y: "182", "text-anchor": "middle", "font-size": "12", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Spinal cord T5"]));
+      diagram.appendChild(svg("ellipse", { cx: "158", cy: "136", rx: "16", ry: "11", style: "fill:#E2B33C;stroke:#8A6A20;stroke-width:1.1" }));
+      diagram.appendChild(svg("text", { x: "158", y: "162", "text-anchor": "middle", "font-size": "12", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Chain ganglion"]));
+      diagram.appendChild(svg("path", { d: "M248,146 C232,124 252,104 282,110 C312,116 322,146 302,164 C280,180 250,168 248,146 Z", style: "fill:#E9A9A0;stroke:#C4847C;stroke-width:1.2" }));
+      diagram.appendChild(svg("text", { x: "284", y: "190", "text-anchor": "middle", "font-size": "12", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Stomach"]));
+      diagram.appendChild(svg("path", { d: "M214,48 C236,36 286,40 304,62 C286,76 236,78 216,66 Z", style: "fill:#C9705F;stroke:#A85A4E;stroke-width:1.1" }));
+      diagram.appendChild(svg("path", { d: "M208,42 C236,28 292,32 314,56", style: "fill:none;stroke:#E7C8A0;stroke-width:4;stroke-linecap:round" }));
+      diagram.appendChild(svg("text", { x: "260", y: "28", "text-anchor": "middle", "font-size": "12", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Paraspinal muscle / skin"]));
+      function arc(d, color, dashed, on, marker) {
+        diagram.appendChild(svg("path", {
+          d: d,
+          "marker-end": "url(#" + marker + ")",
+          style: "fill:none;stroke:" + color + ";stroke-width:" + (on ? "2.6" : "1.2") + ";opacity:" + (on ? "1" : "0.35") + (dashed ? ";stroke-dasharray:5 3" : "")
+        }));
+      }
+      var showAff = dir !== "sv" && dir !== "vv";
+      var showBack = dir === "vs" || dir === "";
+      var showWall = dir !== "vv";
+      if (dir === "sv") {
+        arc("M214,62 C170,74 130,88 96,92", "#C0392B", false, true, "arrRed");
+        arc("M96,96 C118,112 136,124 150,132", "#2E5EAA", true, true, "arrBlue");
+        arc("M168,140 C196,150 230,156 250,152", "#C0392B", false, true, "arrRed");
       } else if (dir === "vv") {
-        diagram.appendChild(svg("rect", { x: "120", y: "108", width: "80", height: "28", rx: "6" }));
-        diagram.appendChild(svg("text", { x: "132", y: "126" }, ["2nd organ"]));
-        diagram.appendChild(svg("line", { x1: "55", y1: "96", x2: "140", y2: "108", class: "omm-fill" }));
+        diagram.appendChild(svg("ellipse", { cx: "318", cy: "96", rx: "24", ry: "15", style: "fill:#F3E1A6;stroke:#C4A060;stroke-width:1" }));
+        diagram.appendChild(svg("text", { x: "318", y: "100", "text-anchor": "middle", "font-size": "11", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["2nd organ"]));
+        arc("M300,146 C318,128 324,116 318,108", "#1F6F68", false, true, "arrBlue");
+      } else {
+        arc("M250,148 C214,152 184,146 166,138", "#2E5EAA", true, showAff, "arrBlue");
+        arc("M146,128 C128,112 108,96 92,90", "#2E5EAA", true, showAff, "arrBlue");
+        arc("M96,96 C140,86 190,74 214,60", "#C0392B", false, showWall, "arrRed");
+        arc("M150,146 C190,160 230,162 252,156", "#C0392B", false, showBack, "arrRed");
       }
     }
 
@@ -932,26 +1076,42 @@
 
     function paint() {
       while (picture.firstChild) picture.removeChild(picture.firstChild);
-      picture.appendChild(svg("text", { x: "28", y: "28" }, ["Patient L"]));
-      picture.appendChild(svg("text", { x: "210", y: "28" }, ["Patient R"]));
-      picture.appendChild(svg("path", { d: "M40,70 C40,40 70,36 108,70 L118,250 L70,270 Z", class: "omm-soft" }));
-      picture.appendChild(svg("path", { d: "M260,70 C260,40 230,36 192,70 L182,250 L230,270 Z", class: "omm-soft" }));
-      picture.appendChild(svg("path", { d: "M118,78 L182,78 L196,250 L150,278 L104,250 Z" }));
-      function mark(x, y, kind, on) {
+      picture.appendChild(svg("defs", {}, [
+        svg("marker", { id: "arrSac", viewBox: "0 0 10 10", refX: "9", refY: "5", markerWidth: "8", markerHeight: "8", orient: "auto" }, [
+          svg("path", { d: "M0,1 L10,5 L0,9 Z", style: "fill:#1F6F68;stroke:none" })
+        ])
+      ]));
+      picture.appendChild(svg("rect", { width: "300", height: "320", style: "fill:#FAF8F3;stroke:none" }));
+      picture.appendChild(svg("text", { x: "16", y: "22", "font-size": "13", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Patient L"]));
+      picture.appendChild(svg("text", { x: "200", y: "22", "font-size": "13", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Patient R"]));
+      picture.appendChild(svg("rect", { x: "78", y: "30", width: "144", height: "16", rx: "4", style: "fill:#1F6F68;stroke:none" }));
+      picture.appendChild(svg("text", { x: "150", y: "42", "text-anchor": "middle", "font-size": "12", "font-weight": "600", style: "fill:#FAF8F3;stroke:none" }, ["Posterior view"]));
+      picture.appendChild(svg("path", { d: "M36,92 C28,64 52,46 78,70 C70,52 58,48 52,64 C48,78 40,84 36,92 L70,250 L104,268 Z", style: "fill:#EFE6D2;stroke:#8A7A5C;stroke-width:1.4" }));
+      picture.appendChild(svg("path", { d: "M264,92 C272,64 248,46 222,70 C230,52 242,48 248,64 C252,78 260,84 264,92 L230,250 L196,268 Z", style: "fill:#EFE6D2;stroke:#8A7A5C;stroke-width:1.4" }));
+      picture.appendChild(svg("circle", { cx: "70", cy: "62", r: "5", style: "fill:#F7F1E4;stroke:#8A7A5C;stroke-width:1.2" }));
+      picture.appendChild(svg("circle", { cx: "230", cy: "62", r: "5", style: "fill:#F7F1E4;stroke:#8A7A5C;stroke-width:1.2" }));
+      picture.appendChild(svg("path", { d: "M112,84 C132,70 168,70 188,84 L204,228 C190,268 150,292 96,228 Z", style: "fill:#F4E7D4;stroke:#8A7A5C;stroke-width:1.6" }));
+      picture.appendChild(svg("circle", { cx: "136", cy: "118", r: "3.2", style: "fill:#8A7A5C;stroke:none" }));
+      picture.appendChild(svg("circle", { cx: "164", cy: "118", r: "3.2", style: "fill:#8A7A5C;stroke:none" }));
+      var axisName = { left: "Left oblique axis", right: "Right oblique axis", middle: "Middle transverse axis", "shear-L": "Left vertical axis", "shear-R": "Right vertical axis" };
+      if (revealed.axis && dx.axis === "left") picture.appendChild(svg("line", { x1: "124", y1: "108", x2: "196", y2: "248", "marker-end": "url(#arrSac)", style: "stroke:#1F6F68;stroke-width:2.4" }));
+      if (revealed.axis && dx.axis === "right") picture.appendChild(svg("line", { x1: "176", y1: "108", x2: "104", y2: "248", "marker-end": "url(#arrSac)", style: "stroke:#1F6F68;stroke-width:2.4" }));
+      if (revealed.axis && dx.axis === "middle") picture.appendChild(svg("line", { x1: "108", y1: "168", x2: "196", y2: "168", "marker-end": "url(#arrSac)", style: "stroke:#1F6F68;stroke-width:2.4" }));
+      if (revealed.axis && dx.axis === "shear-L") picture.appendChild(svg("line", { x1: "124", y1: "120", x2: "124", y2: "230", "marker-end": "url(#arrSac)", style: "stroke:#1F6F68;stroke-width:2.4" }));
+      if (revealed.axis && dx.axis === "shear-R") picture.appendChild(svg("line", { x1: "176", y1: "120", x2: "176", y2: "230", "marker-end": "url(#arrSac)", style: "stroke:#1F6F68;stroke-width:2.4" }));
+      function mark(x, y, kind, on, below) {
         var deep = kind === "deep" || kind === "post";
-        picture.appendChild(svg("circle", { cx: String(x), cy: String(y), r: "14", class: on && deep ? "omm-fill" : "" }));
-        if (on) picture.appendChild(svg("text", { x: String(x - 16), y: String(y + 28) }, [kind === "deep" ? "deep" : kind === "shallow" ? "shallow" : kind === "post" ? "ILA post" : "ILA ant"]));
+        picture.appendChild(svg("circle", { cx: String(x), cy: String(y), r: "14", style: "fill:" + (on && deep ? "#1F6F68" : "#FAF8F3") + ";stroke:#1F6F68;stroke-width:2" }));
+        if (!on) return;
+        var label = kind === "deep" ? "deep" : kind === "shallow" ? "shallow" : kind === "post" ? "ILA post" : "ILA ant";
+        var ly = below ? y + 22 : y - 18;
+        picture.appendChild(svg("text", { x: String(x), y: String(ly), "text-anchor": "middle", "font-size": "12", "font-weight": "600", style: "fill:#22241F;stroke:#FAF8F3;stroke-width:3;paint-order:stroke" }, [label]));
       }
-      mark(124, 108, revealed.sul ? dx.sul.L : "even", revealed.sul);
-      mark(176, 108, revealed.sul ? dx.sul.R : "even", revealed.sul);
-      mark(118, 236, revealed.ila ? dx.ila.L : "even", revealed.ila);
-      mark(182, 236, revealed.ila ? dx.ila.R : "even", revealed.ila);
-      if (revealed.axis && dx.axis === "left") picture.appendChild(svg("line", { x1: "124", y1: "100", x2: "190", y2: "250", class: "omm-fill" }));
-      if (revealed.axis && dx.axis === "right") picture.appendChild(svg("line", { x1: "176", y1: "100", x2: "110", y2: "250", class: "omm-fill" }));
-      if (revealed.axis && dx.axis === "middle") picture.appendChild(svg("line", { x1: "110", y1: "160", x2: "190", y2: "160", class: "omm-fill" }));
-      if (revealed.axis && dx.axis === "shear-L") picture.appendChild(svg("line", { x1: "124", y1: "130", x2: "124", y2: "220", class: "omm-fill" }));
-      if (revealed.axis && dx.axis === "shear-R") picture.appendChild(svg("line", { x1: "176", y1: "130", x2: "176", y2: "220", class: "omm-fill" }));
-      picture.appendChild(svg("text", { x: "78", y: "304" }, [revealed.axis ? "Axis shown" : "Axis hidden"]));
+      mark(124, 108, revealed.sul ? dx.sul.L : "even", revealed.sul, false);
+      mark(176, 108, revealed.sul ? dx.sul.R : "even", revealed.sul, false);
+      mark(118, 236, revealed.ila ? dx.ila.L : "even", revealed.ila, true);
+      mark(182, 236, revealed.ila ? dx.ila.R : "even", revealed.ila, true);
+      picture.appendChild(svg("text", { x: "150", y: "314", "text-anchor": "middle", "font-size": "13", "font-weight": "700", style: "fill:#1F6F68;stroke:none" }, [revealed.axis ? axisName[dx.axis] : "Axis hidden"]));
     }
 
     function writeFindings() {
@@ -1163,15 +1323,17 @@
       var ctx = boxc.ctx, w = boxc.w, viewH = boxc.h;
       var col = colors(canvas.parentNode);
       ctx.clearRect(0, 0, w, viewH);
-      if (col.paper && col.paper !== "transparent") { ctx.fillStyle = col.paper; ctx.fillRect(0, 0, w, viewH); }
+      ctx.fillStyle = "#FAF8F3";
+      ctx.fillRect(0, 0, w, viewH);
       var segs = poseList(m, reveal);
       var faces = [];
       var cam = mul(rotX(state.pitch), rotY(state.yaw));
       segs.forEach(function (seg) {
         var local = mul(rotY(seg.rot), mul(rotZ(seg.sb), rotX(seg.flex)));
-        var body = box(1.55, 0.62, 0.95, -0.05);
-        var spin = box(0.34, 0.28, 0.85, -0.9);
-        [body, spin].forEach(function (shape, si) {
+        var body = box(1.7, 0.58, 1.05, -0.08);
+        var spin = box(0.28, 0.24, 0.95, -1.05);
+        var tp = box(2.55, 0.2, 0.28, -0.42);
+        [body, spin, tp].forEach(function (shape, si) {
           shape.f.forEach(function (face) {
             var pts = face.map(function (vi) {
               var p = apply(local, shape.v[vi]);
@@ -1183,7 +1345,7 @@
             var nz = ax * by - ay * bx;
             if (nz <= 0.02) return;
             var depth = (pts[0][2] + pts[1][2] + pts[2][2] + pts[3][2]) / 4;
-            faces.push({ pts: pts, depth: depth, on: seg.on, spin: si === 1, shade: Math.min(1, nz * 0.85 + 0.25), y: seg.y, label: seg.label });
+            faces.push({ pts: pts, depth: depth, on: seg.on, part: si === 0 ? "body" : "proc", shade: Math.min(1, nz * 0.85 + 0.25), y: seg.y, label: seg.label });
           });
         });
         var nose = apply(local, [0, 0.1, 1.05]);
@@ -1202,8 +1364,11 @@
           var d = toScreen(face.dot);
           ctx.beginPath();
           ctx.arc(d[0], d[1], face.on ? 5 : 3, 0, Math.PI * 2);
-          ctx.fillStyle = col.accent;
+          ctx.fillStyle = "#FFFFFF";
+          ctx.strokeStyle = "#22241F";
+          ctx.lineWidth = 1.6;
           ctx.fill();
+          ctx.stroke();
           return;
         }
         ctx.beginPath();
@@ -1212,24 +1377,49 @@
           if (i === 0) ctx.moveTo(s[0], s[1]); else ctx.lineTo(s[0], s[1]);
         });
         ctx.closePath();
-        ctx.globalAlpha = face.spin ? 0.55 + 0.4 * face.shade : 0.35 + 0.6 * face.shade;
-        ctx.fillStyle = face.on ? col.accent : col.ink;
-        ctx.fill();
         ctx.globalAlpha = 0.9;
-        ctx.strokeStyle = col.ink;
-        ctx.lineWidth = 1;
+        ctx.fillStyle = face.part === "body" ? (face.on ? "#7EBEB6" : "#5E9E97") : "#2F6F68";
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.strokeStyle = face.on ? "#1F4F4A" : "#245852";
+        ctx.lineWidth = face.on ? 1.6 : 1;
         ctx.stroke();
         ctx.globalAlpha = 1;
       });
-      ctx.fillStyle = col.ink;
-      ctx.font = "13px ui-sans-serif, system-ui, sans-serif";
+      ctx.fillStyle = "#22241F";
+      ctx.font = "600 13px IBM Plex Sans, ui-sans-serif, system-ui, sans-serif";
       var ls = toScreen(lFlag), rs = toScreen(rFlag);
       ctx.fillText("Patient L", ls[0] - 24, ls[1]);
       ctx.fillText("Patient R", rs[0] - 24, rs[1]);
-      ctx.font = "12px ui-sans-serif, system-ui, sans-serif";
-      ctx.globalAlpha = 0.8;
-      ctx.fillText("Dot = front of the vertebral body", 12, viewH - 16);
-      ctx.globalAlpha = 1;
+      ctx.font = "600 12px IBM Plex Sans, ui-sans-serif, system-ui, sans-serif";
+      ctx.fillText("White dot = front of the vertebral body", 12, viewH - 16);
+      if (reveal && m.rot) {
+        ctx.strokeStyle = "#1F6F68";
+        ctx.fillStyle = "#1F6F68";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(w - 58, 70, 24, m.rot === "R" ? Math.PI * 0.15 : Math.PI * 0.85, m.rot === "R" ? Math.PI * 1.2 : Math.PI * 1.9, m.rot !== "R");
+        ctx.stroke();
+        ctx.beginPath();
+        var tipX = w - 40, tipY = 54;
+        ctx.moveTo(tipX, tipY);
+        ctx.lineTo(tipX - 10, tipY + 8);
+        ctx.lineTo(tipX - 2, tipY + 12);
+        ctx.fill();
+        ctx.fillText("Rot " + m.rot, w - 92, 34);
+      }
+      ctx.strokeStyle = "#8A7A5C";
+      ctx.lineWidth = 2;
+      var concLeft = state.sb === "L";
+      var bx = concLeft ? 26 : w - 26;
+      ctx.beginPath();
+      ctx.moveTo(bx + (concLeft ? 14 : -14), viewH * 0.34);
+      ctx.lineTo(bx, viewH * 0.34);
+      ctx.lineTo(bx, viewH * 0.66);
+      ctx.lineTo(bx + (concLeft ? 14 : -14), viewH * 0.66);
+      ctx.stroke();
+      ctx.fillStyle = "#22241F";
+      ctx.fillText("SB " + state.sb, concLeft ? 6 : w - 52, viewH * 0.3);
       var shown = state.q ? state.q : mechanics(state.region, state.sag, state.sb);
       read.textContent = "";
       if (state.q) {
@@ -1446,7 +1636,7 @@
     var state = { t: 0, short: false, play: false };
     var raf = 0;
     var t0 = 0;
-    var picture = svg("svg", { class: "omm-draw", viewBox: "0 0 640 280", "font-size": "15", role: "img", "aria-label": "Side-view gait cycle. The near limb is the patient's left." });
+    var picture = svg("svg", { class: "omm-draw", viewBox: "0 0 640 310", "font-size": "18", role: "img", "aria-label": "Side-view gait cycle. The near limb is the patient's left." });
     var inset = svg("svg", { class: "omm-draw", viewBox: "0 0 220 180", "font-size": "11", role: "img", "aria-label": "Posterior pelvis and sacral axis" });
     var read = h("div", { class: "omm-read" });
     var slider = h("input", { class: "omm-slider", type: "range", min: "0", max: "1000", value: "0", "aria-valuemin": "0", "aria-valuemax": "100", "aria-label": "Point in the gait cycle" });
@@ -1481,18 +1671,31 @@
         return pts[0] + "," + pts[1] + " " + pts[2] + "," + pts[3] + " " + pts[4] + "," + pts[5] + " " + pts[6] + "," + pts[7];
       }
       var arm = -near.hip;
+      var armFar = -far.hip;
       var shx = hipX - 6, shy = hipY - 62;
       var hx = shx + Math.sin(arm * Math.PI / 180) * 48;
       var hy = shy + Math.cos(arm * Math.PI / 180) * 48;
+      var hxf = shx + 10 + Math.sin(armFar * Math.PI / 180) * 46;
+      var hyf = shy + Math.cos(armFar * Math.PI / 180) * 46;
+      var pelv = Math.sin(u * Math.PI * 2) * 6;
       while (picture.firstChild) picture.removeChild(picture.firstChild);
-      picture.appendChild(svg("line", { x1: "40", y1: "250", x2: "600", y2: "250", class: "omm-soft" }));
+      picture.appendChild(svg("rect", { width: "640", height: "310", style: "fill:#FAF8F3;stroke:none" }));
+      picture.appendChild(svg("line", { x1: "40", y1: "250", x2: "600", y2: "250", style: "stroke:#8A7A5C;stroke-width:2" }));
+      picture.appendChild(svg("rect", { x: "40", y: "262", width: "336", height: "16", style: "fill:#1F6F68;stroke:none" }));
+      picture.appendChild(svg("rect", { x: "376", y: "262", width: "224", height: "16", style: "fill:#C7B3A6;stroke:none" }));
+      picture.appendChild(svg("text", { x: "208", y: "274", "text-anchor": "middle", "font-size": "14", "font-weight": "600", style: "fill:#FAF8F3;stroke:none" }, ["Stance 60%"]));
+      picture.appendChild(svg("text", { x: "488", y: "274", "text-anchor": "middle", "font-size": "14", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Swing 40%"]));
+      var markX = 40 + u * 560;
+      picture.appendChild(svg("line", { x1: String(markX), y1: "256", x2: String(markX), y2: "282", style: "stroke:#C0392B;stroke-width:2.5" }));
       picture.appendChild(svg("polyline", { points: poly(f), class: "omm-soft" }));
-      picture.appendChild(svg("line", { x1: String(hipX), y1: String(hipY), x2: String(shx), y2: String(shy) }));
-      picture.appendChild(svg("circle", { cx: String(shx), cy: String(shy - 16), r: "12" }));
-      picture.appendChild(svg("line", { x1: String(shx), y1: String(shy), x2: String(hx), y2: String(hy), class: "omm-soft" }));
+      picture.appendChild(svg("line", { x1: String(hipX - 26), y1: String(hipY + pelv), x2: String(hipX + 18), y2: String(hipY - pelv), style: "stroke:#8A7A5C;stroke-width:3" }));
+      picture.appendChild(svg("line", { x1: String(hipX), y1: String(hipY), x2: String(shx), y2: String(shy), style: "stroke:#22241F;stroke-width:2.4" }));
+      picture.appendChild(svg("circle", { cx: String(shx), cy: String(shy - 16), r: "12", style: "fill:#EFE6D2;stroke:#22241F;stroke-width:1.6" }));
+      picture.appendChild(svg("line", { x1: String(shx), y1: String(shy), x2: String(hx), y2: String(hy), style: "stroke:#22241F;stroke-width:2.2" }));
+      picture.appendChild(svg("line", { x1: String(shx + 8), y1: String(shy), x2: String(hxf), y2: String(hyf), style: "stroke:#8A7A5C;stroke-width:2.2" }));
       picture.appendChild(svg("polyline", { points: poly(n), class: "omm-fill" }));
-      picture.appendChild(svg("text", { x: "24", y: "28" }, ["Left limb in front. Facing right."]));
-      picture.appendChild(svg("text", { x: "24", y: "44" }, [Math.round(u * 100) + "% of the cycle"]));
+      picture.appendChild(svg("text", { x: "24", y: "28", "font-size": "18", "font-weight": "600", style: "fill:#22241F;stroke:none" }, ["Left limb in front. Facing right."]));
+      picture.appendChild(svg("text", { x: "24", y: "50", "font-size": "18", "font-weight": "600", style: "fill:#22241F;stroke:none" }, [Math.round(u * 100) + "% of the cycle"]));
       paintInset(ph);
       slider.value = String(Math.round(u * 1000));
       slider.setAttribute("aria-valuenow", String(Math.round(u * 100)));
@@ -1675,26 +1878,29 @@
   function renderSafety(root) {
     var idx = 0, locked = false, score = { n: 0, ok: 0 };
     var order = shuffle(SAFETY);
-    var picture = svg("svg", { class: "omm-draw", viewBox: "0 0 300 120", "font-size": "11", role: "img", "aria-label": "Three columns: absolute, relative, and appropriate" });
+    var answered = [];
+    var tally = h("div", { class: "omm-tally", role: "img", "aria-label": "Answered cases listed under absolute, relative, and appropriate" });
     var stem = h("div");
     var choices = h("div", { class: "omm-choices" });
     var fb = liveBox();
     var kpis = h("p", { class: "omm-kpis" });
 
-    function paint(zone) {
-      while (picture.firstChild) picture.removeChild(picture.firstChild);
-      [["absolute", "Absolute", 8], ["relative", "Relative", 108], ["appropriate", "Appropriate", 208]].forEach(function (z) {
-        var on = z[0] === zone;
-        picture.appendChild(svg("text", { x: String(z[2]), y: "22" }, [z[1]]));
-        picture.appendChild(svg("rect", { x: String(z[2]), y: "32", width: "84", height: "48", rx: "8", class: on ? "omm-fill" : "" }));
+    function paint() {
+      tally.textContent = "";
+      [["absolute", "Absolute"], ["relative", "Relative"], ["appropriate", "Appropriate"]].forEach(function (z) {
+        var col = h("div", { class: "omm-tally-col" });
+        col.appendChild(h("h3", {}, [z[1]]));
+        var items = answered.filter(function (a) { return a.zone === z[0]; });
+        if (!items.length) col.appendChild(h("p", {}, ["None yet"]));
+        items.forEach(function (a) { col.appendChild(h("p", {}, [a.title])); });
+        tally.appendChild(col);
       });
-      picture.appendChild(svg("text", { x: "8", y: "104" }, [zone ? "Filled column is this case's category" : "Answer, and the matching column fills"]));
     }
 
     function show() {
       locked = false;
       var item = order[idx];
-      paint(null);
+      paint();
       stem.textContent = "";
       stem.appendChild(h("h3", {}, [item.title]));
       stem.appendChild(h("p", {}, [item.stem]));
@@ -1709,13 +1915,14 @@
           var ok = n === item.answer;
           score.n++;
           if (ok) score.ok++;
-          paint(item.zone);
+          answered.push({ zone: item.zone, title: item.title });
+          paint();
           fb.className = "omm-fb " + (ok ? "ok" : "no");
           fb.textContent = (ok ? "Correct. " : "Not quite. ") + item.why;
           fb.appendChild(document.createTextNode(" "));
           fb.appendChild(btn(idx < order.length - 1 ? "Next case" : "Start over", function () {
             idx++;
-            if (idx >= order.length) { idx = 0; order = shuffle(SAFETY); score = { n: 0, ok: 0 }; }
+            if (idx >= order.length) { idx = 0; order = shuffle(SAFETY); score = { n: 0, ok: 0 }; answered = []; }
             show();
           }));
           kpis.textContent = "Case " + (idx + 1) + " of " + order.length + " · score " + score.ok + " of " + score.n;
@@ -1724,9 +1931,9 @@
     }
 
     root.appendChild(h("h2", {}, ["OMT contraindications"]));
-    root.appendChild(h("p", { class: "omm-lead" }, ["Absolute means do not put force through that structure, and sometimes do not treat at all until the emergency is handled. Relative means skip high-velocity work at the fragile level. A gentle indirect technique nearby can still be reasonable. The filled column after you answer is the category, not your guess."]));
+    root.appendChild(h("p", { class: "omm-lead" }, ["Absolute means do not put force through that structure, and sometimes do not treat at all until the emergency is handled. Relative means skip high-velocity work at the fragile level. A gentle indirect technique nearby can still be reasonable. After you answer, the case title is listed under its category."]));
     var grid = h("div", { class: "omm-grid" });
-    grid.appendChild(h("div", { class: "omm-stage" }, [picture]));
+    grid.appendChild(h("div", { class: "omm-stage" }, [tally]));
     var right = h("div");
     right.appendChild(kpis);
     right.appendChild(stem);
@@ -1845,14 +2052,20 @@
 
     function paint(id) {
       while (picture.firstChild) picture.removeChild(picture.firstChild);
-      picture.appendChild(svg("ellipse", { cx: "110", cy: "36", rx: "18", ry: "20" }));
-      picture.appendChild(svg("path", { d: "M70,70 C60,110 62,160 78,190 L110,200 L142,190 C158,160 160,110 150,70 Z" }));
-      picture.appendChild(svg("path", { d: "M86,198 L70,260 L96,260 L110,200", class: "omm-soft" }));
-      picture.appendChild(svg("path", { d: "M134,198 L150,260 L124,260 L110,200", class: "omm-soft" }));
-      picture.appendChild(svg("text", { x: "16", y: "24" }, ["L"]));
-      picture.appendChild(svg("text", { x: "190", y: "24" }, ["R"]));
+      picture.appendChild(svg("rect", { width: "220", height: "280", style: "fill:#FAF8F3;stroke:none" }));
+      picture.appendChild(svg("rect", { x: "48", y: "6", width: "124", height: "18", rx: "5", style: "fill:#1F6F68;stroke:none" }));
+      picture.appendChild(svg("text", { x: "110", y: "19", "text-anchor": "middle", "font-size": "12", "font-weight": "600", style: "fill:#FAF8F3;stroke:none" }, ["Posterior view"]));
+      picture.appendChild(svg("ellipse", { cx: "110", cy: "48", rx: "16", ry: "18", style: "fill:#EFE6D2;stroke:#8A7A5C;stroke-width:1.4" }));
+      picture.appendChild(svg("path", { d: "M50,74 C38,102 46,158 68,196 L110,208 L152,196 C174,158 182,102 170,74 C156,64 126,72 110,76 C94,72 64,64 50,74 Z", style: "fill:#EFE6D2;stroke:#8A7A5C;stroke-width:1.4" }));
+      picture.appendChild(svg("path", { d: "M78,204 L64,262 L92,262 L110,208", style: "fill:#EFE6D2;stroke:#8A7A5C;stroke-width:1.2" }));
+      picture.appendChild(svg("path", { d: "M142,204 L156,262 L128,262 L110,208", style: "fill:#EFE6D2;stroke:#8A7A5C;stroke-width:1.2" }));
+      picture.appendChild(svg("line", { x1: "110", y1: "70", x2: "110", y2: "200", "stroke-dasharray": "3 2.4", style: "stroke:#8A7A5C;stroke-width:1.4" }));
+      picture.appendChild(svg("path", { d: "M78,96 Q62,118 80,142 Q96,124 98,104 Z", style: "fill:none;stroke:#8A7A5C;stroke-width:1.2" }));
+      picture.appendChild(svg("path", { d: "M142,96 Q158,118 140,142 Q124,124 122,104 Z", style: "fill:none;stroke:#8A7A5C;stroke-width:1.2" }));
+      picture.appendChild(svg("text", { x: "14", y: "40", "font-size": "14", "font-weight": "700", style: "fill:#22241F;stroke:none" }, ["Pt L"]));
+      picture.appendChild(svg("text", { x: "168", y: "40", "font-size": "14", "font-weight": "700", style: "fill:#22241F;stroke:none" }, ["Pt R"]));
       var hit = lights.filter(function (l) { return l.id === id; })[0];
-      if (hit) picture.appendChild(svg("circle", { cx: String(hit.cx), cy: String(hit.cy), r: "12", class: "omm-fill" }));
+      if (hit) picture.appendChild(svg("circle", { cx: String(hit.cx), cy: String(hit.cy), r: "10", style: "fill:#1F6F68;stroke:#FAF8F3;stroke-width:2" }));
     }
 
     function show() {

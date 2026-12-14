@@ -661,7 +661,7 @@
       var baseAoDia = p.lesion === "ar" ? 46 : p.lesion === "as" ? 72 : 80 * p.afterload;
       baseAoDia = clamp(baseAoDia, 38, 115);
 
-      var lvSysPeak = 122 * p.inotropy * (0.45 + 0.55 * p.afterload) * (0.75 + 0.25 * (edv / 120));
+      var lvSysPeak = 123 * p.inotropy * (0.45 + 0.55 * p.afterload) * (0.75 + 0.25 * (edv / 120));
       if (p.lesion === "as") lvSysPeak += 48;
       if (p.lesion === "mr") lvSysPeak -= 14;
       if (p.lesion === "ar") lvSysPeak += 22;
@@ -671,7 +671,7 @@
       aoSysPeak = clamp(aoSysPeak, baseAoDia + 18, 190);
       var dicrotic = p.lesion === "ar" ? baseAoDia + 12 : lerp(baseAoDia, aoSysPeak, 0.42);
 
-      var sv = (edv - 48) * clamp(p.inotropy, 0.45, 1.45) / (0.65 + 0.35 * p.afterload);
+      var sv = (edv - 50) * clamp(p.inotropy, 0.45, 1.45) / (0.65 + 0.35 * p.afterload);
       if (p.lesion === "as") sv *= 0.85;
       if (p.lesion === "ms") sv *= 0.84;
       if (p.lesion === "ar") sv *= 1.25;
@@ -707,7 +707,7 @@
         var pLV, pAo, pLA, vLV;
         if (u < mc) {
           var tDia = u / mc;
-          var kick = p.afib ? 0 : aKick * Math.exp(-Math.pow((u - 0.11) / 0.045, 2));
+          var kick = p.afib ? 0 : aKick * 0.6 / (1 + Math.exp(-(u - 0.11) / 0.02));
           pLV = (lvEdp - 3) + 3 * tDia + kick;
           pLA = laBase + (p.afib ? 0 : aKick * 1.05 * Math.exp(-Math.pow((u - 0.10) / 0.042, 2)));
           pAo = baseAoDia + (dicrotic - baseAoDia) * Math.exp(-3.2 * (u + 1 - ac));
@@ -723,9 +723,9 @@
         } else if (u < ac) {
           var tEj = (u - ao) / (ac - ao);
           var dome = Math.sin(Math.pow(tEj, 0.78) * Math.PI);
-          pLV = baseAoDia + (lvSysPeak - baseAoDia) * dome;
-          pAo = baseAoDia + (aoSysPeak - baseAoDia) * dome;
-          if (tEj > 0.82 && pAo > pLV) pAo = Math.max(pAo, dicrotic);
+          var endP = lerp(baseAoDia, dicrotic, Math.pow(tEj, 1.5));
+          pLV = endP - 1.5 * tEj + (lvSysPeak - baseAoDia) * dome;
+          pAo = endP + (aoSysPeak - baseAoDia) * dome;
           pLA = lerp(laBase + 1, vWave, Math.pow(tEj, 1.3));
           if (p.lesion !== "mr") pLA -= 2.5 * Math.sin(tEj * Math.PI); // x descent
           var ejCurve = 0.5 - 0.5 * Math.cos(Math.pow(tEj, 0.82) * Math.PI);
@@ -733,8 +733,8 @@
         } else if (u < mo) {
           var tIvr = (u - ac) / (mo - ac);
           pLV = lerp(dicrotic - 2, laBase - 1, Math.pow(tIvr, 0.65));
-          var notch = p.lesion === "ar" ? 0 : 4.5 * Math.exp(-Math.pow((tIvr - 0.22) / 0.12, 2));
-          pAo = lerp(dicrotic - 3, baseAoDia + (dicrotic - baseAoDia) * 0.75, tIvr) + notch;
+          var notch = p.lesion === "ar" ? 0 : -5 * Math.exp(-Math.pow((tIvr - 0.08) / 0.05, 2)) + 2.5 * Math.exp(-Math.pow((tIvr - 0.3) / 0.14, 2));
+          pAo = lerp(dicrotic, baseAoDia + (dicrotic - baseAoDia) * 0.75, tIvr) + notch;
           pLA = lerp(vWave, vWave * 0.95, tIvr);
           vLV = p.lesion === "ar" ? lerp(esv, esv + sv * 0.14, tIvr) : esv;
         } else {
@@ -1081,6 +1081,7 @@
         svg.appendChild(svgEl("text", { x: pvX(v), y: 367, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 9, text: v }));
       });
       svg.appendChild(svgEl("text", { x: 684, y: 382, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 9.5, text: "LV Volume (mL)" }));
+      svg.appendChild(svgEl("text", { x: 548, y: 230, transform: "rotate(-90 548 230)", "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 9.5, text: "LV Pressure (mmHg)" }));
       [0, 50, 100, 150, 200].forEach(function (pr) {
         svg.appendChild(svgEl("text", { x: 596, y: pvY(pr) + 3, "text-anchor": "end", fill: "var(--lp-ink3)", "font-size": 9, text: pr }));
       });
@@ -1391,7 +1392,7 @@
 
       /* MSFP intercept & operating point */
       svg.appendChild(svgEl("circle", { cx: mapX(p.msfp), cy: mapY(0), r: 5, fill: "var(--lp-red)" }));
-      svg.appendChild(svgEl("text", { x: mapX(p.msfp), y: mapY(0) - 10, "text-anchor": "middle", fill: "var(--lp-red)", "font-size": 10.5, "font-weight": 700, text: "MSFP " + fmt(p.msfp, 1) }));
+      svg.appendChild(svgEl("text", { x: mapX(p.msfp) + 12, y: mapY(0) - 22, "text-anchor": "start", fill: "var(--lp-red)", "font-size": 10.5, "font-weight": 700, text: "MSFP " + fmt(p.msfp, 1) }));
 
       svg.appendChild(svgEl("line", { x1: mapX(op.rap), y1: mapY(op.co), x2: mapX(op.rap), y2: y1, stroke: "var(--lp-accent)", "stroke-width": 1.2, "stroke-dasharray": "3 3" }));
       svg.appendChild(svgEl("line", { x1: x0, y1: mapY(op.co), x2: mapX(op.rap), y2: mapY(op.co), stroke: "var(--lp-accent)", "stroke-width": 1.2, "stroke-dasharray": "3 3" }));
@@ -1800,8 +1801,9 @@
 
       /* Effective compartment V/Q gas values on Rahn-Fenn O2-CO2 line */
       var u = p.vq / (p.vq + 0.8); // 0 -> shunt (40,45), 0.5 -> normal (100,40), 1 -> deadspace (150,0)
-      var unitPO2 = clamp(lerp(40, pio2, Math.pow(u, 0.92)), 40, pio2);
-      var unitPCO2 = clamp(lerp(45, 0, Math.pow(u, 1.35)), 0, 45);
+      var unitPO2 = u <= 0.5 ? lerp(40, pao2Ideal, u / 0.5) : lerp(pao2Ideal, pio2, (u - 0.5) / 0.5);
+      var unitPCO2 = u <= 0.5 ? 45 - 5 * Math.pow(u / 0.5, 2) : 40 * (1 - Math.pow((u - 0.5) / 0.5, 1.8));
+      unitPO2 = clamp(unitPO2, 40, pio2); unitPCO2 = clamp(unitPCO2, 0, 45);
 
       /* Nonlinear Hb-O2 mixing across shunted vs ventilated blood */
       var hb = 15.0, p50 = 27;
@@ -1944,12 +1946,16 @@
       var svg1 = svgEl("svg", { class: "lp-svg", viewBox: "0 0 300 300", role: "img", "aria-label": "West zones and apex to base V/Q gradients" });
       var isEx = p.posture !== "upright";
       /* Stylized lung silhouette */
-      svg1.appendChild(svgEl("path", { d: "M78,34 C105,34 114,68 118,125 L122,238 C122,256 96,262 56,260 C28,258 22,236 28,195 C38,132 54,34 78,34 Z", fill: "var(--lp-surf2)", stroke: "var(--lp-line)", "stroke-width": 1.6 }));
+      var lungD = "M64,22 C82,24 94,42 98,70 C102,110 102,150 100,176 C96,198 84,208 70,198 C58,188 50,200 42,190 C34,176 32,140 32,108 C32,72 38,44 50,30 C56,22 58,20 64,22 Z";
+      svg1.appendChild(svgEl("defs", {}, [svgEl("clipPath", { id: "west-lung" }, [svgEl("path", { d: lungD })])]));
+      svg1.appendChild(svgEl("path", { d: lungD, fill: "var(--lp-surf2)", stroke: "var(--lp-line)", "stroke-width": 1.6 }));
       /* Zone bands */
       var z1H = isEx ? 14 : 42;
-      svg1.appendChild(svgEl("rect", { x: 26, y: 36, width: 96, height: z1H, fill: "var(--lp-amber)", "fill-opacity": 0.16 }));
-      svg1.appendChild(svgEl("rect", { x: 26, y: 36 + z1H, width: 96, height: 95, fill: "var(--lp-blue)", "fill-opacity": 0.13 }));
-      svg1.appendChild(svgEl("rect", { x: 26, y: 131 + z1H, width: 96, height: 124 - z1H, fill: "var(--lp-teal)", "fill-opacity": 0.16 }));
+      var zoneG = svgEl("g", { "clip-path": "url(#west-lung)" });
+      zoneG.appendChild(svgEl("rect", { x: 26, y: 36, width: 96, height: z1H, fill: "var(--lp-amber)", "fill-opacity": 0.28 }));
+      zoneG.appendChild(svgEl("rect", { x: 26, y: 36 + z1H, width: 96, height: 95, fill: "var(--lp-blue)", "fill-opacity": 0.22 }));
+      zoneG.appendChild(svgEl("rect", { x: 26, y: 131 + z1H, width: 96, height: 124 - z1H, fill: "var(--lp-teal)", "fill-opacity": 0.24 }));
+      svg1.appendChild(zoneG);
       svg1.appendChild(svgEl("text", { x: 74, y: 54, "text-anchor": "middle", fill: "var(--lp-amber)", "font-size": 9.5, "font-weight": 700, text: isEx ? "Z1↓" : "Zone 1: PA>Pa>Pv" }));
       svg1.appendChild(svgEl("text", { x: 74, y: 108, "text-anchor": "middle", fill: "var(--lp-blue)", "font-size": 9.5, "font-weight": 700, text: "Zone 2: Pa>PA>Pv" }));
       svg1.appendChild(svgEl("text", { x: 74, y: 215, "text-anchor": "middle", fill: "var(--lp-teal)", "font-size": 9.5, "font-weight": 700, text: "Zone 3: Pa>Pv>PA" }));
@@ -1969,7 +1975,9 @@
       svg1.appendChild(svgEl("text", { x: mGX(0.58), y: 248, fill: "var(--lp-blue)", "font-size": 10, "font-weight": 700, text: "V̇A" }));
       svg1.appendChild(svgEl("text", { x: mGX(0.86), y: 224, fill: "var(--lp-red)", "font-size": 10, "font-weight": 700, text: "Q̇" }));
       svg1.appendChild(svgEl("text", { x: mGX(0.80), y: 54, fill: "var(--lp-accent)", "font-size": 10, "font-weight": 700, text: "V/Q" }));
-      svg1.appendChild(svgEl("text", { x: (gx0 + gx1) / 2, y: 278, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 10, "font-weight": 600, text: p.hpv ? "HPV active on hypoxia" : "HPV disabled" }));
+      svg1.appendChild(svgEl("text", { x: (gx0 + gx1) / 2, y: 292, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 700, text: "Flow per unit lung volume" }));
+      svg1.appendChild(svgEl("text", { x: gx0 - 4, y: gy0 + 10, "text-anchor": "end", fill: "var(--lp-ink3)", "font-size": 11, "font-weight": 700, text: "Rib 2" }));
+      svg1.appendChild(svgEl("text", { x: gx0 - 4, y: gy1, "text-anchor": "end", fill: "var(--lp-ink3)", "font-size": 11, "font-weight": 700, text: "Rib 5" }));
 
       /* Right SVG: Rahn-Fenn O2-CO2 V/Q line */
       var svg2 = svgEl("svg", { class: "lp-svg", viewBox: "0 0 300 300", role: "img", "aria-label": "Rahn Fenn O2 CO2 V/Q diagram" });
@@ -1992,7 +2000,7 @@
       var rfPts = [];
       for (var k = 0; k <= 24; k++) {
         var uu = k / 24;
-        rfPts.push([lerp(40, 150, Math.pow(uu, 0.92)), lerp(45, 0, Math.pow(uu, 1.35))]);
+        rfPts.push([uu <= 0.5 ? lerp(40, 100, uu / 0.5) : lerp(100, 150, (uu - 0.5) / 0.5), uu <= 0.5 ? 45 - 5 * Math.pow(uu / 0.5, 2) : 40 * (1 - Math.pow((uu - 0.5) / 0.5, 1.8))]);
       }
       svg2.appendChild(svgEl("path", { d: monotonePath(rfPts, mRX, mRY), fill: "none", stroke: "var(--lp-accent)", "stroke-width": 2.6 }));
       svg2.appendChild(svgEl("circle", { cx: mRX(40), cy: mRY(45), r: 4.5, fill: "var(--lp-red)" }));
@@ -2000,7 +2008,7 @@
       svg2.appendChild(svgEl("circle", { cx: mRX(150), cy: mRY(0), r: 4.5, fill: "var(--lp-amber)" }));
       svg2.appendChild(svgEl("text", { x: mRX(150) - 4, y: mRY(0) - 8, "text-anchor": "end", fill: "var(--lp-amber)", "font-size": 9.5, "font-weight": 700, text: "Dead Space (I)" }));
       svg2.appendChild(svgEl("circle", { cx: mRX(100), cy: mRY(40), r: 4, fill: "var(--lp-ink3)" }));
-      svg2.appendChild(svgEl("text", { x: mRX(100) + 6, y: mRY(40) - 5, fill: "var(--lp-ink3)", "font-size": 9, text: "0.8" }));
+      svg2.appendChild(svgEl("text", { x: mRX(100) + 6, y: mRY(40) - 5, fill: "var(--lp-ink3)", "font-size": 9.5, "font-weight": 700, text: "Normal (V/Q 0.8)" }));
 
       /* Active unit marker */
       var ux = clamp(g.unitPO2, 40, 158);
@@ -2008,6 +2016,13 @@
 
       svgWrap.appendChild(svg1);
       svgWrap.appendChild(svg2);
+      svgWrap.appendChild(el("div", { class: "lp-legend" }, [
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-amber);" }), "Zone 1"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-blue);" }), "Zone 2 · V̇A"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-teal);" }), "Zone 3"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-red);" }), "Q̇"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-accent);" }), p.hpv ? "HPV active on hypoxia" : "HPV disabled"])
+      ]));
     }
 
     syncControls();
@@ -2101,7 +2116,8 @@
       var hr = lerp(hrRest, hrMax, pct);
       var svRest = tr ? 104 : 70;
       var svMax = iso ? (tr ? 112 : 76) : (tr ? 158 : 114);
-      var sv = svRest + (svMax - svRest) * (1 - Math.exp(-3.4 * pct)) / (1 - Math.exp(-3.4));
+      var svFrac = (1 - Math.exp(-7 * pct)) / (1 - Math.exp(-7));
+      var sv = svRest + (svMax - svRest) * svFrac;
       var co = (hr * sv) / 1000;
 
       var sbp = 118 + (iso ? 68 : 70) * pct;
@@ -2246,47 +2262,53 @@
       ]));
 
       svgWrap.innerHTML = "";
-      var svg = svgEl("svg", { class: "lp-svg", viewBox: "0 0 600 280", role: "img", "aria-label": "Cardiovascular and ventilation response across exercise intensity" });
-      var x0 = 52, x1 = 576, y0 = 20, y1 = 236;
+      var svg = svgEl("svg", { class: "lp-svg", viewBox: "0 0 420 230", role: "img", "aria-label": "Cardiovascular response as percent of resting value across exercise intensity" });
+      var x0 = 54, x1 = 352, y0 = 16, y1 = 176;
+      var yMax = 460;
       var mX = function (v) { return x0 + (v / 100) * (x1 - x0); };
-      var mY = function (v, maxV) { return y1 - (clamp(v, 0, maxV) / maxV) * (y1 - y0); };
+      var mY = function (v) { return y1 - (clamp(v, 0, yMax) / yMax) * (y1 - y0); };
+      var rest = computeEx(Object.assign({}, p, { intensity: 0 }), 0);
 
+      [0, 100, 200, 300, 400].forEach(function (tick) {
+        var gy = mY(tick);
+        svg.appendChild(svgEl("line", { x1: x0, y1: gy, x2: x1, y2: gy, stroke: "var(--lp-line)" }));
+        svg.appendChild(svgEl("text", { x: x0 - 6, y: gy + 3, "text-anchor": "end", fill: "var(--lp-ink3)", "font-size": 11, text: tick }));
+      });
       [0, 25, 50, 75, 100].forEach(function (t) {
         var gx = mX(t);
         svg.appendChild(svgEl("line", { x1: gx, y1: y0, x2: gx, y2: y1, stroke: "var(--lp-line)" }));
-        svg.appendChild(svgEl("text", { x: gx, y: y1 + 16, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 10, text: t + "%" }));
+        svg.appendChild(svgEl("text", { x: gx, y: y1 + 14, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 11, text: t }));
       });
-      [0, 0.25, 0.5, 0.75, 1].forEach(function (f) {
-        svg.appendChild(svgEl("line", { x1: x0, y1: lerp(y1, y0, f), x2: x1, y2: lerp(y1, y0, f), stroke: "var(--lp-line)" }));
-      });
-      svg.appendChild(svgEl("text", { x: (x0 + x1) / 2, y: 270, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 600, text: "Exercise Intensity (% VO₂max)" }));
+      svg.appendChild(svgEl("text", { x: 14, y: (y0 + y1) / 2, transform: "rotate(-90 14 " + ((y0 + y1) / 2) + ")", "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 700, text: "% of resting value" }));
+      svg.appendChild(svgEl("text", { x: (x0 + x1) / 2, y: 214, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 12, "font-weight": 700, text: "Exercise intensity (% VO₂max)" }));
 
-      var coPts = [], sbpPts = [], dbpPts = [], tprPts = [], avPts = [];
-      for (var k = 0; k <= 100; k += 5) {
+      var series = [
+        { key: "hr", name: "HR", color: "var(--lp-red)", pts: [] },
+        { key: "sv", name: "SV", color: "var(--lp-teal)", pts: [] },
+        { key: "co", name: "CO", color: "var(--lp-accent)", pts: [] },
+        { key: "tpr", name: "TPR", color: "var(--lp-purple)", pts: [] },
+        { key: "map", name: "MAP", color: "var(--lp-amber)", pts: [] },
+        { key: "avDiff", name: "a-vO₂", color: "var(--lp-blue)", pts: [] }
+      ];
+      var k;
+      for (k = 0; k <= 100; k += 4) {
         var s = computeEx(p, k);
-        coPts.push([k, s.co]);
-        sbpPts.push([k, s.sbp]);
-        dbpPts.push([k, s.dbp]);
-        tprPts.push([k, s.tpr]);
-        avPts.push([k, s.avDiff]);
+        series.forEach(function (ser) {
+          var base = rest[ser.key] || 1;
+          ser.pts.push([k, 100 * s[ser.key] / base]);
+        });
       }
-
-      svg.appendChild(svgEl("path", { d: monotonePath(coPts, mX, function (v) { return mY(v, 32); }), fill: "none", stroke: "var(--lp-accent)", "stroke-width": 2.6 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(sbpPts, mX, function (v) { return mY(v, 220); }), fill: "none", stroke: "var(--lp-red)", "stroke-width": 2.2 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(dbpPts, mX, function (v) { return mY(v, 220); }), fill: "none", stroke: "var(--lp-amber)", "stroke-width": 2.2 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(tprPts, mX, function (v) { return mY(v, 25); }), fill: "none", stroke: "var(--lp-purple)", "stroke-width": 2, "stroke-dasharray": "5 3" }));
-      svg.appendChild(svgEl("path", { d: monotonePath(avPts, mX, function (v) { return mY(v, 20); }), fill: "none", stroke: "var(--lp-blue)", "stroke-width": 2 }));
-
+      series.forEach(function (ser) {
+        svg.appendChild(svgEl("path", { d: monotonePath(ser.pts, mX, mY), fill: "none", stroke: ser.color, "stroke-width": 2.4 }));
+        var last = ser.pts[ser.pts.length - 1];
+        svg.appendChild(svgEl("text", { x: mX(last[0]) + 4, y: mY(last[1]) + 3, fill: ser.color, "font-size": 12, "font-weight": 700, text: ser.name }));
+      });
       svg.appendChild(svgEl("line", { x1: mX(d.pct), y1: y0, x2: mX(d.pct), y2: y1, stroke: "var(--lp-ink)", "stroke-width": 1.6 }));
 
       svgWrap.appendChild(svg);
-      svgWrap.appendChild(el("div", { class: "lp-legend" }, [
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-accent);" }), "CO (0–32 L/min)"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-red);" }), "SBP (0–220 mmHg)"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-amber);" }), "DBP (0–220 mmHg)"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-blue);" }), "(a−v̄)O₂ (0–20 mL/dL)"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw is-dash", style: "color:var(--lp-purple);" }), "TPR (0–25)"])
-      ]));
+      svgWrap.appendChild(el("div", { class: "lp-legend" }, series.map(function (ser) {
+        return el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:" + ser.color + ";" }), ser.name]);
+      })));
 
       flowsWrap.innerHTML = "";
       d.flows.forEach(function (fl) {
@@ -2517,52 +2539,66 @@
       ]));
 
       svgWrap.innerHTML = "";
-      var svg = svgEl("svg", { class: "lp-svg", viewBox: "0 0 600 280", role: "img", "aria-label": "Cahill fasting metabolic curves across time" });
-      var x0 = 52, x1 = 576, y0 = 22, y1 = 236;
+      var svg = svgEl("svg", { class: "lp-svg", viewBox: "0 0 420 250", role: "img", "aria-label": "Relative contribution to glucose supply across a fast" });
+      var x0 = 74, x1 = 400, y0 = 16, y1 = 190;
       var mX = function (sv) { return x0 + (sv / 100) * (x1 - x0); };
-      var mY = function (v, maxV) { return y1 - (clamp(v, 0, maxV) / maxV) * (y1 - y0); };
+      var mY = function (v) { return y1 - (clamp(v, 0, 100) / 100) * (y1 - y0); };
 
-      /* Phase background bands */
-      [[0, 12, "Fed", 0.03], [12, 36, "Glycogenolysis", 0.07], [36, 60, "Gluconeogenesis", 0.04], [60, 100, "Ketosis / Protein Sparing", 0.08]].forEach(function (b) {
-        svg.appendChild(svgEl("rect", { x: mX(b[0]), y: y0, width: mX(b[1]) - mX(b[0]), height: y1 - y0, fill: "var(--lp-ink)", "fill-opacity": b[3] }));
-        svg.appendChild(svgEl("text", { x: mX((b[0] + b[1]) / 2), y: y0 + 13, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 9.5, "font-weight": 700, text: b[2] }));
+      [0, 25, 50, 75, 100].forEach(function (tick) {
+        var gy = mY(tick);
+        svg.appendChild(svgEl("line", { x1: x0, y1: gy, x2: x1, y2: gy, stroke: "var(--lp-line)" }));
+        svg.appendChild(svgEl("text", { x: x0 - 4, y: gy + 3, "text-anchor": "end", fill: "var(--lp-ink3)", "font-size": 11, text: tick }));
       });
-
       [[0, "0h"], [25, "12h"], [50, "2d"], [75, "7d"], [100, "30d"]].forEach(function (t) {
         var gx = mX(t[0]);
         svg.appendChild(svgEl("line", { x1: gx, y1: y0, x2: gx, y2: y1, stroke: "var(--lp-line)" }));
-        svg.appendChild(svgEl("text", { x: gx, y: y1 + 16, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 10, text: t[1] }));
+        svg.appendChild(svgEl("text", { x: gx, y: y1 + 14, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 11, text: t[1] }));
       });
-      [0, 0.25, 0.5, 0.75, 1].forEach(function (f) {
-        svg.appendChild(svgEl("line", { x1: x0, y1: lerp(y1, y0, f), x2: x1, y2: lerp(y1, y0, f), stroke: "var(--lp-line)" }));
-      });
+      var brk = (mX(50) + mX(75)) / 2;
+      svg.appendChild(svgEl("rect", { x: brk - 7, y: y1 - 2, width: 14, height: 8, fill: "var(--lp-paper)" }));
+      svg.appendChild(svgEl("text", { x: brk, y: y1 + 4, "text-anchor": "middle", fill: "var(--lp-ink)", "font-size": 13, "font-weight": 700, text: "//" }));
+      svg.appendChild(svgEl("text", { x: 12, y: (y0 + y1) / 2, transform: "rotate(-90 12 " + ((y0 + y1) / 2) + ")", "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 700, text: "Relative contribution" }));
+      svg.appendChild(svgEl("text", { x: 26, y: (y0 + y1) / 2, transform: "rotate(-90 26 " + ((y0 + y1) / 2) + ")", "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 700, text: "to glucose supply (%)" }));
+      svg.appendChild(svgEl("text", { x: (x0 + x1) / 2, y: 236, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 12, "font-weight": 700, text: "Fasting duration  ·  //  scale break 2 d to 7 d" }));
 
       var exPts = [], glPts = [], gnPts = [], kePts = [], urPts = [];
       for (var sv = 0; sv <= 100; sv += 2) {
         var st = computeFast({ s: sv, cond: "normal" }, sv);
-        exPts.push([sv, st.exog]);
-        glPts.push([sv, st.glyco]);
-        gnPts.push([sv, st.gng]);
-        kePts.push([sv, st.ket]);
-        urPts.push([sv, st.urea]);
+        var supply = Math.max(1, st.exog + st.glyco + st.gng);
+        exPts.push([sv, 100 * st.exog / supply]);
+        glPts.push([sv, 100 * st.glyco / supply]);
+        gnPts.push([sv, 100 * st.gng / supply]);
+        kePts.push([sv, 100 * st.ket / 7.2]);
+        urPts.push([sv, 100 * st.urea / 12.2]);
       }
-
-      svg.appendChild(svgEl("path", { d: monotonePath(exPts, mX, function (v) { return mY(v, 280); }), fill: "none", stroke: "var(--lp-green)", "stroke-width": 2 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(glPts, mX, function (v) { return mY(v, 280); }), fill: "none", stroke: "var(--lp-blue)", "stroke-width": 2.4 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(gnPts, mX, function (v) { return mY(v, 280); }), fill: "none", stroke: "var(--lp-teal)", "stroke-width": 2.4 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(kePts, mX, function (v) { return mY(v, 9); }), fill: "none", stroke: "var(--lp-amber)", "stroke-width": 2.4 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(urPts, mX, function (v) { return mY(v, 16); }), fill: "none", stroke: "var(--lp-purple)", "stroke-width": 2, "stroke-dasharray": "5 3" }));
+      function peakAt(pts) {
+        return pts.reduce(function (best, p) { return p[1] > best[1] ? p : best; }, pts[0]);
+      }
+      [
+        [exPts, "dietary", "var(--lp-green)", 0, 16, "start"],
+        [glPts, "glycogenolysis", "var(--lp-blue)", 18, 14, "start"],
+        [gnPts, "gluconeogenesis", "var(--lp-teal)", -6, 18, "end"],
+        [kePts, "ketones", "var(--lp-amber)", -4, 14, "end"],
+        [urPts, "protein", "var(--lp-purple)", 0, 32, "middle"]
+      ].forEach(function (row) {
+        svg.appendChild(svgEl("path", { d: monotonePath(row[0], mX, mY), fill: "none", stroke: row[2], "stroke-width": 2.3 }));
+        var pk = peakAt(row[0]);
+        svg.appendChild(svgEl("text", {
+          x: mX(pk[0]) + row[3], y: Math.max(14, mY(pk[1]) + row[4]),
+          "text-anchor": row[5],
+          fill: row[2], "font-size": 11, "font-weight": 700, text: row[1]
+        }));
+      });
 
       svg.appendChild(svgEl("line", { x1: mX(d.s), y1: y0, x2: mX(d.s), y2: y1, stroke: "var(--lp-red)", "stroke-width": 2 }));
-      svg.appendChild(svgEl("text", { x: (x0 + x1) / 2, y: 270, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 600, text: "Fasting Duration (Piecewise Log Scale)" }));
 
       svgWrap.appendChild(svg);
       svgWrap.appendChild(el("div", { class: "lp-legend" }, [
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-green);" }), "Dietary Glucose"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-green);" }), "Dietary"]),
         el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-blue);" }), "Glycogenolysis"]),
         el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-teal);" }), "Gluconeogenesis"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-amber);" }), "Ketone Bodies (mM)"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw is-dash", style: "color:var(--lp-purple);" }), "Urinary Urea N"])
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-amber);" }), "Ketones (own peak)"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-purple);" }), "Protein breakdown (own peak)"])
       ]));
 
       barsWrap.innerHTML = "";
@@ -2682,7 +2718,7 @@
       var vePct = 45 * u;
       var paco2 = 40 - 10 * u;
       var hco3 = 24 - 5 * u;
-      var hr = 72 + 15 * u;
+      var hr = 72 + 13 * u;
 
       if (p.cond === "preeclampsia" && wk > 20) {
         svrPct = +22;
@@ -2697,9 +2733,14 @@
         hr += 18 * comp * 4;
       }
 
+      var hrPct = (hr - 72) / 72 * 100;
+      var bpPct = -9 * Math.exp(-Math.pow((wk - 22) / 14, 2));
+      if (p.cond === "preeclampsia" && wk > 20) bpPct = 18;
+      if (p.posture === "supine" && wk >= 22) bpPct -= 14;
+
       return {
         wk: wk, pvPct: pvPct, rbcPct: rbcPct, hct: hct, gfrPct: gfrPct, cr: cr,
-        svrPct: svrPct, coPct: coPct, vePct: vePct, paco2: paco2, hco3: hco3, hr: hr,
+        svrPct: svrPct, coPct: coPct, vePct: vePct, paco2: paco2, hco3: hco3, hr: hr, hrPct: hrPct, bpPct: bpPct,
         hcg: interp1(HCG_KP, wk), prog: interp1(PROG_KP, wk), est: interp1(EST_KP, wk), hpl: interp1(HPL_KP, wk)
       };
     }
@@ -2814,55 +2855,72 @@
       ]));
 
       svgWrap.innerHTML = "";
-      var svg = svgEl("svg", { class: "lp-svg", viewBox: "0 0 600 290", role: "img", "aria-label": "Gestational hormone and hemodynamic trajectories 0 to 40 weeks" });
-      var x0 = 52, x1 = 576, y0 = 22, y1 = 244;
+      var svg = svgEl("svg", { class: "lp-svg", viewBox: "0 0 420 470", role: "img", "aria-label": "Pregnancy hemodynamics as percent change, and hormones scaled to their own peak" });
+      var x0 = 52, x1 = 360;
       var mX = function (w) { return x0 + (w / 40) * (x1 - x0); };
-      var mY = function (v, lo, hi) { return y1 - ((clamp(v, lo, hi) - lo) / (hi - lo)) * (y1 - y0); };
-
-      [[0, 12, "Trimester 1", 0.04], [12, 27, "Trimester 2", 0.02], [27, 40, "Trimester 3", 0.06]].forEach(function (b) {
-        svg.appendChild(svgEl("rect", { x: mX(b[0]), y: y0, width: mX(b[1]) - mX(b[0]), height: y1 - y0, fill: "var(--lp-ink)", "fill-opacity": b[3] }));
-        svg.appendChild(svgEl("text", { x: mX((b[0] + b[1]) / 2), y: y0 + 13, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 9.5, "font-weight": 700, text: b[2] }));
-      });
-      [0, 10, 20, 30, 40].forEach(function (w) {
-        var gx = mX(w);
-        svg.appendChild(svgEl("line", { x1: gx, y1: y0, x2: gx, y2: y1, stroke: "var(--lp-line)" }));
-        svg.appendChild(svgEl("text", { x: gx, y: y1 + 16, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 10, text: w + "w" }));
-      });
-      [-30, 0, 30, 60, 90].forEach(function (yv) {
-        var gy = mY(yv, -35, 105);
-        svg.appendChild(svgEl("line", { x1: x0, y1: gy, x2: x1, y2: gy, stroke: "var(--lp-line)", "stroke-width": yv === 0 ? 1.5 : 1 }));
-        svg.appendChild(svgEl("text", { x: x0 - 6, y: gy + 3.5, "text-anchor": "end", fill: "var(--lp-ink3)", "font-size": 9.5, text: (yv > 0 ? "+" : "") + yv + "%" }));
-      });
-
-      var coPts = [], pvPts = [], gfrPts = [], svrPts = [], hcgPts = [], hplPts = [];
-      for (var wk = 0; wk <= 40; wk += 2) {
-        var st = computePreg(p, wk);
-        coPts.push([wk, st.coPct]);
-        pvPts.push([wk, st.pvPct]);
-        gfrPts.push([wk, st.gfrPct]);
-        svrPts.push([wk, st.svrPct]);
-        hcgPts.push([wk, st.hcg]);
-        hplPts.push([wk, st.hpl]);
+      function panel(title, yTop, yBot, lo, hi, ticks, rows) {
+        svg.appendChild(svgEl("text", { x: x0, y: yTop - 6, fill: "var(--lp-ink)", "font-size": 12, "font-weight": 700, text: title }));
+        ticks.forEach(function (tick) {
+          var gy = yBot - ((tick - lo) / (hi - lo)) * (yBot - yTop);
+          svg.appendChild(svgEl("line", { x1: x0, y1: gy, x2: x1, y2: gy, stroke: "var(--lp-line)", "stroke-width": tick === 0 ? 1.4 : 1 }));
+          svg.appendChild(svgEl("text", { x: x0 - 4, y: gy + 3, "text-anchor": "end", fill: "var(--lp-ink3)", "font-size": 10, text: (tick > 0 ? "+" : "") + tick }));
+        });
+        [0, 10, 20, 30, 40].forEach(function (w) {
+          var gx = mX(w);
+          svg.appendChild(svgEl("text", { x: gx, y: yBot + 13, "text-anchor": "middle", fill: "var(--lp-ink3)", "font-size": 10, text: w }));
+        });
+        var mapY = function (v) { return yBot - ((clamp(v, lo, hi) - lo) / (hi - lo)) * (yBot - yTop); };
+        var placed = [];
+        rows.forEach(function (row) {
+          svg.appendChild(svgEl("path", { d: monotonePath(row.pts, mX, mapY), fill: "none", stroke: row.color, "stroke-width": 2.2 }));
+          var last = row.pts[row.pts.length - 1];
+          var ly = mapY(last[1]) + 3;
+          placed.forEach(function (py) { if (Math.abs(ly - py) < 11) ly = py + 11; });
+          placed.push(ly);
+          svg.appendChild(svgEl("text", { x: mX(last[0]) + 4, y: ly, fill: row.color, "font-size": 11, "font-weight": 700, text: row.name }));
+        });
+        svg.appendChild(svgEl("line", { x1: mX(d.wk), y1: yTop, x2: mX(d.wk), y2: yBot, stroke: "var(--lp-ink)", "stroke-width": 1.3 }));
       }
-      var mapPctY = function (v) { return mY(v, -35, 105); };
-      svg.appendChild(svgEl("path", { d: monotonePath(coPts, mX, mapPctY), fill: "none", stroke: "var(--lp-red)", "stroke-width": 2.4 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(pvPts, mX, mapPctY), fill: "none", stroke: "var(--lp-purple)", "stroke-width": 2.2 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(gfrPts, mX, mapPctY), fill: "none", stroke: "var(--lp-teal)", "stroke-width": 2.2 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(svrPts, mX, mapPctY), fill: "none", stroke: "var(--lp-blue)", "stroke-width": 2.2 }));
-      svg.appendChild(svgEl("path", { d: monotonePath(hcgPts, mX, mapPctY), fill: "none", stroke: "var(--lp-amber)", "stroke-width": 1.8, "stroke-dasharray": "5 3" }));
-      svg.appendChild(svgEl("path", { d: monotonePath(hplPts, mX, mapPctY), fill: "none", stroke: "var(--lp-green)", "stroke-width": 1.8, "stroke-dasharray": "4 3" }));
-
-      svg.appendChild(svgEl("line", { x1: mX(d.wk), y1: y0, x2: mX(d.wk), y2: y1, stroke: "var(--lp-ink)", "stroke-width": 1.8 }));
-      svg.appendChild(svgEl("text", { x: (x0 + x1) / 2, y: 278, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 600, text: "Gestational Age (Weeks) · % Change & Relative Hormone Curves" }));
+      var pvPts = [], rbcPts = [], coPts = [], hrPts = [], svrPts = [], bpPts = [];
+      var hcgPts = [], progPts = [], estPts = [], hplPts = [];
+      for (var wk = 0; wk <= 40; wk += 1) {
+        var st = computePreg(p, wk);
+        pvPts.push([wk, st.pvPct]);
+        rbcPts.push([wk, st.rbcPct]);
+        coPts.push([wk, st.coPct]);
+        hrPts.push([wk, st.hrPct]);
+        svrPts.push([wk, st.svrPct]);
+        bpPts.push([wk, st.bpPct]);
+        hcgPts.push([wk, st.hcg]);
+        progPts.push([wk, 100 * st.prog / 95]);
+        estPts.push([wk, st.est]);
+        hplPts.push([wk, 100 * st.hpl / 92]);
+      }
+      panel("Haemodynamics, % change from baseline", 28, 180, -40, 60, [-40, -20, 0, 20, 40, 60], [
+        { name: "Plasma", pts: pvPts, color: "var(--lp-purple)" },
+        { name: "RBC", pts: rbcPts, color: "var(--lp-red)" },
+        { name: "CO", pts: coPts, color: "var(--lp-accent)" },
+        { name: "HR", pts: hrPts, color: "var(--lp-amber)" },
+        { name: "SVR", pts: svrPts, color: "var(--lp-blue)" },
+        { name: "BP", pts: bpPts, color: "var(--lp-teal)" }
+      ]);
+      panel("Hormones, % of own peak", 250, 400, 0, 100, [0, 25, 50, 75, 100], [
+        { name: "hCG", pts: hcgPts, color: "var(--lp-amber)" },
+        { name: "Prog", pts: progPts, color: "var(--lp-purple)" },
+        { name: "Estrogen", pts: estPts, color: "var(--lp-red)" },
+        { name: "hPL", pts: hplPts, color: "var(--lp-green)" }
+      ]);
+      svg.appendChild(svgEl("text", { x: (x0 + x1) / 2, y: 214, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 700, text: "Weeks · BP nadir is the 2nd trimester" }));
+      svg.appendChild(svgEl("text", { x: (x0 + x1) / 2, y: 454, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 11, "font-weight": 700, text: "Weeks · each hormone scaled to its own peak" }));
 
       svgWrap.appendChild(svg);
       svgWrap.appendChild(el("div", { class: "lp-legend" }, [
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-red);" }), "CO %"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-purple);" }), "Plasma Vol %"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-teal);" }), "GFR %"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-blue);" }), "SVR %"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw is-dash", style: "color:var(--lp-amber);" }), "hCG"]),
-        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw is-dash", style: "color:var(--lp-green);" }), "hPL / hCS"])
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-purple);" }), "Plasma volume"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-red);" }), "RBC mass"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-accent);" }), "Cardiac output"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-amber);" }), "Heart rate / hCG"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-blue);" }), "SVR"]),
+        el("span", { class: "lp-lg-item" }, [el("span", { class: "lp-lg-sw", style: "background:var(--lp-teal);" }), "Blood pressure"])
       ]));
     }
 
@@ -3101,7 +3159,7 @@
       metricsWrap.appendChild(makeMetricGrid([
         { k: "CaO₂ / DO₂", v: fmt(d.cao2, 1) + " mL/dL", d: "DO₂: " + Math.round(d.do2) + " mL/min", color: d.cao2 < 14 ? "var(--lp-red)" : "var(--lp-teal)" },
         { k: "SaO₂ / P50", v: fmt(d.sao2 * d.freeFrac, 1) + "%", d: "P50: " + fmt(d.p50, 1) + " mmHg", color: "var(--lp-blue)" },
-        { k: "Renal Flow / T_Na+", v: Math.round(d.rbf) + " mL/m", d: "T_Na+: " + fmt(d.tNa, 1) + " mmol/m", color: "var(--lp-accent)" },
+        { k: "Renal blood flow / T(Na⁺)", v: Math.round(d.rbf) + " mL/min", d: "T(Na⁺): " + fmt(d.tNa, 1) + " mmol/min", color: "var(--lp-accent)" },
         { k: "Cortex / Medulla PO₂", v: Math.round(d.cortPO2) + " / " + Math.round(d.medPO2) + " mmHg", d: d.medPO2 < 10 ? "Medullary hypoxia!" : "Renal VO₂: " + fmt(d.renalVO2, 1), color: d.medPO2 < 10 ? "var(--lp-red)" : "var(--lp-amber)" }
       ]));
 
@@ -3179,8 +3237,8 @@
       });
       svg2.appendChild(svgEl("line", { x1: mTX(0), y1: mVY(3.2), x2: mTX(21), y2: mVY(3.2 + 0.85 * 21), stroke: "var(--lp-accent)", "stroke-width": 2.2 }));
       svg2.appendChild(svgEl("circle", { cx: mTX(d.tNa), cy: mVY(d.renalVO2), r: 5, fill: "var(--lp-blue)", stroke: "var(--lp-paper)", "stroke-width": 1.8 }));
-      svg2.appendChild(svgEl("text", { x: (rx0 + rx1) / 2, y: 280, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 10, "font-weight": 600, text: "Tubular Na+ Reabsorbed T_Na+ (mmol/min)" }));
-      svg2.appendChild(svgEl("text", { x: 14, y: (ry0 + ry1) / 2, transform: "rotate(-90 14 " + ((ry0 + ry1) / 2) + ")", "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 9.5, "font-weight": 600, text: "Renal VO₂ (mL/m)" }));
+      svg2.appendChild(svgEl("text", { x: (rx0 + rx1) / 2, y: 280, "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 10, "font-weight": 600, text: "Tubular Na⁺ reabsorbed, T(Na⁺) (mmol/min)" }));
+      svg2.appendChild(svgEl("text", { x: 14, y: (ry0 + ry1) / 2, transform: "rotate(-90 14 " + ((ry0 + ry1) / 2) + ")", "text-anchor": "middle", fill: "var(--lp-ink2)", "font-size": 9.5, "font-weight": 600, text: "Renal VO₂ (mL O₂/min)" }));
 
       svgWrap.appendChild(svg1);
       svgWrap.appendChild(svg2);
