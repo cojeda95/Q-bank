@@ -590,7 +590,7 @@ const LAB_VALUES_DATA = [
   {
     id: 'serum', label: 'Serum / BMP',
     rows: [
-      ['Sodium (Na⁺)', '136 – 145 mEq/L'],
+      ['Sodium (Na⁺)', '136 – 146 mEq/L'],
       ['Potassium (K⁺)', '3.5 – 5.0 mEq/L'],
       ['Chloride (Cl⁻)', '95 – 105 mEq/L'],
       ['Bicarbonate (HCO₃⁻)', '22 – 28 mEq/L'],
@@ -598,7 +598,7 @@ const LAB_VALUES_DATA = [
       ['Creatinine (Cr)', '0.6 – 1.2 mg/dL'],
       ['Glucose (fasting)', '70 – 100 mg/dL'],
       ['Calcium (total)', '8.4 – 10.2 mg/dL'],
-      ['Magnesium (Mg²⁺)', '1.5 – 2.0 mEq/L'],
+      ['Magnesium (Mg²⁺)', '1.5 – 2.0 mg/dL'],
       ['Phosphorus (PO₄³⁻)', '3.0 – 4.5 mg/dL'],
       ['Serum Osmolality', '275 – 295 mOsm/kg'],
       ['Anion Gap', '8 – 12 mEq/L'],
@@ -654,7 +654,7 @@ const LAB_VALUES_DATA = [
   {
     id: 'endo', label: 'Endo / Lipids',
     rows: [
-      ['TSH', '0.5 – 5.0 µU/mL'],
+      ['TSH', '0.4 – 4.0 µU/mL'],
       ['Free T4', '0.9 – 1.7 ng/dL'],
       ['HbA1c', '< 5.7% (DM ≥ 6.5%)'],
       ['Cortisol (AM / PM)', '5–23 / 3–15 µg/dL'],
@@ -662,7 +662,7 @@ const LAB_VALUES_DATA = [
       ['LDL Cholesterol', '< 100 mg/dL'],
       ['HDL Cholesterol', '> 40 (M) / > 50 (F) mg/dL'],
       ['Triglycerides', '< 150 mg/dL'],
-      ['PTH (intact)', '10 – 65 pg/mL'],
+      ['PTH (intact)', '10 – 60 pg/mL'],
     ],
   },
   {

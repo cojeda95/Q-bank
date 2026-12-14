@@ -1749,7 +1749,7 @@
         questions: [
           { label: "Does PaO2 normalize near ~600 mmHg?", opts: ["Yes (>500 mmHg)", "No — stays depressed", "Falls to 0"], ans: 1 },
           { label: "Alveolar–arterial (A–a) gradient", ans: 2 },
-          { label: "Shunted blood O2 content", opts: ["Fully saturated", "Remains at mixed venous", "Becomes hyperoxic"], ans: 1 }
+          { label: "Shunted blood O2 content", opts: ["Saturated", "Remains at mixed venous", "Becomes hyperoxic"], ans: 1 }
         ],
         explain: "Shunted blood never contacts alveolar gas, so 100% O2 cannot raise its O2 content. Meanwhile, ventilated capillaries are already ~98% Hb-saturated on room air and gain only tiny dissolved O2 — so mixed PaO2 fails to normalize (classic shunt hallmark!).",
         source: "Costanzo ch 5; Guyton ch 40; First Aid"
@@ -1775,7 +1775,7 @@
           { label: "Room-air alveolar PO2 in low-V/Q unit", ans: 0 },
           { label: "Hypoxic pulmonary vasoconstriction (HPV)", opts: ["Dilates low-V/Q vessels", "Constricts low-V/Q vessels", "No effect"], ans: 1 }
         ],
-        explain: "Because low-V/Q alveoli still receive *some* ventilation, 100% O2 washes out N2 and dramatically raises PAO2, fully saturating Hb and raising PaO2 steeply. Local alveolar hypoxia triggers HPV to divert blood toward better-ventilated alveoli.",
+        explain: "Because low-V/Q alveoli still receive *some* ventilation, 100% O2 washes out N2 and dramatically raises PAO2, saturating Hb and raising PaO2 steeply. Local alveolar hypoxia triggers HPV to divert blood toward better-ventilated alveoli.",
         source: "Costanzo ch 5; Guyton ch 39"
       },
       {
@@ -2489,7 +2489,7 @@
 
     ctx.leftCol.appendChild(chartCard);
     ctx.leftCol.appendChild(makeEduCard([
-      ["RBCs Never Adapt", "Erythrocytes lack mitochondria and remain 100% dependent on glucose → lactate (Cori cycle) regardless of fast duration."],
+      ["RBCs Never Adapt", "Erythrocytes lack mitochondria and remain 100% dependent on glucose → lactate (Cori cycle) at any duration of fasting."],
       ["Renal Gluconeogenesis", "In prolonged starvation, the kidney contributes up to ~45% of total gluconeogenesis (using glutamine while excreting NH₄+ to buffer ketoacids)."],
       ["Why Muscle Spares", "Once plasma ketones exceed ~4–5 mM, the brain shifts ~70% to ketone oxidation, cutting hepatic GNG need and protecting muscle/vital proteins."]
     ], "Marks ch 2, ch 3, ch 28, ch 30; First Aid"));

@@ -720,7 +720,7 @@
         ]
       },
       mechanism: {
-        summary: 'Ectopic vasopressin (ADH) secretion from small cell lung carcinoma locks collecting-duct water reabsorption on regardless of plasma hypotonicity.',
+        summary: 'Ectopic vasopressin (ADH) secretion from small cell lung carcinoma locks collecting-duct water reabsorption on even when plasma is hypotonic.',
         pathway: 'Excess ADH binds basolateral V2 receptors (Gs → cAMP → PKA) on principal cells, inserting aquaporin-2 channels into the apical membrane. Free water retention expands ECF slightly, activating ANP/BNP and suppressing aldosterone—producing natriuresis (UNa > 40) while preserving clinical euvolemia. Rapid overcorrection outpaces astrocyte osmolyte re-accumulation, causing osmotic demyelination (locked-in syndrome).',
         pearl: 'To diagnose SIADH: hypotonicity + euvolemia + Uosm > 100 + UNa > 30–40 + normal TSH and cortisol.',
         sources: ['First Aid (Step 1) — Renal & Endocrine', 'Costanzo Physiology ch 6', 'Katzung Pharmacology ch 15']
@@ -796,7 +796,7 @@
         answer: 'acq_f8',
         options: [
           { id: 'acq_f8', short: 'Acquired FVIII inhibitor', label: 'Acquired Hemophilia A (Factor VIII autoantibody)', rationale: 'Late-onset severe deep-tissue bleeding, isolated prolonged aPTT, immediate partial correction, and 2-hour 37°C incubation re-prolongation with 1% FVIII.' },
-          { id: 'hema', short: 'Congenital Hemophilia A', label: 'Congenital Hemophilia A', rationale: 'Presents in childhood (hemarthroses), and a 1:1 mixing study stays permanently corrected on 2-hour incubation.' },
+          { id: 'hema', short: 'Congenital Hemophilia A', label: 'Congenital Hemophilia A', rationale: 'Presents in childhood (hemarthroses), and a 1:1 mixing study stays corrected on 2-hour incubation.' },
           { id: 'lupus', short: 'Lupus anticoagulant', label: 'Antiphospholipid syndrome (Lupus anticoagulant)', rationale: 'Fails to correct immediately (and causes thrombosis, not spontaneous bleeding).' },
           { id: 'f12', short: 'Factor XII deficiency', label: 'Factor XII (Hageman factor) deficiency', rationale: 'Prolongs aPTT markedly in vitro and corrects on mixing, but causes NO clinical bleeding.' },
           { id: 'vwd', short: 'von Willebrand disease', label: 'von Willebrand disease', rationale: 'Causes mucocutaneous bleeding, prolonged bleeding time/PFA-100, and corrects on 1:1 mixing.' }
@@ -1004,13 +1004,13 @@
           {
             id: 'screen',
             label: 'Confirm true hypercortisolism first (overnight 1 mg dexamethasone, 24h UFC, or late-night salivary cortisol)',
-            feedback: 'Correct: never jump straight to ACTH or MRI before proving autonomous hypercortisolism with at least two screening tests (pseudo-Cushing from obesity/depression/alcohol must be excluded).',
+            feedback: 'Correct: do not jump straight to ACTH or MRI before proving autonomous hypercortisolism with at least two screening tests (pseudo-Cushing from obesity, depression, or alcohol needs to be excluded).',
             lead: 'cushing_dz'
           },
           {
             id: 'mri_first',
             label: 'Order immediate pituitary MRI and adrenal CT before biochemical confirmation',
-            feedback: 'Pitfall! Incidentalomas exist in ~10% of pituitary MRIs and ~5% of adrenal CTs—biochemistry must always precede imaging.',
+            feedback: 'Pitfall! Incidentalomas exist in ~10% of pituitary MRIs and ~5% of adrenal CTs—biochemistry precedes imaging.',
             ruleOut: ['exog']
           }
         ]
@@ -1035,7 +1035,7 @@
           {
             id: 'ectopic',
             label: 'Ectopic ACTH syndrome (e.g., small cell lung cancer)',
-            feedback: 'Ectopic ACTH tumors are completely autonomous—high-dose (8 mg) dexamethasone fails to suppress cortisol (< 50% drop), and patients often present with severe hypokalemia and hyperpigmentation.',
+            feedback: 'Ectopic ACTH tumors are autonomous—high-dose (8 mg) dexamethasone fails to suppress cortisol (< 50% drop), and patients often present with severe hypokalemia and hyperpigmentation.',
             ruleOut: ['adrenal', 'exog']
           }
         ]
@@ -1654,7 +1654,7 @@
       exam: [
         'Bilateral intrinsic hand muscle wasting (first dorsal interosseous, thenar/hypothenar) with weak grip (3/5) and absent biceps/triceps reflexes.',
         'Bilateral loss of pinprick and cold sensation in a shawl/cape distribution (C5–T1).',
-        'Vibration, joint position sense, and light touch are COMPLETELY INTACT in hands and feet; lower-limb strength 5/5 with mild hyperreflexia.'
+        'Vibration, joint position sense, and light touch are intact in hands and feet; lower-limb strength 5/5 with mild hyperreflexia.'
       ],
       progressiveExam: {
         btn: 'Reveal Neck & Headache Clues',
@@ -1984,7 +1984,7 @@
         ['T', '37.0 °C', false]
       ],
       exam: [
-        'Initially drowsy and disoriented for 20 minutes (postictal state), then fully oriented with normal cranial nerves, 5/5 strength, and intact sensation.',
+        'Initially drowsy and disoriented for 20 minutes (postictal state), then oriented with normal cranial nerves, 5/5 strength, and intact sensation.',
         'Lateral tongue bite present; no nuchal rigidity or rash.'
       ],
       progressiveExam: {
@@ -2022,7 +2022,7 @@
           {
             id: 'etho',
             label: 'Ethosuximide (T-type Ca²⁺ channel blocker)',
-            feedback: 'Ethosuximide ONLY treats generalized absence seizures—it fails completely against focal-onset seizures.',
+            feedback: 'Ethosuximide treats generalized absence seizures and does not treat focal-onset seizures.',
             ruleOut: ['absence', 'pnes', 'etoh']
           },
           {
@@ -2192,7 +2192,7 @@
           },
           {
             id: 'crc',
-            label: 'Occult GI blood loss from right-sided colorectal adenocarcinoma must be excluded',
+            label: 'Occult GI blood loss from right-sided colorectal adenocarcinoma needs to be excluded',
             feedback: 'Correct: ascending colon tumors cause chronic silent blood loss that exhausts bone marrow iron stores over months.',
             lead: 'ida_crc',
             ruleOut: ['acd', 'thal', 'sidero']
@@ -2306,7 +2306,7 @@
       group: 'Presentations',
       map: 'shocksim',
       subtitle: '66M · Post-MI hypotension, JVD, muffled heart sounds & pulsus paradoxus',
-      vignette: 'A 66-year-old man recovering in the step-down unit 4 days after an anterior STEMI (treated late) develops sudden dizziness, air hunger, and cold clammy skin.',
+      vignette: 'A 66-year-old man recovering in the step-down unit 6 days after an anterior STEMI (treated late) develops sudden dizziness, air hunger, and cold clammy skin.',
       vitals: [
         ['BP', '74/48 mmHg', true],
         ['HR', '126 bpm', true],
@@ -2335,7 +2335,7 @@
           {
             id: 'obstr',
             label: 'Obstructive shock (pericardial tamponade from ventricular free wall rupture)',
-            feedback: 'Correct! Blood fills the stiff pericardial sac 3–7 days post-MI when macrophage phagocytosis softens necrotic myocardium, compressing all four chambers equally.',
+            feedback: 'Correct! Blood fills the stiff pericardial sac 5–14 days post-MI when macrophage phagocytosis softens necrotic myocardium, compressing all four chambers equally.',
             lead: 'tamponade'
           }
         ]
@@ -2369,16 +2369,16 @@
         prompt: 'Commit your final diagnosis & immediate life-saving step:',
         answer: 'tamponade',
         options: [
-          { id: 'tamponade', short: 'Cardiac tamponade', label: 'Obstructive shock due to cardiac tamponade (post-MI free wall rupture) → urgent pericardiocentesis / surgical repair', rationale: 'Day 4 post-MI, Beck triad (hypotension, JVD, muffled heart sounds), clear lungs, pulsus paradoxus 20 mmHg, electrical alternans, and diastolic RV collapse.' },
+          { id: 'tamponade', short: 'Cardiac tamponade', label: 'Obstructive shock due to cardiac tamponade (post-MI free wall rupture) → urgent pericardiocentesis / surgical repair', rationale: 'Day 6 post-MI, Beck triad (hypotension, JVD, muffled heart sounds), clear lungs, pulsus paradoxus 20 mmHg, electrical alternans, and diastolic RV collapse.' },
           { id: 'rvmi', short: 'RV myocardial infarction', label: 'Isolated right ventricular myocardial infarction', rationale: 'Also causes hypotension + JVD + clear lungs (after inferior MI), but shows ST elevations in V4R, NO electrical alternans, and NO large pericardial effusion.' },
           { id: 'papillary', short: 'Papillary muscle rupture', label: 'Acute mitral regurgitation from papillary muscle rupture', rationale: 'Causes flash pulmonary edema (bilateral crackles), a new holosystolic murmur, and giant V waves on PAWP without pericardial effusion.' },
           { id: 'pe', short: 'Massive PE', label: 'Massive pulmonary embolism', rationale: 'Causes RV strain and high RA/PA pressure, but PAWP is normal/low (not equalized at 20 mmHg) and there is no pericardial effusion.' }
         ]
       },
       mechanism: {
-        summary: 'Between days 3–7 post-MI, neutrophilic and macrophage clearing of necrotic myocardium leaves the ventricular wall maximally weak and prone to free-wall rupture into the pericardial space.',
+        summary: 'Between days 5–14 post-MI, macrophage clearing of necrotic myocardium leaves the ventricular wall maximally weak and prone to free-wall rupture into the pericardial space.',
         pathway: 'Rapid accumulation of blood in the inelastic fibrous pericardium raises intrapericardial pressure until it compresses all cardiac chambers, equalizing diastolic pressures (RA = RVEDP = PAWP). Restricted diastolic filling plunges stroke volume and cardiac output (obstructive shock), triggering sympathetic vasoconstriction (↑ SVR) and tachycardia. During inspiration, negative intrathoracic pressure augments systemic venous return into the RV; because the pericardium prevents outward expansion, the septum bows into the LV, slashing LV stroke volume (pulsus paradoxus > 10 mmHg).',
-        pearl: 'Days 3–7 post-MI + Beck triad + pulsus paradoxus + electrical alternans + equalized diastolic pressures = Tamponade (free wall rupture).',
+        pearl: 'Days 5–14 post-MI + Beck triad + pulsus paradoxus + electrical alternans + equalized diastolic pressures = Tamponade (free wall rupture).',
         sources: ['First Aid (Step 1) — Cardiology', 'Costanzo Physiology ch 4', 'Robbins Pathologic Basis ch 12']
       }
     },
@@ -2500,7 +2500,7 @@
           {
             id: 'granuloma',
             label: 'Systemic granulomatous interstitial lung disease (sarcoidosis vs TB/endemic mycosis)',
-            feedback: 'Correct: Löfgren-like presentation (hilar adenopathy + erythema nodosum + uveitis) strongly favors sarcoidosis, though TB and fungal infection must always be excluded before steroids!',
+            feedback: 'Correct: Erythema nodosum with bilateral hilar adenopathy favors sarcoidosis. Löfgren syndrome is erythema nodosum, bilateral hilar adenopathy, and arthritis or fever. Uveitis is a separate sarcoid finding, not part of Löfgren. Uveitis with parotid enlargement, facial palsy, and fever is Heerfordt syndrome. Tuberculosis and fungal infection still need to be excluded before steroids.',
             lead: 'sarcoid'
           }
         ]
@@ -2985,7 +2985,7 @@
       progressiveExam: {
         btn: 'Reveal Smell & Developmental History',
         label: 'Focused Assessment',
-        text: 'Sense of smell is completely intact (identifies coffee and mint easily); mild reading difficulty in elementary school; no prior mumps orchitis or chemotherapy.'
+        text: 'Sense of smell is intact (identifies coffee and mint easily); mild reading difficulty in elementary school; no prior mumps orchitis or chemotherapy.'
       },
       branch1: {
         prompt: 'Azoospermia + small firm testes + tall eunuchoid habitus + intact olfaction points toward which level of HPG axis failure?',
@@ -3242,7 +3242,7 @@
           {
             id: 'cf_pan',
             label: 'Exocrine pancreatic insufficiency (cystic fibrosis)',
-            feedback: 'CF causes steatorrhea from birth/infancy regardless of wheat introduction and usually includes recurrent respiratory infections/meconium ileus—still worth excluding with sweat chloride.',
+            feedback: 'CF causes steatorrhea from birth or infancy, with or without wheat in the diet, and usually includes recurrent respiratory infections or meconium ileus—still worth excluding with sweat chloride.',
             ruleOut: ['cf']
           },
           {
@@ -3257,7 +3257,7 @@
         { id: 'cbc_fe', name: 'CBC & Ferritin', cat: 'Heme', result: 'Hb 9.2 g/dL · MCV 69 fL · Ferritin 6 ng/mL [L]', ref: 'Hb > 11.0', flag: 'low', key: false, pearl: 'Iron is absorbed specifically in the DUODENUM—so proximal villous atrophy causes refractory iron deficiency anemia!' },
         { id: 'iga', name: 'Total Serum IgA & Anti-tTG IgA', cat: 'Immune', result: 'Total IgA normal (88 mg/dL) · Anti-tTG IgA > 128 U/mL [HH] · Anti-EMA IgA positive', ref: 'tTG-IgA < 4', flag: 'critical', key: true, pearl: 'Always order TOTAL IgA alongside tTG-IgA because selective IgA deficiency (10× commoner in celiac!) causes a false-negative tTG-IgA!' },
         { id: 'sweat', name: 'Sweat Chloride Test', cat: 'Spec', result: '16 mmol/L (normal)', ref: '< 30 normal, ≥ 60 CF', flag: 'normal', key: false, pearl: 'Rules out cystic fibrosis.' },
-        { id: 'bx', name: 'Duodenal Biopsy (EGD)', cat: 'Path', result: 'Blunting/villous atrophy · Crypt hyperplasia · Dense intraepithelial CD8⁺ lymphocytosis (> 30 IELs/100 enterocytes)', ref: 'Normal tall villi', flag: 'critical', key: true, pearl: 'Must be performed WHILE still eating gluten! Confirms Marsh 3 celiac enteropathy.' },
+        { id: 'bx', name: 'Duodenal Biopsy (EGD)', cat: 'Path', result: 'Blunting/villous atrophy · Crypt hyperplasia · Dense intraepithelial CD8⁺ lymphocytosis (> 30 IELs/100 enterocytes)', ref: 'Normal tall villi', flag: 'critical', key: true, pearl: 'Performed while the patient is still eating gluten. Confirms Marsh 3 celiac enteropathy.' },
         { id: 'hla', name: 'HLA-DQ2 / DQ8 & Stool Studies', cat: 'Genetics', result: 'HLA-DQ2 positive · Stool ova/parasites & Giardia antigen negative', ref: 'Negative parasites', flag: 'abnormal', key: false, pearl: 'HLA-DQ2 or DQ8 is necessary (high negative predictive value) for celiac disease.' }
       ],
       branch2: {
@@ -3508,11 +3508,11 @@
         { id: 'bx', name: 'Muscle Biopsy & PYGM Sequencing', cat: 'Path', result: 'Subsarcolemmal PAS-positive glycogen vacuoles · Absent myophosphorylase stain · Biallelic PYGM mutations', ref: 'Normal enzyme activity', flag: 'abnormal', key: false, pearl: 'Confirms McArdle disease (skeletal muscle isoform PYGM deficiency).' }
       ],
       branch2: {
-        prompt: 'Why do fasting blood glucose and liver size remain completely NORMAL in McArdle disease (GSD V) unlike von Gierke (GSD I)?',
+        prompt: 'Why do fasting blood glucose and liver size remain normal in McArdle disease (GSD V) unlike von Gierke (GSD I)?',
         options: [
           {
             id: 'isoform',
-            label: 'Skeletal muscle uses a distinct myophosphorylase gene (PYGM), whereas liver glycogenolysis (PYGL) and gluconeogenesis are completely intact',
+            label: 'Skeletal muscle uses a distinct myophosphorylase gene (PYGM), whereas liver glycogenolysis (PYGL) and gluconeogenesis are intact',
             feedback: 'Correct! Muscle glycogen cannot export glucose to blood anyway (muscle lacks glucose-6-phosphatase); hepatic glycogenolysis maintains normal fasting glucose.',
             lead: 'mcardle',
             ruleOut: ['cpt2', 'vongierke', 'pompe']

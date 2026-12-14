@@ -287,10 +287,10 @@
           options: [
             { text: 'Exclude infectious retinitis (such as CMV or toxoplasmosis) on dilated exam', correct: true },
             { text: 'Perform immediate vitrectomy for all cotton-wool spots', correct: false },
-            { text: 'Discontinue hydroxychloroquine permanently as the sole acute cause', correct: false },
+            { text: 'Discontinue hydroxychloroquine as the sole acute cause', correct: false },
             { text: 'Administer atropine drops to lower intraocular pressure', correct: false }
           ],
-          explain: 'Because immunocompromised SLE patients are also at risk for infectious chorioretinitis, dilated ophthalmoscopy must distinguish ischemic SLE vasculitis from CMV/herpetic or toxoplasmic retinitis before escalating steroids.',
+          explain: 'Because immunocompromised SLE patients are also at risk for infectious chorioretinitis, dilated ophthalmoscopy is used to separate ischemic SLE vasculitis from CMV, herpetic, or toxoplasmic retinitis before escalating steroids.',
           differentials: [
             'Hydroxychloroquine causes a chronic bull’s-eye maculopathy over years, not acute multifocal cotton-wool spots.'
           ]
@@ -338,18 +338,18 @@
         {
           label: '1. Visual recognition',
           stem: 'A 45-year-old develops rapidly progressive dementia, psychiatric changes, myoclonus, and ataxia over 6 months. Autopsy cerebral cortex (H&E) is shown.',
-          question: 'Which disease class produces this histopathologic appearance?',
+          question: 'Which diagnosis best fits this history and the histopathologic appearance?',
           options: [
-            { text: 'Prion-mediated spongiform encephalopathy (variant CJD)', correct: true },
+            { text: 'Sporadic Creutzfeldt–Jakob disease', correct: true },
+            { text: 'Variant Creutzfeldt–Jakob disease after bovine spongiform encephalopathy exposure', correct: false },
             { text: 'Herpes simplex virus type 1 necrotizing encephalitis', correct: false },
-            { text: 'Alzheimer disease with neurofibrillary tangles', correct: false },
-            { text: 'Glioblastoma with pseudopalisading necrosis', correct: false }
+            { text: 'Alzheimer disease with neurofibrillary tangles', correct: false }
           ],
-          explain: 'Spongiform vacuolation of the cortical neuropil with neuronal loss and zero inflammatory infiltrate is pathognomonic for transmissible spongiform encephalopathies (Creutzfeldt-Jakob disease).',
+          explain: 'Spongiform vacuolation of the cortical neuropil with neuronal loss and no inflammatory infiltrate is characteristic of Creutzfeldt–Jakob disease. Rapidly progressive dementia with myoclonus over about 6 months in a middle-aged adult is sporadic CJD. Variant CJD occurs in younger patients after dietary exposure to bovine spongiform encephalopathy and often begins with a longer psychiatric phase.',
           differentials: [
+            'Variant CJD follows exposure to bovine spongiform encephalopathy, presents at a younger age, and usually starts with a longer psychiatric prodrome rather than a months-long course of rapidly progressive dementia and myoclonus.',
             'HSV-1 encephalitis causes hemorrhagic temporal lobe necrosis, perivascular lymphocytic cuffing, and Cowdry type A inclusions.',
-            'Alzheimer disease shows extracellular amyloid-beta neuritic plaques and intracellular hyperphosphorylated tau tangles without massive spongiosis.',
-            'Glioblastoma shows hypercellular pleomorphic astrocytes, microvascular proliferation, and pseudopalisading necrosis.'
+            'Alzheimer disease shows extracellular amyloid-beta neuritic plaques and intracellular hyperphosphorylated tau tangles without this degree of spongiosis.'
           ]
         },
         {
@@ -498,7 +498,7 @@
         },
         {
           label: '2. Virulence & empiric therapy',
-          stem: 'The patient asks why a vaccine is not routinely available and why treatment must be given promptly.',
+          stem: 'The patient asks why a vaccine is not routinely available and why treatment is given promptly.',
           question: 'Which virulence mechanism enables rapid antigenic variation and which treatment is first-line?',
           options: [
             { text: 'Pilus phase/antigenic variation (pilE/pilS); treat with single-dose IM ceftriaxone', correct: true },
