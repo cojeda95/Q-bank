@@ -23,7 +23,7 @@ const BLOCK_SHORT = { nephro: 'Nephro', psych: 'Psych', neuro: 'Neuro', endocrin
   const bar = document.querySelector('.topbar-inner');
   if (!bar) return;
   bar.innerHTML = `<a class="hub-brand" href="../index.html">OCOM Question Hub</a>
-    <nav class="hub-nav" aria-label="Main"><a href="../resources/visual-lesion-atlas.html">Visual Lesion Atlas</a><a href="../resources/static-lesion-atlas.html">Static Lesion Atlas</a><a href="../resources/study.html">Study Lab</a><a href="../resources/cardiac-axis.html">Cardiac axis</a><a href="../resources/sacral-omm-explorer.html">Sacral OMM</a><a href="../index.html#blocks" aria-current="page">Blocks</a><a href="../index.html#qsearch">Search questions</a><a href="../live.html">Live Session</a><a href="../index.html#sync">Sync</a><a href="../index.html#offline">Offline</a></nav>`;
+    <nav class="hub-nav" aria-label="Main"><a href="../resources/metabolic-atlas.html">Lesion Atlas</a><a href="../resources/cardiac-axis.html">Cardiac axis</a><a href="../resources/sacral-omm-explorer.html">Sacral OMM</a><a href="../index.html#blocks" aria-current="page">Blocks</a><a href="../index.html#qsearch">Search questions</a><a href="../live.html">Live Session</a><a href="../index.html#sync">Sync</a><a href="../index.html#offline">Offline</a></nav>`;
   if (homeBtn) bar.appendChild(homeBtn);
 })();
 // "Nephro" — the block's short name, for breadcrumbs
@@ -121,9 +121,7 @@ if (APP_SRC) {
 }
 function studyActions(q, card, missed) {
   if (!card) return '';
-  const route = [card.id, blockDirName(), q.id].map(encodeURIComponent).join('/');
-  return `<div class="study-actions">${missed ? `<a href="../resources/study.html#review/${route}" target="_blank" rel="noopener">Review & practice this concept →</a>` : ''}
-    <button type="button" class="btn secondary" data-side-map="${escapeHtml(card.id)}">Study side by side</button></div>`;
+  return `<div class="study-actions"><button type="button" class="btn secondary" data-side-map="${escapeHtml(card.id)}">Study side by side</button></div>`;
 }
 main.addEventListener('click', e => {
   const button = e.target.closest('[data-side-map]');
@@ -1988,9 +1986,6 @@ function render() {
     leaveToHub(); return;
   } else if (parts[0] === 'q' && parts[1]) {          // m66: one question, from the hub's question search
     renderOneQuestion(decodeURIComponent(parts[1]));
-  } else if (parts[0] === 'study-back') {
-    const from = new URLSearchParams(location.search).get('study');
-    location.replace('../resources/study.html#' + (from || 'library')); return;
   } else if (parts[0] === 'qsearch-hub') {            // m66: back to the hub's search results
     window.location.replace('../index.html#qsearch'); return;
   } else {
@@ -4270,8 +4265,7 @@ function studySummary(questions) {
   }
   if (!concepts.size) return '';
   return `<section class="info-block"><b>Concepts to revisit</b><div class="study-actions">${[...concepts.values()].map(c =>
-    `<a href="${ATLAS_URL}#${encodeURIComponent(c.id)}" target="_blank" rel="noopener">${escapeHtml(c.n)}</a>`).join('')}</div>
-    <a href="../resources/study.html#saved" target="_blank" rel="noopener">Notebook & repeated mix-ups →</a></section>`;
+    `<a href="${ATLAS_URL}#${encodeURIComponent(c.id)}" target="_blank" rel="noopener">${escapeHtml(c.n)}</a>`).join('')}</div></section>`;
 }
 function renderPracticeComplete() {
   const total = session.questions.length;
@@ -5318,15 +5312,13 @@ function startMissedRun(qs, queueLabel, back, opt) {
    "Continue where you left off" is not touched (rememberPlace has no #q branch). Back and Finish go to #qsearch-hub,
    which returns to the hub's search results (index.html#qsearch). An id no longer in data.js shows a short note. */
 function renderOneQuestion(id) {
-  const back = new URLSearchParams(location.search).has('study')
-    ? { route: 'study-back', label: 'Study Lab' }
-    : { route: 'qsearch-hub', label: 'Search results' };
+  const back = { route: 'qsearch-hub', label: 'Search results' };
   let hit = null;
   DATA.exams.forEach(e => e.sdls.forEach(sdl => sdl.questions.forEach(q => {
     if (!hit && q.id === id) hit = Object.assign({}, q, { sdlNumber: sdl.sdlNumber, sdlTitle: sdl.title, examNumber: e.examNumber });
   })));
   if (!hit) return noMissesLeft('Question not found', 'That question is no longer in this block (it may have been replaced). Search again from the hub.', back);
-  startMissedRun([hit], back.route === 'study-back' ? 'Study Lab' : 'Search result', back);
+  startMissedRun([hit], 'Search result', back);
 }
 function noMissesLeft(title, msg, back) {
   main.innerHTML = `
