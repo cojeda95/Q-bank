@@ -740,7 +740,7 @@ def test_hub(C):
         for label, path, ready, extra in [
             ("live.html", "live.html", "!!document.querySelector('#liveRoot [data-view]') || !!document.getElementById('hostBtn')", "!!document.querySelector('.topbar .hub-nav') && !!document.getElementById('themeToggle')"),
             ("sacral-omm-explorer.html", "resources/sacral-omm-explorer.html", "typeof THREE==='object' && !!document.querySelector('#canvas-wrap canvas')", "(()=>{ document.querySelector('.preset-btn[data-p=\"lol\"]').click(); return /Left-on-left/.test(document.getElementById('findings-panel').textContent); })()"),
-            ("cardiac-axis.html", "resources/cardiac-axis.html", "!!document.querySelector('#dialMount svg') && document.querySelectorAll('#leadGrid .ax-lead').length===6", "!!document.querySelector('.topbar .hub-nav a[href=\"study.html\"]') && !!document.getElementById('themeToggle')")
+            ("cardiac-axis.html", "resources/cardiac-axis.html", "!!document.querySelector('#dialMount svg') && document.querySelectorAll('#leadGrid .ax-lead').length===6", "!!document.querySelector('.topbar .hub-nav a[href=\"metabolic-atlas.html\"]') && !!document.getElementById('themeToggle')")
         ]:
             px = C.page(isolated=True)
             try:
@@ -1587,7 +1587,7 @@ def test_saveall(C):
         lab = ["/resources/" + boot] + ["/"+u for u in p.js("window.studyFiles")] + [
             "/resources/cardiac-axis.html", "/resources/sacral-omm-explorer.html", "/resources/three.min.js", "/live.html", "/live.js"
         ]
-        record(S, "Save all: Atlas program, Study Lab, and extra tools cached before first visit", set(lab) <= have, str(set(lab)-have))
+        record(S, "Save all: Atlas program and extra tools cached before first visit", set(lab) <= have, str(set(lab)-have))
         # the block tiles then read "Saved offline" (their check reads the parts from the saved manifests)
         chips = p.wait("""(()=>{ const c=[...document.querySelectorAll('.block-grid a.block-card [data-k="off"]')]; 
           return c.length && c.every(x=>/Saved offline/.test(x.textContent)) ? c.length : null; })()""", timeout=60)

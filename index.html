@@ -58,9 +58,6 @@
   .mainnav a { color: var(--text); text-decoration: none; padding: 6px 0; }
   .mainnav a:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 5px; }
   @media(max-width:1230px){.mainnav{order:3;flex-basis:100%;justify-content:flex-start}}
-  .atlas-select {display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-  .atlas-select button {padding:8px 12px;border:1px solid var(--grey-border);font:inherit;border-radius:9px;background:var(--bg);color:var(--text);cursor:pointer}
-  .atlas-select button[aria-pressed=true] {background:var(--navy-fill);color:white}
   .mainnav a.primary { color: var(--navy); font-weight: 600; }
   .topbar .theme-btn { border-color: var(--grey-border); color: var(--text); }
   .topbar .theme-btn:hover { background: var(--line-soft); }
@@ -501,25 +498,7 @@
 <script src="shared/study-tools.js" defer></script>
 <script>
   window.studyFiles = [
-    'resources/visual-lesion-atlas.html', 'resources/static-lesion-atlas.html', 'resources/atlas-library.js', 'resources/local-reference.js',
-    'shared/study-tools.js', 'resources/study.html', 'resources/study.css', 'resources/study.js',
-    'resources/lab-images/Basal_cell_carcinoma.jpg',
-    'resources/lab-images/Blausen_0463_HeartAttack.jpg',
-    'resources/lab-images/Melanoma.jpg',
-    'resources/lab-images/Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg',
-    'resources/lab-images/Pneumothorax_CXR.jpg',
-    'resources/lab-images/Psoriasis.jpg',
-    'resources/lab-images/Staphylococcus_aureus_Gram.jpg',
-    'resources/lab-photos.js',
-    'resources/photos/phil-10131.jpg',
-    'resources/photos/phil-14471.jpg',
-    'resources/photos/phil-15018.jpg',
-    'resources/photos/phil-16399.jpg',
-    'resources/photos/phil-16749.jpg',
-    'resources/photos/phil-20478.jpg',
-    'resources/lab-specimens.js', 'resources/specimens/cdc5850.jpg', 'resources/specimens/cdc11690.jpg',
-    'resources/lab-pairs.js', 'resources/lab-phys.js', 'resources/lab-omm.js', 'resources/lab-cases.js',
-    'resources/lab-visual.js', 'resources/atlas-qlinks.js'
+    'shared/study-tools.js'
   ];
 </script>
 </head>
@@ -527,8 +506,7 @@
   <header class="topbar"><div class="topbar-inner">
     <a class="brand" href="./">OCOM Question Hub</a>
     <nav class="mainnav" aria-label="Main">
-      <a class="primary" href="resources/visual-lesion-atlas.html">Visual Lesion Atlas</a><a href="resources/static-lesion-atlas.html">Static Lesion Atlas</a>
-      <a href="resources/study.html">Study Lab</a>
+      <a class="primary" href="resources/metabolic-atlas.html">Lesion Atlas</a>
       <a href="resources/cardiac-axis.html">Cardiac axis</a>
       <a href="resources/sacral-omm-explorer.html">Sacral OMM</a>
       <a href="#blocks">Blocks</a>
@@ -766,10 +744,6 @@
           <h2 id="sysH">Browse by system</h2>
           <a href="resources/metabolic-atlas.html#index" id="azLink">A–Z index of every card →</a>
         </div>
-        <div class="atlas-select" aria-label="Map library" role="group">
-          <button data-kind="visual" aria-pressed="true">Visual Lesion Atlas</button>
-          <button data-kind="static" aria-pressed="false">Static Lesion Atlas</button>
-        </div>
         <div class="systems" id="systems"></div>
       </section>
     </div>
@@ -816,7 +790,7 @@
       <div class="offline-card" id="offlineCard">
         <div class="offline-text">
           <div class="block-title">Save everything for offline</div>
-          <div class="block-desc" id="offlineStatus">Downloads every block, the Lesion Atlas, Study Lab, and the shared study tools to this device (about 52&nbsp;MB) so they all work without signal.</div>
+          <div class="block-desc" id="offlineStatus">Downloads every block, the Lesion Atlas, and the shared study tools to this device (about 48&nbsp;MB) so they all work without signal.</div>
           <div class="block-desc offline-detail" id="offlineDetail" hidden></div>
           <div class="offline-bar" id="offlineBar" hidden><span id="offlineFill"></span></div>
         </div>
@@ -888,21 +862,12 @@
       .map(function (c) { return '<a href="' + topicHref(TOP[c[0]]) + '">' + esc(c[1]) + '</a>'; }).join('');
 
     /* Browse by system — most maps first. OMM also carries the sacrum explorer; Cardiac carries the axis trainer. */
-    var movingMaps = new Set(H.dyn.map(function (f) { return f.replace(/\.js$/, ''); }));
-    function showLibrary(kind) {
-      document.querySelectorAll('.atlas-select button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.kind === kind)); });
-      document.getElementById('systems').innerHTML = H.topics.map(function(t) {
-        return [t[0], t[1], t[2].filter(function(id) { return movingMaps.has(id) === (kind === 'visual'); })];
-      }).filter(function(t){return t[2].length;}).sort(function (a, b) { return b[2].length - a[2].length; }).map(function (t) {
-      return '<div class="sys" style="--c:' + (COLOR[t[0]] || '#1f4e79') + '"><a class="sys-main" href="resources/' + kind + '-lesion-atlas.html#' + t[0] + '"><b>' + esc(t[1]) + '</b><span>' +
+    document.getElementById('systems').innerHTML = H.topics.slice().sort(function (a, b) { return b[2].length - a[2].length; }).map(function (t) {
+      return '<div class="sys" style="--c:' + (COLOR[t[0]] || '#1f4e79') + '"><a class="sys-main" href="' + topicHref(t) + '"><b>' + esc(t[1]) + '</b><span>' +
         t[2].length + (t[2].length === 1 ? ' map' : ' maps') + '</span></a>' +
         (t[0] === 'omm' ? '<a class="sys-x" href="resources/sacral-omm-explorer.html">+ 3D sacrum explorer</a>' : '') +
         (t[0] === 'cardio' ? '<a class="sys-x" href="resources/cardiac-axis.html">+ Cardiac axis trainer</a>' : '') + '</div>';
     }).join('');
-
-    }
-    showLibrary('visual');
-    document.querySelectorAll('.atlas-select button').forEach(function(b) { b.onclick = function(){ showLibrary(b.dataset.kind); }; });
 
     /* the Moving-map mix tile: how many moving maps, and your Name-it score (atlas progress, synced with the PIN) */
     (function () {
