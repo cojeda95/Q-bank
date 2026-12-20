@@ -5,7 +5,7 @@
 // Exam 3 is Monday 2027-01-25 and has SDLs 27-36.
 // Exam 4 is Monday 2027-02-01 and has SDLs 37-48.
 // Elentra lists no SDLs 25 or 26, so those numbers are skipped.
-// SDLs 13-24 and 27-48 have no session titles yet, so each title is the Elentra label "OB/GYN/Breast NN".
+// Only SDLs 27-48 have no session titles yet, so each title is the Elentra label "OB/GYN/Breast NN".
 // To append: copy an SDL object into sdls (or add an exam object) and leave questions as [].
 // An empty questions array shows as "coming soon".
 window.QUIZ_DATA = {
@@ -81,62 +81,62 @@ window.QUIZ_DATA = {
       "sdls": [
         {
           "sdlNumber": 13,
-          "title": "OB/GYN/Breast 13",
+          "title": "SDL 13 — Menopause",
           "questions": []
         },
         {
           "sdlNumber": 14,
-          "title": "OB/GYN/Breast 14",
+          "title": "SDL 14 — Gynecologic Pharmacology",
           "questions": []
         },
         {
           "sdlNumber": 15,
-          "title": "OB/GYN/Breast 15",
+          "title": "SDL 15 — Ovarian Pathology 1",
           "questions": []
         },
         {
           "sdlNumber": 16,
-          "title": "OB/GYN/Breast 16",
+          "title": "SDL 16 — Ovarian Pathology 2",
           "questions": []
         },
         {
           "sdlNumber": 17,
-          "title": "OB/GYN/Breast 17",
+          "title": "SDL 17 — Cervical Dysplasia and Cancer 1",
           "questions": []
         },
         {
           "sdlNumber": 18,
-          "title": "OB/GYN/Breast 18",
+          "title": "SDL 18 — Cervical Dysplasia and Cancer 2",
           "questions": []
         },
         {
           "sdlNumber": 19,
-          "title": "OB/GYN/Breast 19",
+          "title": "SDL 19 — Pharmacology of Contraceptives",
           "questions": []
         },
         {
           "sdlNumber": 20,
-          "title": "OB/GYN/Breast 20",
+          "title": "SDL 20 — Fallopian Tube and Placental Histology",
           "questions": []
         },
         {
           "sdlNumber": 21,
-          "title": "OB/GYN/Breast 21",
+          "title": "SDL 21 — Pregnancy Physiology 1",
           "questions": []
         },
         {
           "sdlNumber": 22,
-          "title": "OB/GYN/Breast 22",
+          "title": "SDL 22 — Pregnancy Physiology 2",
           "questions": []
         },
         {
           "sdlNumber": 23,
-          "title": "OB/GYN/Breast 23",
+          "title": "SDL 23 — Ectopic Pregnancy and Early Pregnancy Loss",
           "questions": []
         },
         {
           "sdlNumber": 24,
-          "title": "OB/GYN/Breast 24",
+          "title": "SDL 24 — TORCH Infections",
           "questions": []
         }
       ]
