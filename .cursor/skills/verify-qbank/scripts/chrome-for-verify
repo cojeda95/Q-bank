@@ -1,0 +1,14 @@
+#!/bin/bash
+# Launch the real Chrome binary with flags this environment needs.
+# Do not call `google-chrome` from PATH: that wrapper pins port 9399 and a
+# shared profile, so two verification runs cannot isolate.
+set -euo pipefail
+bin=""
+for c in /usr/bin/google-chrome-stable /usr/bin/google-chrome /usr/bin/chromium /usr/bin/chromium-browser; do
+  if [ -x "$c" ]; then bin="$c"; break; fi
+done
+if [ -z "$bin" ]; then
+  echo "chrome-for-verify: no Chrome/Chromium binary found" >&2
+  exit 1
+fi
+exec "$bin" --no-sandbox --disable-dev-shm-usage --disable-gpu "$@"

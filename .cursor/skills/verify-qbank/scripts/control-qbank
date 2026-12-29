@@ -1,0 +1,685 @@
+#!/usr/bin/env python3
+"""Drive the Q-bank static site the way a user does, and capture evidence.
+
+Invocation is documented in ../SKILL.md. Stdlib only, plus the repo's
+tools/cdp_mini.py Chrome DevTools Protocol client.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shutil
+import signal
+import socket
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+SKILL_DIR = Path(__file__).resolve().parent.parent
+SCRIPTS_DIR = Path(__file__).resolve().parent
+REPO_ROOT = SKILL_DIR.parents[2]
+TOOLS_DIR = REPO_ROOT / "tools"
+CHROME_WRAPPER = SCRIPTS_DIR / "chrome-for-verify"
+
+DEFAULT_STATE_ROOT = Path(os.environ.get("QBANK_VERIFY_DIR", "/tmp/qbank-verify"))
+HUB_MARKERS = ("OCOM Question Hub", 'id="hubQ"', 'id="blocks"')
+BLOCK_MARKERS = ("shared/app.js", "QUIZ_CONFIG")
+ATLAS_MARKERS = ("Lesion Atlas", 'id="svg"')
+
+
+def state_root() -> Path:
+    return Path(os.environ.get("QBANK_VERIFY_DIR", str(DEFAULT_STATE_ROOT)))
+
+
+def run_path() -> Path:
+    return state_root() / "run.json"
+
+
+def evidence_root() -> Path:
+    override = os.environ.get("QBANK_VERIFY_EVIDENCE")
+    if override:
+        return Path(override)
+    return state_root() / "evidence"
+
+
+def die(msg: str, code: int = 1) -> None:
+    print(msg, file=sys.stderr)
+    raise SystemExit(code)
+
+
+def load_run() -> dict:
+    path = run_path()
+    if not path.is_file():
+        die("no verification run is active. Run: control-qbank launch")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_run(data: dict) -> None:
+    state_root().mkdir(parents=True, exist_ok=True)
+    run_path().write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+
+
+def pid_alive(pid: int) -> bool:
+    if not pid:
+        return False
+    try:
+        os.kill(pid, 0)
+    except OSError:
+        return False
+    return True
+
+
+def free_port() -> int:
+    sock = socket.socket()
+    sock.bind(("127.0.0.1", 0))
+    port = sock.getsockname()[1]
+    sock.close()
+    return port
+
+
+def port_owner_pid(port: int) -> int | None:
+    try:
+        out = subprocess.check_output(["ss", "-ltnp"], text=True, stderr=subprocess.DEVNULL)
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    needle = ":%d" % port
+    for line in out.splitlines():
+        if needle not in line or "LISTEN" not in line:
+            continue
+        if "pid=" in line:
+            try:
+                return int(line.split("pid=")[1].split(",")[0].split(")")[0])
+            except (IndexError, ValueError):
+                return None
+    return None
+
+
+def http_get(url: str, timeout: float = 5.0) -> tuple[int, str]:
+    req = urllib.request.Request(url, headers={"Cache-Control": "no-cache"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            body = resp.read().decode("utf-8", errors="replace")
+            return resp.status, body
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode("utf-8", errors="replace")
+    except Exception as e:
+        return 0, str(e)
+
+
+def wait_http_ready(base: str, timeout: float = 15.0) -> None:
+    deadline = time.time() + timeout
+    last = ""
+    while time.time() < deadline:
+        status, body = http_get(base + "index.html")
+        if status == 200 and all(m in body for m in HUB_MARKERS):
+            return
+        last = "status=%s body[:80]=%r" % (status, body[:80])
+        time.sleep(0.1)
+    die("server at %s never became ready (%s)" % (base, last))
+
+
+def cmd_launch(args: argparse.Namespace) -> None:
+    existing = None
+    if run_path().is_file():
+        existing = json.loads(run_path().read_text(encoding="utf-8"))
+        if pid_alive(int(existing.get("server_pid") or 0)):
+            die(
+                "a verification server is already running at %s (pid %s). "
+                "Run control-qbank doctor, or control-qbank cleanup first. "
+                "Two runs can share a machine only with distinct QBANK_VERIFY_DIR values."
+                % (existing.get("base"), existing.get("server_pid"))
+            )
+
+    port = args.port or free_port()
+    run_id = time.strftime("%Y%m%dT%H%M%S") + "-%d" % os.getpid()
+    log_dir = state_root() / "runs" / run_id
+    log_dir.mkdir(parents=True, exist_ok=True)
+    evidence_dir = evidence_root() / run_id
+    evidence_dir.mkdir(parents=True, exist_ok=True)
+    log_path = log_dir / "http-server.log"
+
+    log_f = open(log_path, "ab")
+    proc = subprocess.Popen(
+        [sys.executable, "-m", "http.server", str(port), "--bind", "127.0.0.1"],
+        cwd=str(REPO_ROOT),
+        stdout=log_f,
+        stderr=subprocess.STDOUT,
+        start_new_session=True,
+    )
+    base = "http://127.0.0.1:%d/" % port
+    try:
+        wait_http_ready(base)
+    except SystemExit:
+        proc.terminate()
+        raise
+
+    data = {
+        "run_id": run_id,
+        "repo": str(REPO_ROOT),
+        "base": base,
+        "port": port,
+        "server_pid": proc.pid,
+        "server_log": str(log_path),
+        "evidence_dir": str(evidence_dir),
+        "chrome_pid": None,
+        "chrome_port": None,
+        "chrome_profile": None,
+        "page_target_id": None,
+        "page_ws": None,
+        "page_context": None,
+        "started_at": time.time(),
+    }
+    save_run(data)
+    print(json.dumps({"ok": True, "ready": True, "base": base, "run_id": run_id,
+                      "evidence_dir": str(evidence_dir), "server_pid": proc.pid}, indent=2))
+
+
+def cmd_doctor(_args: argparse.Namespace) -> None:
+    run = load_run()
+    problems = []
+    pid = int(run.get("server_pid") or 0)
+    port = int(run.get("port") or 0)
+    base = run.get("base") or ""
+
+    if not pid_alive(pid):
+        problems.append("server pid %s is not running" % pid)
+    owner = port_owner_pid(port) if port else None
+    if owner and owner != pid:
+        # http.server is the python process we started; ss may report that pid.
+        if not pid_alive(owner):
+            problems.append("port %s owner pid %s is dead" % (port, owner))
+
+    checks = [
+        ("index.html", HUB_MARKERS),
+        ("ortho/index.html", BLOCK_MARKERS),
+        ("resources/metabolic-atlas.html", ATLAS_MARKERS),
+        ("shared/app.js", ("function renderHome",)),
+        ("resources/atlas-home.js", ("ATLAS_HOME",)),
+    ]
+    pages = {}
+    for path, markers in checks:
+        status, body = http_get(base + path)
+        pages[path] = status
+        if status != 200:
+            problems.append("%s returned HTTP %s" % (path, status))
+        else:
+            missing = [m for m in markers if m not in body]
+            if missing:
+                problems.append("%s missing %s" % (path, ", ".join(missing)))
+
+    chrome = CHROME_WRAPPER if CHROME_WRAPPER.is_file() else None
+    chrome_ok = bool(chrome and os.access(chrome, os.X_OK))
+    if not chrome_ok:
+        problems.append("chrome-for-verify is missing or not executable")
+    cdp = TOOLS_DIR / "cdp_mini.py"
+    if not cdp.is_file():
+        problems.append("tools/cdp_mini.py is missing")
+
+    report = {
+        "ok": not problems,
+        "base": base,
+        "server_pid": pid,
+        "server_alive": pid_alive(pid),
+        "port": port,
+        "pages": pages,
+        "chrome_wrapper": str(CHROME_WRAPPER),
+        "cdp_mini": str(cdp),
+        "evidence_dir": run.get("evidence_dir"),
+        "problems": problems,
+    }
+    print(json.dumps(report, indent=2))
+    if problems:
+        raise SystemExit(1)
+
+
+def _import_cdp():
+    os.environ["CHROME"] = str(CHROME_WRAPPER)
+    sys.path.insert(0, str(TOOLS_DIR))
+    import cdp_mini  # noqa: E402
+    cdp_mini.CHROME = str(CHROME_WRAPPER)
+    return cdp_mini
+
+
+def _ensure_chrome(run: dict):
+    cdp = _import_cdp()
+    pid = int(run.get("chrome_pid") or 0)
+    if pid_alive(pid) and run.get("chrome_port"):
+        try:
+            return cdp, _attach_browser(cdp, run), False
+        except Exception:
+            pass
+
+    browser = cdp.Browser(headless=True)
+    run["chrome_pid"] = browser.proc.pid
+    run["chrome_port"] = browser.port
+    run["chrome_profile"] = browser.prof
+    save_run(run)
+    return cdp, browser, True
+
+
+def _attach_browser(cdp, run: dict):
+    """Reconnect to a Chrome this run already started."""
+    browser = cdp.Browser.__new__(cdp.Browser)
+    browser.port = int(run["chrome_port"])
+    browser.prof = run.get("chrome_profile")
+    browser.proc = None
+    browser.blk = __import__("threading").Lock()
+    browser.bid = 0
+    browser._http("/json/version")
+    return browser
+
+
+def _open_page(browser):
+    return browser.page(w=1280, h=900, isolated=True)
+
+
+def _session_page(cdp, browser, run: dict, fresh: bool = False):
+    """Reuse one isolated tab across `browser` subcommands in the same run."""
+    target_id = None if fresh else run.get("page_target_id")
+    ws_url = None if fresh else run.get("page_ws")
+    if target_id and ws_url:
+        try:
+            page = cdp.Page(browser, target_id, ws_url, 1280, 900, False, False)
+            page.context = run.get("page_context")
+            page.js("1+1")
+            return page
+        except Exception:
+            pass
+    page = _open_page(browser)
+    run["page_target_id"] = page.target_id
+    run["page_ws"] = "ws://127.0.0.1:%d/devtools/page/%s" % (browser.port, page.target_id)
+    run["page_context"] = getattr(page, "context", None)
+    save_run(run)
+    return page
+
+
+def _click(page, selector: str) -> None:
+    found = page.js(
+        """(() => {
+          const el = document.querySelector(%s);
+          if (!el) return false;
+          el.scrollIntoView({block: 'center', inline: 'nearest'});
+          const r = el.getBoundingClientRect();
+          return {x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height};
+        })()"""
+        % json.dumps(selector)
+    )
+    if not found:
+        raise RuntimeError("selector not found: " + selector)
+    x, y = float(found["x"]), float(found["y"])
+    page.cmd("Input.dispatchMouseEvent", type="mouseMoved", x=x, y=y)
+    page.cmd("Input.dispatchMouseEvent", type="mousePressed", x=x, y=y, button="left", clickCount=1)
+    page.cmd("Input.dispatchMouseEvent", type="mouseReleased", x=x, y=y, button="left", clickCount=1)
+
+
+def _fill(page, selector: str, text: str) -> None:
+    ok = page.js(
+        """(() => {
+          const el = document.querySelector(%s);
+          if (!el) return false;
+          el.focus();
+          el.value = '';
+          el.dispatchEvent(new Event('input', {bubbles: true}));
+          return true;
+        })()"""
+        % json.dumps(selector)
+    )
+    if not ok:
+        raise RuntimeError("selector not found: " + selector)
+    page.cmd("Input.insertText", text=text)
+
+
+def _eval(page, expr: str):
+    return page.js(expr)
+
+
+def _capture(page, evidence_dir: Path, feature: str, step: str) -> dict:
+    dest = evidence_dir / feature
+    dest.mkdir(parents=True, exist_ok=True)
+    shot = dest / ("%s.png" % step)
+    page.shot(str(shot))
+    state = page.js(
+        """(() => ({
+          url: location.href,
+          title: document.title,
+          hash: location.hash,
+          h1: ([...document.querySelectorAll('h1')].find(el => el.offsetParent !== null && !el.classList.contains('sr')) || {}).textContent || '',
+          view: (document.getElementById('main') || {}).dataset ? document.getElementById('main').dataset.view || '' : '',
+          text: (document.body && document.body.innerText || '').slice(0, 4000)
+        }))()"""
+    )
+    errors = list(page.errors)
+    (dest / ("%s.json" % step)).write_text(
+        json.dumps({"feature": feature, "step": step, "state": state, "console_errors": errors}, indent=2)
+        + "\n",
+        encoding="utf-8",
+    )
+    html = page.js("document.documentElement.outerHTML")
+    (dest / ("%s.html" % step)).write_text(html or "", encoding="utf-8")
+    return {"screenshot": str(shot), "state": state, "console_errors": errors}
+
+
+def _goto(page, url: str) -> None:
+    page.goto(url, wait=True, timeout=60)
+
+
+def drive_hub_pick_block(page, base: str, evidence_dir: Path) -> dict:
+    feature = "hub-pick-block"
+    _goto(page, base + "index.html")
+    page.wait(
+        "document.querySelectorAll('#blocks a.block-card').length >= 5 && document.querySelectorAll('#systems .sys').length >= 5",
+        timeout=20,
+    )
+    hub = _capture(page, evidence_dir, feature, "01-hub")
+    _click(page, '#blocks a.block-card[href="ortho/index.html"]')
+    page.wait(
+        "location.pathname.endsWith('/ortho/index.html') && document.querySelectorAll('.exam-card').length >= 1 && document.getElementById('bhTitle')",
+        timeout=20,
+    )
+    block = _capture(page, evidence_dir, feature, "02-ortho-home")
+    title = (block["state"] or {}).get("h1") or ""
+    ok = "Orthopedics" in title and "ortho/index.html" in ((block["state"] or {}).get("url") or "")
+    return {"ok": ok, "feature": feature, "hub": hub["state"], "block": block["state"],
+            "evidence": [hub["screenshot"], block["screenshot"]]}
+
+
+def drive_answer_question(page, base: str, evidence_dir: Path) -> dict:
+    feature = "answer-question"
+    _goto(page, base + "ortho/index.html")
+    page.wait("document.querySelectorAll('.exam-card').length >= 1", timeout=20)
+    _click(page, ".exam-card")
+    page.wait("document.querySelectorAll('.sdl-row[data-sdl]').length >= 1", timeout=20)
+    _capture(page, evidence_dir, feature, "01-sdl-list")
+    _click(page, ".sdl-row[data-sdl]")
+    page.wait(
+        "document.querySelector('.choice[data-letter]') || document.querySelector('.sdl-row[data-batch]')",
+        timeout=20,
+    )
+    if page.js("!!document.querySelector('.sdl-row[data-batch]') && !document.querySelector('.choice[data-letter]')"):
+        _click(page, ".sdl-row[data-batch]")
+        page.wait("document.querySelector('.choice[data-letter]')", timeout=20)
+    unanswered = _capture(page, evidence_dir, feature, "02-unanswered")
+    _click(page, ".choice[data-letter]")
+    page.wait("document.getElementById('confConfident')", timeout=10)
+    _capture(page, evidence_dir, feature, "03-confidence")
+    _click(page, "#confConfident")
+    page.wait("document.querySelector('.info-block.explanation') && document.querySelector('.feedback-banner')", timeout=10)
+    answered = _capture(page, evidence_dir, feature, "04-explanation")
+    expl = page.js("(document.querySelector('.info-block.explanation')||{}).innerText || ''")
+    banner = page.js("(document.querySelector('.feedback-banner')||{}).innerText || ''")
+    ok = bool(expl) and ("Correct" in banner or "Incorrect" in banner)
+    return {"ok": ok, "feature": feature, "banner": banner, "explanation_chars": len(expl or ""),
+            "unanswered_url": (unanswered["state"] or {}).get("url"),
+            "answered": answered["state"], "evidence": [answered["screenshot"]]}
+
+
+def drive_switch_exams_sdls(page, base: str, evidence_dir: Path) -> dict:
+    feature = "switch-exams-sdls"
+    _goto(page, base + "nephro/index.html")
+    page.wait("document.querySelectorAll('.exam-card').length >= 2", timeout=20)
+    home = _capture(page, evidence_dir, feature, "01-nephro-home")
+    _click(page, '.exam-card[data-exam="1"]')
+    page.wait("document.getElementById('exTitle') && document.querySelectorAll('.sdl-row[data-sdl]').length >= 1", timeout=20)
+    exam1 = _capture(page, evidence_dir, feature, "02-exam-1")
+    exam1_title = page.js("document.getElementById('exTitle').textContent")
+    first_sdl = page.js("document.querySelector('.sdl-row[data-sdl] .sdl-title').textContent")
+    _click(page, ".sdl-row[data-sdl]")
+    page.wait(
+        "document.querySelector('.choice[data-letter]') || document.querySelector('.sdl-row[data-batch]') || document.querySelector('.empty-state')",
+        timeout=20,
+    )
+    sdl = _capture(page, evidence_dir, feature, "03-exam-1-sdl")
+    _goto(page, base + "nephro/index.html")
+    page.wait("document.querySelectorAll('.exam-card').length >= 2", timeout=20)
+    _click(page, '.exam-card[data-exam="2"]')
+    page.wait("document.getElementById('exTitle') && document.querySelectorAll('.sdl-row[data-sdl]').length >= 1", timeout=20)
+    exam2 = _capture(page, evidence_dir, feature, "04-exam-2")
+    exam2_title = page.js("document.getElementById('exTitle').textContent")
+    second_sdl = page.js("document.querySelector('.sdl-row[data-sdl] .sdl-title').textContent")
+    ok = exam1_title != exam2_title and bool(first_sdl) and bool(second_sdl)
+    return {"ok": ok, "feature": feature, "exam1": exam1_title, "exam2": exam2_title,
+            "sdl1": first_sdl, "sdl2": second_sdl,
+            "evidence": [home["screenshot"], exam1["screenshot"], sdl["screenshot"], exam2["screenshot"]]}
+
+
+def drive_lesion_atlas(page, base: str, evidence_dir: Path) -> dict:
+    feature = "lesion-atlas"
+    _goto(page, base + "index.html")
+    page.wait("document.querySelector('a.primary[href=\"resources/metabolic-atlas.html\"]')", timeout=20)
+    _click(page, 'nav.mainnav a.primary[href="resources/metabolic-atlas.html"]')
+    page.wait(
+        "document.getElementById('svg') && document.querySelector('.brand h1') && document.getElementById('svg').childElementCount > 0",
+        timeout=30,
+    )
+    opened = _capture(page, evidence_dir, feature, "01-atlas-open")
+    _goto(page, base + "resources/metabolic-atlas.html#core")
+    page.wait("document.getElementById('svg') && document.getElementById('svg').childElementCount > 0", timeout=30)
+    core = _capture(page, evidence_dir, feature, "02-map-core")
+    h1 = page.js("(document.querySelector('.brand h1')||{}).textContent || ''")
+    nodes = page.js("document.getElementById('svg').childElementCount")
+    ok = "Lesion Atlas" in (h1 or "") and int(nodes or 0) > 0
+    return {"ok": ok, "feature": feature, "h1": h1, "svg_children": nodes,
+            "evidence": [opened["screenshot"], core["screenshot"]]}
+
+
+def drive_search(page, base: str, evidence_dir: Path) -> dict:
+    feature = "search"
+    _goto(page, base + "index.html")
+    page.wait("document.getElementById('hubQ')", timeout=20)
+    _fill(page, "#hubQ", "pheochromocytoma")
+    page.wait(
+        """(() => {
+          const groups = [...document.querySelectorAll('#hubResults .sgroup')].map(x => x.textContent);
+          return groups.includes('Questions') && document.querySelector('#hubResults [data-qs-all]');
+        })()""",
+        timeout=25,
+    )
+    dropdown = _capture(page, evidence_dir, feature, "01-hero-results")
+    _click(page, "#hubResults [data-qs-all]")
+    page.wait(
+        "!document.getElementById('qsearch').hidden && document.querySelectorAll('#qsearch .qs-hit').length >= 1",
+        timeout=20,
+    )
+    panel = _capture(page, evidence_dir, feature, "02-question-panel")
+    summary = page.js("document.getElementById('qsSum').textContent")
+    hits = page.js("document.querySelectorAll('#qsearch .qs-hit').length")
+    href = page.js("document.querySelector('#qsearch .qs-hit').getAttribute('href')")
+    _click(page, "#qsearch .qs-hit")
+    page.wait("document.querySelector('.q-stem')", timeout=20)
+    opened = _capture(page, evidence_dir, feature, "03-opened-question")
+    stem = page.js("document.querySelector('.q-stem').textContent")
+    ok = int(hits or 0) >= 1 and bool(stem) and "#q/" in ((opened["state"] or {}).get("url") or href or "")
+    return {"ok": ok, "feature": feature, "summary": summary, "hits": hits, "href": href,
+            "stem": (stem or "")[:160], "evidence": [dropdown["screenshot"], panel["screenshot"], opened["screenshot"]]}
+
+
+DRIVES = {
+    "hub-pick-block": drive_hub_pick_block,
+    "answer-question": drive_answer_question,
+    "switch-exams-sdls": drive_switch_exams_sdls,
+    "lesion-atlas": drive_lesion_atlas,
+    "search": drive_search,
+}
+
+
+def cmd_drive(args: argparse.Namespace) -> None:
+    run = load_run()
+    if not pid_alive(int(run.get("server_pid") or 0)):
+        die("server is not running. Run control-qbank doctor, then launch again.")
+    feature = args.feature
+    if feature not in DRIVES:
+        die("unknown feature %r. Choose one of: %s" % (feature, ", ".join(DRIVES)))
+    evidence_dir = Path(run["evidence_dir"])
+    evidence_dir.mkdir(parents=True, exist_ok=True)
+    _cdp, browser, _started = _ensure_chrome(run)
+    page = _open_page(browser)
+    try:
+        result = DRIVES[feature](page, run["base"], evidence_dir)
+    finally:
+        try:
+            page.close()
+        except Exception:
+            pass
+    result["evidence_dir"] = str(evidence_dir / feature)
+    print(json.dumps(result, indent=2))
+    if not result.get("ok"):
+        raise SystemExit(1)
+
+
+def cmd_browser(args: argparse.Namespace) -> None:
+    run = load_run()
+    cdp, browser, started = _ensure_chrome(run)
+    page = _session_page(cdp, browser, run, fresh=started)
+    evidence_dir = Path(run["evidence_dir"])
+    try:
+        if args.browser_cmd == "goto":
+            url = args.url if args.url.startswith("http") else run["base"] + args.url.lstrip("/")
+            _goto(page, url)
+            print(json.dumps({"ok": True, "url": page.js("location.href")}, indent=2))
+        elif args.browser_cmd == "click":
+            _click(page, args.selector)
+            print(json.dumps({"ok": True, "clicked": args.selector}, indent=2))
+        elif args.browser_cmd == "fill":
+            _fill(page, args.selector, args.text)
+            print(json.dumps({"ok": True, "filled": args.selector}, indent=2))
+        elif args.browser_cmd == "wait":
+            value = page.wait(args.expr, timeout=args.timeout)
+            print(json.dumps({"ok": True, "value": value}, indent=2, default=str))
+        elif args.browser_cmd == "eval":
+            print(json.dumps({"ok": True, "value": _eval(page, args.expr)}, indent=2, default=str))
+        elif args.browser_cmd == "screenshot":
+            path = Path(args.path)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            page.shot(str(path))
+            print(json.dumps({"ok": True, "path": str(path)}, indent=2))
+        elif args.browser_cmd == "capture":
+            info = _capture(page, evidence_dir, args.feature, args.step)
+            print(json.dumps({"ok": True, **info}, indent=2, default=str))
+        else:
+            die("unknown browser command")
+    except Exception:
+        try:
+            page.close()
+        except Exception:
+            pass
+        raise
+
+
+def _kill_pid(pid: int) -> None:
+    if not pid_alive(pid):
+        return
+    try:
+        os.kill(pid, signal.SIGTERM)
+    except OSError:
+        return
+    for _ in range(20):
+        if not pid_alive(pid):
+            return
+        time.sleep(0.1)
+    try:
+        os.kill(pid, signal.SIGKILL)
+    except OSError:
+        pass
+
+
+def cmd_cleanup(_args: argparse.Namespace) -> None:
+    if not run_path().is_file():
+        print(json.dumps({"ok": True, "cleaned": False, "reason": "no run.json"}, indent=2))
+        return
+    run = json.loads(run_path().read_text(encoding="utf-8"))
+    evidence_dir = Path(run.get("evidence_dir") or "")
+    chrome_pid = int(run.get("chrome_pid") or 0)
+    server_pid = int(run.get("server_pid") or 0)
+    profile = run.get("chrome_profile")
+    target_id = run.get("page_target_id")
+    if chrome_pid and target_id and run.get("chrome_port"):
+        try:
+            urllib.request.urlopen(
+                "http://127.0.0.1:%s/json/close/%s" % (run["chrome_port"], target_id), timeout=5
+            ).read()
+        except Exception:
+            pass
+    _kill_pid(chrome_pid)
+    _kill_pid(server_pid)
+    if profile:
+        shutil.rmtree(profile, ignore_errors=True)
+    run_path().unlink(missing_ok=True)
+    survived = evidence_dir.is_dir() if evidence_dir else False
+    listing = []
+    if survived:
+        listing = sorted(str(p.relative_to(evidence_dir)) for p in evidence_dir.rglob("*") if p.is_file())
+    print(json.dumps({
+        "ok": True,
+        "killed_server_pid": server_pid,
+        "killed_chrome_pid": chrome_pid or None,
+        "evidence_dir": str(evidence_dir) if evidence_dir else None,
+        "evidence_survived": survived,
+        "evidence_files": listing,
+    }, indent=2))
+
+
+def cmd_status(_args: argparse.Namespace) -> None:
+    if not run_path().is_file():
+        print(json.dumps({"ok": True, "active": False}, indent=2))
+        return
+    run = json.loads(run_path().read_text(encoding="utf-8"))
+    run["server_alive"] = pid_alive(int(run.get("server_pid") or 0))
+    run["chrome_alive"] = pid_alive(int(run.get("chrome_pid") or 0))
+    print(json.dumps(run, indent=2))
+
+
+def build_parser() -> argparse.ArgumentParser:
+    p = argparse.ArgumentParser(prog="control-qbank", description="Launch, doctor, drive, and clean up a local Q-bank verification run.")
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    launch = sub.add_parser("launch", help="Serve the repo on 127.0.0.1 and wait until the hub HTML is usable.")
+    launch.add_argument("--port", type=int, default=0, help="Bind this port. Default: a free port.")
+    launch.set_defaults(func=cmd_launch)
+
+    doctor = sub.add_parser("doctor", help="Read-only check that the launched instance is worth driving.")
+    doctor.set_defaults(func=cmd_doctor)
+
+    drive = sub.add_parser("drive", help="Drive one mapped feature in Chrome via CDP and capture evidence.")
+    drive.add_argument("feature", choices=sorted(DRIVES), help="Feature id from features/README.md")
+    drive.set_defaults(func=cmd_drive)
+
+    browser = sub.add_parser("browser", help="Low-level CDP actions against the launched instance.")
+    bsub = browser.add_subparsers(dest="browser_cmd", required=True)
+    g = bsub.add_parser("goto")
+    g.add_argument("url")
+    c = bsub.add_parser("click")
+    c.add_argument("selector")
+    f = bsub.add_parser("fill")
+    f.add_argument("selector")
+    f.add_argument("text")
+    w = bsub.add_parser("wait")
+    w.add_argument("expr")
+    w.add_argument("--timeout", type=float, default=20)
+    e = bsub.add_parser("eval")
+    e.add_argument("expr")
+    s = bsub.add_parser("screenshot")
+    s.add_argument("path")
+    cap = bsub.add_parser("capture")
+    cap.add_argument("--feature", required=True)
+    cap.add_argument("--step", required=True)
+    browser.set_defaults(func=cmd_browser)
+
+    cleanup = sub.add_parser("cleanup", help="Kill only the server and Chrome this run started. Keep evidence.")
+    cleanup.set_defaults(func=cmd_cleanup)
+
+    status = sub.add_parser("status", help="Print the current run.json.")
+    status.set_defaults(func=cmd_status)
+    return p
+
+
+def main() -> None:
+    args = build_parser().parse_args()
+    args.func(args)
+
+
+if __name__ == "__main__":
+    main()
