@@ -13312,7 +13312,908 @@ window.QUIZ_DATA = {
         {
           "sdlNumber": 16,
           "title": "SDL 16 — Ovarian Pathology 2",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl16_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the Meigs syndrome triad and identify its associated neoplasm.",
+              "batch": 1,
+              "stem": "Which ovarian neoplasm is classically associated with Meigs syndrome?",
+              "choices": {
+                "A": "Malignant ovarian choriocarcinoma",
+                "B": "High-grade ovarian serous carcinoma",
+                "C": "Ovarian fibroma or fibrothecoma",
+                "D": "Ovarian granulosa cell tumor",
+                "E": "Ovarian mature cystic teratoma"
+              },
+              "correct": "C",
+              "explanation": "Meigs syndrome is classically associated with an ovarian fibroma or fibrothecoma, a benign sex cord-stromal tumor. Malignant ovarian choriocarcinoma is a malignant germ cell tumor and is not the neoplasm associated with this triad. High-grade ovarian serous carcinoma can cause malignant fluid collections, but that presentation is not classic Meigs syndrome. Ovarian granulosa cell tumor often secretes estrogen and is not the classic neoplasm of Meigs syndrome. Ovarian mature cystic teratoma can contain hair or teeth and is not the classic neoplasm of Meigs syndrome. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: ovarian fibroma is the classic tumor of Meigs syndrome (First Aid 2025, p.665). COMLEX: Meigs syndrome is classically linked to a benign ovarian fibroma.",
+              "crossRef": "📎 SDL 15 → Obj 3 — ovarian stromal tumors and their associations",
+              "isHighYield": false,
+              "whyNot": {
+                "A": "Malignant ovarian choriocarcinoma is a malignant germ cell tumor and is not the neoplasm associated with this triad.",
+                "B": "High-grade ovarian serous carcinoma can cause malignant fluid collections, but that presentation is not classic Meigs syndrome.",
+                "D": "Ovarian granulosa cell tumor often secretes estrogen and is not the classic neoplasm of Meigs syndrome.",
+                "E": "Ovarian mature cystic teratoma can contain hair or teeth and is not the classic neoplasm of Meigs syndrome."
+              }
+            },
+            {
+              "id": "sdl16_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the Meigs syndrome triad and identify its associated neoplasm.",
+              "batch": 1,
+              "stem": "Besides the associated ovarian neoplasm, which pair of findings completes the triad of Meigs syndrome?",
+              "choices": {
+                "A": "Accumulation of ascites and pericardial fluid",
+                "B": "Accumulation of ascites and pleural fluid",
+                "C": "Accumulation of ascites and peripheral edema",
+                "D": "Development of pleural effusion and lung nodules",
+                "E": "Development of pleural effusion and hemoperitoneum"
+              },
+              "correct": "B",
+              "explanation": "The triad is completed by accumulation of ascites and pleural fluid. Accumulation of ascites and pericardial fluid involves the abdomen and the sac around the heart, whereas this triad involves the pleural space. Accumulation of ascites and peripheral edema reflects systemic fluid retention and lacks the pleural finding of this triad. Development of pleural effusion and lung nodules suggests metastatic disease rather than the abdominal fluid of this triad. Development of pleural effusion and hemoperitoneum indicates intra-abdominal bleeding rather than the fluid accumulation of this triad. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: ascites and pleural effusion accompany the ovarian tumor in this triad (First Aid 2025, p.665). COMLEX: ascites together with a pleural effusion completes the triad.",
+              "crossRef": "📎 SDL 15 → Obj 3 — ovarian stromal tumors and their associations",
+              "isHighYield": false,
+              "whyNot": {
+                "A": "Accumulation of ascites and pericardial fluid involves the abdomen and the sac around the heart, whereas this triad involves the pleural space.",
+                "C": "Accumulation of ascites and peripheral edema reflects systemic fluid retention and lacks the pleural finding of this triad.",
+                "D": "Development of pleural effusion and lung nodules suggests metastatic disease rather than the abdominal fluid of this triad.",
+                "E": "Development of pleural effusion and hemoperitoneum indicates intra-abdominal bleeding rather than the fluid accumulation of this triad."
+              }
+            },
+            {
+              "id": "sdl16_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the Meigs syndrome triad and identify its associated neoplasm.",
+              "batch": 1,
+              "stem": "What happens to the fluid collections of Meigs syndrome after the ovarian tumor is removed?",
+              "choices": {
+                "A": "Both fluid collections persist until drained",
+                "B": "Both fluid collections return within weeks",
+                "C": "Abdominal fluid resolves but pleural fluid needs drainage",
+                "D": "Both fluid collections resolve spontaneously",
+                "E": "Pleural fluid resolves but abdominal fluid needs diuretics"
+              },
+              "correct": "D",
+              "explanation": "In Meigs syndrome, both fluid collections resolve spontaneously following surgical removal of the tumor. Both fluid collections persist until drained is incorrect because the fluid collections resolve after the tumor is removed. Both fluid collections return within weeks is incorrect because removal of the tumor leads to resolution rather than recurrence. Abdominal fluid resolves but pleural fluid needs drainage is incorrect because both fluid collections resolve. Pleural fluid resolves but abdominal fluid needs diuretics is incorrect because both fluid collections resolve. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the syndrome resolves with removal of the tumor (Pathoma 2023, Ch 13, p.147). COMLEX: spontaneous resolution of both fluid collections after the ovarian tumor is removed supports this syndrome.",
+              "crossRef": "📎 SDL 15 → Obj 3 — ovarian stromal tumors and their associations",
+              "isHighYield": false,
+              "whyNot": {
+                "A": "Both fluid collections persist until drained is incorrect because the fluid collections resolve after the tumor is removed.",
+                "B": "Both fluid collections return within weeks is incorrect because removal of the tumor leads to resolution rather than recurrence.",
+                "C": "Abdominal fluid resolves but pleural fluid needs drainage is incorrect because both fluid collections resolve.",
+                "E": "Pleural fluid resolves but abdominal fluid needs diuretics is incorrect because both fluid collections resolve."
+              }
+            },
+            {
+              "id": "sdl16_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Associate the following findings with their type of neoplasm and be able to identify and describe pathology images: Signet-ring cells, fried-egg cells, Schiller-Duval bodies, Call-Exner bodies, coffee-bean nuclei, Reinke crystals, Psammoma bodies, thyroid follicles, Walthard cell rests, mucin-secreting cells, spindle-shaped fibroblasts, syncytiotrophoblasts without chorionic villi.",
+              "batch": 1,
+              "stem": "Which ovarian tumor often contains central mucinous glands within its epithelial nests?",
+              "choices": {
+                "A": "Brenner tumor of the ovary",
+                "B": "Serous cystadenoma of the ovary",
+                "C": "Endometrioid carcinoma of the ovary",
+                "D": "Clear cell carcinoma of the ovary",
+                "E": "Granulosa cell tumor of the ovary"
+              },
+              "correct": "A",
+              "explanation": "Brenner tumors often contain central mucinous glands within sharply demarcated nests of urothelial-like epithelium embedded in fibrous ovarian-like stroma. Serous cystadenoma of the ovary is lined by tubal-type epithelium and lacks these central mucinous glands. Endometrioid carcinoma of the ovary forms endometrial-type glands rather than epithelial nests with central mucinous glands. Clear cell carcinoma of the ovary shows tubules and cysts lined by hobnail cells rather than central mucinous glands. Granulosa cell tumor of the ovary forms follicle-like spaces rather than epithelial nests with central mucinous glands. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: Brenner tumor is an epithelial ovarian tumor (First Aid 2025, p.664). COMLEX: central mucinous glands inside epithelial nests point to a Brenner tumor.",
+              "crossRef": "📎 SDL 15 → Obj 3 — histologic features of ovarian tumor subtypes",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Serous cystadenoma of the ovary is lined by tubal-type epithelium and lacks these central mucinous glands.",
+                "C": "Endometrioid carcinoma of the ovary forms endometrial-type glands rather than epithelial nests with central mucinous glands.",
+                "D": "Clear cell carcinoma of the ovary shows tubules and cysts lined by hobnail cells rather than central mucinous glands.",
+                "E": "Granulosa cell tumor of the ovary forms follicle-like spaces rather than epithelial nests with central mucinous glands."
+              }
+            },
+            {
+              "id": "sdl16_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Associate the following findings with their type of neoplasm and be able to identify and describe pathology images: Signet-ring cells, fried-egg cells, Schiller-Duval bodies, Call-Exner bodies, coffee-bean nuclei, Reinke crystals, Psammoma bodies, thyroid follicles, Walthard cell rests, mucin-secreting cells, spindle-shaped fibroblasts, syncytiotrophoblasts without chorionic villi.",
+              "batch": 1,
+              "stem": "Plump spindle cells containing lipid droplets are characteristic of which ovarian stromal tumor?",
+              "choices": {
+                "A": "Ovarian fibroma",
+                "B": "Thecoma of the ovary",
+                "C": "Granulosa cell tumor",
+                "D": "Sertoli-Leydig cell tumor",
+                "E": "Brenner tumor"
+              },
+              "correct": "B",
+              "explanation": "Thecoma of the ovary contains plump spindle cells with lipid droplets, whereas fibromas are composed of well-differentiated fibroblasts with scant interspersed collagenous stroma. Ovarian fibroma is composed of well-differentiated fibroblasts without the lipid droplets of plump theca cells. Granulosa cell tumor is composed of granulosa cells that form follicle-like spaces rather than plump spindle cells. Sertoli-Leydig cell tumor contains Sertoli cell tubules and Leydig cells rather than plump spindle cells. Brenner tumor is an epithelial tumor with urothelial-like nests rather than a stromal tumor of plump spindle cells. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: plump spindle cells with lipid droplets distinguish a thecoma from a fibroma of well-differentiated fibroblasts.",
+              "crossRef": "📎 SDL 15 → Obj 3 — histologic features of ovarian tumor subtypes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Ovarian fibroma is composed of well-differentiated fibroblasts without the lipid droplets of plump theca cells.",
+                "C": "Granulosa cell tumor is composed of granulosa cells that form follicle-like spaces rather than plump spindle cells.",
+                "D": "Sertoli-Leydig cell tumor contains Sertoli cell tubules and Leydig cells rather than plump spindle cells.",
+                "E": "Brenner tumor is an epithelial tumor with urothelial-like nests rather than a stromal tumor of plump spindle cells."
+              }
+            },
+            {
+              "id": "sdl16_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Associate the following findings with their type of neoplasm and be able to identify and describe pathology images: Signet-ring cells, fried-egg cells, Schiller-Duval bodies, Call-Exner bodies, coffee-bean nuclei, Reinke crystals, Psammoma bodies, thyroid follicles, Walthard cell rests, mucin-secreting cells, spindle-shaped fibroblasts, syncytiotrophoblasts without chorionic villi.",
+              "batch": 1,
+              "stem": "Schiller-Duval bodies are glomerulus-like structures with a central blood vessel enveloped by tumor cells. Which ovarian tumor are they pathognomonic for?",
+              "choices": {
+                "A": "Adult Brenner tumor of surface epithelial origin",
+                "B": "Adult choriocarcinoma of trophoblastic cell origin",
+                "C": "Childhood immature teratoma of embryonic tissue",
+                "D": "Adult granulosa cell tumor of sex cord origin",
+                "E": "Childhood yolk sac tumor of germ cell origin"
+              },
+              "correct": "E",
+              "explanation": "Schiller-Duval bodies are pathognomonic for yolk sac tumor, also called endodermal sinus tumor, the most common malignant germ cell tumor in children. Adult Brenner tumor of surface epithelial origin shows nests of urothelial-like epithelium rather than Schiller-Duval bodies. Adult choriocarcinoma of trophoblastic cell origin shows syncytiotrophoblasts and cytotrophoblasts without chorionic villi. Childhood immature teratoma of embryonic tissue contains fetal tissue, typically immature neuroectoderm. Adult granulosa cell tumor of sex cord origin shows follicle-like Call-Exner bodies rather than Schiller-Duval bodies. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: yolk sac tumor shows Schiller-Duval bodies that resemble glomeruli (First Aid 2025, p.664). COMLEX: a glomerulus-like structure in a young patient with a rapidly growing ovarian mass indicates yolk sac tumor.",
+              "crossRef": "📎 SDL 15 → Obj 3 — histologic features of ovarian tumor subtypes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Adult Brenner tumor of surface epithelial origin shows nests of urothelial-like epithelium rather than Schiller-Duval bodies.",
+                "B": "Adult choriocarcinoma of trophoblastic cell origin shows syncytiotrophoblasts and cytotrophoblasts without chorionic villi.",
+                "C": "Childhood immature teratoma of embryonic tissue contains fetal tissue, typically immature neuroectoderm.",
+                "D": "Adult granulosa cell tumor of sex cord origin shows follicle-like Call-Exner bodies rather than Schiller-Duval bodies."
+              }
+            },
+            {
+              "id": "sdl16_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the hormones secreted and clinical symptoms caused by ovarian Sertoli-Leydig cell tumors and granulosa cell tumors.",
+              "batch": 1,
+              "stem": "Ovarian Sertoli-Leydig cell tumors typically affect women in which age range?",
+              "choices": {
+                "A": "Girls younger than 10 years",
+                "B": "Women aged 45 to 55 years",
+                "C": "Women aged 60 to 70 years",
+                "D": "Women aged 20 to 40 years",
+                "E": "Women older than 75 years"
+              },
+              "correct": "D",
+              "explanation": "Sertoli-Leydig cell tumors typically affect women aged 20 to 40 years. Girls younger than 10 years are not the typical age group for these tumors. Women aged 45 to 55 years are older than the typical age group. Women aged 60 to 70 years are older than the typical age group. Women older than 75 years are older than the typical age group. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: a virilizing ovarian mass in a woman in her twenties or thirties fits the typical age of a Sertoli-Leydig cell tumor.",
+              "crossRef": "📎 SDL 13 → Obj 3 — pathologic sex-steroid production and postmenopausal bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Girls younger than 10 years are not the typical age group for these tumors.",
+                "B": "Women aged 45 to 55 years are older than the typical age group.",
+                "C": "Women aged 60 to 70 years are older than the typical age group.",
+                "E": "Women older than 75 years are older than the typical age group."
+              }
+            },
+            {
+              "id": "sdl16_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the hormones secreted and clinical symptoms caused by ovarian Sertoli-Leydig cell tumors and granulosa cell tumors.",
+              "batch": 1,
+              "stem": "In which setting do ovarian granulosa cell tumors most commonly present?",
+              "choices": {
+                "A": "Prepubertal girls, a less common juvenile setting",
+                "B": "Adolescents, an uncommon setting after menarche",
+                "C": "Reproductive-age women, a less common setting",
+                "D": "Pregnant women, an uncommon setting in pregnancy",
+                "E": "Postmenopausal women, about two-thirds of cases"
+              },
+              "correct": "E",
+              "explanation": "The most common setting for granulosa cell tumors is postmenopausal women, about two-thirds of cases. Prepubertal girls, a less common juvenile setting, are not the most common setting. Adolescents, an uncommon setting after menarche, are not the most common setting. Reproductive-age women, a less common setting, present with menorrhagia or metrorrhagia rather than being the most common setting. Pregnant women, an uncommon setting in pregnancy, are not the most common setting. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: granulosa cell tumor predominantly occurs in females in their 50s (First Aid 2025, p.665). COMLEX: a solid ovarian mass in a woman in her 50s fits the most common setting of granulosa cell tumor.",
+              "crossRef": "📎 SDL 13 → Obj 3 — pathologic sex-steroid production and postmenopausal bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Prepubertal girls, a less common juvenile setting, are not the most common setting.",
+                "B": "Adolescents, an uncommon setting after menarche, are not the most common setting.",
+                "C": "Reproductive-age women, a less common setting, present with menorrhagia or metrorrhagia rather than being the most common setting.",
+                "D": "Pregnant women, an uncommon setting in pregnancy, are not the most common setting."
+              }
+            },
+            {
+              "id": "sdl16_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the hormones secreted and clinical symptoms caused by ovarian Sertoli-Leydig cell tumors and granulosa cell tumors.",
+              "batch": 1,
+              "stem": "A prepubertal girl has a juvenile granulosa cell tumor. Which clinical effect of the tumor's hormone secretion is expected?",
+              "choices": {
+                "A": "Early breast and pubic hair development",
+                "B": "Delayed breast and pubic hair development",
+                "C": "Virilization with clitoral enlargement",
+                "D": "Ambiguous external genitalia at birth",
+                "E": "Loss of ovarian function before puberty"
+              },
+              "correct": "A",
+              "explanation": "In prepubertal girls, the juvenile type of granulosa cell tumor secretes estrogen and causes precocious puberty, so early breast and pubic hair development is expected. Delayed breast and pubic hair development is the opposite of the early sexual development caused by estrogen secretion. Virilization with clitoral enlargement reflects androgen excess, which is typical of Sertoli-Leydig cell tumors rather than juvenile granulosa cell tumors. Ambiguous external genitalia at birth reflects disordered sexual differentiation before birth rather than a later juvenile granulosa cell tumor. Loss of ovarian function before puberty causes loss of ovarian hormone production rather than estrogen excess. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: granulosa cell tumor can cause sexual precocity in preadolescents (First Aid 2025, p.665). COMLEX: early breast and pubic hair development with an ovarian mass in a young girl suggests a juvenile granulosa cell tumor.",
+              "crossRef": "📎 SDL 13 → Obj 3 — pathologic sex-steroid production and postmenopausal bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Delayed breast and pubic hair development is the opposite of the early sexual development caused by estrogen secretion.",
+                "C": "Virilization with clitoral enlargement reflects androgen excess, which is typical of Sertoli-Leydig cell tumors rather than juvenile granulosa cell tumors.",
+                "D": "Ambiguous external genitalia at birth reflects disordered sexual differentiation before birth rather than a later juvenile granulosa cell tumor.",
+                "E": "Loss of ovarian function before puberty causes loss of ovarian hormone production rather than estrogen excess."
+              }
+            },
+            {
+              "id": "sdl16_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the tumor markers for the tumors in objectives 3-4. (see Ovarian Tumor Markers document)",
+              "batch": 1,
+              "stem": "Which laboratory result is most characteristic of an ovarian Sertoli-Leydig cell tumor in a virilized woman?",
+              "choices": {
+                "A": "Markedly elevated DHEA-S",
+                "B": "Markedly elevated dihydrotestosterone",
+                "C": "Markedly elevated testosterone",
+                "D": "Markedly elevated alpha-fetoprotein",
+                "E": "Markedly elevated estrone"
+              },
+              "correct": "C",
+              "explanation": "Sertoli-Leydig cell tumors secrete androgens, predominantly testosterone, so testosterone is the principal marker and is markedly elevated. Markedly elevated DHEA-S indicates an adrenal androgen source rather than a Sertoli-Leydig cell tumor. Markedly elevated dihydrotestosterone is not the usual finding, because dihydrotestosterone is formed mainly in target tissues by 5-alpha-reductase. Markedly elevated alpha-fetoprotein is characteristic of yolk sac tumor rather than a Sertoli-Leydig cell tumor. Markedly elevated estrone reflects estrogen excess rather than the androgen marker of this tumor. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: Sertoli-Leydig cell tumor may produce androgens (First Aid 2025, p.665). COMLEX: a markedly elevated serum testosterone in a virilized woman suggests a Sertoli-Leydig cell tumor.",
+              "crossRef": "📎 SDL 15 → Obj 5 — tumor markers of ovarian neoplasms",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Markedly elevated DHEA-S indicates an adrenal androgen source rather than a Sertoli-Leydig cell tumor.",
+                "B": "Markedly elevated dihydrotestosterone is not the usual finding, because dihydrotestosterone is formed mainly in target tissues by 5-alpha-reductase.",
+                "D": "Markedly elevated alpha-fetoprotein is characteristic of yolk sac tumor rather than a Sertoli-Leydig cell tumor.",
+                "E": "Markedly elevated estrone reflects estrogen excess rather than the androgen marker of this tumor."
+              }
+            },
+            {
+              "id": "sdl16_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the tumor markers for the tumors in objectives 3-4. (see Ovarian Tumor Markers document)",
+              "batch": 1,
+              "stem": "Which immunohistochemical finding is expected in a resected ovarian granulosa cell tumor?",
+              "choices": {
+                "A": "Strong staining for inhibin",
+                "B": "Strong staining for alpha-fetoprotein",
+                "C": "Strong staining for OCT3 and OCT4",
+                "D": "Strong staining for beta-hCG",
+                "E": "Strong staining for carcinoembryonic antigen"
+              },
+              "correct": "A",
+              "explanation": "Granulosa cell tumors are strongly positive for inhibin on immunohistochemistry, which supports the diagnosis of this sex cord-stromal tumor. Strong staining for alpha-fetoprotein is characteristic of yolk sac tumor. Strong staining for OCT3 and OCT4 is characteristic of dysgerminoma. Strong staining for beta-hCG identifies syncytiotrophoblasts, as in choriocarcinoma. Strong staining for carcinoembryonic antigen is associated with metastatic gastrointestinal adenocarcinoma. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: granulosa cell tumor shows strong inhibin staining on immunohistochemistry (First Aid 2025, p.665). COMLEX: strong immunohistochemical staining for inhibin supports a sex cord-stromal origin.",
+              "crossRef": "📎 SDL 15 → Obj 5 — tumor markers of ovarian neoplasms",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Strong staining for alpha-fetoprotein is characteristic of yolk sac tumor.",
+                "C": "Strong staining for OCT3 and OCT4 is characteristic of dysgerminoma.",
+                "D": "Strong staining for beta-hCG identifies syncytiotrophoblasts, as in choriocarcinoma.",
+                "E": "Strong staining for carcinoembryonic antigen is associated with metastatic gastrointestinal adenocarcinoma."
+              }
+            },
+            {
+              "id": "sdl16_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the tumor markers for the tumors in objectives 3-4. (see Ovarian Tumor Markers document)",
+              "batch": 1,
+              "stem": "Which change in pituitary gonadotropin secretion accompanies the androgen excess of an ovarian Sertoli-Leydig cell tumor?",
+              "choices": {
+                "A": "Loss of negative feedback raising FSH and LH",
+                "B": "Feedback suppression of both FSH and LH",
+                "C": "Direct pituitary stimulation increasing gonadotropins",
+                "D": "Reduced hypothalamic GnRH drive with higher FSH",
+                "E": "Unchanged gonadotropin release despite androgen excess"
+              },
+              "correct": "B",
+              "explanation": "Sertoli-Leydig cell tumors cause marked elevation of androgens with feedback suppression of both FSH and LH. Loss of negative feedback raising FSH and LH is the opposite of the suppression caused by androgen excess. Direct pituitary stimulation increasing gonadotropins does not occur with androgen excess from this tumor. Reduced hypothalamic GnRH drive with higher FSH is contradictory, because reduced GnRH drive lowers gonadotropins. Unchanged gonadotropin release despite androgen excess does not match the suppression caused by androgen excess. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: androgen excess from an ovarian Sertoli-Leydig cell tumor feeds back on pituitary gonadotropin release (First Aid 2025, p.665). COMLEX: low FSH and LH with a virilizing ovarian mass reflect gonadotropin suppression.",
+              "crossRef": "📎 SDL 15 → Obj 5 — tumor markers of ovarian neoplasms",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Loss of negative feedback raising FSH and LH is the opposite of the suppression caused by androgen excess.",
+                "C": "Direct pituitary stimulation increasing gonadotropins does not occur with androgen excess from this tumor.",
+                "D": "Reduced hypothalamic GnRH drive with higher FSH is contradictory, because reduced GnRH drive lowers gonadotropins.",
+                "E": "Unchanged gonadotropin release despite androgen excess does not match the suppression caused by androgen excess."
+              }
+            },
+            {
+              "id": "sdl16_q13",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathophysiology of ovarian torsion, including the ligaments and vessels involved that can lead to ovarian necrosis.",
+              "batch": 1,
+              "stem": "Torsion occurs when the ovary rotates around which pair of supporting structures?",
+              "choices": {
+                "A": "Round uterine and transverse cervical ligaments",
+                "B": "Uterosacral ligaments and cardinal ligaments",
+                "C": "Utero-ovarian and infundibulopelvic ligaments",
+                "D": "Pubocervical ligaments and uterosacral ligaments",
+                "E": "Cardinal ligaments and broad uterine ligaments"
+              },
+              "correct": "C",
+              "explanation": "Ovarian torsion occurs when the ovary rotates around the utero-ovarian ligament, which tethers the ovary to the uterus, and the infundibulopelvic ligament, which anchors the ovary to the pelvic sidewall and contains the ovarian vessels. Round uterine and transverse cervical ligaments support the uterus and are not the pair of structures around which the ovary rotates. Uterosacral ligaments and cardinal ligaments support the uterus and cervix rather than serving as the axis of ovarian rotation. Pubocervical ligaments and uterosacral ligaments support the cervix and upper vagina rather than anchoring the ovary. Cardinal ligaments and broad uterine ligaments support the uterus rather than forming the axis of ovarian rotation. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: torsion involves the infundibulopelvic and ovarian ligaments (First Aid 2025, p.643). COMLEX: the suspensory ligament carries the ovarian vessels that are compressed during torsion.",
+              "crossRef": "📎 SDL 15 → Obj 1 — adnexal masses and the differential of acute pelvic pain",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Round uterine and transverse cervical ligaments support the uterus and are not the pair of structures around which the ovary rotates.",
+                "B": "Uterosacral ligaments and cardinal ligaments support the uterus and cervix rather than serving as the axis of ovarian rotation.",
+                "D": "Pubocervical ligaments and uterosacral ligaments support the cervix and upper vagina rather than anchoring the ovary.",
+                "E": "Cardinal ligaments and broad uterine ligaments support the uterus rather than forming the axis of ovarian rotation."
+              }
+            },
+            {
+              "id": "sdl16_q14",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathophysiology of ovarian torsion, including the ligaments and vessels involved that can lead to ovarian necrosis.",
+              "batch": 1,
+              "stem": "Which vascular change occurs first when the ovarian pedicle twists?",
+              "choices": {
+                "A": "Obstruction of arterial and collateral inflow",
+                "B": "Thrombosis of the main ovarian artery",
+                "C": "Rupture of the main ovarian artery",
+                "D": "Obstruction of venous and lymphatic outflow",
+                "E": "Dilation of ovarian veins and lymphatics"
+              },
+              "correct": "D",
+              "explanation": "Twisting of the vascular pedicle initially obstructs low-pressure venous and lymphatic drainage, causing ovarian congestion, stromal edema, and enlargement. Obstruction of arterial and collateral inflow is not the initial vascular change in ovarian torsion. Thrombosis of the main ovarian artery is not the initial vascular change in ovarian torsion. Rupture of the main ovarian artery is not the initial vascular change in ovarian torsion. Dilation of ovarian veins and lymphatics would improve outflow, whereas torsion obstructs it. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: torsion blocks lymphatic and venous outflow before arterial inflow (First Aid 2025, p.643). COMLEX: an enlarged, edematous ovary reflects early venous and lymphatic obstruction.",
+              "crossRef": "📎 SDL 15 → Obj 1 — adnexal masses and the differential of acute pelvic pain",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Obstruction of arterial and collateral inflow is not the initial vascular change in ovarian torsion.",
+                "B": "Thrombosis of the main ovarian artery is not the initial vascular change in ovarian torsion.",
+                "C": "Rupture of the main ovarian artery is not the initial vascular change in ovarian torsion.",
+                "E": "Dilation of ovarian veins and lymphatics would improve outflow, whereas torsion obstructs it."
+              }
+            },
+            {
+              "id": "sdl16_q15",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathophysiology of ovarian torsion, including the ligaments and vessels involved that can lead to ovarian necrosis.",
+              "batch": 1,
+              "stem": "As ovarian torsion and stromal edema worsen, which later vascular event leads to ovarian necrosis?",
+              "choices": {
+                "A": "Compromise of arterial inflow",
+                "B": "Increase in venous outflow",
+                "C": "Increase in lymphatic drainage",
+                "D": "Dilation of the ovarian artery",
+                "E": "Opening of collateral veins"
+              },
+              "correct": "A",
+              "explanation": "As torsion and stromal edema worsen, arterial inflow becomes compromised, progressing to ischemia, hemorrhagic infarction, and coagulative necrosis of the ovary. Increase in venous outflow is the opposite of the obstructed drainage in torsion. Increase in lymphatic drainage is the opposite of the obstructed lymphatic outflow in torsion. Dilation of the ovarian artery does not occur as the twisted pedicle compresses the vessels. Opening of collateral veins does not relieve the obstruction caused by the twisted pedicle. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: continued torsion leads to blockage of arterial inflow and necrosis (First Aid 2025, p.643). COMLEX: loss of arterial inflow is the step that produces ischemic necrosis of the ovary.",
+              "crossRef": "📎 SDL 15 → Obj 1 — adnexal masses and the differential of acute pelvic pain",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Increase in venous outflow is the opposite of the obstructed drainage in torsion.",
+                "C": "Increase in lymphatic drainage is the opposite of the obstructed lymphatic outflow in torsion.",
+                "D": "Dilation of the ovarian artery does not occur as the twisted pedicle compresses the vessels.",
+                "E": "Opening of collateral veins does not relieve the obstruction caused by the twisted pedicle."
+              }
+            },
+            {
+              "id": "sdl16_q16",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical presentation and why it is a surgical emergency.",
+              "batch": 1,
+              "stem": "Which symptom pattern is classic for ovarian torsion?",
+              "choices": {
+                "A": "Gradual bilateral pelvic pain with fever",
+                "B": "Painless abdominal distention and early satiety",
+                "C": "Sudden unilateral pelvic pain with vomiting",
+                "D": "Cyclic pelvic pain before each menstrual period",
+                "E": "Intermenstrual bleeding with vaginal discharge"
+              },
+              "correct": "C",
+              "explanation": "The classic presentation of ovarian torsion is sudden-onset, severe unilateral lower abdominal or pelvic pain, classically accompanied by nausea and vomiting. Gradual bilateral pelvic pain with fever suggests pelvic inflammatory disease rather than torsion. Painless abdominal distention and early satiety suggests an ovarian mass or carcinoma rather than torsion. Cyclic pelvic pain before each menstrual period suggests endometriosis rather than torsion. Intermenstrual bleeding with vaginal discharge suggests cervical or uterine infection rather than torsion. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: adnexal torsion presents with acute pelvic pain, an adnexal mass, and nausea or vomiting (First Aid 2025, p.643). COMLEX: sudden unilateral pelvic pain with vomiting and an adnexal mass suggests torsion.",
+              "crossRef": "📎 SDL 15 → Obj 1 — ovarian torsion in the differential diagnosis of adnexal masses",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Gradual bilateral pelvic pain with fever suggests pelvic inflammatory disease rather than torsion.",
+                "B": "Painless abdominal distention and early satiety suggests an ovarian mass or carcinoma rather than torsion.",
+                "D": "Cyclic pelvic pain before each menstrual period suggests endometriosis rather than torsion.",
+                "E": "Intermenstrual bleeding with vaginal discharge suggests cervical or uterine infection rather than torsion."
+              }
+            },
+            {
+              "id": "sdl16_q17",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical presentation and why it is a surgical emergency.",
+              "batch": 1,
+              "stem": "Why is ovarian torsion considered a surgical emergency?",
+              "choices": {
+                "A": "Delay can cause spread of tumor cells through the peritoneum",
+                "B": "Delay can cause ascending infection of the uterus and tubes",
+                "C": "Delay can cause rupture of the uterus into the peritoneal cavity",
+                "D": "Delay can cause chronic pelvic adhesions from endometriosis",
+                "E": "Delay can lead to irreversible ischemic loss of the ovary"
+              },
+              "correct": "E",
+              "explanation": "Ovarian torsion is a surgical emergency because delays in diagnosis and treatment lead directly to irreversible ovarian necrosis, loss of ovarian function, and infertility. Delay can cause spread of tumor cells through the peritoneum is not the reason torsion is an emergency, which is ischemic loss of the ovary. Delay can cause ascending infection of the uterus and tubes describes pelvic inflammatory disease rather than torsion. Delay can cause rupture of the uterus into the peritoneal cavity is not a consequence of ovarian torsion. Delay can cause chronic pelvic adhesions from endometriosis is not the reason torsion is an emergency. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: adnexal torsion is a surgical emergency (First Aid 2025, p.643). COMLEX: torsion is an emergency because delay can destroy the ovary.",
+              "crossRef": "📎 SDL 15 → Obj 1 — ovarian torsion in the differential diagnosis of adnexal masses",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Delay can cause spread of tumor cells through the peritoneum is not the reason torsion is an emergency, which is ischemic loss of the ovary.",
+                "B": "Delay can cause ascending infection of the uterus and tubes describes pelvic inflammatory disease rather than torsion.",
+                "C": "Delay can cause rupture of the uterus into the peritoneal cavity is not a consequence of ovarian torsion.",
+                "D": "Delay can cause chronic pelvic adhesions from endometriosis is not the reason torsion is an emergency."
+              }
+            },
+            {
+              "id": "sdl16_q18",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical presentation and why it is a surgical emergency.",
+              "batch": 1,
+              "stem": "A 27-year-old woman comes to the emergency department because of abrupt left pelvic pain and nausea for 6 hours. She has no vaginal discharge, and a urine pregnancy test is negative. Her temperature is 38.4 C, pulse is 108/min, and blood pressure is 118/70 mm Hg. Examination shows left adnexal tenderness. Ultrasound shows a 7-cm left ovarian cyst and an enlarged left ovary. What does fever suggest in suspected adnexal torsion?",
+              "choices": {
+                "A": "Early torsion before venous outflow is blocked",
+                "B": "Advanced ovarian necrosis or another diagnosis",
+                "C": "Spontaneous detorsion of the twisted ovarian pedicle",
+                "D": "A functional cyst smaller than 5 cm",
+                "E": "Isolated torsion of the fallopian tube"
+              },
+              "correct": "B",
+              "explanation": "Fever is uncommon in ovarian torsion and suggests advanced ovarian necrosis or alternative diagnoses such as pelvic inflammatory disease or tubo-ovarian abscess. Early torsion before venous outflow is blocked does not produce fever, which is uncommon in torsion. Spontaneous detorsion of the twisted ovarian pedicle relieves symptoms rather than causing fever. A functional cyst smaller than 5 cm is less likely to trigger torsion and does not explain fever. Isolated torsion of the fallopian tube is not suggested by fever, which points to advanced necrosis or infection. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: fever is uncommon in adnexal torsion (First Aid 2025, p.643). COMLEX: fever with suspected torsion raises concern for advanced ovarian necrosis or pelvic infection.",
+              "crossRef": "📎 SDL 15 → Obj 1 — ovarian torsion in the differential diagnosis of adnexal masses",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Early torsion before venous outflow is blocked does not produce fever, which is uncommon in torsion.",
+                "C": "Spontaneous detorsion of the twisted ovarian pedicle relieves symptoms rather than causing fever.",
+                "D": "A functional cyst smaller than 5 cm is less likely to trigger torsion and does not explain fever.",
+                "E": "Isolated torsion of the fallopian tube is not suggested by fever, which points to advanced necrosis or infection."
+              }
+            },
+            {
+              "id": "sdl16_q19",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the Meigs syndrome triad and identify its associated neoplasm.",
+              "batch": 2,
+              "stem": "A 58-year-old woman comes to the clinic because of progressive abdominal swelling and mild shortness of breath for 6 weeks. She has no fever, weight loss, or vaginal bleeding. Her temperature is 36.8 C, and her blood pressure is 128/76 mm Hg. Examination shows dullness to percussion at one lung base and shifting dullness in the abdomen. Pelvic examination reveals a firm, mobile right adnexal mass. Ultrasound shows a 9-cm solid right ovarian mass, ascites, and a pleural effusion. Serum CA-125 is 24 U/mL (reference range: 0–35 U/mL). The ovarian mass is a benign tumor, and she is diagnosed with Meigs syndrome. Which mechanism explains the fluid accumulation in this syndrome?",
+              "choices": {
+                "A": "Malignant peritoneal seeding",
+                "B": "No established cause",
+                "C": "Hepatic venous obstruction",
+                "D": "Urinary protein loss",
+                "E": "Lymphatic tumor emboli"
+              },
+              "correct": "B",
+              "explanation": "This patient has Meigs syndrome, and the pathogenesis of the fluid accumulation is unknown, so there is no established cause. Malignant peritoneal seeding does not explain the fluid, because the ovarian tumor is benign. Hepatic venous obstruction causes ascites from portal hypertension rather than this syndrome. Urinary protein loss causes fluid accumulation in nephrotic syndrome rather than this syndrome. Lymphatic tumor emboli are not the established mechanism, which remains unknown. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the cause of fluid accumulation in Meigs syndrome is not established (First Aid 2025, p.665). COMLEX: fluid around a benign ovarian fibroma does not by itself indicate peritoneal spread of cancer.",
+              "crossRef": "📖 SDL 15 Obj 3 — stromal tumor histology and spindle fibroblasts",
+              "isHighYield": false,
+              "whyNot": {
+                "A": "Malignant peritoneal seeding does not explain the fluid, because the ovarian tumor is benign.",
+                "C": "Hepatic venous obstruction causes ascites from portal hypertension rather than this syndrome.",
+                "D": "Urinary protein loss causes fluid accumulation in nephrotic syndrome rather than this syndrome.",
+                "E": "Lymphatic tumor emboli are not the established mechanism, which remains unknown."
+              }
+            },
+            {
+              "id": "sdl16_q20",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the Meigs syndrome triad and identify its associated neoplasm.",
+              "batch": 2,
+              "stem": "A 62-year-old woman comes to the emergency department because of worsening dyspnea and abdominal distention for 1 month. She has no chest pain, cough, or fever. Her temperature is 36.7 C, pulse is 88/min, and blood pressure is 134/80 mm Hg. Examination shows decreased breath sounds at one lung base and a distended abdomen with shifting dullness. CT shows a solid left ovarian mass, ascites, and a pleural effusion. The ovarian mass is a benign tumor, and she is diagnosed with Meigs syndrome. On which side is the pleural effusion of this syndrome usually found?",
+              "choices": {
+                "A": "Left pleural cavity",
+                "B": "Both pleural cavities equally",
+                "C": "Right pleural cavity",
+                "D": "Posterior mediastinum",
+                "E": "Pericardial sac"
+              },
+              "correct": "C",
+              "explanation": "In Meigs syndrome the pleural effusion occurs uncommonly and usually only on the right side. Left pleural cavity is not the usual location of the effusion in this syndrome. Both pleural cavities equally is not the usual pattern, which favors the right side. Posterior mediastinum is not a site of the effusion in this syndrome. Pericardial sac describes a pericardial effusion rather than the pleural effusion of this syndrome. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: when a pleural effusion accompanies a benign ovarian fibroma, it is usually found on the right side.",
+              "crossRef": "📖 SDL 15 Obj 3 — stromal tumor histology and spindle fibroblasts",
+              "isHighYield": false,
+              "whyNot": {
+                "A": "Left pleural cavity is not the usual location of the effusion in this syndrome.",
+                "B": "Both pleural cavities equally is not the usual pattern, which favors the right side.",
+                "D": "Posterior mediastinum is not a site of the effusion in this syndrome.",
+                "E": "Pericardial sac describes a pericardial effusion rather than the pleural effusion of this syndrome."
+              }
+            },
+            {
+              "id": "sdl16_q21",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the Meigs syndrome triad and identify its associated neoplasm.",
+              "batch": 2,
+              "stem": "A 55-year-old woman comes to the gynecology clinic because of pelvic pressure for 2 months. She has no pain, fever, or abnormal bleeding. Her temperature is 36.6 C, and her blood pressure is 126/74 mm Hg. Pelvic examination reveals a firm, mobile left adnexal mass. Ultrasound shows an 8-cm solid left ovarian mass and a moderate amount of ascites, without a pleural effusion. The resected mass is an ovarian fibroma. In about what proportion of fibromas larger than 6 cm is ascites found?",
+              "choices": {
+                "A": "About 40%",
+                "B": "About 5%",
+                "C": "About 15%",
+                "D": "About 70%",
+                "E": "About 90%"
+              },
+              "correct": "A",
+              "explanation": "Ascites is found in approximately 40% of fibromas larger than 6 cm in diameter. About 5% underestimates the proportion of large fibromas associated with ascites. About 15% underestimates the proportion of large fibromas associated with ascites. About 70% overestimates the proportion of large fibromas associated with ascites. About 90% overestimates the proportion of large fibromas associated with ascites. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: ascites accompanies a substantial minority of large ovarian fibromas, and a pleural effusion is less common.",
+              "crossRef": "📖 SDL 15 Obj 3 — stromal tumor histology and spindle fibroblasts",
+              "isHighYield": false,
+              "whyNot": {
+                "B": "About 5% underestimates the proportion of large fibromas associated with ascites.",
+                "C": "About 15% underestimates the proportion of large fibromas associated with ascites.",
+                "D": "About 70% overestimates the proportion of large fibromas associated with ascites.",
+                "E": "About 90% overestimates the proportion of large fibromas associated with ascites."
+              }
+            },
+            {
+              "id": "sdl16_q22",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Associate the following findings with their type of neoplasm and be able to identify and describe pathology images: Signet-ring cells, fried-egg cells, Schiller-Duval bodies, Call-Exner bodies, coffee-bean nuclei, Reinke crystals, Psammoma bodies, thyroid follicles, Walthard cell rests, mucin-secreting cells, spindle-shaped fibroblasts, syncytiotrophoblasts without chorionic villi.",
+              "batch": 2,
+              "stem": "A 56-year-old woman comes to the gynecology clinic because of increasing abdominal girth and pelvic pressure for 2 months. She also reports feeling full after small meals and has lost 4 kg. Her temperature is 36.9 C, and her blood pressure is 118/72 mm Hg. CT shows bilateral solid ovarian masses and thickening of the stomach wall. Microscopy of the ovarian masses shows cells with a large cytoplasmic mucin vacuole that pushes the nucleus to the periphery. Which description fits these cells?",
+              "choices": {
+                "A": "Hobnail cells",
+                "B": "Signet-ring cells",
+                "C": "Psammoma bodies",
+                "D": "Call-Exner bodies",
+                "E": "Spindle fibroblasts"
+              },
+              "correct": "B",
+              "explanation": "Cells with a large cytoplasmic mucin vacuole that pushes the nucleus to the periphery are signet-ring cells. They are typical of a Krukenberg tumor arising from gastric carcinoma. Hobnail cells line the tubules and cysts of clear cell carcinoma. Psammoma bodies are concentric laminated calcifications seen in serous tumors. Call-Exner bodies are follicle-like spaces seen in granulosa cell tumors. Spindle fibroblasts make up the bundles of an ovarian fibroma. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: Krukenberg tumor contains signet-ring cells (First Aid 2025, p.386). COMLEX: bilateral ovarian masses containing signet-ring cells prompt evaluation of the stomach.",
+              "crossRef": "📖 SDL 15 Obj 4 — bilateral metastatic mucinous ovarian tumors",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hobnail cells line the tubules and cysts of clear cell carcinoma.",
+                "C": "Psammoma bodies are concentric laminated calcifications seen in serous tumors.",
+                "D": "Call-Exner bodies are follicle-like spaces seen in granulosa cell tumors.",
+                "E": "Spindle fibroblasts make up the bundles of an ovarian fibroma."
+              }
+            },
+            {
+              "id": "sdl16_q23",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Associate the following findings with their type of neoplasm and be able to identify and describe pathology images: Signet-ring cells, fried-egg cells, Schiller-Duval bodies, Call-Exner bodies, coffee-bean nuclei, Reinke crystals, Psammoma bodies, thyroid follicles, Walthard cell rests, mucin-secreting cells, spindle-shaped fibroblasts, syncytiotrophoblasts without chorionic villi.",
+              "batch": 2,
+              "stem": "A 17-year-old girl comes to the emergency department because of progressive abdominal swelling and dull pelvic pain for 5 weeks. She has never been pregnant and takes no medications. Her temperature is 37.0 C, and her blood pressure is 112/68 mm Hg. Ultrasound shows a 12-cm solid right ovarian mass. Microscopy shows sheets of large polyhedral cells with clear cytoplasm, distinct cell borders, and centrally placed round nuclei, separated by thin fibrous septa containing lymphocytes. Which informal description matches these cells?",
+              "choices": {
+                "A": "Hobnail cells",
+                "B": "Syncytiotrophoblasts",
+                "C": "Psammoma bodies",
+                "D": "Fried-egg cells",
+                "E": "Call-Exner bodies"
+              },
+              "correct": "D",
+              "explanation": "Large polyhedral cells with clear cytoplasm, distinct cell borders, and centrally placed round nuclei are the fried-egg cells seen in dysgerminoma. Hobnail cells line tubules and cysts of clear cell carcinoma. Syncytiotrophoblasts are multinucleated trophoblastic cells seen in choriocarcinoma. Psammoma bodies are concentric laminated calcifications of serous tumors. Call-Exner bodies are follicle-like spaces of granulosa cell tumor. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: dysgerminoma consists of fried-egg cells (First Aid 2025, p.664). COMLEX: clear cells with central nuclei and lymphocytic septa in an adolescent suggest dysgerminoma.",
+              "crossRef": "📖 SDL 15 Obj 3 — histologic features of ovarian tumor subtypes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hobnail cells line tubules and cysts of clear cell carcinoma.",
+                "B": "Syncytiotrophoblasts are multinucleated trophoblastic cells seen in choriocarcinoma.",
+                "C": "Psammoma bodies are concentric laminated calcifications of serous tumors.",
+                "E": "Call-Exner bodies are follicle-like spaces of granulosa cell tumor."
+              }
+            },
+            {
+              "id": "sdl16_q24",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Associate the following findings with their type of neoplasm and be able to identify and describe pathology images: Signet-ring cells, fried-egg cells, Schiller-Duval bodies, Call-Exner bodies, coffee-bean nuclei, Reinke crystals, Psammoma bodies, thyroid follicles, Walthard cell rests, mucin-secreting cells, spindle-shaped fibroblasts, syncytiotrophoblasts without chorionic villi.",
+              "batch": 2,
+              "stem": "A 62-year-old woman comes to the clinic because of 8 months of new facial hair and a deeper voice. Her last menstrual period was 12 years ago. Her temperature is 36.6 C, and her blood pressure is 136/80 mm Hg. Examination shows mild clitoral enlargement. Imaging shows a small solid mass in the hilum of the right ovary. The resected mass contains large lipid-laden cells. Which ovarian tumor arises from large lipid-laden cells in the ovarian hilum and causes masculinization?",
+              "choices": {
+                "A": "Hilar cell tumor",
+                "B": "Sertoli-Leydig cell tumor",
+                "C": "Granulosa cell tumor",
+                "D": "Ovarian thecoma",
+                "E": "Fibroma of the ovary"
+              },
+              "correct": "A",
+              "explanation": "Hilar cell tumors, also called ovarian Leydig cell tumors, are composed of large lipid-laden cells in the ovarian hilum and cause masculinization. Sertoli-Leydig cell tumor contains Sertoli cell tubules with intervening Leydig cells rather than arising as a hilar mass of Leydig cells alone. Granulosa cell tumor usually secretes estrogen rather than arising from hilar cells that cause masculinization. Ovarian thecoma is a stromal tumor that may be estrogenic rather than a hilar Leydig cell tumor. Fibroma of the ovary is composed of well-differentiated fibroblasts and is hormonally inactive rather than a masculinizing hilar tumor. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: a small hilar ovarian mass of large lipid-laden cells with masculinization suggests an ovarian Leydig cell tumor.",
+              "crossRef": "📖 SDL 15 Obj 3 — histologic features of ovarian tumor subtypes",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Sertoli-Leydig cell tumor contains Sertoli cell tubules with intervening Leydig cells rather than arising as a hilar mass of Leydig cells alone.",
+                "C": "Granulosa cell tumor usually secretes estrogen rather than arising from hilar cells that cause masculinization.",
+                "D": "Ovarian thecoma is a stromal tumor that may be estrogenic rather than a hilar Leydig cell tumor.",
+                "E": "Fibroma of the ovary is composed of well-differentiated fibroblasts and is hormonally inactive rather than a masculinizing hilar tumor."
+              }
+            },
+            {
+              "id": "sdl16_q25",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the hormones secreted and clinical symptoms caused by ovarian Sertoli-Leydig cell tumors and granulosa cell tumors.",
+              "batch": 2,
+              "stem": "A 28-year-old woman comes to the clinic because of missed periods for 5 months, followed by new facial hair, acne, and a deeper voice over the past 2 months. She previously had regular monthly periods. Her temperature is 36.7 C, and her blood pressure is 116/70 mm Hg. Examination shows temporal hair thinning, decreased breast size, and clitoral enlargement, with a firm right adnexal mass. Ultrasound shows a 5-cm solid right ovarian mass. Which sequence describes the progression of her hormone-related changes?",
+              "choices": {
+                "A": "Masculinization without preceding defeminization",
+                "B": "Estrogen excess followed by progesterone excess",
+                "C": "Precocious puberty followed by premature menopause",
+                "D": "Galactorrhea followed by amenorrhea",
+                "E": "Defeminization followed by masculinization"
+              },
+              "correct": "E",
+              "explanation": "The clinical course of Sertoli-Leydig cell tumor classically progresses through defeminization, with amenorrhea, breast atrophy, and loss of feminine fat deposits, followed by masculinization, with clitoral hypertrophy, hirsutism, and deepening of the voice. Masculinization without preceding defeminization does not match the usual sequence, which begins with loss of feminine features. Estrogen excess followed by progesterone excess does not describe the androgen-driven course of this tumor. Precocious puberty followed by premature menopause does not describe the course in a reproductive-age woman. Galactorrhea followed by amenorrhea suggests hyperprolactinemia rather than androgen excess. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: Sertoli-Leydig cell tumor may produce androgens and cause virilization (First Aid 2025, p.665). COMLEX: loss of feminine features followed by masculinizing changes with an ovarian mass suggests a Sertoli-Leydig cell tumor.",
+              "crossRef": "📖 SDL 12 Obj 6 — evaluation of androgen-secreting ovarian tumors",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Masculinization without preceding defeminization does not match the usual sequence, which begins with loss of feminine features.",
+                "B": "Estrogen excess followed by progesterone excess does not describe the androgen-driven course of this tumor.",
+                "C": "Precocious puberty followed by premature menopause does not describe the course in a reproductive-age woman.",
+                "D": "Galactorrhea followed by amenorrhea suggests hyperprolactinemia rather than androgen excess."
+              }
+            },
+            {
+              "id": "sdl16_q26",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the hormones secreted and clinical symptoms caused by ovarian Sertoli-Leydig cell tumors and granulosa cell tumors.",
+              "batch": 2,
+              "stem": "A 63-year-old woman comes to the clinic because of vaginal bleeding for 3 weeks. Her last menstrual period was 11 years ago, and she takes no hormone therapy. Her temperature is 36.6 C, and her blood pressure is 132/78 mm Hg. Pelvic examination reveals a firm left adnexal mass. Ultrasound shows a 7-cm solid left ovarian mass and a thickened endometrium. Endometrial biopsy shows endometrioid adenocarcinoma. In what proportion of patients with steroid-producing ovarian tumors does endometrial carcinoma develop?",
+              "choices": {
+                "A": "Less than 1%",
+                "B": "1% to 3%",
+                "C": "30% to 40%",
+                "D": "10% to 15%",
+                "E": "60% to 70%"
+              },
+              "correct": "D",
+              "explanation": "Postmenopausal women with estrogen-secreting granulosa cell tumors can develop endometrial hyperplasia, postmenopausal bleeding, and endometrial carcinoma, which develops in 10% to 15% of patients with steroid-producing tumors. Less than 1% underestimates this proportion. 1% to 3% underestimates this proportion. 30% to 40% overestimates this proportion. 60% to 70% overestimates this proportion. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: granulosa cell tumor presents with postmenopausal bleeding and endometrial hyperplasia (First Aid 2025, p.665). COMLEX: postmenopausal bleeding with an ovarian mass warrants endometrial sampling because estrogen-secreting tumors raise the risk of endometrial carcinoma.",
+              "crossRef": "📖 SDL 12 Obj 6 — evaluation of androgen-secreting ovarian tumors",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Less than 1% underestimates this proportion.",
+                "B": "1% to 3% underestimates this proportion.",
+                "C": "30% to 40% overestimates this proportion.",
+                "E": "60% to 70% overestimates this proportion."
+              }
+            },
+            {
+              "id": "sdl16_q27",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the hormones secreted and clinical symptoms caused by ovarian Sertoli-Leydig cell tumors and granulosa cell tumors.",
+              "batch": 2,
+              "stem": "A 36-year-old woman comes to the clinic because of heavy menstrual periods and bleeding between periods for 6 months. She previously had regular periods with normal flow. She has no facial hair, acne, or voice change. Her temperature is 36.8 C, and her blood pressure is 114/72 mm Hg. Breast examination shows tenderness, and pelvic examination reveals a firm right adnexal mass. Ultrasound shows a 6-cm solid and cystic right ovarian mass. Which hormone effect explains her bleeding pattern?",
+              "choices": {
+                "A": "Androgen suppression of the endometrium",
+                "B": "Progesterone withdrawal from the endometrium",
+                "C": "Estrogen stimulation of the endometrium",
+                "D": "Prolactin suppression of ovarian follicles",
+                "E": "Cortisol thinning of the endometrium"
+              },
+              "correct": "C",
+              "explanation": "In reproductive-age women, estrogen-secreting granulosa cell tumors cause menorrhagia or metrorrhagia and proliferative breast disease, so estrogen stimulation of the endometrium explains her bleeding pattern. Androgen suppression of the endometrium would cause amenorrhea rather than heavy and irregular bleeding. Progesterone withdrawal from the endometrium describes bleeding after a fall in progesterone rather than ongoing estrogen stimulation. Prolactin suppression of ovarian follicles causes amenorrhea rather than heavy bleeding. Cortisol thinning of the endometrium does not explain heavy and irregular bleeding from an ovarian tumor. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: granulosa cell tumor often produces estrogen and can cause breast tenderness (First Aid 2025, p.665). COMLEX: heavy or irregular bleeding with breast tenderness and an ovarian mass in a reproductive-age woman suggests estrogen secretion.",
+              "crossRef": "📖 SDL 12 Obj 6 — evaluation of androgen-secreting ovarian tumors",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Androgen suppression of the endometrium would cause amenorrhea rather than heavy and irregular bleeding.",
+                "B": "Progesterone withdrawal from the endometrium describes bleeding after a fall in progesterone rather than ongoing estrogen stimulation.",
+                "D": "Prolactin suppression of ovarian follicles causes amenorrhea rather than heavy bleeding.",
+                "E": "Cortisol thinning of the endometrium does not explain heavy and irregular bleeding from an ovarian tumor."
+              }
+            },
+            {
+              "id": "sdl16_q28",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the tumor markers for the tumors in objectives 3-4. (see Ovarian Tumor Markers document)",
+              "batch": 2,
+              "stem": "A 34-year-old woman comes to the clinic because of 3 months of new facial hair, acne, and a deeper voice. Her periods stopped 2 months ago. Her temperature is 36.8 C, and her blood pressure is 120/76 mm Hg. Examination shows temporal hair thinning and clitoral enlargement. Pelvic examination reveals a firm right adnexal mass. Ultrasound shows a 5-cm solid right ovarian mass. Above which total testosterone concentration is an ovarian androgen-secreting neoplasm suspected?",
+              "choices": {
+                "A": "Above 20 ng/dL",
+                "B": "Above 50 ng/dL",
+                "C": "Above 80 ng/dL",
+                "D": "Above 200 ng/dL",
+                "E": "Above 120 ng/dL"
+              },
+              "correct": "D",
+              "explanation": "Total testosterone >200 ng/dL raises suspicion for an ovarian androgen-secreting neoplasm such as a Sertoli-Leydig cell tumor. Above 20 ng/dL is below the threshold that raises suspicion. Above 50 ng/dL is below the threshold that raises suspicion. Above 80 ng/dL is below the threshold that raises suspicion. Above 120 ng/dL is below the threshold that raises suspicion. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: total testosterone above 200 ng/dL with rapid virilization raises suspicion for an ovarian androgen-secreting neoplasm.",
+              "crossRef": "📖 SDL 12 Obj 6 — serum androgen threshold for an ovarian androgen-secreting tumor",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Above 20 ng/dL is below the threshold that raises suspicion.",
+                "B": "Above 50 ng/dL is below the threshold that raises suspicion.",
+                "C": "Above 80 ng/dL is below the threshold that raises suspicion.",
+                "E": "Above 120 ng/dL is below the threshold that raises suspicion."
+              }
+            },
+            {
+              "id": "sdl16_q29",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the tumor markers for the tumors in objectives 3-4. (see Ovarian Tumor Markers document)",
+              "batch": 2,
+              "stem": "A 57-year-old woman comes to the clinic because of vaginal bleeding for 3 weeks. Her last menstrual period was 6 years ago, and she takes no hormone therapy. Her temperature is 36.6 C, and her blood pressure is 130/78 mm Hg. Pelvic examination reveals a firm right adnexal mass, and endometrial sampling shows endometrial hyperplasia. Ultrasound shows a 7-cm solid and cystic right ovarian mass, and the physician suspects a granulosa cell tumor. Which serum marker should be ordered to assess secretion by this tumor?",
+              "choices": {
+                "A": "Serum AFP concentration",
+                "B": "Serum inhibin concentration",
+                "C": "Serum LDH concentration",
+                "D": "Serum CA-125 concentration",
+                "E": "Serum beta-hCG concentration"
+              },
+              "correct": "B",
+              "explanation": "Serum inhibin reflects granulosa cell secretion. The serum inhibin concentration is the test to order for a suspected granulosa cell tumor. Serum AFP concentration is the marker of yolk sac tumor. Serum LDH concentration is the marker of dysgerminoma. Serum CA-125 concentration is the marker of surface epithelial carcinomas. Serum beta-hCG concentration is the marker of choriocarcinoma. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: granulosa cell tumor is a sex cord-stromal tumor (First Aid 2025, p.665). COMLEX: order serum inhibin to assess secretion when a granulosa cell tumor is suspected.",
+              "crossRef": "📖 SDL 15 Obj 5 — serum inhibin as a granulosa cell tumor marker",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Serum AFP concentration is the marker of yolk sac tumor.",
+                "C": "Serum LDH concentration is the marker of dysgerminoma.",
+                "D": "Serum CA-125 concentration is the marker of surface epithelial carcinomas.",
+                "E": "Serum beta-hCG concentration is the marker of choriocarcinoma."
+              }
+            },
+            {
+              "id": "sdl16_q30",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the tumor markers for the tumors in objectives 3-4. (see Ovarian Tumor Markers document)",
+              "batch": 2,
+              "stem": "A 26-year-old woman comes to the clinic because of 4 months of amenorrhea and new facial hair. She previously had regular periods. Her temperature is 36.7 C, and her blood pressure is 112/70 mm Hg. Examination shows acne and a firm left adnexal mass. Ultrasound shows a 5-cm solid left ovarian mass, and the resected tumor is a Sertoli-Leydig cell tumor. Which change in serum FSH and LH is expected with this tumor?",
+              "choices": {
+                "A": "Elevation of FSH and LH from loss of ovarian feedback",
+                "B": "Elevation of FSH with suppression of LH",
+                "C": "Normal FSH with markedly elevated serum LH",
+                "D": "No change in FSH or LH from tumor hormone output",
+                "E": "Suppression of FSH and LH by tumor hormone feedback"
+              },
+              "correct": "E",
+              "explanation": "Sertoli-Leydig cell tumors secrete androgens, leading to suppression of FSH and LH by tumor hormone feedback. Elevation of FSH and LH from loss of ovarian feedback is the opposite pattern. Elevation of FSH with suppression of LH does not match the suppression of both gonadotropins. Normal FSH with markedly elevated serum LH does not occur with this tumor, because its androgens suppress both gonadotropins. No change in FSH or LH from tumor hormone output does not match the suppression caused by this tumor. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: low FSH and LH with a virilizing ovarian mass fit the gonadotropin suppression caused by a Sertoli-Leydig cell tumor.",
+              "crossRef": "📖 SDL 15 Obj 5 — gonadotropin suppression with Sertoli-Leydig cell tumor",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Elevation of FSH and LH from loss of ovarian feedback is the opposite pattern.",
+                "B": "Elevation of FSH with suppression of LH does not match the suppression of both gonadotropins.",
+                "C": "Normal FSH with markedly elevated serum LH does not occur with this tumor, because its androgens suppress both gonadotropins.",
+                "D": "No change in FSH or LH from tumor hormone output does not match the suppression caused by this tumor."
+              }
+            },
+            {
+              "id": "sdl16_q31",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathophysiology of ovarian torsion, including the ligaments and vessels involved that can lead to ovarian necrosis.",
+              "batch": 2,
+              "stem": "A 29-year-old woman comes to the emergency department because of sudden severe right lower abdominal pain for 3 hours. She has no fever or vaginal discharge, and a urine pregnancy test is negative. Her temperature is 36.9 C, pulse is 102/min, and blood pressure is 124/78 mm Hg. Examination shows right adnexal tenderness. Ultrasound shows a 6-cm right ovarian cyst and an enlarged right ovary. Which arteries supply this gonad?",
+              "choices": {
+                "A": "Ovarian artery plus internal pudendal branches",
+                "B": "Uterine artery plus inferior mesenteric branches",
+                "C": "Ovarian artery plus uterine anastomotic branches",
+                "D": "Ovarian artery plus superior rectal branches",
+                "E": "Uterine artery plus external iliac branches"
+              },
+              "correct": "C",
+              "explanation": "The ovary receives a dual arterial blood supply from the ovarian arteries, which branch from the abdominal aorta and travel through the suspensory ligament, and the ovarian branches of the uterine arteries, which arise from the internal iliac arteries. Ovarian artery plus internal pudendal branches is incorrect because the internal pudendal artery supplies the perineum. Uterine artery plus inferior mesenteric branches is incorrect because the inferior mesenteric artery supplies the hindgut. Ovarian artery plus superior rectal branches is incorrect because the superior rectal artery supplies the rectum. Uterine artery plus external iliac branches is incorrect because the external iliac artery does not supply the ovary. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: adnexal torsion compresses the ovarian vessels in the suspensory ligament (First Aid 2025, p.643). Moore Clinically Oriented Anatomy, Ch 6, p.63: branches of the ovarian artery anastomose with branches of the uterine artery. COMLEX: the ovary is supplied by the ovarian artery and by ovarian branches of the uterine artery.",
+              "crossRef": "📖 SDL 9 Obj 3 — ovarian ligament and suspensory ligament anatomy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Ovarian artery plus internal pudendal branches is incorrect because the internal pudendal artery supplies the perineum.",
+                "B": "Uterine artery plus inferior mesenteric branches is incorrect because the inferior mesenteric artery supplies the hindgut.",
+                "D": "Ovarian artery plus superior rectal branches is incorrect because the superior rectal artery supplies the rectum.",
+                "E": "Uterine artery plus external iliac branches is incorrect because the external iliac artery does not supply the ovary."
+              }
+            },
+            {
+              "id": "sdl16_q32",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathophysiology of ovarian torsion, including the ligaments and vessels involved that can lead to ovarian necrosis.",
+              "batch": 2,
+              "stem": "A 33-year-old woman comes to the emergency department because of sudden severe right pelvic pain for 2 hours. She has no fever or vaginal bleeding, and a urine pregnancy test is negative. Her temperature is 37.0 C, pulse is 98/min, and blood pressure is 120/76 mm Hg. Examination shows right lower quadrant tenderness. Ultrasound shows a 7-cm right adnexal mass and an enlarged right ovary with stromal edema. Why does torsion occur more frequently on this side?",
+              "choices": {
+                "A": "The right adnexa has greater pelvic mobility",
+                "B": "The left adnexa has greater pelvic mobility",
+                "C": "The sigmoid colon increases right-sided mobility",
+                "D": "The right ovary is anchored firmly by the cecum",
+                "E": "The left ovarian artery follows a longer course"
+              },
+              "correct": "A",
+              "explanation": "Torsion occurs more frequently on the right because the right adnexa has greater pelvic mobility, whereas the sigmoid colon restricts movement of the left ovary. The left adnexa has greater pelvic mobility is incorrect because the sigmoid colon restricts the left side. The sigmoid colon increases right-sided mobility is incorrect because the sigmoid colon restricts the left ovary. The right ovary is anchored firmly by the cecum is incorrect because the right adnexa is the more mobile side. The left ovarian artery follows a longer course is not the reason for the difference between the sides. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: sudden right-sided pelvic pain with an adnexal mass is a common presentation of torsion because the right adnexa is more mobile.",
+              "crossRef": "📖 SDL 9 Obj 3 — ovarian ligament and suspensory ligament anatomy",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "The left adnexa has greater pelvic mobility is incorrect because the sigmoid colon restricts the left side.",
+                "C": "The sigmoid colon increases right-sided mobility is incorrect because the sigmoid colon restricts the left ovary.",
+                "D": "The right ovary is anchored firmly by the cecum is incorrect because the right adnexa is the more mobile side.",
+                "E": "The left ovarian artery follows a longer course is not the reason for the difference between the sides."
+              }
+            },
+            {
+              "id": "sdl16_q33",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathophysiology of ovarian torsion, including the ligaments and vessels involved that can lead to ovarian necrosis.",
+              "batch": 2,
+              "stem": "A 26-year-old woman comes to the emergency department because of acute left pelvic pain that began 4 hours ago. She has no fever, and a urine pregnancy test is negative. Her temperature is 36.8 C, pulse is 104/min, and blood pressure is 118/72 mm Hg. Examination shows left lower quadrant tenderness. Ultrasound shows a 6-cm left ovarian mass, and laparoscopy shows adnexal torsion. Which anatomic pattern is commonly seen in this condition?",
+              "choices": {
+                "A": "Rotation of isolated fallopian tube on its own",
+                "B": "Rotation of uterus around its lower uterine segment",
+                "C": "Rotation of omentum around its vascular pedicle",
+                "D": "Rotation of paraovarian cyst around its own pedicle",
+                "E": "Rotation of ovary together with ipsilateral tube"
+              },
+              "correct": "E",
+              "explanation": "In many cases the ipsilateral fallopian tube twists together with the ovary, which is called adnexal torsion. Rotation of isolated fallopian tube on its own describes isolated tubal torsion. Rotation of uterus around its lower uterine segment describes uterine torsion. Rotation of omentum around its vascular pedicle involves the omentum rather than the adnexa. Rotation of paraovarian cyst around its own pedicle involves a cyst beside the ovary. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: the ovary and ipsilateral tube often twist together in adnexal torsion (First Aid 2025, p.643). COMLEX: the tube and ovary often twist together, and both can become ischemic.",
+              "crossRef": "📖 SDL 9 Obj 3 — ovarian ligament and suspensory ligament anatomy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Rotation of isolated fallopian tube on its own describes isolated tubal torsion.",
+                "B": "Rotation of uterus around its lower uterine segment describes uterine torsion.",
+                "C": "Rotation of omentum around its vascular pedicle involves the omentum rather than the adnexa.",
+                "D": "Rotation of paraovarian cyst around its own pedicle involves a cyst beside the ovary."
+              }
+            },
+            {
+              "id": "sdl16_q34",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical presentation and why it is a surgical emergency.",
+              "batch": 2,
+              "stem": "A 24-year-old woman comes to the emergency department because of right pelvic pain for 5 hours. She has no fever or vaginal discharge, and a urine pregnancy test is negative. Her temperature is 37.1 C, pulse is 106/min, and blood pressure is 122/74 mm Hg. Examination shows right adnexal tenderness. Ultrasound shows a 6-cm right ovarian cyst, and Doppler imaging shows arterial flow to the right ovary. How is the definitive diagnosis of ovarian torsion established?",
+              "choices": {
+                "A": "Direct surgical visualization",
+                "B": "Doppler ultrasonography of the ovary",
+                "C": "Serum CA-125 measurement",
+                "D": "CT of the abdomen and pelvis",
+                "E": "Pelvic examination under anesthesia"
+              },
+              "correct": "A",
+              "explanation": "No clinical, laboratory, or imaging finding definitively excludes ovarian torsion preoperatively, and the definitive diagnosis is established by direct surgical visualization. Doppler ultrasonography of the ovary does not establish or exclude the diagnosis because normal arterial flow does not rule out torsion. Serum CA-125 measurement is not diagnostic of torsion. CT of the abdomen and pelvis can suggest torsion but does not establish the definitive diagnosis. Pelvic examination under anesthesia does not visualize the twisted pedicle. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: the definitive diagnosis of adnexal torsion is made at surgery (First Aid 2025, p.643). COMLEX: suspected torsion is evaluated surgically because imaging does not exclude it.",
+              "crossRef": "📖 SDL 15 Obj 1 — torsion caused by a benign pelvic mass",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Doppler ultrasonography of the ovary does not establish or exclude the diagnosis because normal arterial flow does not rule out torsion.",
+                "C": "Serum CA-125 measurement is not diagnostic of torsion.",
+                "D": "CT of the abdomen and pelvis can suggest torsion but does not establish the definitive diagnosis.",
+                "E": "Pelvic examination under anesthesia does not visualize the twisted pedicle."
+              }
+            },
+            {
+              "id": "sdl16_q35",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical presentation and why it is a surgical emergency.",
+              "batch": 2,
+              "stem": "A 30-year-old woman undergoes laparoscopy for suspected ovarian torsion after 8 hours of abrupt pain in the left pelvis. She has no fever, and a urine pregnancy test is negative. Her temperature is 37.0 C, pulse is 100/min, and blood pressure is 116/70 mm Hg. At laparoscopy the left ovary is twisted and appears dark and ischemic. Which surgical approach is appropriate?",
+              "choices": {
+                "A": "Removal of the ovary and fallopian tube",
+                "B": "Detorsion with preservation of the ovary",
+                "C": "Removal of the ovary with preservation of the tube",
+                "D": "Drainage of the ovary without untwisting it",
+                "E": "Observation until the ovary regains color"
+              },
+              "correct": "B",
+              "explanation": "Prompt laparoscopic detorsion with ovarian preservation is required even if the ovary appears dark and ischemic intraoperatively, because timely detorsion restores viability and preserves ovarian function in most patients. Removal of the ovary and fallopian tube sacrifices ovarian function that detorsion can preserve. Removal of the ovary with preservation of the tube likewise removes an ovary that can recover after detorsion. Drainage of the ovary without untwisting it leaves the vascular obstruction in place. Observation until the ovary regains color delays relief of the torsion. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: a dark, ischemic-appearing ovary is untwisted and preserved, because appearance at surgery does not reliably predict nonviability.",
+              "crossRef": "📖 SDL 15 Obj 1 — torsion caused by a benign pelvic mass",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Removal of the ovary and fallopian tube sacrifices ovarian function that detorsion can preserve.",
+                "C": "Removal of the ovary with preservation of the tube likewise removes an ovary that can recover after detorsion.",
+                "D": "Drainage of the ovary without untwisting it leaves the vascular obstruction in place.",
+                "E": "Observation until the ovary regains color delays relief of the torsion."
+              }
+            },
+            {
+              "id": "sdl16_q36",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical presentation and why it is a surgical emergency.",
+              "batch": 2,
+              "stem": "A 35-year-old woman comes to the emergency department because of severe right pelvic pain that began suddenly 2 hours ago and then eased. Over the past 3 weeks she has had several similar episodes, each lasting a few hours and resolving spontaneously. She has no fever or vaginal discharge, and a urine pregnancy test is negative. Her temperature is 36.8 C, pulse is 90/min, and blood pressure is 120/74 mm Hg. Examination shows mild right adnexal tenderness. Ultrasound shows a 6-cm right ovarian cyst. Which mechanism explains the waxing and waning course?",
+              "choices": {
+                "A": "Recurrent rupture of a dominant ovarian follicle",
+                "B": "Recurrent ascending infection of the fallopian tube",
+                "C": "Intermittent torsion with spontaneous detorsion",
+                "D": "Cyclic menstrual bleeding into an endometrioma",
+                "E": "Intermittent ureteral obstruction by a kidney stone"
+              },
+              "correct": "C",
+              "explanation": "Symptoms of ovarian torsion may wax and wane if intermittent torsion and spontaneous detorsion occur. Recurrent rupture of a dominant ovarian follicle causes brief midcycle pain rather than recurrent severe episodes with an ovarian cyst. Recurrent ascending infection of the fallopian tube usually causes fever and discharge, which she lacks. Cyclic menstrual bleeding into an endometrioma causes pain related to menses rather than sudden episodes that resolve spontaneously. Intermittent ureteral obstruction by a kidney stone causes colicky flank pain radiating to the groin. Sources: OB/GYN Exam 2 SDL 16 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: recurrent episodes of sudden pelvic pain that resolve spontaneously can reflect intermittent torsion and spontaneous detorsion.",
+              "crossRef": "📖 SDL 15 Obj 1 — torsion caused by a benign pelvic mass",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Recurrent rupture of a dominant ovarian follicle causes brief midcycle pain rather than recurrent severe episodes with an ovarian cyst.",
+                "B": "Recurrent ascending infection of the fallopian tube usually causes fever and discharge, which she lacks.",
+                "D": "Cyclic menstrual bleeding into an endometrioma causes pain related to menses rather than sudden episodes that resolve spontaneously.",
+                "E": "Intermittent ureteral obstruction by a kidney stone causes colicky flank pain radiating to the groin."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 17,
