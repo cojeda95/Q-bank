@@ -17091,22 +17091,3476 @@ window.QUIZ_DATA = {
         {
           "sdlNumber": 21,
           "title": "SDL 21 — Pregnancy Physiology 1",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl21_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the mechanisms of placental exchange of oxygen, carbon dioxide, nutrients, and waste products between the pregnant individual's blood and fetal blood.",
+              "batch": 1,
+              "stem": "By which membrane transport mechanism do trophoblast cells transfer glucose from maternal blood to fetal blood?",
+              "choices": {
+                "A": "Primary active sodium-potassium ATPase pumping",
+                "B": "Facilitated diffusion via GLUT-1 carrier proteins",
+                "C": "Receptor-mediated endocytosis of glycogen granules",
+                "D": "Simple diffusion across hydrophobic lipid bilayers",
+                "E": "Secondary active cotransport coupled to chloride"
+              },
+              "correct": "B",
+              "explanation": "In late gestation, the fetus consumes nearly as much glucose as the maternal body, and trophoblast cells move glucose across the placenta by facilitated diffusion via GLUT-1 carrier proteins. Primary active sodium-potassium ATPase pumping is not the transport mechanism for placental glucose uptake. Receptor-mediated endocytosis of glycogen granules does not transport dissolved maternal glucose. Simple diffusion across hydrophobic lipid bilayers applies to lipid-soluble molecules rather than polar glucose. Secondary active cotransport coupled to chloride does not drive trophoblastic glucose transfer. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: placental trophoblast cells transport glucose to the fetus by facilitated diffusion via GLUT-1 carriers, keeping fetal glucose 20% to 30% below maternal levels.",
+              "crossRef": "📎 SDL 20 → Obj 6 — chorionic villi and placental barrier structure",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Primary active sodium-potassium ATPase pumping is not the transport mechanism for placental glucose uptake.",
+                "C": "Receptor-mediated endocytosis of glycogen granules does not transport dissolved maternal glucose.",
+                "D": "Simple diffusion across hydrophobic lipid bilayers applies to lipid-soluble molecules rather than polar glucose.",
+                "E": "Secondary active cotransport coupled to chloride does not drive trophoblastic glucose transfer."
+              }
+            },
+            {
+              "id": "sdl21_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the mechanisms of placental exchange of oxygen, carbon dioxide, nutrients, and waste products between the pregnant individual's blood and fetal blood.",
+              "batch": 1,
+              "stem": "Why is a small 2 to 3 mm Hg fetal-to-maternal PCO2 gradient sufficient for placental carbon dioxide excretion?",
+              "choices": {
+                "A": "Active bicarbonate pumping across syncytiotrophoblast microvilli",
+                "B": "Direct mixing of maternal and fetal blood in intervillous spaces",
+                "C": "Enzymatic conversion of carbon dioxide into urea inside the villi",
+                "D": "Higher fetal arterial pH driving rapid proton exchange into plasma",
+                "E": "High solubility allowing twenty-fold faster diffusion than oxygen"
+              },
+              "correct": "E",
+              "explanation": "The placenta is the primary route of fetal carbon dioxide excretion, and a 2 to 3 mm Hg gradient suffices because of high solubility allowing twenty-fold faster diffusion than oxygen across the placental membrane. Active bicarbonate pumping across syncytiotrophoblast microvilli is unnecessary because carbon dioxide crosses by simple diffusion. Direct mixing of maternal and fetal blood in intervillous spaces does not occur across an intact barrier. Enzymatic conversion of carbon dioxide into urea inside the villi is not how fetal carbon dioxide is eliminated. Higher fetal arterial pH driving rapid proton exchange into plasma does not explain rapid carbon dioxide transit. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: carbon dioxide crosses the placenta by simple diffusion roughly 20 times faster than oxygen because of its high membrane solubility.",
+              "crossRef": "📎 SDL 20 → Obj 6 — chorionic villi and placental barrier structure",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Active bicarbonate pumping across syncytiotrophoblast microvilli is unnecessary because carbon dioxide crosses by simple diffusion.",
+                "B": "Direct mixing of maternal and fetal blood in intervillous spaces does not occur across an intact barrier.",
+                "C": "Enzymatic conversion of carbon dioxide into urea inside the villi is not how fetal carbon dioxide is eliminated.",
+                "D": "Higher fetal arterial pH driving rapid proton exchange into plasma does not explain rapid carbon dioxide transit."
+              }
+            },
+            {
+              "id": "sdl21_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the mechanisms of placental exchange of oxygen, carbon dioxide, nutrients, and waste products between the pregnant individual's blood and fetal blood.",
+              "batch": 1,
+              "stem": "How do nonprotein nitrogenous waste products such as urea and creatinine compare in their placental excretion into maternal blood?",
+              "choices": {
+                "A": "Both cross by simple diffusion, with urea crossing more readily",
+                "B": "Both require ATP-driven pumps, with creatinine crossing faster",
+                "C": "Urea crosses by pinocytosis while creatinine crosses by channels",
+                "D": "Creatinine crosses freely while urea remains trapped in fetal blood",
+                "E": "Neither crosses the placenta until fetal urine enters maternal veins"
+              },
+              "correct": "A",
+              "explanation": "Fetal nonprotein nitrogenous wastes—principally urea, uric acid, and creatinine—enter maternal blood down concentration gradients, so both cross by simple diffusion, with urea crossing more readily while creatinine remains considerably higher in fetal blood. Both require ATP-driven pumps, with creatinine crossing faster is wrong because transfer is passive and urea diffuses more easily. Urea crosses by pinocytosis while creatinine crosses by channels misstates the simple diffusion mechanism. Creatinine crosses freely while urea remains trapped in fetal blood reverses their relative permeabilities. Neither crosses the placenta until fetal urine enters maternal veins is anatomically incorrect. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: fetal urea, uric acid, and creatinine exit into maternal blood by simple diffusion; urea crosses with great ease whereas creatinine crosses less readily.",
+              "crossRef": "📎 SDL 20 → Obj 6 — chorionic villi and placental barrier structure",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Both require ATP-driven pumps, with creatinine crossing faster is wrong because transfer is passive and urea diffuses more easily.",
+                "C": "Urea crosses by pinocytosis while creatinine crosses by channels misstates the simple diffusion mechanism.",
+                "D": "Creatinine crosses freely while urea remains trapped in fetal blood reverses their relative permeabilities.",
+                "E": "Neither crosses the placenta until fetal urine enters maternal veins is anatomically incorrect."
+              }
+            },
+            {
+              "id": "sdl21_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the hormonal support of pregnancy, including suppression of menstruation and the transition from corpus luteum to placental hormone production.",
+              "batch": 1,
+              "stem": "After fertilization and implantation, by which time after ovulation is trophoblastic hCG first detectable in maternal serum?",
+              "choices": {
+                "A": "By day 1 after ovulation",
+                "B": "By day 6 after ovulation",
+                "C": "By day 14 after ovulation",
+                "D": "By day 8 to 9 after ovulation",
+                "E": "By day 28 after the ovulatory surge"
+              },
+              "correct": "D",
+              "explanation": "Syncytial trophoblast cells secrete hCG, and the hormone can first be measured in maternal blood about 8 to 9 days after ovulation, shortly after the blastocyst implants. By day 1 after ovulation is too early, because implantation has not yet occurred. By day 6 after ovulation is when implantation begins, before hCG can first be measured in maternal blood. By day 14 after ovulation is later than the first serum detection and falls near the expected onset of menses. By day 28 after the ovulatory surge is well after serum hCG has become detectable. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 2).",
+              "boardPrep": "Guyton and Hall Ch. 83 (p. 15): hCG secretion can first be measured in the blood 8 to 9 days after ovulation, shortly after the blastocyst implants. First Aid 2025 p.651: hCG is detectable in blood 1 week after fertilization. First Aid 2025 p.629: the blastocyst sticks on day six.",
+              "crossRef": "📎 SDL 3 → Obj 3 — corpus luteum maintenance and luteolysis",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "By day 1 after ovulation is too early, because implantation has not yet occurred.",
+                "B": "By day 6 after ovulation is when implantation begins, before hCG can first be measured in maternal blood.",
+                "C": "By day 14 after ovulation is later than the first serum detection and falls near the expected onset of menses.",
+                "E": "By day 28 after the ovulatory surge is well after serum hCG has become detectable."
+              }
+            },
+            {
+              "id": "sdl21_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the hormonal support of pregnancy, including suppression of menstruation and the transition from corpus luteum to placental hormone production.",
+              "batch": 1,
+              "stem": "How do sustained high estrogen and progesterone levels during pregnancy prevent maturation of new ovarian follicles?",
+              "choices": {
+                "A": "Negative feedback suppressing hypothalamic-pituitary FSH and LH",
+                "B": "Direct enzymatic destruction of primordial ovarian oocytes",
+                "C": "Competitive blockade of ovarian GnRH receptors on theca cells",
+                "D": "Complete diversion of ovarian arterial blood to the uterus",
+                "E": "Persistent elevation of pituitary activin inhibiting granulosa growth"
+              },
+              "correct": "A",
+              "explanation": "Sustained high gestational steroids maintain the endometrium and inhibit new follicular development via negative feedback suppressing hypothalamic-pituitary FSH and LH. Direct enzymatic destruction of primordial ovarian oocytes does not occur during normal gestation. Competitive blockade of ovarian GnRH receptors on theca cells is not the mechanism of follicular arrest. Complete diversion of ovarian arterial blood to the uterus does not occur physiologically. Persistent elevation of pituitary activin inhibiting granulosa growth reverses the normal stimulatory role of activin on FSH. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: high gestational estrogen and progesterone exert strong negative feedback on the hypothalamus and anterior pituitary to suppress FSH and LH.",
+              "crossRef": "📎 SDL 3 → Obj 3 — corpus luteum maintenance and luteolysis",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Direct enzymatic destruction of primordial ovarian oocytes does not occur during normal gestation.",
+                "C": "Competitive blockade of ovarian GnRH receptors on theca cells is not the mechanism of follicular arrest.",
+                "D": "Complete diversion of ovarian arterial blood to the uterus does not occur physiologically.",
+                "E": "Persistent elevation of pituitary activin inhibiting granulosa growth reverses the normal stimulatory role of activin on FSH."
+              }
+            },
+            {
+              "id": "sdl21_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the hormonal support of pregnancy, including suppression of menstruation and the transition from corpus luteum to placental hormone production.",
+              "batch": 1,
+              "stem": "Around which gestational weeks does maternal hCG peak before declining as the corpus luteum gradually regresses?",
+              "choices": {
+                "A": "Weeks three to four of gestation",
+                "B": "Weeks nine to ten of gestation",
+                "C": "Weeks twenty to twenty-two of gestation",
+                "D": "Weeks twenty-eight to thirty of gestation",
+                "E": "Weeks thirty-six to thirty-eight of gestation"
+              },
+              "correct": "B",
+              "explanation": "Maternal hCG rises steeply after implantation and reaches its peak around weeks nine to ten of gestation before declining as placental steroidogenesis takes over. Weeks three to four of gestation represent early detection soon after implantation rather than peak concentration. Weeks twenty to twenty-two of gestation occur well after the first-trimester peak has declined. Weeks twenty-eight to thirty of gestation lie in the third trimester long after luteal regression. Weeks thirty-six to thirty-eight of gestation represent near-term pregnancy rather than the hCG peak. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.651: hCG peaks at 8–10 weeks of gestation. The lecture notes place the peak around weeks 9 to 10.",
+              "crossRef": "📎 SDL 3 → Obj 3 — corpus luteum maintenance and luteolysis",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Weeks three to four of gestation represent early detection soon after implantation rather than peak concentration.",
+                "C": "Weeks twenty to twenty-two of gestation occur well after the first-trimester peak has declined.",
+                "D": "Weeks twenty-eight to thirty of gestation lie in the third trimester long after luteal regression.",
+                "E": "Weeks thirty-six to thirty-eight of gestation represent near-term pregnancy rather than the hCG peak."
+              }
+            },
+            {
+              "id": "sdl21_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the effects of estrogen on the pregnant person.",
+              "batch": 1,
+              "stem": "What structural effect does high gestational estrogen exert on the maternal breasts?",
+              "choices": {
+                "A": "Atrophy of mammary ducts with adipose replacement",
+                "B": "Immediate postpartum involution of alveolar tissue",
+                "C": "Fibrotic occlusion of lactiferous nipple sinuses",
+                "D": "Mammary enlargement and ductal proliferation",
+                "E": "Squamous metaplasia of secretory lobular acini"
+              },
+              "correct": "D",
+              "explanation": "Rising gestational estrogen stimulates breast enlargement and mammary ductal proliferation alongside progesterone, prolactin, and glucocorticoids. Atrophy of mammary ducts with adipose replacement occurs after menopause rather than during pregnancy. Immediate postpartum involution of alveolar tissue follows cessation of lactation rather than estrogen stimulation. Fibrotic occlusion of lactiferous nipple sinuses is pathologic rather than an estrogen adaptation. Squamous metaplasia of secretory lobular acini does not occur in normal gestational breast development. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: high pregnancy estrogen drives maternal breast enlargement and proliferation of the mammary ductal system.",
+              "crossRef": "📎 SDL 2 → Obj 6 — systemic estrogen actions on reproductive organs",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Atrophy of mammary ducts with adipose replacement occurs after menopause rather than during pregnancy.",
+                "B": "Immediate postpartum involution of alveolar tissue follows cessation of lactation rather than estrogen stimulation.",
+                "C": "Fibrotic occlusion of lactiferous nipple sinuses is pathologic rather than an estrogen adaptation.",
+                "E": "Squamous metaplasia of secretory lobular acini does not occur in normal gestational breast development."
+              }
+            },
+            {
+              "id": "sdl21_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the effects of estrogen on the pregnant person.",
+              "batch": 1,
+              "stem": "Why does active milk secretion remain suppressed throughout pregnancy despite markedly elevated maternal prolactin?",
+              "choices": {
+                "A": "High placental relaxin hydrolyzes prolactin inside breast capillaries",
+                "B": "Elevated maternal aldosterone blocks alveolar casein synthesis directly",
+                "C": "High steroids down-regulating mammary prolactin receptors",
+                "D": "Pituitary dopamine surges progressively until the third trimester",
+                "E": "Fetal glucocorticoids prevent mammary ductal lumen formation"
+              },
+              "correct": "C",
+              "explanation": "Although estrogen stimulates prolactin release, lactogenesis is held back until delivery because high estrogen and progesterone down-regulate mammary prolactin receptors. High placental relaxin hydrolyzes prolactin inside breast capillaries is false because relaxin acts on pelvic connective tissue rather than degrading prolactin. Elevated maternal aldosterone blocks alveolar casein synthesis directly is not the mechanism suppressing milk secretion. Pituitary dopamine surges progressively until the third trimester contradicts rising gestational prolactin levels. Fetal glucocorticoids prevent mammary ductal lumen formation is incorrect because glucocorticoids support rather than block mammary maturation. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: high pregnancy estrogen and progesterone down-regulate mammary prolactin receptors, inhibiting lactogenesis during pregnancy.",
+              "crossRef": "📎 SDL 2 → Obj 6 — systemic estrogen actions on reproductive organs",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "High placental relaxin hydrolyzes prolactin inside breast capillaries is false because relaxin acts on pelvic connective tissue rather than degrading prolactin.",
+                "B": "Elevated maternal aldosterone blocks alveolar casein synthesis directly is not the mechanism suppressing milk secretion.",
+                "D": "Pituitary dopamine surges progressively until the third trimester contradicts rising gestational prolactin levels.",
+                "E": "Fetal glucocorticoids prevent mammary ductal lumen formation is incorrect because glucocorticoids support rather than block mammary maturation."
+              }
+            },
+            {
+              "id": "sdl21_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the effects of estrogen on the pregnant person.",
+              "batch": 1,
+              "stem": "How does elevated gestational estrogen prepare the maternal pelvic joints for vaginal delivery?",
+              "choices": {
+                "A": "Ossifying the symphysis pubis to stabilize the pelvic brim",
+                "B": "Relaxation of pelvic ligaments increasing joint elasticity",
+                "C": "Thickening sacroiliac capsules to restrict pelvic outlet widening",
+                "D": "Shortening the uterosacral ligaments to elevate the pelvic floor",
+                "E": "Calcifying pelvic floor fascia to resist fetal head descent"
+              },
+              "correct": "B",
+              "explanation": "Elevated estrogen contributes to relaxing pelvic ligaments to increase sacroiliac and pubic elasticity, making the pelvic outlet more pliable for fetal passage. Ossifying the symphysis pubis to stabilize the pelvic brim would obstruct rather than assist delivery. Thickening sacroiliac capsules to restrict pelvic outlet widening opposes the normal gestational loosening of pelvic joints. Shortening the uterosacral ligaments to elevate the pelvic floor is not an estrogen effect before birth. Calcifying pelvic floor fascia to resist fetal head descent is pathologic rather than physiologic. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: estrogen relaxes pelvic ligaments during pregnancy, making the sacroiliac joints limber and the symphysis pubis more elastic for childbirth.",
+              "crossRef": "📎 SDL 2 → Obj 6 — systemic estrogen actions on reproductive organs",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Ossifying the symphysis pubis to stabilize the pelvic brim would obstruct rather than assist delivery.",
+                "C": "Thickening sacroiliac capsules to restrict pelvic outlet widening opposes the normal gestational loosening of pelvic joints.",
+                "D": "Shortening the uterosacral ligaments to elevate the pelvic floor is not an estrogen effect before birth.",
+                "E": "Calcifying pelvic floor fascia to resist fetal head descent is pathologic rather than physiologic."
+              }
+            },
+            {
+              "id": "sdl21_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the cardiac changes in pregnancy including cardiac output, heart rate, stroke volume, and blood pressure during pregnancy, including normal changes in heart sounds and murmurs.",
+              "batch": 1,
+              "stem": "What mechanism explains physiological anemia of pregnancy despite stimulated bone marrow erythropoiesis?",
+              "choices": {
+                "A": "Maternal macrophages destroy circulating red cells in sinuses",
+                "B": "Bone marrow erythropoietin receptors become unresponsive",
+                "C": "Renal excretion of intact hemoglobin rises near term",
+                "D": "Splenic sequestration traps half of circulating red cells",
+                "E": "Plasma volume expands proportionally more than red cell mass"
+              },
+              "correct": "E",
+              "explanation": "Although bone marrow erythropoiesis increases total red blood cell mass, plasma volume expands proportionally more than red blood cell mass, diluting hemoglobin concentration and lowering hematocrit. Maternal macrophages destroy circulating red cells in sinuses does not cause physiological anemia. Bone marrow erythropoietin receptors become unresponsive is false because red cell mass rises. Renal excretion of intact hemoglobin rises near term represents intravascular hemolysis rather than normal gestation. Splenic sequestration traps half of circulating red cells does not occur in normal pregnancy. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 4).",
+              "boardPrep": "Costanzo Physiology Ch. 10: plasma volume increases more than red blood cell volume during pregnancy, so the hematocrit decreases by dilution.",
+              "crossRef": "📎 SDL 20 → Obj 5 — maternal spiral artery perfusion of the placenta",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Maternal macrophages destroy circulating red cells in sinuses does not cause physiological anemia.",
+                "B": "Bone marrow erythropoietin receptors become unresponsive is false because red cell mass rises.",
+                "C": "Renal excretion of intact hemoglobin rises near term represents intravascular hemolysis rather than normal gestation.",
+                "D": "Splenic sequestration traps half of circulating red cells does not occur in normal pregnancy."
+              }
+            },
+            {
+              "id": "sdl21_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the cardiac changes in pregnancy including cardiac output, heart rate, stroke volume, and blood pressure during pregnancy, including normal changes in heart sounds and murmurs.",
+              "batch": 1,
+              "stem": "Why does maternal mean arterial pressure decrease slightly in normal pregnancy despite a 30% to 40% increase in cardiac output?",
+              "choices": {
+                "A": "Marked bradycardia limiting systolic ventricular ejection",
+                "B": "Decreased left ventricular stroke volume throughout gestation",
+                "C": "Severe hypovolemia from excessive renal sodium excretion",
+                "D": "Systemic vasodilation reducing total peripheral resistance",
+                "E": "Autonomic denervation of systemic resistance arterioles"
+              },
+              "correct": "D",
+              "explanation": "Even though cardiac output rises substantially, mean arterial pressure dips slightly because of reduced total peripheral resistance from systemic vasodilation mediated by gestational steroids, relaxin, and altered angiotensin receptor balance. Marked bradycardia limiting systolic ventricular ejection is false because heart rate increases during pregnancy. Decreased left ventricular stroke volume throughout gestation contradicts the early rise in stroke volume. Severe hypovolemia from excessive renal sodium excretion is opposite to gestational plasma volume expansion. Autonomic denervation of systemic resistance arterioles does not occur. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 4).",
+              "boardPrep": "Costanzo Physiology Ch. 10: mean arterial pressure decreases during pregnancy because total peripheral resistance falls, largely from vasodilation caused by high estrogen and progesterone.",
+              "crossRef": "📎 SDL 20 → Obj 5 — maternal spiral artery perfusion of the placenta",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Marked bradycardia limiting systolic ventricular ejection is false because heart rate increases during pregnancy.",
+                "B": "Decreased left ventricular stroke volume throughout gestation contradicts the early rise in stroke volume.",
+                "C": "Severe hypovolemia from excessive renal sodium excretion is opposite to gestational plasma volume expansion.",
+                "E": "Autonomic denervation of systemic resistance arterioles does not occur."
+              }
+            },
+            {
+              "id": "sdl21_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the cardiac changes in pregnancy including cardiac output, heart rate, stroke volume, and blood pressure during pregnancy, including normal changes in heart sounds and murmurs.",
+              "batch": 1,
+              "stem": "What hemodynamic mechanism produces supine hypotension when a late-term pregnant patient lies flat on her back?",
+              "choices": {
+                "A": "Gravid uterine compression of the vena cava lowering preload",
+                "B": "Sudden vagal blockade causing abrupt third-degree atrioventricular block",
+                "C": "Acute coronary arterial vasospasm triggered by diaphragmatic elevation",
+                "D": "Compression of the thoracic duct halting lymphatic drainage into veins",
+                "E": "Transient aortic valve stenosis caused by leftward cardiac rotation"
+              },
+              "correct": "A",
+              "explanation": "When a late-term patient lies supine, gravid uterine compression of the inferior vena cava reducing venous return to the right atrium lowers preload and cardiac output, causing hypotension relieved by lateral positioning. Sudden vagal blockade causing abrupt third-degree atrioventricular block does not cause supine hypotension. Acute coronary arterial vasospasm triggered by diaphragmatic elevation is not the mechanism. Compression of the thoracic duct halting lymphatic drainage into veins does not acutely drop arterial pressure. Transient aortic valve stenosis caused by leftward cardiac rotation does not occur. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: supine positioning in late pregnancy compresses the inferior vena cava, reducing right atrial venous return and causing supine hypotension relieved by left lateral decubitus positioning.",
+              "crossRef": "📎 SDL 20 → Obj 5 — maternal spiral artery perfusion of the placenta",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Sudden vagal blockade causing abrupt third-degree atrioventricular block does not cause supine hypotension.",
+                "C": "Acute coronary arterial vasospasm triggered by diaphragmatic elevation is not the mechanism.",
+                "D": "Compression of the thoracic duct halting lymphatic drainage into veins does not acutely drop arterial pressure.",
+                "E": "Transient aortic valve stenosis caused by leftward cardiac rotation does not occur."
+              }
+            },
+            {
+              "id": "sdl21_q13",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe renal physiologic changes during pregnancy.",
+              "batch": 1,
+              "stem": "How do renal blood flow and glomerular filtration rate change during normal pregnancy?",
+              "choices": {
+                "A": "Both decrease substantially from afferent arteriolar vasoconstriction",
+                "B": "Renal blood flow rises while glomerular filtration rate remains unchanged",
+                "C": "Markedly increased from renal vasodilation and cardiac output",
+                "D": "Glomerular filtration rate falls while renal plasma flow stays constant",
+                "E": "Both remain unchanged until labor initiates catecholamine release"
+              },
+              "correct": "C",
+              "explanation": "In normal gestation, both increase substantially from renal vasodilation and higher cardiac output (rising by up to 50%), driven in part by nitric oxide and relaxin. Both decrease substantially from afferent arteriolar vasoconstriction is the opposite of the normal gestational change. Renal blood flow rises while glomerular filtration rate remains unchanged misses the parallel rise in filtration. Glomerular filtration rate falls while renal plasma flow stays constant is inaccurate. Both remain unchanged until labor initiates catecholamine release contradicts early gestational renal adaptation. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 5).",
+              "boardPrep": "Guyton and Hall Ch. 83 (p. 23): renal blood flow and glomerular filtration rate increase up to 50% during normal pregnancy as a result of renal vasodilation.",
+              "crossRef": "📎 SDL 2 → Obj 6 — progesterone effects on smooth muscle motility",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Both decrease substantially from afferent arteriolar vasoconstriction is the opposite of the normal gestational change.",
+                "B": "Renal blood flow rises while glomerular filtration rate remains unchanged misses the parallel rise in filtration.",
+                "D": "Glomerular filtration rate falls while renal plasma flow stays constant is inaccurate.",
+                "E": "Both remain unchanged until labor initiates catecholamine release contradicts early gestational renal adaptation."
+              }
+            },
+            {
+              "id": "sdl21_q14",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe renal physiologic changes during pregnancy.",
+              "batch": 1,
+              "stem": "Why does maternal plasma osmolarity decrease during normal pregnancy?",
+              "choices": {
+                "A": "Suppression of ADH release during pregnancy",
+                "B": "Selective renal wasting of plasma albumin into the proximal tubule",
+                "C": "Impaired collecting-duct aquaporin insertion causing chronic diuresis",
+                "D": "Resetting hypothalamic osmoreceptors to a lower ADH threshold",
+                "E": "Massive hepatic degradation of circulating sodium-retaining steroids"
+              },
+              "correct": "D",
+              "explanation": "During normal pregnancy, resetting hypothalamic osmoreceptors to release ADH at lower osmolarity increases collecting-duct water reabsorption and lowers baseline plasma osmolarity. Suppression of ADH release during pregnancy would raise rather than lower plasma osmolarity. Selective renal wasting of plasma albumin into the proximal tubule does not drive gestational hypo-osmolarity. Impaired collecting-duct aquaporin insertion causing chronic diuresis produces hyperosmolarity rather than hypo-osmolarity. Massive hepatic degradation of circulating sodium-retaining steroids is not the mechanism. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: pregnancy resets hypothalamic osmoreceptors to a lower threshold for ADH secretion, promoting water retention and lowering plasma osmolarity.",
+              "crossRef": "📎 SDL 2 → Obj 6 — progesterone effects on smooth muscle motility",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Suppression of ADH release during pregnancy would raise rather than lower plasma osmolarity.",
+                "B": "Selective renal wasting of plasma albumin into the proximal tubule does not drive gestational hypo-osmolarity.",
+                "C": "Impaired collecting-duct aquaporin insertion causing chronic diuresis produces hyperosmolarity rather than hypo-osmolarity.",
+                "E": "Massive hepatic degradation of circulating sodium-retaining steroids is not the mechanism."
+              }
+            },
+            {
+              "id": "sdl21_q15",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe renal physiologic changes during pregnancy.",
+              "batch": 1,
+              "stem": "Which anatomic and motility changes in the urinary tract predispose pregnant individuals to upper urinary tract infections?",
+              "choices": {
+                "A": "Renal cortical atrophy and hyperactive ureteral peristaltic spasms",
+                "B": "Complete obliteration of the renal calyces and shortened ureters",
+                "C": "Fibrotic stricture of the ureterovesical junction from high estrogen",
+                "D": "Loss of bladder transitional epithelium exposing submucosa to urine",
+                "E": "Hydronephrosis and progesterone-induced ureteral hypomotility"
+              },
+              "correct": "E",
+              "explanation": "Kidney enlargement dilates the renal calyces, pelvis, and ureters while progesterone slows smooth muscle peristalsis, so physiologic hydronephrosis and progesterone-induced ureteral hypomotility cause urinary stasis and elevate upper urinary tract infection risk. Renal cortical atrophy and hyperactive ureteral peristaltic spasms reverse normal gestational changes. Complete obliteration of the renal calyces and shortened ureters does not occur. Fibrotic stricture of the ureterovesical junction from high estrogen is not a physiologic change. Loss of bladder transitional epithelium exposing submucosa to urine does not occur in normal pregnancy. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: physiologic hydronephrosis, hydroureter, and progesterone-mediated ureteral hypomotility cause urinary stasis, predisposing pregnant patients to pyelonephritis.",
+              "crossRef": "📎 SDL 2 → Obj 6 — progesterone effects on smooth muscle motility",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Renal cortical atrophy and hyperactive ureteral peristaltic spasms reverse normal gestational changes.",
+                "B": "Complete obliteration of the renal calyces and shortened ureters does not occur.",
+                "C": "Fibrotic stricture of the ureterovesical junction from high estrogen is not a physiologic change.",
+                "D": "Loss of bladder transitional epithelium exposing submucosa to urine does not occur in normal pregnancy."
+              }
+            },
+            {
+              "id": "sdl21_q16",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Explain respiratory changes during pregnancy and components that do not change during pregnancy.",
+              "batch": 1,
+              "stem": "Which hormone directly stimulates the medullary respiratory center and increases its sensitivity to carbon dioxide during pregnancy?",
+              "choices": {
+                "A": "Progesterone secreted by placental tissue",
+                "B": "Aldosterone secreted by the adrenal cortex",
+                "C": "Somatostatin secreted in pancreatic tissue",
+                "D": "Corticotropin secreted by the pituitary gland",
+                "E": "Testosterone secreted by gonadal tissue"
+              },
+              "correct": "A",
+              "explanation": "Elevated progesterone directly stimulates the medullary respiratory center and heightens chemoreceptor sensitivity to carbon dioxide, driving increased alveolar ventilation. Aldosterone secreted by the adrenal cortex acts on renal collecting ducts to regulate sodium and potassium balance. Somatostatin secreted in pancreatic tissue inhibits gastrointestinal and pituitary hormone release rather than stimulating ventilation. Corticotropin secreted by the pituitary gland stimulates adrenal cortisol synthesis rather than central respiratory drive. Testosterone secreted by gonadal tissue is an androgen that does not drive gestational hyperventilation. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 6).",
+              "boardPrep": "Costanzo Physiology Ch. 10: high progesterone directly stimulates the medullary centers that control breathing. Guyton and Hall Ch. 83 (p. 23): progesterone increases the sensitivity of the respiratory center to carbon dioxide.",
+              "crossRef": "📎 SDL 2 → Obj 6",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Aldosterone secreted by the adrenal cortex acts on renal collecting ducts to regulate sodium and potassium balance.",
+                "C": "Somatostatin secreted in pancreatic tissue inhibits gastrointestinal and pituitary hormone release rather than stimulating ventilation.",
+                "D": "Corticotropin secreted by the pituitary gland stimulates adrenal cortisol synthesis rather than central respiratory drive.",
+                "E": "Testosterone secreted by gonadal tissue is an androgen that does not drive gestational hyperventilation."
+              }
+            },
+            {
+              "id": "sdl21_q17",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Explain respiratory changes during pregnancy and components that do not change during pregnancy.",
+              "batch": 1,
+              "stem": "Which arterial acid-base state is expected as a normal physiologic adaptation during pregnancy?",
+              "choices": {
+                "A": "Mild respiratory acidosis with elevated arterial PCO2",
+                "B": "Mild respiratory alkalosis with lowered arterial PCO2",
+                "C": "Uncompensated metabolic acidosis with low bicarbonate",
+                "D": "Severe metabolic alkalosis with elevated arterial PCO2",
+                "E": "Mixed respiratory and metabolic acidosis near term"
+              },
+              "correct": "B",
+              "explanation": "Hyperventilation from increased alveolar ventilation lowers arterial and alveolar carbon dioxide tension several mm Hg below nonpregnant levels, producing mild respiratory alkalosis with lowered arterial PCO2 that facilitates placental gas transfer. Mild respiratory acidosis with elevated arterial PCO2 would impair fetal carbon dioxide unloading. Uncompensated metabolic acidosis with low bicarbonate is abnormal in healthy gestation. Severe metabolic alkalosis with elevated arterial PCO2 does not occur physiologically. Mixed respiratory and metabolic acidosis near term indicates severe pathology rather than normal adaptation. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 6).",
+              "boardPrep": "First Aid 2025 p.651: gestational hyperventilation produces a mild chronic respiratory alkalosis with reduced arterial PCO2.",
+              "crossRef": "📎 SDL 2 → Obj 6",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mild respiratory acidosis with elevated arterial PCO2 would impair fetal carbon dioxide unloading.",
+                "C": "Uncompensated metabolic acidosis with low bicarbonate is abnormal in healthy gestation.",
+                "D": "Severe metabolic alkalosis with elevated arterial PCO2 does not occur physiologically.",
+                "E": "Mixed respiratory and metabolic acidosis near term indicates severe pathology rather than normal adaptation."
+              }
+            },
+            {
+              "id": "sdl21_q18",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Explain respiratory changes during pregnancy and components that do not change during pregnancy.",
+              "batch": 1,
+              "stem": "Which set of spirometric measurements remains unchanged during normal pregnancy?",
+              "choices": {
+                "A": "Tidal volume, minute ventilation, and alveolar ventilation",
+                "B": "Residual volume, expiratory reserve volume, and arterial PCO2",
+                "C": "Vital capacity, FEV1, and the FEV1-to-FVC ratio",
+                "D": "Functional residual capacity, tidal volume, and oxygen consumption",
+                "E": "Alveolar ventilation, minute ventilation, and arterial PCO2"
+              },
+              "correct": "C",
+              "explanation": "Although tidal volume and minute ventilation rise markedly, vital capacity, FEV1, and the FEV1-to-FVC ratio remain unchanged throughout normal pregnancy. Tidal volume, minute ventilation, and alveolar ventilation all increase substantially. Residual volume, expiratory reserve volume, and arterial PCO2 decrease during pregnancy. Functional residual capacity, tidal volume, and oxygen consumption all change during gestation. Alveolar ventilation, minute ventilation, and arterial PCO2 shift markedly with gestational hyperventilation. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: vital capacity, FEV1, and the FEV1-to-FVC ratio do not change during normal pregnancy.",
+              "crossRef": "📎 SDL 2 → Obj 6",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Tidal volume, minute ventilation, and alveolar ventilation all increase substantially.",
+                "B": "Residual volume, expiratory reserve volume, and arterial PCO2 decrease during pregnancy.",
+                "D": "Functional residual capacity, tidal volume, and oxygen consumption all change during gestation.",
+                "E": "Alveolar ventilation, minute ventilation, and arterial PCO2 shift markedly with gestational hyperventilation."
+              }
+            },
+            {
+              "id": "sdl21_q19",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Describe the diagnosis of preeclampsia and effects it has on the pregnant individual's blood pressure, and effects it may have on urine protein levels, kidney function and fluid retention.",
+              "batch": 1,
+              "stem": "What primary placental vascular abnormality initiates the pathophysiology of preeclampsia?",
+              "choices": {
+                "A": "Premature rupture of fetal umbilical arteries within the chorionic plate",
+                "B": "Excessive dilation of endometrial spiral arteries causing hyperperfusion",
+                "C": "Autoimmune thrombosis of the maternal inferior vena cava below the liver",
+                "D": "Congenital absence of maternal uterine veins draining the basal plate",
+                "E": "Failed trophoblastic invasion and remodeling of uterine spiral arteries"
+              },
+              "correct": "E",
+              "explanation": "Preeclampsia begins with failed trophoblastic invasion and remodeling of uterine spiral arteries, leaving narrow, high-resistance vessels that cause placental ischemia and hypoxia. Premature rupture of fetal umbilical arteries within the chorionic plate is not the initiating defect of preeclampsia. Excessive dilation of endometrial spiral arteries causing hyperperfusion reverses the high-resistance ischemic mechanism. Autoimmune thrombosis of the maternal inferior vena cava below the liver does not initiate preeclampsia. Congenital absence of maternal uterine veins draining the basal plate is not the underlying cause. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.660: preeclampsia arises from abnormal trophoblastic remodeling of spiral arteries, leading to placental ischemia and maternal endothelial dysfunction.",
+              "crossRef": "📎 SDL 20 → Obj 5 — endometrial spiral arteries supplying intervillous spaces",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Premature rupture of fetal umbilical arteries within the chorionic plate is not the initiating defect of preeclampsia.",
+                "B": "Excessive dilation of endometrial spiral arteries causing hyperperfusion reverses the high-resistance ischemic mechanism.",
+                "C": "Autoimmune thrombosis of the maternal inferior vena cava below the liver does not initiate preeclampsia.",
+                "D": "Congenital absence of maternal uterine veins draining the basal plate is not the underlying cause."
+              }
+            },
+            {
+              "id": "sdl21_q20",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Describe the diagnosis of preeclampsia and effects it has on the pregnant individual's blood pressure, and effects it may have on urine protein levels, kidney function and fluid retention.",
+              "batch": 1,
+              "stem": "Which circulating antiangiogenic factors released by the hypoxic placenta drive widespread maternal endothelial dysfunction in preeclampsia?",
+              "choices": {
+                "A": "Vascular endothelial growth factor and placental growth factor",
+                "B": "Chorionic gonadotropin and maternal pituitary oxytocin",
+                "C": "Soluble fms-related tyrosine kinase one and soluble endoglin",
+                "D": "Endothelial nitric oxide synthase and prostacyclin metabolites",
+                "E": "Atrial natriuretic peptide and corpus luteum relaxin hormone"
+              },
+              "correct": "C",
+              "explanation": "In preeclampsia, the ischemic placenta releases antiangiogenic mediators—specifically soluble fms-related tyrosine kinase one and soluble endoglin—along with TNF-alpha and IL-6 into maternal blood to induce endothelial dysfunction and vasospasm. Vascular endothelial growth factor and placental growth factor are proangiogenic factors antagonized rather than overproduced as antiangiogenic drivers. Chorionic gonadotropin and maternal pituitary oxytocin do not mediate preeclamptic endothelial injury. Endothelial nitric oxide synthase and prostacyclin metabolites promote vasodilation rather than vasospasm. Atrial natriuretic peptide and corpus luteum relaxin hormone are vasodilatory rather than antiangiogenic factors. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: hypoxic placental release of antiangiogenic s-Flt1 and soluble endoglin (plus TNF-alpha and IL-6) drives maternal endothelial dysfunction and vasospasm in preeclampsia.",
+              "crossRef": "📎 SDL 20 → Obj 5 — endometrial spiral arteries supplying intervillous spaces",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Vascular endothelial growth factor and placental growth factor are proangiogenic factors antagonized rather than overproduced as antiangiogenic drivers.",
+                "B": "Chorionic gonadotropin and maternal pituitary oxytocin do not mediate preeclamptic endothelial injury.",
+                "D": "Endothelial nitric oxide synthase and prostacyclin metabolites promote vasodilation rather than vasospasm.",
+                "E": "Atrial natriuretic peptide and corpus luteum relaxin hormone are vasodilatory rather than antiangiogenic factors."
+              }
+            },
+            {
+              "id": "sdl21_q21",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Describe the diagnosis of preeclampsia and effects it has on the pregnant individual's blood pressure, and effects it may have on urine protein levels, kidney function and fluid retention.",
+              "batch": 1,
+              "stem": "Which definitive intervention resolves the acute maternal pathophysiology of preeclampsia within days to 1 to 2 weeks?",
+              "choices": {
+                "A": "Delivery of the placenta",
+                "B": "Oral loop diuretic therapy",
+                "C": "High-dose maternal estrogen",
+                "D": "Prophylactic bilateral oophorectomy",
+                "E": "Intravenous isotonic saline loading"
+              },
+              "correct": "A",
+              "explanation": "Because the ischemic placenta is the source of circulating antiangiogenic and inflammatory factors, delivery of the placenta is the definitive treatment that resolves acute symptoms within days to 1 to 2 weeks. Oral loop diuretic therapy does not remove the placental driver of endothelial dysfunction. High-dose maternal estrogen does not reverse preeclamptic vasospasm. Prophylactic bilateral oophorectomy removes the ovaries rather than the ischemic placenta. Intravenous isotonic saline loading can worsen pulmonary edema without correcting the underlying pathology. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.660: delivery of the fetus and placenta is the definitive treatment for preeclampsia, resolving acute maternal manifestations.",
+              "crossRef": "📎 SDL 20 → Obj 5 — endometrial spiral arteries supplying intervillous spaces",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Oral loop diuretic therapy does not remove the placental driver of endothelial dysfunction.",
+                "C": "High-dose maternal estrogen does not reverse preeclamptic vasospasm.",
+                "D": "Prophylactic bilateral oophorectomy removes the ovaries rather than the ischemic placenta.",
+                "E": "Intravenous isotonic saline loading can worsen pulmonary edema without correcting the underlying pathology."
+              }
+            },
+            {
+              "id": "sdl21_q22",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the mechanisms of placental exchange of oxygen, carbon dioxide, nutrients, and waste products between the pregnant individual's blood and fetal blood.",
+              "batch": 2,
+              "stem": "A 26-year-old woman at 38 weeks gestation delivers a vigorous term infant without fetal distress. Umbilical venous blood gas obtained immediately after cord clamping shows a PO2 of 30 mm Hg (reference range, term umbilical vein: 25–35 mm Hg), compared with a mean maternal placental sinus PO2 of 50 mm Hg (reference range, intervillous sinus: 45–55 mm Hg). Despite this low fetal oxygen pressure, fetal tissues receive adequate oxygen transfer across the placenta. Which intrinsic property of fetal hemoglobin directly increases oxygen carriage at this low PO2?",
+              "choices": {
+                "A": "Right-shifted dissociation curve enhancing oxygen release in sinuses",
+                "B": "Left-shifted dissociation curve binding more oxygen at low PO2",
+                "C": "Complete absence of heme iron allowing direct plasma gas binding",
+                "D": "Higher affinity for 2,3-bisphosphoglycerate lowering oxygen uptake",
+                "E": "Lower erythrocyte hemoglobin concentration reducing blood viscosity"
+              },
+              "correct": "B",
+              "explanation": "Fetal hemoglobin has a left-shifted dissociation curve binding more oxygen at low tension, enabling fetal blood to carry 20% to 50% more oxygen than maternal blood at the low placental PO2 (augmented by a ~50% higher fetal hemoglobin concentration). Right-shifted dissociation curve enhancing oxygen release in sinuses describes maternal rather than fetal hemoglobin behavior. Complete absence of heme iron allowing direct plasma gas binding is biochemically false. Higher affinity for 2,3-bisphosphoglycerate lowering oxygen uptake is reversed because fetal hemoglobin binds 2,3-BPG less avidly than adult hemoglobin. Lower erythrocyte hemoglobin concentration reducing blood viscosity is false because fetal hemoglobin concentration is higher than maternal. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: fetal hemoglobin (HbF) shifts the oxyhemoglobin dissociation curve leftward, allowing fetal blood to carry 20% to 50% more oxygen at low placental PO2.",
+              "crossRef": "📎 SDL 20 → Obj 6 — thinning of the cytotrophoblast layer to aid diffusion",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Right-shifted dissociation curve enhancing oxygen release in sinuses describes maternal rather than fetal hemoglobin behavior.",
+                "C": "Complete absence of heme iron allowing direct plasma gas binding is biochemically false.",
+                "D": "Higher affinity for 2,3-bisphosphoglycerate lowering oxygen uptake is reversed because fetal hemoglobin binds 2,3-BPG less avidly than adult hemoglobin.",
+                "E": "Lower erythrocyte hemoglobin concentration reducing blood viscosity is false because fetal hemoglobin concentration is higher than maternal."
+              }
+            },
+            {
+              "id": "sdl21_q23",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the mechanisms of placental exchange of oxygen, carbon dioxide, nutrients, and waste products between the pregnant individual's blood and fetal blood.",
+              "batch": 2,
+              "stem": "A 31-year-old woman at 36 weeks gestation undergoes biophysical assessment showing normal placental perfusion and reassuring fetal well-being. Across the chorionic villous membrane, fetal carbon dioxide continuously diffuses into maternal intervillous blood while oxygen moves in the opposite direction into fetal capillaries. Maternal arterial pH is 7.44 (reference range, pregnancy: 7.40–7.45). How does this simultaneous transfer of carbon dioxide enhance fetal oxygen uptake via the Double Bohr effect?",
+              "choices": {
+                "A": "Acidifying fetal capillaries while raising maternal sinus pH",
+                "B": "Increasing maternal hemoglobin oxygen affinity while lowering fetal affinity",
+                "C": "Stimulating active ATP-driven oxygen pumping across trophoblast membranes",
+                "D": "Diluting maternal plasma bicarbonate to halt erythrocyte gas exchange",
+                "E": "Alkalinizing fetal capillaries while acidifying maternal sinuses"
+              },
+              "correct": "E",
+              "explanation": "As fetal carbon dioxide diffuses into maternal blood, the Double Bohr effect operates by alkalinizing fetal blood while acidifying maternal intervillous blood, which simultaneously boosts fetal hemoglobin affinity for oxygen and promotes maternal oxygen unloading. Acidifying fetal capillaries while raising maternal sinus pH reverses both pH shifts. Increasing maternal hemoglobin oxygen affinity while lowering fetal affinity would impede oxygen transfer to the fetus. Stimulating active ATP-driven oxygen pumping across trophoblast membranes is false because oxygen crosses by simple diffusion. Diluting maternal plasma bicarbonate to halt erythrocyte gas exchange does not occur. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: in the Double Bohr effect, CO2 diffusion from fetus to mother alkalinizes fetal blood (raising HbF O2 affinity) and acidifies maternal blood (promoting maternal O2 unloading).",
+              "crossRef": "📎 SDL 20 → Obj 6 — thinning of the cytotrophoblast layer to aid diffusion",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Acidifying fetal capillaries while raising maternal sinus pH reverses both pH shifts.",
+                "B": "Increasing maternal hemoglobin oxygen affinity while lowering fetal affinity would impede oxygen transfer to the fetus.",
+                "C": "Stimulating active ATP-driven oxygen pumping across trophoblast membranes is false because oxygen crosses by simple diffusion.",
+                "D": "Diluting maternal plasma bicarbonate to halt erythrocyte gas exchange does not occur."
+              }
+            },
+            {
+              "id": "sdl21_q24",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the mechanisms of placental exchange of oxygen, carbon dioxide, nutrients, and waste products between the pregnant individual's blood and fetal blood.",
+              "batch": 2,
+              "stem": "A 24-year-old woman at 34 weeks gestation receives routine prenatal nutrition counseling. Fasting maternal plasma glucose is 82 mg/dL (reference range, pregnancy fasting: <95 mg/dL), and serum free fatty acids and electrolytes are within normal limits. Her clinician explains how different energy substrates cross the placental barrier from maternal intervillous blood to fetal capillaries. How do maternal fatty acids cross the placental membrane compared with glucose?",
+              "choices": {
+                "A": "Facilitated carrier transport moving far more rapidly than glucose",
+                "B": "Primary active transport requiring maternal insulin receptor binding",
+                "C": "Pinocytotic vesicle fusion restricted to the first eight weeks",
+                "D": "Simple diffusion across lipid membranes more slowly than glucose",
+                "E": "Paracellular filtration restricted to ruptured spiral arterioles"
+              },
+              "correct": "D",
+              "explanation": "Because of their high lipid solubility, fatty acids cross the placental membrane by simple diffusion across lipid membranes more slowly than glucose. Facilitated carrier transport moving far more rapidly than glucose reverses the relative transport rates. Primary active transport requiring maternal insulin receptor binding is not how fatty acids cross the placenta. Pinocytotic vesicle fusion restricted to the first eight weeks confuses early trophoblastic nutrition with late-gestation lipid transfer. Paracellular filtration restricted to ruptured spiral arterioles does not occur in normal placentas. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: fatty acids cross the placenta by simple diffusion due to lipid solubility, though more slowly than glucose; ketones and electrolytes (Na+, K+, Cl-) also diffuse readily.",
+              "crossRef": "📎 SDL 20 → Obj 6 — thinning of the cytotrophoblast layer to aid diffusion",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Facilitated carrier transport moving far more rapidly than glucose reverses the relative transport rates.",
+                "B": "Primary active transport requiring maternal insulin receptor binding is not how fatty acids cross the placenta.",
+                "C": "Pinocytotic vesicle fusion restricted to the first eight weeks confuses early trophoblastic nutrition with late-gestation lipid transfer.",
+                "E": "Paracellular filtration restricted to ruptured spiral arterioles does not occur in normal placentas."
+              }
+            },
+            {
+              "id": "sdl21_q25",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the hormonal support of pregnancy, including suppression of menstruation and the transition from corpus luteum to placental hormone production.",
+              "batch": 2,
+              "stem": "A 29-year-old woman at 8 weeks gestation undergoes laparoscopic resection of a torted ovarian cyst that involves the corpus luteum. Postoperatively, her pregnancy continues without bleeding or cramping, and serum progesterone remains stable at 24 ng/mL (reference range, first trimester: 11–44 ng/mL). Transvaginal ultrasound confirms a live intrauterine embryo with normal cardiac activity. From which maternal circulating precursor does the placental syncytiotrophoblast synthesize progesterone independently during the luteal-placental shift?",
+              "choices": {
+                "A": "Fetal adrenal cortisol converted via aldosterone",
+                "B": "Maternal hepatic bile acids converted via bilirubin",
+                "C": "Maternal cholesterol converted via pregnenolone",
+                "D": "Fetal pancreatic insulin converted via somatostatin",
+                "E": "Maternal renal renin converted via angiotensinogen"
+              },
+              "correct": "C",
+              "explanation": "By roughly 6 to 8 weeks, placental syncytiotrophoblast ramps up steroidogenesis to sustain pregnancy independently using maternal cholesterol converted via pregnenolone to produce progesterone. Fetal adrenal cortisol converted via aldosterone is not the biosynthetic pathway for placental progesterone. Maternal hepatic bile acids converted via bilirubin are unrelated to steroid hormone synthesis. Fetal pancreatic insulin converted via somatostatin involves peptide rather than steroid hormones. Maternal renal renin converted via angiotensinogen belongs to the blood pressure axis rather than placental progesterone synthesis. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: during the luteal-placental shift, syncytiotrophoblast synthesizes progesterone directly from maternal cholesterol via pregnenolone.",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental steroidogenesis and fetoplacental estriol unit",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Fetal adrenal cortisol converted via aldosterone is not the biosynthetic pathway for placental progesterone.",
+                "B": "Maternal hepatic bile acids converted via bilirubin are unrelated to steroid hormone synthesis.",
+                "D": "Fetal pancreatic insulin converted via somatostatin involves peptide rather than steroid hormones.",
+                "E": "Maternal renal renin converted via angiotensinogen belongs to the blood pressure axis rather than placental progesterone synthesis."
+              }
+            },
+            {
+              "id": "sdl21_q26",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the hormonal support of pregnancy, including suppression of menstruation and the transition from corpus luteum to placental hormone production.",
+              "batch": 2,
+              "stem": "A 33-year-old woman at 30 weeks gestation undergoes routine third-trimester metabolic evaluation. Fasting plasma glucose is 86 mg/dL (reference range, pregnancy fasting: <95 mg/dL), and a 1-hour postprandial glucose is 134 mg/dL (reference range, pregnancy 1-hour: <140 mg/dL), accompanied by mildly elevated circulating free fatty acids. Her clinician explains that a placental peptide hormone secreted beginning around week 5 alters maternal fuel utilization to ensure steady fetal nutrition. What metabolic action does human placental lactogen exert on the pregnant individual?",
+              "choices": {
+                "A": "Potentiating maternal insulin sensitivity to lower maternal blood glucose",
+                "B": "Antagonizing maternal insulin to preserve glucose for fetal transfer",
+                "C": "Blocking hepatic ketogenesis to prevent maternal fatty acid mobilization",
+                "D": "Stimulating thyroid iodine uptake to accelerate maternal basal metabolism",
+                "E": "Suppressing placental glucose carriers to limit fetal weight gain"
+              },
+              "correct": "B",
+              "explanation": "Human placental lactogen (hPL / hCS) shifts maternal metabolism toward lipolysis and ketone mobilization by antagonizing maternal insulin to preserve glucose for fetal transfer across the placenta. Potentiating maternal insulin sensitivity to lower maternal blood glucose reverses the diabetogenic insulin-antagonizing action of hPL. Blocking hepatic ketogenesis to prevent maternal fatty acid mobilization is opposite to hPL-driven fatty acid and ketone mobilization. Stimulating thyroid iodine uptake to accelerate maternal basal metabolism describes TSH-like activity of hCG rather than hPL. Suppressing placental glucose carriers to limit fetal weight gain contradicts the fetal-nutrient-sparing role of hPL. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.652: human placental lactogen (hPL) induces maternal insulin resistance to preserve glucose for the fetus.",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental steroidogenesis and fetoplacental estriol unit",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Potentiating maternal insulin sensitivity to lower maternal blood glucose reverses the diabetogenic insulin-antagonizing action of hPL.",
+                "C": "Blocking hepatic ketogenesis to prevent maternal fatty acid mobilization is opposite to hPL-driven fatty acid and ketone mobilization.",
+                "D": "Stimulating thyroid iodine uptake to accelerate maternal basal metabolism describes TSH-like activity of hCG rather than hPL.",
+                "E": "Suppressing placental glucose carriers to limit fetal weight gain contradicts the fetal-nutrient-sparing role of hPL."
+              }
+            },
+            {
+              "id": "sdl21_q27",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the hormonal support of pregnancy, including suppression of menstruation and the transition from corpus luteum to placental hormone production.",
+              "batch": 2,
+              "stem": "A 27-year-old woman at 28 weeks gestation has normal fetal growth and normal maternal unconjugated estriol of 5.8 ng/mL (reference range, 28 weeks: 3.0–12.0 ng/mL). Estriol production requires sequential cooperation among the placenta, fetal adrenal cortex, and fetal liver. After fetal adrenal DHEA-sulfate enters the fetal circulation, which enzymatic step does the fetal liver perform before the steroid returns to the placenta?",
+              "choices": {
+                "A": "Aromatization directly into active estradiol",
+                "B": "Cleavage of cholesterol side chain into pregnenolone",
+                "C": "Reduction of testosterone into dihydrotestosterone",
+                "D": "Hepatic sixteen-alpha hydroxylation of the precursor",
+                "E": "Oxidation of progesterone directly into aldosterone"
+              },
+              "correct": "D",
+              "explanation": "In the fetoplacental estriol unit, fetal adrenal DHEA-sulfate travels to the fetal liver for hydroxylation to sixteen-hydroxy DHEA-sulfate, which then returns to the placenta for sulfatase and aromatase conversion into estriol. Aromatization directly into active estradiol occurs in the placenta and ovaries rather than the fetal liver step. Cleavage of cholesterol side chain into pregnenolone happens first in the placenta. Reduction of testosterone into dihydrotestosterone is a 5-alpha-reductase step unrelated to estriol synthesis. Oxidation of progesterone directly into aldosterone occurs in the adrenal zona glomerulosa rather than the fetal liver. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: in the fetoplacental estriol unit, fetal adrenal DHEA-sulfate undergoes 16-hydroxylation in the fetal liver before returning to the placenta for conversion to estriol.",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental steroidogenesis and fetoplacental estriol unit",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Aromatization directly into active estradiol occurs in the placenta and ovaries rather than the fetal liver step.",
+                "B": "Cleavage of cholesterol side chain into pregnenolone happens first in the placenta.",
+                "C": "Reduction of testosterone into dihydrotestosterone is a 5-alpha-reductase step unrelated to estriol synthesis.",
+                "E": "Oxidation of progesterone directly into aldosterone occurs in the adrenal zona glomerulosa rather than the fetal liver."
+              }
+            },
+            {
+              "id": "sdl21_q28",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the effects of estrogen on the pregnant person.",
+              "batch": 2,
+              "stem": "A 25-year-old woman at 24 weeks gestation complains of persistent bilateral nasal stuffiness, sinus fullness, and occasional mild anterior nosebleeds for the past 6 weeks. She is afebrile without purulent discharge, facial pain, or seasonal allergies. Platelet count is 235 x 10^3/uL (reference range: 150–400 x 10^3/uL), and prothrombin time is 11.4 seconds (reference range: 10–13 seconds). Nasal examination shows swollen, hyperemic turbinates without polyps. Which hormonal effect accounts for her upper airway symptoms?",
+              "choices": {
+                "A": "Estrogen-induced mucosal hyperemia and capillary engorgement",
+                "B": "Progesterone-induced atrophy of nasal submucosal mucous glands",
+                "C": "Relaxin-induced necrosis of anterior nasal septal cartilage",
+                "D": "Aldosterone-induced vasoconstriction of turbinate arterioles",
+                "E": "Oxytocin-induced smooth muscle spasm of the paranasal ostia"
+              },
+              "correct": "A",
+              "explanation": "High gestational estrogen causes estrogen-induced mucosal vascularization and capillary engorgement throughout the upper respiratory tract, producing nasal stuffiness, sinus congestion, and epistaxis. Progesterone-induced atrophy of nasal submucosal mucous glands does not occur in pregnancy rhinitis. Relaxin-induced necrosis of anterior nasal septal cartilage is false. Aldosterone-induced vasoconstriction of turbinate arterioles contradicts the hyperemic, engorged mucosa seen on exam. Oxytocin-induced smooth muscle spasm of the paranasal ostia is not a physiologic mechanism. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: elevated estrogen increases upper airway mucosal vascularization and capillary engorgement, causing gestational nasal congestion, sinus stuffiness, and epistaxis.",
+              "crossRef": "📎 SDL 14 → Obj 1 — estrogen receptors and physiologic target tissue responses",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Progesterone-induced atrophy of nasal submucosal mucous glands does not occur in pregnancy rhinitis.",
+                "C": "Relaxin-induced necrosis of anterior nasal septal cartilage is false.",
+                "D": "Aldosterone-induced vasoconstriction of turbinate arterioles contradicts the hyperemic, engorged mucosa seen on exam.",
+                "E": "Oxytocin-induced smooth muscle spasm of the paranasal ostia is not a physiologic mechanism."
+              }
+            },
+            {
+              "id": "sdl21_q29",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the effects of estrogen on the pregnant person.",
+              "batch": 2,
+              "stem": "A 34-year-old woman at 39 weeks gestation presents to labor and delivery with regular painful uterine contractions every 4 minutes and progressive cervical dilation to 4 cm. Vital signs are normal, fetal heart rate tracing is Category I, and maternal white blood cell count is 11.2 x 10^3/uL (reference range, third trimester: 5.9–16.9 x 10^3/uL). Near term, uterine responsiveness shifts toward estrogen relative to progesterone. Which uterine effect of this near-term estrogen predominance helps initiate and sustain labor?",
+              "choices": {
+                "A": "Complete myometrial quiescence and blocked gap junction formation",
+                "B": "Heightened myometrial contractility and prostaglandin release",
+                "C": "Inhibition of local PGE2 and PGF2-alpha production in decidua",
+                "D": "Abrupt thinning and regression of myometrial smooth muscle fibers",
+                "E": "Suppression of cervical ripening and closure of the internal os"
+              },
+              "correct": "B",
+              "explanation": "Near term, heightened uterine sensitivity to estrogen relative to progesterone drives increased myometrial contractility and local prostaglandin synthesis (PGE2 and PGF2-alpha) to promote labor. Complete myometrial quiescence and blocked gap junction formation reflects early progesterone dominance rather than near-term estrogen predominance. Inhibition of local PGE2 and PGF2-alpha production in decidua opposes labor progression. Abrupt thinning and regression of myometrial smooth muscle fibers contradicts gestational uterine hypertrophy. Suppression of cervical ripening and closure of the internal os is opposite to parturition physiology. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: near term, increased uterine sensitivity to estrogen relative to progesterone heightens myometrial contractility and stimulates local PGE2 and PGF2-alpha synthesis.",
+              "crossRef": "📎 SDL 14 → Obj 1 — estrogen receptors and physiologic target tissue responses",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Complete myometrial quiescence and blocked gap junction formation reflects early progesterone dominance rather than near-term estrogen predominance.",
+                "C": "Inhibition of local PGE2 and PGF2-alpha production in decidua opposes labor progression.",
+                "D": "Abrupt thinning and regression of myometrial smooth muscle fibers contradicts gestational uterine hypertrophy.",
+                "E": "Suppression of cervical ripening and closure of the internal os is opposite to parturition physiology."
+              }
+            },
+            {
+              "id": "sdl21_q30",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Discuss the effects of estrogen on the pregnant person.",
+              "batch": 2,
+              "stem": "A 30-year-old woman at 32 weeks gestation undergoes brain MRI for evaluation of new tension-type headaches. Visual fields are full to confrontation, and imaging shows symmetric, homogeneous enlargement of the anterior pituitary gland without focal adenoma or optic chiasm compression. Serum prolactin is 185 ng/mL (reference range, third trimester: 100–400 ng/mL). Which gestational action of estrogen explains this normal pituitary finding?",
+              "choices": {
+                "A": "Triggering hemorrhagic infarction of the posterior pituitary lobe",
+                "B": "Inducing gonadotroph hyperplasia with surging FSH and LH levels",
+                "C": "Suppressing lactotroph proliferation and lowering serum prolactin",
+                "D": "Replacing anterior pituitary parenchyma with fibrous scar tissue",
+                "E": "Stimulating lactotroph hyperplasia and prolactin release"
+              },
+              "correct": "E",
+              "explanation": "High gestational estrogen acts on the anterior pituitary by stimulating lactotroph hyperplasia and prolactin release, producing roughly 50% physiologic anterior pituitary hypertrophy. Triggering hemorrhagic infarction of the posterior pituitary lobe is unrelated to normal gestational enlargement. Inducing gonadotroph hyperplasia with surging FSH and LH levels does not occur because gonadotropins stay suppressed. Suppressing lactotroph proliferation and lowering serum prolactin contradicts the markedly elevated gestational prolactin. Replacing anterior pituitary parenchyma with fibrous scar tissue describes chronic scarring rather than physiologic hypertrophy. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: estrogen stimulates maternal prolactin secretion and physiologic anterior pituitary enlargement (~50%) during pregnancy.",
+              "crossRef": "📎 SDL 14 → Obj 1 — estrogen receptors and physiologic target tissue responses",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Triggering hemorrhagic infarction of the posterior pituitary lobe is unrelated to normal gestational enlargement.",
+                "B": "Inducing gonadotroph hyperplasia with surging FSH and LH levels does not occur because gonadotropins stay suppressed.",
+                "C": "Suppressing lactotroph proliferation and lowering serum prolactin contradicts the markedly elevated gestational prolactin.",
+                "D": "Replacing anterior pituitary parenchyma with fibrous scar tissue describes chronic scarring rather than physiologic hypertrophy."
+              }
+            },
+            {
+              "id": "sdl21_q31",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the cardiac changes in pregnancy including cardiac output, heart rate, stroke volume, and blood pressure during pregnancy, including normal changes in heart sounds and murmurs.",
+              "batch": 2,
+              "stem": "A 28-year-old woman at 26 weeks gestation comes for a routine prenatal checkup and feels well without dyspnea, chest pain, or syncope. Blood pressure is 106/64 mm Hg, heart rate is 90/min, and hemoglobin is 11.2 g/dL (reference range, second trimester: 10.5–14.0 g/dL). Cardiac auscultation reveals a soft grade 2/6 midsystolic ejection murmur at the left upper sternal border that does not radiate, accompanied by a normal S2. What is the most appropriate interpretation and next step?",
+              "choices": {
+                "A": "Severe calcific aortic stenosis requiring urgent valve replacement",
+                "B": "Acute bacterial endocarditis requiring intravenous vancomycin therapy",
+                "C": "Benign gestational systolic flow sound needing no workup",
+                "D": "Congenital ventricular septal defect requiring cardiac catheterization",
+                "E": "Peripartum dilated cardiomyopathy requiring immediate loop diuretics"
+              },
+              "correct": "C",
+              "explanation": "Higher blood volume and cardiac output commonly produce a soft (2/6 or less), nonradiating midsystolic ejection murmur at the left upper sternal border with a normal S2, identifying a benign systolic flow murmur requiring no further workup that fades after delivery. Severe calcific aortic stenosis requiring urgent valve replacement causes a harsh radiating murmur and diminished S2. Acute bacterial endocarditis requiring intravenous vancomycin therapy presents with fever and systemic illness. Congenital ventricular septal defect requiring cardiac catheterization produces a harsh holosystolic murmur at the left lower sternal border. Peripartum dilated cardiomyopathy requiring immediate loop diuretics presents with heart failure symptoms rather than an asymptomatic visit. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: a soft (<=2/6), nonradiating midsystolic ejection murmur at the left upper sternal border with a normal S2 is a normal gestational flow murmur requiring no workup.",
+              "crossRef": "📎 SDL 20 → Obj 4 — maternal decidua basalis and vascular remodeling",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Severe calcific aortic stenosis requiring urgent valve replacement causes a harsh radiating murmur and diminished S2.",
+                "B": "Acute bacterial endocarditis requiring intravenous vancomycin therapy presents with fever and systemic illness.",
+                "D": "Congenital ventricular septal defect requiring cardiac catheterization produces a harsh holosystolic murmur at the left lower sternal border.",
+                "E": "Peripartum dilated cardiomyopathy requiring immediate loop diuretics presents with heart failure symptoms rather than an asymptomatic visit."
+              }
+            },
+            {
+              "id": "sdl21_q32",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the cardiac changes in pregnancy including cardiac output, heart rate, stroke volume, and blood pressure during pregnancy, including normal changes in heart sounds and murmurs.",
+              "batch": 2,
+              "stem": "A 32-year-old woman at 37 weeks gestation is examined during a routine third-trimester visit. Blood pressure is 112/70 mm Hg, heart rate is 88/min, and oxygen saturation is 99% on room air (reference range: 95%–100%). Auscultation over the anterior chest wall at the third intercostal space reveals a continuous systolic-diastolic murmur overlying the breast tissue that disappears completely when the clinician presses firmly with the stethoscope diaphragm or has the patient sit upright. Which normal gestational finding explains this sound?",
+              "choices": {
+                "A": "Physiologic mammary souffle from engorged arterial flow",
+                "B": "Patent ductus arteriosus from reopened fetal vascular shunting",
+                "C": "Mitral valve regurgitation from acute papillary muscle rupture",
+                "D": "Aortic root dissection from hypertensive medial wall tearing",
+                "E": "Tricuspid valve stenosis from rheumatic leaflet commissural fusion"
+              },
+              "correct": "A",
+              "explanation": "A continuous or systolic-diastolic murmur heard over the breasts at the second to fourth intercostal space in late pregnancy or lactation that vanishes with firm stethoscope pressure or upright posture is a mammary souffle from increased blood flow in breast arteries, a benign finding needing no workup. Patent ductus arteriosus from reopened fetal vascular shunting does not disappear with local diaphragm pressure over the breast. Mitral valve regurgitation from acute papillary muscle rupture causes severe cardiogenic shock and an apical holosystolic murmur. Aortic root dissection from hypertensive medial wall tearing causes tearing chest pain and pulse deficits. Tricuspid valve stenosis from rheumatic leaflet commissural fusion causes a low-pitched diastolic rumble unaffected by breast compression. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: a mammary souffle is a normal continuous murmur over the 2nd–4th ICS in late pregnancy/lactation that disappears with firm stethoscope pressure or sitting upright.",
+              "crossRef": "📎 SDL 20 → Obj 4 — maternal decidua basalis and vascular remodeling",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Patent ductus arteriosus from reopened fetal vascular shunting does not disappear with local diaphragm pressure over the breast.",
+                "C": "Mitral valve regurgitation from acute papillary muscle rupture causes severe cardiogenic shock and an apical holosystolic murmur.",
+                "D": "Aortic root dissection from hypertensive medial wall tearing causes tearing chest pain and pulse deficits.",
+                "E": "Tricuspid valve stenosis from rheumatic leaflet commissural fusion causes a low-pitched diastolic rumble unaffected by breast compression."
+              }
+            },
+            {
+              "id": "sdl21_q33",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the cardiac changes in pregnancy including cardiac output, heart rate, stroke volume, and blood pressure during pregnancy, including normal changes in heart sounds and murmurs.",
+              "batch": 2,
+              "stem": "A 23-year-old woman at 30 weeks gestation undergoes routine cardiovascular examination. Blood pressure is 108/66 mm Hg, heart rate is 86/min, and serum BNP is 18 pg/mL (reference range: <100 pg/mL). Palpation locates the point of maximum impulse slightly superior and lateral to the midclavicular line, and auscultation demonstrates a physiologic third heart sound alongside a clearly split first heart sound. What accounts for the split S1 and leftward shift of the apical impulse?",
+              "choices": {
+                "A": "Delayed pulmonic valve closure and right ventricular infarction",
+                "B": "Premature aortic valve closure and massive pericardial effusion",
+                "C": "Complete left bundle branch block and concentric aortic stenosis",
+                "D": "Calcific mitral annular stenosis and severe left atrial dilation",
+                "E": "Earlier mitral than tricuspid closure and diaphragmatic lift"
+              },
+              "correct": "E",
+              "explanation": "In the high-volume gestational state, a physiologic S3 and split S1 arise from earlier mitral than tricuspid closure and upward diaphragmatic elevation shifting the heart upward and moving the PMI slightly leftward. Delayed pulmonic valve closure and right ventricular infarction would widen S2 splitting rather than causing a normal split S1. Premature aortic valve closure and massive pericardial effusion would muffle heart sounds rather than clarify S1 splitting. Complete left bundle branch block and concentric aortic stenosis are pathologic findings absent in normal gestation. Calcific mitral annular stenosis and severe left atrial dilation do not explain normal gestational exam findings. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: normal pregnancy commonly produces a physiologic S3, a split S1 (earlier mitral than tricuspid closure), and an upward/leftward PMI shift from diaphragmatic elevation.",
+              "crossRef": "📎 SDL 20 → Obj 4 — maternal decidua basalis and vascular remodeling",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Delayed pulmonic valve closure and right ventricular infarction would widen S2 splitting rather than causing a normal split S1.",
+                "B": "Premature aortic valve closure and massive pericardial effusion would muffle heart sounds rather than clarify S1 splitting.",
+                "C": "Complete left bundle branch block and concentric aortic stenosis are pathologic findings absent in normal gestation.",
+                "D": "Calcific mitral annular stenosis and severe left atrial dilation do not explain normal gestational exam findings."
+              }
+            },
+            {
+              "id": "sdl21_q34",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe renal physiologic changes during pregnancy.",
+              "batch": 2,
+              "stem": "A 22-year-old woman at 28 weeks gestation has routine laboratory work obtained during a prenatal visit. Blood pressure is 110/68 mm Hg, and urinalysis shows no protein or glucose. Serum creatinine is 0.5 mg/dL (reference range, pregnancy: 0.4–0.8 mg/dL), and serum blood urea nitrogen is 7 mg/dL (reference range, pregnancy: 3–11 mg/dL), both notably lower than her pre-pregnancy baseline values. Which renal adaptation directly accounts for these lower baseline serum values?",
+              "choices": {
+                "A": "Severe hepatic synthetic failure halting endogenous urea production",
+                "B": "Markedly elevated glomerular filtration increasing clearance",
+                "C": "Profound maternal skeletal muscle wasting eliminating creatinine release",
+                "D": "Renal tubular secretion pumping plasma urea directly into lymphatics",
+                "E": "Complete cessation of maternal dietary protein absorption in the gut"
+              },
+              "correct": "B",
+              "explanation": "Because glomerular filtration rate increases by up to 50% during normal gestation, marked elevation in glomerular filtration rate increasing solute clearance lowers baseline serum BUN and creatinine below nonpregnant reference values. Severe hepatic synthetic failure halting endogenous urea production is pathologic and absent in healthy pregnancy. Profound maternal skeletal muscle wasting eliminating creatinine release does not occur in healthy gestation. Renal tubular secretion pumping plasma urea directly into lymphatics is physiologically inaccurate. Complete cessation of maternal dietary protein absorption in the gut does not happen. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 5).",
+              "boardPrep": "Guyton and Hall Ch. 83 (p. 23): glomerular filtration rate increases up to 50% during normal pregnancy. First Aid 2025 p.651: GFR rises while BUN and creatinine fall.",
+              "crossRef": "📎 SDL 20 → Obj 5 — maternal placental perfusion and vascular adaptations",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Severe hepatic synthetic failure halting endogenous urea production is pathologic and absent in healthy pregnancy.",
+                "C": "Profound maternal skeletal muscle wasting eliminating creatinine release does not occur in healthy gestation.",
+                "D": "Renal tubular secretion pumping plasma urea directly into lymphatics is physiologically inaccurate.",
+                "E": "Complete cessation of maternal dietary protein absorption in the gut does not happen."
+              }
+            },
+            {
+              "id": "sdl21_q35",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe renal physiologic changes during pregnancy.",
+              "batch": 2,
+              "stem": "A 35-year-old woman at 20 weeks gestation participates in a clinical physiology study measuring renal sodium handling during normal pregnancy. Blood pressure is 108/68 mm Hg, serum potassium is 4.0 mEq/L (reference range: 3.5–5.0 mEq/L), and serum sodium is 136 mEq/L (reference range, pregnancy: 135–140 mEq/L). Plasma renin activity and serum aldosterone are both substantially elevated above nonpregnant reference levels despite expanded blood volume. Which hormonal interaction helps trigger this compensatory aldosterone elevation?",
+              "choices": {
+                "A": "Estrogen destroying adrenal zona glomerulosa cells",
+                "B": "Relaxin blocking renin release from juxtaglomerular cells",
+                "C": "Oxytocin stimulating proximal tubular potassium wasting",
+                "D": "Prolactin directly inhibiting hepatic angiotensinogen output",
+                "E": "Progesterone competition at mineralocorticoid receptors"
+              },
+              "correct": "E",
+              "explanation": "During normal pregnancy, RAAS activation and compensatory aldosterone elevation are driven in part by progesterone antagonism at mineralocorticoid receptors, supporting increased tubular reabsorption balanced by elevated filtration. Estrogen destroying adrenal zona glomerulosa cells would lower rather than raise aldosterone. Relaxin blocking renin release from juxtaglomerular cells contradicts elevated plasma renin activity. Oxytocin stimulating proximal tubular potassium wasting does not drive gestational aldosterone elevation. Prolactin directly inhibiting hepatic angiotensinogen output is opposite to gestational RAAS activation. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: progesterone competes with aldosterone at renal mineralocorticoid receptors, contributing to compensatory RAAS and aldosterone elevation during pregnancy.",
+              "crossRef": "📎 SDL 20 → Obj 5 — maternal placental perfusion and vascular adaptations",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Estrogen destroying adrenal zona glomerulosa cells would lower rather than raise aldosterone.",
+                "B": "Relaxin blocking renin release from juxtaglomerular cells contradicts elevated plasma renin activity.",
+                "C": "Oxytocin stimulating proximal tubular potassium wasting does not drive gestational aldosterone elevation.",
+                "D": "Prolactin directly inhibiting hepatic angiotensinogen output is opposite to gestational RAAS activation."
+              }
+            },
+            {
+              "id": "sdl21_q36",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe renal physiologic changes during pregnancy.",
+              "batch": 2,
+              "stem": "A 21-year-old woman at 11 weeks gestation reports voiding small to moderate volumes frequently throughout the day without dysuria, urgency, suprapubic pain, or fever. Vital signs are normal, and physical examination reveals no costovertebral angle tenderness. Urinalysis is negative for leukocyte esterase, nitrites, blood, and glucose, with a specific gravity of 1.014 (reference range: 1.005–1.030). What physiologic combination explains her urinary frequency?",
+              "choices": {
+                "A": "Increased urine formation with mechanical bladder compression",
+                "B": "Severe osmotic diuresis caused by complete renal glycosuria",
+                "C": "Central diabetes insipidus from posterior pituitary ADH deficiency",
+                "D": "Acute neurogenic detrusor hyperreflexia from lumbar disc compression",
+                "E": "Bilateral renal tubular necrosis impairing medullary concentration"
+              },
+              "correct": "A",
+              "explanation": "Normal pregnancy produces slightly higher urine formation with uterine compression of the bladder—reflecting increased fluid intake, excretory load, and filtration alongside mechanical pelvic crowding—causing benign urinary frequency. Severe osmotic diuresis caused by complete renal glycosuria is ruled out by negative urine glucose. Central diabetes insipidus from posterior pituitary ADH deficiency causes massive dilute polyuria rather than normal specific gravity. Acute neurogenic detrusor hyperreflexia from lumbar disc compression is a neurologic disorder rather than normal early gestation. Bilateral renal tubular necrosis impairing medullary concentration is a severe acute kidney injury absent here. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: urinary frequency in normal pregnancy results from slightly increased urine formation combined with mechanical bladder compression by the enlarging uterus.",
+              "crossRef": "📎 SDL 20 → Obj 5 — maternal placental perfusion and vascular adaptations",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Severe osmotic diuresis caused by complete renal glycosuria is ruled out by negative urine glucose.",
+                "C": "Central diabetes insipidus from posterior pituitary ADH deficiency causes massive dilute polyuria rather than normal specific gravity.",
+                "D": "Acute neurogenic detrusor hyperreflexia from lumbar disc compression is a neurologic disorder rather than normal early gestation.",
+                "E": "Bilateral renal tubular necrosis impairing medullary concentration is a severe acute kidney injury absent here."
+              }
+            },
+            {
+              "id": "sdl21_q37",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Explain respiratory changes during pregnancy and components that do not change during pregnancy.",
+              "batch": 2,
+              "stem": "A 36-year-old woman at 33 weeks gestation notices mild awareness of breathing while climbing stairs, without wheezing, chest pain, or cough. Oxygen saturation is 99% on room air (reference range: 95%–100%), and pulmonary examination is clear bilaterally. Arterial blood gas shows pH 7.44 (reference range, pregnancy: 7.40–7.45), PaCO2 30 mm Hg (reference range, pregnancy: 27–32 mm Hg), and bicarbonate 20 mEq/L (reference range, pregnancy: 18–22 mEq/L). Which ventilatory volume shift primarily drives her ~50% increase in alveolar ventilation?",
+              "choices": {
+                "A": "Marked rise in residual volume expanding functional capacity",
+                "B": "Doubling of vital capacity through diaphragmatic descent",
+                "C": "Sharp drop in anatomic dead space via bronchial constriction",
+                "D": "Marked expansion of resting tidal volume each breath",
+                "E": "Loss of chest wall elastic recoil preventing passive exhalation"
+              },
+              "correct": "D",
+              "explanation": "To meet the ~20% rise in oxygen consumption and facilitate placental carbon dioxide unloading, central respiratory stimulation drives a marked expansion of resting tidal volume, raising alveolar ventilation by roughly 50%. Marked rise in residual volume expanding functional capacity is false because residual volume and functional residual capacity decrease. Doubling of vital capacity through diaphragmatic descent is wrong because vital capacity stays unchanged and the diaphragm elevates. Sharp drop in anatomic dead space via bronchial constriction is not the mechanism. Loss of chest wall elastic recoil preventing passive exhalation describes emphysema rather than normal pregnancy. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 6).",
+              "boardPrep": "Costanzo Physiology Ch. 10: alveolar ventilation increases during pregnancy, primarily due to increased tidal volume. Guyton and Hall Ch. 83 (p. 23): minute ventilation increases by about 50%.",
+              "crossRef": "📎 SDL 20 → Obj 6 — transplacental gas exchange across tertiary villi",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Marked rise in residual volume expanding functional capacity is false because residual volume and functional residual capacity decrease.",
+                "B": "Doubling of vital capacity through diaphragmatic descent is wrong because vital capacity stays unchanged and the diaphragm elevates.",
+                "C": "Sharp drop in anatomic dead space via bronchial constriction is not the mechanism.",
+                "E": "Loss of chest wall elastic recoil preventing passive exhalation describes emphysema rather than normal pregnancy."
+              }
+            },
+            {
+              "id": "sdl21_q38",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Explain respiratory changes during pregnancy and components that do not change during pregnancy.",
+              "batch": 2,
+              "stem": "A 37-year-old woman at 34 weeks gestation is evaluated for normal third-trimester chest wall mechanics. Although the gravid uterus elevates abdominal contents against the diaphragm and reduces total diaphragmatic excursion, her vital capacity remains 3.6 L (reference range, adult female: 3.1–4.0 L). Physical examination reveals a widened subcostal angle and expanded lower rib cage circumference. Which mechanical thoracic adaptation compensates for the elevated diaphragm?",
+              "choices": {
+                "A": "Progesterone relaxing thoracic ligaments to widen the thorax",
+                "B": "Estrogen fusing costovertebral joints to immobilize the upper thorax",
+                "C": "Relaxin weakening intercostal muscles to narrow thoracic circumference",
+                "D": "Oxytocin contracting abdominal wall muscles to depress the diaphragm",
+                "E": "Aldosterone expanding pleural fluid volume to elevate lung compliance"
+              },
+              "correct": "A",
+              "explanation": "As the enlarging uterus restricts diaphragmatic excursion, progesterone relaxing thoracic ligaments to widen rib cage diameters increases both the transverse (\"bucket handle\") and anteroposterior thoracic dimensions, preserving vital capacity. Estrogen fusing costovertebral joints to immobilize the upper thorax would restrict rather than aid ventilation. Relaxin weakening intercostal muscles to narrow thoracic circumference opposes the observed rib cage flaring. Oxytocin contracting abdominal wall muscles to depress the diaphragm does not occur. Aldosterone expanding pleural fluid volume to elevate lung compliance is physiologically incorrect. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: progesterone relaxes thoracic ligaments, widening transverse and anteroposterior rib cage diameters to compensate for upward diaphragmatic elevation.",
+              "crossRef": "📎 SDL 20 → Obj 6 — transplacental gas exchange across tertiary villi",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Estrogen fusing costovertebral joints to immobilize the upper thorax would restrict rather than aid ventilation.",
+                "C": "Relaxin weakening intercostal muscles to narrow thoracic circumference opposes the observed rib cage flaring.",
+                "D": "Oxytocin contracting abdominal wall muscles to depress the diaphragm does not occur.",
+                "E": "Aldosterone expanding pleural fluid volume to elevate lung compliance is physiologically incorrect."
+              }
+            },
+            {
+              "id": "sdl21_q39",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Explain respiratory changes during pregnancy and components that do not change during pregnancy.",
+              "batch": 2,
+              "stem": "A 38-year-old woman with mild intermittent asthma comes for prenatal pulmonary follow-up at 31 weeks gestation. She has no wheezing or nocturnal symptoms, and office testing shows an FEV1-to-FVC ratio of 82% (reference range: >=70%) and a normal peak flow reading matching her pre-pregnancy personal best. She asks whether gestational respiratory adaptations invalidate her home asthma monitoring readings. Which pulmonary metrics remain unchanged in normal pregnancy and therefore stay reliable for monitoring?",
+              "choices": {
+                "A": "Expiratory reserve volume and residual lung volume",
+                "B": "Alveolar carbon dioxide tension and minute ventilation",
+                "C": "Peak expiratory flow and static lung compliance",
+                "D": "Functional residual capacity and resting oxygen uptake",
+                "E": "Arterial bicarbonate level and resting tidal volume"
+              },
+              "correct": "C",
+              "explanation": "Because peak expiratory flow and static lung compliance remain unchanged during normal gestation, peak flow monitoring stays accurate for asthma management in pregnancy. Expiratory reserve volume and residual lung volume both decline as the diaphragm elevates. Alveolar carbon dioxide tension and minute ventilation shift markedly during normal gestation. Functional residual capacity and resting oxygen uptake both change significantly in pregnancy. Arterial bicarbonate level and resting tidal volume both adjust to chronic gestational hyperventilation. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: peak expiratory flow and lung compliance do not change during normal pregnancy, keeping peak flow measurements valid for asthma monitoring.",
+              "crossRef": "📎 SDL 20 → Obj 6 — transplacental gas exchange across tertiary villi",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Expiratory reserve volume and residual lung volume both decline as the diaphragm elevates.",
+                "B": "Alveolar carbon dioxide tension and minute ventilation shift markedly during normal gestation.",
+                "D": "Functional residual capacity and resting oxygen uptake both change significantly in pregnancy.",
+                "E": "Arterial bicarbonate level and resting tidal volume both adjust to chronic gestational hyperventilation."
+              }
+            },
+            {
+              "id": "sdl21_q40",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Describe the diagnosis of preeclampsia and effects it has on the pregnant individual's blood pressure, and effects it may have on urine protein levels, kidney function and fluid retention.",
+              "batch": 2,
+              "stem": "A 20-year-old primigravida at 34 weeks gestation presents with severe frontal headache, blurred vision, and rapid weight gain with peripheral edema. Blood pressure is 156/98 mm Hg on two readings, and urine dipstick shows 3+ protein. Serum creatinine has risen to 1.3 mg/dL (reference range, pregnancy: 0.4–0.8 mg/dL) from her normal early-pregnancy baseline. How does this disorder alter maternal kidney perfusion and filtration compared with normal gestation?",
+              "choices": {
+                "A": "Decreasing renal blood flow and GFR via arteriolar vasospasm",
+                "B": "Increasing renal blood flow and GFR via excess nitric oxide release",
+                "C": "Preserving elevated GFR while selectively halting tubular sodium uptake",
+                "D": "Expanding afferent arteriolar diameter to double glomerular filtration",
+                "E": "Increasing urinary sodium excretion to prevent maternal fluid retention"
+              },
+              "correct": "A",
+              "explanation": "In direct contrast to normal pregnancy, preeclampsia drives widespread endothelial injury and vasospasm, decreasing renal blood flow and GFR via renal arteriolar vasospasm, which elevates serum creatinine, causes salt and water retention, and risks acute kidney injury. Increasing renal blood flow and GFR via excess nitric oxide release describes normal pregnancy rather than preeclampsia. Preserving elevated GFR while selectively halting tubular sodium uptake contradicts both the rising creatinine and rapid edema. Expanding afferent arteriolar diameter to double glomerular filtration reverses preeclamptic renal vasospasm. Increasing urinary sodium excretion to prevent maternal fluid retention is opposite to preeclamptic fluid retention. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: unlike normal pregnancy, preeclampsia causes renal arteriolar vasospasm and endothelial injury that reduce renal blood flow and GFR, promoting salt/water retention and acute renal failure.",
+              "crossRef": "📎 SDL 20 → Obj 7 — trophoblastic invasion and abnormal placentation",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Increasing renal blood flow and GFR via excess nitric oxide release describes normal pregnancy rather than preeclampsia.",
+                "C": "Preserving elevated GFR while selectively halting tubular sodium uptake contradicts both the rising creatinine and rapid edema.",
+                "D": "Expanding afferent arteriolar diameter to double glomerular filtration reverses preeclamptic renal vasospasm.",
+                "E": "Increasing urinary sodium excretion to prevent maternal fluid retention is opposite to preeclamptic fluid retention."
+              }
+            },
+            {
+              "id": "sdl21_q41",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Describe the diagnosis of preeclampsia and effects it has on the pregnant individual's blood pressure, and effects it may have on urine protein levels, kidney function and fluid retention.",
+              "batch": 2,
+              "stem": "A 39-year-old primigravida at 35 weeks gestation presents with new-onset blood pressure of 152/96 mm Hg and heavy proteinuria of 2,600 mg/24 h (reference range: <300 mg/24 h). Serum albumin is 2.7 g/dL (reference range: 3.5–5.0 g/dL), and she has marked bilateral lower-extremity pitting edema. Renal histopathology in severe preeclampsia demonstrates swollen glomerular capillary walls with narrowed lumens. Which glomerular abnormality accounts for her heavy proteinuria?",
+              "choices": {
+                "A": "Linear IgG autoantibodies attacking alveolar and glomerular collagen",
+                "B": "Diffuse mesangial IgA deposition triggered by upper airway infection",
+                "C": "Glomerular endothelial injury with basement membrane deposits",
+                "D": "Amyloid fibril infiltration staining apple-green under polarized light",
+                "E": "Proximal tubular brush-border necrosis without glomerular capillary injury"
+              },
+              "correct": "C",
+              "explanation": "In preeclampsia, increased vascular permeability and glomerular endothelial injury with thickened tufts and basement membrane deposits allow large amounts of protein to leak into the urine. Linear IgG autoantibodies attacking alveolar and glomerular collagen describes Goodpasture syndrome rather than preeclampsia. Diffuse mesangial IgA deposition triggered by upper airway infection describes IgA nephropathy. Amyloid fibril infiltration staining apple-green under polarized light describes renal amyloidosis. Proximal tubular brush-border necrosis without glomerular capillary injury causes acute tubular necrosis rather than heavy glomerular proteinuria. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: preeclampsia causes glomerular endothelial injury, thickened glomerular tufts, and basement membrane protein deposits, leading to heavy proteinuria.",
+              "crossRef": "📎 SDL 20 → Obj 7 — trophoblastic invasion and abnormal placentation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Linear IgG autoantibodies attacking alveolar and glomerular collagen describes Goodpasture syndrome rather than preeclampsia.",
+                "B": "Diffuse mesangial IgA deposition triggered by upper airway infection describes IgA nephropathy.",
+                "D": "Amyloid fibril infiltration staining apple-green under polarized light describes renal amyloidosis.",
+                "E": "Proximal tubular brush-border necrosis without glomerular capillary injury causes acute tubular necrosis rather than heavy glomerular proteinuria."
+              }
+            },
+            {
+              "id": "sdl21_q42",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Describe the diagnosis of preeclampsia and effects it has on the pregnant individual's blood pressure, and effects it may have on urine protein levels, kidney function and fluid retention.",
+              "batch": 2,
+              "stem": "A 40-year-old primigravida at 36 weeks gestation with preeclampsia develops acute right upper quadrant abdominal pain, nausea, and malaise. Blood pressure is 162/104 mm Hg. Laboratory testing shows hemoglobin of 9.2 g/dL (reference range, third trimester: 11.0–14.0 g/dL) with schistocytes on peripheral smear, AST of 248 U/L (reference range: 10–40 U/L), ALT of 215 U/L (reference range: 7–56 U/L), and platelets of 64 x 10^3/uL (reference range: 150–400 x 10^3/uL). Which life-threatening complication of preeclampsia has developed?",
+              "choices": {
+                "A": "Isolated gestational hypertension without systemic end-organ injury",
+                "B": "Eclampsia defined by generalized tonic-clonic maternal seizures",
+                "C": "Physiologic third-trimester anemia with benign gestational thrombocytopenia",
+                "D": "HELLP syndrome with microangiopathic hemolysis and low platelets",
+                "E": "Intrahepatic cholestasis presenting with pruritus and normal platelets"
+              },
+              "correct": "D",
+              "explanation": "Microangiopathic hemolysis with schistocytes, markedly elevated transaminases, and thrombocytopenia in a patient with preeclampsia confirm HELLP syndrome complicating severe preeclampsia, which occurs in roughly 10% of cases and requires urgent obstetric intervention. Isolated gestational hypertension without systemic end-organ injury lacks proteinuria and hepatic-hematologic dysfunction. Eclampsia defined by generalized tonic-clonic maternal seizures requires seizure activity not present here. Physiologic third-trimester anemia with benign gestational thrombocytopenia does not cause schistocytes or marked transaminitis. Intrahepatic cholestasis presenting with pruritus and normal platelets does not produce hemolysis or severe thrombocytopenia. Sources: OB/GYN Exam 2 SDL 21 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.660: HELLP syndrome (Hemolysis, Elevated Liver enzymes, Low Platelets) is a severe thrombotic microangiopathy complicating preeclampsia that requires urgent obstetric intervention.",
+              "crossRef": "📎 SDL 20 → Obj 7 — trophoblastic invasion and abnormal placentation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Isolated gestational hypertension without systemic end-organ injury lacks proteinuria and hepatic-hematologic dysfunction.",
+                "B": "Eclampsia defined by generalized tonic-clonic maternal seizures requires seizure activity not present here.",
+                "C": "Physiologic third-trimester anemia with benign gestational thrombocytopenia does not cause schistocytes or marked transaminitis.",
+                "E": "Intrahepatic cholestasis presenting with pruritus and normal platelets does not produce hemolysis or severe thrombocytopenia."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 22,
           "title": "SDL 22 — Pregnancy Physiology 2",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl22_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the role of human placental lactogen (called human chorionic somatomammotropin in Guyton) in insulin resistance during pregnancy and glucose availability to the fetus.",
+              "batch": 1,
+              "stem": "A 24-year-old woman at 26 weeks gestation asks how the fetus uses the fatty acids and ketones that cross the placenta. Besides serving as fetal fuel, what does the fetus do with these fatty acids and ketones?",
+              "choices": {
+                "A": "Stores them for use in the early neonatal period",
+                "B": "Converts them into glycogen for storage in fetal muscle",
+                "C": "Excretes them unchanged into the amniotic fluid",
+                "D": "Uses them to synthesize fetal hemoglobin chains",
+                "E": "Converts them into fetal thyroid hormone precursors"
+              },
+              "correct": "A",
+              "explanation": "The fetus also uses fatty acids and ketones and stores them for use in the early neonatal period. Converts them into glycogen for storage in fetal muscle is not the fate described for these fuels. Excretes them unchanged into the amniotic fluid does not describe fetal handling of these fuels. Uses them to synthesize fetal hemoglobin chains is not a role of fatty acids and ketones. Converts them into fetal thyroid hormone precursors is not described. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: the fetus uses fatty acids and ketones and stores them for the early neonatal period.",
+              "crossRef": "📎 SDL 21 → Obj 2 — placental peptide hormones supporting pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Converts them into glycogen for storage in fetal muscle is not the fate described for these fuels.",
+                "C": "Excretes them unchanged into the amniotic fluid does not describe fetal handling of these fuels.",
+                "D": "Uses them to synthesize fetal hemoglobin chains is not a role of fatty acids and ketones.",
+                "E": "Converts them into fetal thyroid hormone precursors is not described."
+              }
+            },
+            {
+              "id": "sdl22_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the role of human placental lactogen (called human chorionic somatomammotropin in Guyton) in insulin resistance during pregnancy and glucose availability to the fetus.",
+              "batch": 1,
+              "stem": "A 27-year-old woman at 28 weeks gestation reviews placental hormones in a prenatal class. Human placental lactogen is structurally related to which pair of pituitary hormones?",
+              "choices": {
+                "A": "Thyrotropin and corticotropin",
+                "B": "Gonadotropic hormones LH and FSH",
+                "C": "Growth hormone and prolactin",
+                "D": "Vasopressin and oxytocin",
+                "E": "Melanotropin and beta-endorphin"
+              },
+              "correct": "C",
+              "explanation": "Human placental lactogen is structurally related to growth hormone and prolactin, which fits its metabolic and lactogenic roles. Thyrotropin and corticotropin are pituitary hormones with different structures from placental lactogen. Gonadotropic hormones LH and FSH share an alpha subunit with other glycoprotein hormones and are not structurally related to placental lactogen. Vasopressin and oxytocin are posterior pituitary peptides unrelated in structure to placental lactogen. Melanotropin and beta-endorphin derive from pro-opiomelanocortin and differ structurally from placental lactogen. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: human placental lactogen is a syncytiotrophoblast peptide structurally related to growth hormone and prolactin.",
+              "crossRef": "📎 SDL 21 → Obj 2 — placental peptide hormones supporting pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Thyrotropin and corticotropin are pituitary hormones with different structures from placental lactogen.",
+                "B": "Gonadotropic hormones LH and FSH share an alpha subunit with other glycoprotein hormones and are not structurally related to placental lactogen.",
+                "D": "Vasopressin and oxytocin are posterior pituitary peptides unrelated in structure to placental lactogen.",
+                "E": "Melanotropin and beta-endorphin derive from pro-opiomelanocortin and differ structurally from placental lactogen."
+              }
+            },
+            {
+              "id": "sdl22_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the role of human placental lactogen (called human chorionic somatomammotropin in Guyton) in insulin resistance during pregnancy and glucose availability to the fetus.",
+              "batch": 1,
+              "stem": "A 30-year-old woman at 30 weeks gestation asks about changes in her energy metabolism late in pregnancy. Which combination of fuels does human placental lactogen make available to her tissues?",
+              "choices": {
+                "A": "Glycogen released from maternal skeletal muscle with breakdown to glucose",
+                "B": "Free fatty acids from adipose stores with conversion to ketones in the liver",
+                "C": "Amino acids released by breakdown of uterine muscle with oxidation for energy",
+                "D": "Lactate generated by anaerobic placental glycolysis with release to the mother",
+                "E": "Cholesterol esters released from hepatic stores with use for steroid synthesis"
+              },
+              "correct": "B",
+              "explanation": "Human placental lactogen promotes the release of free fatty acids from adipose stores, and the maternal liver converts some of these fatty acids into ketones. Glycogen released from maternal skeletal muscle with breakdown to glucose is not the alternative fuel described for this hormone. Amino acids released by breakdown of uterine muscle with oxidation for energy do not supply maternal energy in normal pregnancy. Lactate generated by anaerobic placental glycolysis with release to the mother is not the mobilized maternal fuel. Cholesterol esters released from hepatic stores with use for steroid synthesis are used for steroid synthesis rather than maternal energy. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.651: pregnancy increases insulin resistance, lipolysis, and fat utilization, shifting maternal fuel toward fatty acids.",
+              "crossRef": "📎 SDL 21 → Obj 2 — placental peptide hormones supporting pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Glycogen released from maternal skeletal muscle with breakdown to glucose is not the alternative fuel described for this hormone.",
+                "C": "Amino acids released by breakdown of uterine muscle with oxidation for energy do not supply maternal energy in normal pregnancy.",
+                "D": "Lactate generated by anaerobic placental glycolysis with release to the mother is not the mobilized maternal fuel.",
+                "E": "Cholesterol esters released from hepatic stores with use for steroid synthesis are used for steroid synthesis rather than maternal energy."
+              }
+            },
+            {
+              "id": "sdl22_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the hormonal regulation of labor, including the estrogen/progesterone ratio shift, prostaglandins, and the oxytocin positive feedback loop.",
+              "batch": 1,
+              "stem": "A 22-year-old woman at 38 weeks gestation asks why her uterus responds more strongly to oxytocin as labor approaches. Which late-pregnancy change in the myometrium heightens its sensitivity to this hormone?",
+              "choices": {
+                "A": "Reduced expression of oxytocin receptors on myometrial cells",
+                "B": "Loss of electrical coupling between myometrial smooth muscle cells",
+                "C": "A fall in myometrial prostaglandin receptor expression",
+                "D": "Replacement of myometrial smooth muscle by fibrous tissue",
+                "E": "A marked rise in myometrial oxytocin receptor expression"
+              },
+              "correct": "E",
+              "explanation": "During late pregnancy, myometrial oxytocin receptor expression rises markedly, heightening uterine sensitivity to oxytocin. Reduced expression of oxytocin receptors on myometrial cells would lower, rather than heighten, uterine sensitivity to oxytocin. Loss of electrical coupling between myometrial smooth muscle cells is the opposite of the late-pregnancy increase in coupling. A fall in myometrial prostaglandin receptor expression reverses the increase in these receptors. Replacement of myometrial smooth muscle by fibrous tissue does not occur in normal late pregnancy. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: late in pregnancy, myometrial oxytocin receptor expression rises markedly, increasing uterine sensitivity to oxytocin.",
+              "crossRef": "📎 SDL 21 → Obj 3 — near-term estrogen effects on myometrial contractility",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Reduced expression of oxytocin receptors on myometrial cells would lower, rather than heighten, uterine sensitivity to oxytocin.",
+                "B": "Loss of electrical coupling between myometrial smooth muscle cells is the opposite of the late-pregnancy increase in coupling.",
+                "C": "A fall in myometrial prostaglandin receptor expression reverses the increase in these receptors.",
+                "D": "Replacement of myometrial smooth muscle by fibrous tissue does not occur in normal late pregnancy."
+              }
+            },
+            {
+              "id": "sdl22_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the hormonal regulation of labor, including the estrogen/progesterone ratio shift, prostaglandins, and the oxytocin positive feedback loop.",
+              "batch": 1,
+              "stem": "A 25-year-old woman at 36 weeks gestation asks how estrogen prepares the uterine muscle for coordinated labor. By which change do estrogens enhance uterine contractility?",
+              "choices": {
+                "A": "Raising the threshold at which the uterus contracts",
+                "B": "Reducing oxytocin receptor expression in the myometrium",
+                "C": "Blocking prostaglandin receptors on uterine smooth muscle",
+                "D": "Increasing gap junctions between myometrial cells",
+                "E": "Decreasing intracellular calcium release in myofibrils"
+              },
+              "correct": "D",
+              "explanation": "Estrogens enhance uterine contractility by increasing gap junctions between adjacent myometrial cells, allowing coordinated contractions. Raising the threshold at which the uterus contracts is the opposing action of progesterone. Reducing oxytocin receptor expression in the myometrium would blunt rather than enhance contractility. Blocking prostaglandin receptors on uterine smooth muscle would weaken contractions. Decreasing intracellular calcium release in myofibrils would relax rather than excite uterine muscle. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: estrogens increase gap junctions between myometrial smooth muscle cells, enhancing coordinated uterine contractility.",
+              "crossRef": "📎 SDL 21 → Obj 3 — near-term estrogen effects on myometrial contractility",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Raising the threshold at which the uterus contracts is the opposing action of progesterone.",
+                "B": "Reducing oxytocin receptor expression in the myometrium would blunt rather than enhance contractility.",
+                "C": "Blocking prostaglandin receptors on uterine smooth muscle would weaken contractions.",
+                "E": "Decreasing intracellular calcium release in myofibrils would relax rather than excite uterine muscle."
+              }
+            },
+            {
+              "id": "sdl22_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the hormonal regulation of labor, including the estrogen/progesterone ratio shift, prostaglandins, and the oxytocin positive feedback loop.",
+              "batch": 1,
+              "stem": "A 29-year-old woman at 34 weeks gestation asks what hormonal shift primes her uterus for labor. How do estrogen and progesterone secretion change from the seventh month onward?",
+              "choices": {
+                "A": "Estrogen keeps rising while progesterone plateaus or falls slightly",
+                "B": "Estrogen falls sharply while progesterone keeps rising",
+                "C": "Both hormones continue to rise in parallel at the same rate",
+                "D": "Both hormones fall sharply together before labor begins",
+                "E": "Progesterone keeps rising while estrogen secretion remains unchanged"
+              },
+              "correct": "A",
+              "explanation": "From the seventh month onward, estrogen secretion continues to increase while progesterone secretion plateaus or declines slightly, so estrogen keeps rising while progesterone plateaus or falls slightly and the rising ratio primes the myometrium. Estrogen falls sharply while progesterone keeps rising reverses the shift. Both hormones continue to rise in parallel at the same rate would not raise the estrogen-to-progesterone ratio. Both hormones fall sharply together before labor begins does not match the continued rise in estrogen. Progesterone keeps rising while estrogen secretion remains unchanged reverses the direction of the ratio. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: late in pregnancy a rising estrogen-to-progesterone ratio primes the myometrium and increases its sensitivity to stretch and oxytocin.",
+              "crossRef": "📎 SDL 21 → Obj 3 — near-term estrogen effects on myometrial contractility",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Estrogen falls sharply while progesterone keeps rising reverses the shift.",
+                "C": "Both hormones continue to rise in parallel at the same rate would not raise the estrogen-to-progesterone ratio.",
+                "D": "Both hormones fall sharply together before labor begins does not match the continued rise in estrogen.",
+                "E": "Progesterone keeps rising while estrogen secretion remains unchanged reverses the direction of the ratio."
+              }
+            },
+            {
+              "id": "sdl22_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the roles of prolactin and oxytocin in lactation, including their mechanisms of action and feedback regulation.",
+              "batch": 1,
+              "stem": "A 26-year-old woman delivered 2 days ago and asks why her milk production is increasing now, even though her prolactin was already high before birth. Which change after parturition allows prolactin to initiate copious milk production?",
+              "choices": {
+                "A": "Abrupt rise in placental estrogen and progesterone",
+                "B": "Abrupt loss of placental estrogen and progesterone",
+                "C": "Abrupt loss of pituitary prolactin secretion",
+                "D": "Abrupt rise in hypothalamic dopamine release",
+                "E": "Abrupt loss of adrenal glucocorticoid secretion"
+              },
+              "correct": "B",
+              "explanation": "Immediately after parturition, the abrupt loss of placental estrogen and progesterone removes the inhibition of milk secretion, allowing prolactin to initiate copious milk production over 1 to 7 days. Abrupt rise in placental estrogen and progesterone reverses the change, because the placenta has been delivered. Abrupt loss of pituitary prolactin secretion would reduce milk production. Abrupt rise in hypothalamic dopamine release would inhibit prolactin rather than promote lactation. Abrupt loss of adrenal glucocorticoid secretion does not trigger lactogenesis, because cortisol supports milk production. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: after delivery, loss of placental estrogen and progesterone removes the block on milk secretion, and prolactin initiates copious milk production.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen effects on the breast and prolactin secretion",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Abrupt rise in placental estrogen and progesterone reverses the change, because the placenta has been delivered.",
+                "C": "Abrupt loss of pituitary prolactin secretion would reduce milk production.",
+                "D": "Abrupt rise in hypothalamic dopamine release would inhibit prolactin rather than promote lactation.",
+                "E": "Abrupt loss of adrenal glucocorticoid secretion does not trigger lactogenesis, because cortisol supports milk production."
+              }
+            },
+            {
+              "id": "sdl22_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the roles of prolactin and oxytocin in lactation, including their mechanisms of action and feedback regulation.",
+              "batch": 1,
+              "stem": "A 31-year-old woman who is breastfeeding asks how prolactin makes milk within alveolar cells. Which intracellular effect follows prolactin binding to its receptor on mammary alveolar cells?",
+              "choices": {
+                "A": "Contraction of myoepithelial cells around the alveoli",
+                "B": "Opening of voltage-gated calcium channels in duct smooth muscle",
+                "C": "Transcription of genes for milk-synthesizing enzymes",
+                "D": "Release of stored milk from the lactiferous sinuses",
+                "E": "Inhibition of lactose synthesis through cyclic AMP breakdown"
+              },
+              "correct": "C",
+              "explanation": "Prolactin binds a membrane receptor on mammary alveolar cells linked to a tyrosine kinase-associated pathway, leading to transcription of genes for enzymes that synthesize milk components such as lactose, casein, and lipids. Contraction of myoepithelial cells around the alveoli is the action of oxytocin during milk ejection. Opening of voltage-gated calcium channels in duct smooth muscle is not the prolactin mechanism. Release of stored milk from the lactiferous sinuses describes ejection rather than synthesis. Inhibition of lactose synthesis through cyclic AMP breakdown is opposite to prolactin action. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.332: prolactin stimulates lactogenesis. COMLEX: prolactin induces transcription of enzymes that make milk lactose, casein, and lipids.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen effects on the breast and prolactin secretion",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Contraction of myoepithelial cells around the alveoli is the action of oxytocin during milk ejection.",
+                "B": "Opening of voltage-gated calcium channels in duct smooth muscle is not the prolactin mechanism.",
+                "D": "Release of stored milk from the lactiferous sinuses describes ejection rather than synthesis.",
+                "E": "Inhibition of lactose synthesis through cyclic AMP breakdown is opposite to prolactin action."
+              }
+            },
+            {
+              "id": "sdl22_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the roles of prolactin and oxytocin in lactation, including their mechanisms of action and feedback regulation.",
+              "batch": 1,
+              "stem": "A 28-year-old woman who is breastfeeding notices milk dripping when she hears her infant cry. Which cells contract to eject stored milk during letdown?",
+              "choices": {
+                "A": "Alveolar epithelial cells that synthesize milk proteins",
+                "B": "Smooth muscle cells of the nipple areolar sphincter",
+                "C": "Endothelial cells lining the mammary arterioles",
+                "D": "Adipocytes within the mammary fat pad",
+                "E": "Myoepithelial cells around alveoli and small ducts"
+              },
+              "correct": "E",
+              "explanation": "Oxytocin binds G protein-coupled receptors on myoepithelial cells around alveoli and small ducts, and their contraction forces stored milk into larger ducts and out through the nipple. Alveolar epithelial cells that synthesize milk proteins produce milk under prolactin stimulation but do not eject it. Smooth muscle cells of the nipple areolar sphincter are not the contractile cells responsible for letdown. Endothelial cells lining the mammary arterioles regulate blood flow rather than milk flow. Adipocytes within the mammary fat pad have no contractile role in milk ejection. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.332: oxytocin causes the milk letdown reflex in response to suckling. COMLEX: oxytocin contracts myoepithelial cells to eject milk.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen effects on the breast and prolactin secretion",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Alveolar epithelial cells that synthesize milk proteins produce milk under prolactin stimulation but do not eject it.",
+                "B": "Smooth muscle cells of the nipple areolar sphincter are not the contractile cells responsible for letdown.",
+                "C": "Endothelial cells lining the mammary arterioles regulate blood flow rather than milk flow.",
+                "D": "Adipocytes within the mammary fat pad have no contractile role in milk ejection."
+              }
+            },
+            {
+              "id": "sdl22_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe changes in plasma volume and red blood cell mass during pregnancy and their effects on hemoglobin, hematocrit, and coagulation.",
+              "batch": 1,
+              "stem": "A 23-year-old woman at 32 weeks gestation asks what drives the expansion of her plasma volume. Besides renin-angiotensin-aldosterone activation, which hormone aids the increase in maternal fluid volume?",
+              "choices": {
+                "A": "Elevated estrogen aiding renal sodium retention",
+                "B": "Atrial natriuretic peptide released from the cardiac atria",
+                "C": "Parathyroid hormone released from the parathyroid glands",
+                "D": "Thyroid hormone secreted by the thyroid follicular cells",
+                "E": "Catecholamines released from the adrenal medulla"
+              },
+              "correct": "A",
+              "explanation": "Plasma volume expansion is driven by renin-angiotensin II-aldosterone activation, aided by elevated estrogen, which supports renal sodium and water reabsorption. Atrial natriuretic peptide released from the cardiac atria promotes sodium excretion rather than retention. Parathyroid hormone released from the parathyroid glands regulates calcium rather than plasma volume. Thyroid hormone secreted by the thyroid follicular cells is not a mechanism of plasma expansion. Catecholamines released from the adrenal medulla do not drive gestational plasma volume expansion. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: elevated estrogens aid the renal sodium and water retention that expands plasma volume in pregnancy.",
+              "crossRef": "📎 SDL 21 → Obj 4 — blood volume expansion and hemodynamic adaptation",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Atrial natriuretic peptide released from the cardiac atria promotes sodium excretion rather than retention.",
+                "C": "Parathyroid hormone released from the parathyroid glands regulates calcium rather than plasma volume.",
+                "D": "Thyroid hormone secreted by the thyroid follicular cells is not a mechanism of plasma expansion.",
+                "E": "Catecholamines released from the adrenal medulla do not drive gestational plasma volume expansion."
+              }
+            },
+            {
+              "id": "sdl22_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe changes in plasma volume and red blood cell mass during pregnancy and their effects on hemoglobin, hematocrit, and coagulation.",
+              "batch": 1,
+              "stem": "A 33-year-old woman at 36 weeks gestation asks why her expanded blood volume matters at delivery. About what fraction of the extra 1 to 2 liters of blood volume is normally lost during childbirth?",
+              "choices": {
+                "A": "About one-twentieth",
+                "B": "About one-fourth",
+                "C": "About three-fourths",
+                "D": "About nine-tenths",
+                "E": "About one-tenth"
+              },
+              "correct": "B",
+              "explanation": "About one-fourth of the extra 1 to 2 liters of circulating blood volume added during pregnancy is normally lost during childbirth. About one-twentieth greatly understates the usual loss. About three-fourths would leave little reserve and is not the normal fraction. About nine-tenths would represent severe hemorrhage rather than normal delivery. About one-tenth understates the usual blood loss at delivery. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: about one-fourth of the extra 1 to 2 liters of circulating blood volume added during pregnancy is normally lost during childbirth.",
+              "crossRef": "📎 SDL 21 → Obj 4 — blood volume expansion and hemodynamic adaptation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "About one-twentieth greatly understates the usual loss.",
+                "C": "About three-fourths would leave little reserve and is not the normal fraction.",
+                "D": "About nine-tenths would represent severe hemorrhage rather than normal delivery.",
+                "E": "About one-tenth understates the usual blood loss at delivery."
+              }
+            },
+            {
+              "id": "sdl22_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe changes in plasma volume and red blood cell mass during pregnancy and their effects on hemoglobin, hematocrit, and coagulation.",
+              "batch": 1,
+              "stem": "A 35-year-old woman at 30 weeks gestation asks why pregnancy raises her clotting tendency. Besides protecting against blood loss at delivery, which risk does the hypercoagulable state of pregnancy increase?",
+              "choices": {
+                "A": "Arterial hemorrhage from low fibrinogen levels",
+                "B": "Thrombocytopenia from increased platelet destruction",
+                "C": "Hemophilia from reduced factor VIII activity",
+                "D": "A higher risk of venous thromboembolism in pregnancy",
+                "E": "Disseminated intravascular coagulation in normal pregnancy"
+              },
+              "correct": "D",
+              "explanation": "The hypercoagulable state of pregnancy protects the mother by minimizing blood loss during delivery, but it also increases the risk of venous thromboembolism, especially deep vein thrombosis. Arterial hemorrhage from low fibrinogen levels reverses the rise in fibrinogen. Thrombocytopenia from increased platelet destruction is not part of the gestational coagulation change. Hemophilia from reduced factor VIII activity does not describe pregnancy. Disseminated intravascular coagulation in normal pregnancy is a pathologic consumptive state rather than the physiologic hypercoagulable state. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: this state raises the risk of venous thromboembolism, especially deep vein thrombosis in the legs.",
+              "crossRef": "📎 SDL 21 → Obj 4 — blood volume expansion and hemodynamic adaptation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Arterial hemorrhage from low fibrinogen levels reverses the rise in fibrinogen.",
+                "B": "Thrombocytopenia from increased platelet destruction is not part of the gestational coagulation change.",
+                "C": "Hemophilia from reduced factor VIII activity does not describe pregnancy.",
+                "E": "Disseminated intravascular coagulation in normal pregnancy is a pathologic consumptive state rather than the physiologic hypercoagulable state."
+              }
+            },
+            {
+              "id": "sdl22_q13",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Discuss musculoskeletal changes during pregnancy, including the effects of progesterone and relaxin.",
+              "batch": 1,
+              "stem": "A 21-year-old woman at 30 weeks gestation asks which tissues make the hormone relaxin. Which sources produce relaxin during pregnancy?",
+              "choices": {
+                "A": "Fetal adrenal cortex, fetal liver, and yolk sac",
+                "B": "Maternal anterior pituitary, hypothalamus, and thyroid",
+                "C": "Maternal adrenal cortex and thyroid gland",
+                "D": "Fetal kidney and maternal parathyroid glands",
+                "E": "Corpus luteum, placenta, and decidua"
+              },
+              "correct": "E",
+              "explanation": "Relaxin, which helps loosen pelvic ligaments, is produced by the corpus luteum, placenta, and decidua. Fetal adrenal cortex, fetal liver, and yolk sac supply precursors for estriol rather than relaxin. Maternal anterior pituitary, hypothalamus, and thyroid regulate other hormones and do not produce relaxin. Maternal adrenal cortex and thyroid gland produce corticosteroids and thyroid hormones. Fetal kidney and maternal parathyroid glands regulate erythropoietin and calcium rather than relaxin. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: relaxin from the corpus luteum, placenta, and decidua contributes with progesterone and estrogen to pelvic ligament loosening.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen effects on pelvic ligaments",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Fetal adrenal cortex, fetal liver, and yolk sac supply precursors for estriol rather than relaxin.",
+                "B": "Maternal anterior pituitary, hypothalamus, and thyroid regulate other hormones and do not produce relaxin.",
+                "C": "Maternal adrenal cortex and thyroid gland produce corticosteroids and thyroid hormones.",
+                "D": "Fetal kidney and maternal parathyroid glands regulate erythropoietin and calcium rather than relaxin."
+              }
+            },
+            {
+              "id": "sdl22_q14",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Discuss musculoskeletal changes during pregnancy, including the effects of progesterone and relaxin.",
+              "batch": 1,
+              "stem": "A 32-year-old woman at 34 weeks gestation asks which pelvic measurement stays the same despite ligament loosening. Which pelvic diameter remains unchanged during pregnancy?",
+              "choices": {
+                "A": "The transverse interspinous diameter",
+                "B": "The transverse diameter of the pelvic inlet",
+                "C": "The interpubic distance at the symphysis",
+                "D": "The true obstetrical conjugate diameter",
+                "E": "The transverse diameter of the pelvic outlet"
+              },
+              "correct": "D",
+              "explanation": "Ligament loosening widens the side-to-side pelvic dimensions, while the true obstetrical conjugate diameter remains unchanged. The transverse interspinous diameter increases with ligament relaxation. The transverse diameter of the pelvic inlet widens as the pelvis loosens. The interpubic distance at the symphysis enlarges as the interpubic disc cavity expands. The transverse diameter of the pelvic outlet increases with greater pelvic mobility. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: pelvic ligament relaxation widens the side-to-side pelvic dimensions, but the true obstetrical conjugate stays unchanged.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen effects on pelvic ligaments",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The transverse interspinous diameter increases with ligament relaxation.",
+                "B": "The transverse diameter of the pelvic inlet widens as the pelvis loosens.",
+                "C": "The interpubic distance at the symphysis enlarges as the interpubic disc cavity expands.",
+                "E": "The transverse diameter of the pelvic outlet increases with greater pelvic mobility."
+              }
+            },
+            {
+              "id": "sdl22_q15",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Discuss musculoskeletal changes during pregnancy, including the effects of progesterone and relaxin.",
+              "batch": 1,
+              "stem": "A 36-year-old woman at 35 weeks gestation notices a gap along the midline of her abdominal wall. What causes diastasis recti in late pregnancy?",
+              "choices": {
+                "A": "Uterine pressure separating the rectus muscles",
+                "B": "Relaxin-induced rupture of the linea alba fascia",
+                "C": "Estrogen-driven atrophy of the abdominal wall muscles",
+                "D": "Progesterone-induced fibrosis of the rectus sheath",
+                "E": "Fetal movement tearing the external oblique aponeurosis"
+              },
+              "correct": "A",
+              "explanation": "Direct pressure from the enlarging uterus can separate the rectus abdominis muscles along the midline, causing diastasis recti. Relaxin-induced rupture of the linea alba fascia is not the described mechanism. Estrogen-driven atrophy of the abdominal wall muscles does not occur in pregnancy. Progesterone-induced fibrosis of the rectus sheath is not a gestational change. Fetal movement tearing the external oblique aponeurosis does not cause midline separation. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: pressure from the enlarging uterus can separate the rectus abdominis muscles at the midline, producing diastasis recti.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen effects on pelvic ligaments",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Relaxin-induced rupture of the linea alba fascia is not the described mechanism.",
+                "C": "Estrogen-driven atrophy of the abdominal wall muscles does not occur in pregnancy.",
+                "D": "Progesterone-induced fibrosis of the rectus sheath is not a gestational change.",
+                "E": "Fetal movement tearing the external oblique aponeurosis does not cause midline separation."
+              }
+            },
+            {
+              "id": "sdl22_q16",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe gastrointestinal and dermatological changes during pregnancy",
+              "batch": 1,
+              "stem": "A 19-year-old woman at 18 weeks gestation reports constipation and bloating. Which hormonal effect on the gut explains her symptoms?",
+              "choices": {
+                "A": "Estrogen stimulating intestinal smooth muscle to speed bowel transit",
+                "B": "Oxytocin increasing colonic smooth muscle motility and intestinal transit",
+                "C": "Prolactin contracting gastric smooth muscle and accelerating gastric emptying",
+                "D": "Progesterone relaxing smooth muscle and slowing gut motility",
+                "E": "Relaxin increasing enteric nerve firing and accelerating intestinal transit"
+              },
+              "correct": "D",
+              "explanation": "Elevated progesterone causes smooth muscle relaxation and decreased gastrointestinal peristalsis, resulting in constipation and bloating. Estrogen stimulating intestinal smooth muscle to speed bowel transit would speed rather than slow transit. Oxytocin increasing colonic smooth muscle motility and intestinal transit does not explain gestational constipation. Prolactin contracting gastric smooth muscle and accelerating gastric emptying is not a described gestational gut effect. Relaxin increasing enteric nerve firing and accelerating intestinal transit is not the mechanism of slowed transit. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 6).",
+              "boardPrep": "First Aid 2025 p.651: constipation is a normal gastrointestinal change of pregnancy. COMLEX: progesterone slows gut peristalsis.",
+              "crossRef": "📎 SDL 21 → Obj 6 — progesterone effects on smooth muscle and thoracic ligaments",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Estrogen stimulating intestinal smooth muscle to speed bowel transit would speed rather than slow transit.",
+                "B": "Oxytocin increasing colonic smooth muscle motility and intestinal transit does not explain gestational constipation.",
+                "C": "Prolactin contracting gastric smooth muscle and accelerating gastric emptying is not a described gestational gut effect.",
+                "E": "Relaxin increasing enteric nerve firing and accelerating intestinal transit is not the mechanism of slowed transit."
+              }
+            },
+            {
+              "id": "sdl22_q17",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe gastrointestinal and dermatological changes during pregnancy",
+              "batch": 1,
+              "stem": "A 20-year-old woman at 8 weeks gestation has nausea and vomiting. She asks whether the symptoms happen at a particular time. When can these symptoms occur?",
+              "choices": {
+                "A": "During the morning hours and rarely at other times during gestation",
+                "B": "During the evening hours and rarely during any part of the daytime",
+                "C": "At any time of day and sometimes throughout pregnancy",
+                "D": "During labor and during the first several days following delivery",
+                "E": "During the third trimester and rarely during earlier gestational weeks"
+              },
+              "correct": "C",
+              "explanation": "Rapidly rising hCG in early pregnancy triggers nausea and vomiting, which are often worse in the morning but not limited to it, and can occur at any time of day and sometimes throughout gestation. During the morning hours and rarely at other times during gestation is too narrow, because the symptoms are not limited to mornings. During the evening hours and rarely during any part of the daytime does not match the variable timing. During labor and during the first several days following delivery is outside the usual early-pregnancy timing. During the third trimester and rarely during earlier gestational weeks reverses the early onset. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: nausea and vomiting of pregnancy can occur at any time of day and occasionally persists throughout pregnancy.",
+              "crossRef": "📎 SDL 21 → Obj 6 — progesterone effects on smooth muscle and thoracic ligaments",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "During the morning hours and rarely at other times during gestation is too narrow, because the symptoms are not limited to mornings.",
+                "B": "During the evening hours and rarely during any part of the daytime does not match the variable timing.",
+                "D": "During labor and during the first several days following delivery is outside the usual early-pregnancy timing.",
+                "E": "During the third trimester and rarely during earlier gestational weeks reverses the early onset."
+              }
+            },
+            {
+              "id": "sdl22_q18",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe gastrointestinal and dermatological changes during pregnancy",
+              "batch": 1,
+              "stem": "A 34-year-old woman at 26 weeks gestation notices darkening of the midline stripe on her abdomen. Which pigment change converts the linea alba into the linea nigra?",
+              "choices": {
+                "A": "Decreased melanocyte-stimulating hormone with loss of melanocytes in the skin",
+                "B": "Increased melanocyte activity driven by pregnancy hormones",
+                "C": "Deposition of hemosiderin pigment from subcutaneous bleeding in the skin",
+                "D": "Accumulation of bilirubin pigment in the abdominal skin and dermis",
+                "E": "Increased dermal collagen that blocks light reflection from the skin"
+              },
+              "correct": "B",
+              "explanation": "Increased anterior pituitary secretion of melanocyte-stimulating hormone and heightened melanocyte activity cause darkening of the areolae and hyperpigmentation of the midline abdominal stripe, converting the linea alba into the linea nigra. Decreased melanocyte-stimulating hormone with loss of melanocytes in the skin would lighten rather than darken the skin. Deposition of hemosiderin pigment from subcutaneous bleeding in the skin causes bruising rather than linea nigra. Accumulation of bilirubin pigment in the abdominal skin and dermis causes jaundice rather than a midline stripe. Increased dermal collagen that blocks light reflection from the skin does not produce hyperpigmentation. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 6).",
+              "boardPrep": "First Aid 2025 p.651: linea nigra and areolar darkening are normal skin changes of pregnancy.",
+              "crossRef": "📎 SDL 21 → Obj 6 — progesterone effects on smooth muscle and thoracic ligaments",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Decreased melanocyte-stimulating hormone with loss of melanocytes in the skin would lighten rather than darken the skin.",
+                "C": "Deposition of hemosiderin pigment from subcutaneous bleeding in the skin causes bruising rather than linea nigra.",
+                "D": "Accumulation of bilirubin pigment in the abdominal skin and dermis causes jaundice rather than a midline stripe.",
+                "E": "Increased dermal collagen that blocks light reflection from the skin does not produce hyperpigmentation."
+              }
+            },
+            {
+              "id": "sdl22_q19",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Identify the pharmacologic treatment of nausea and vomiting of pregnancy.",
+              "batch": 1,
+              "stem": "A 25-year-old woman at 9 weeks gestation has mild nausea without vomiting or weight loss. Which agent is used first to relieve nausea of pregnancy?",
+              "choices": {
+                "A": "Ondansetron",
+                "B": "Metoclopramide",
+                "C": "Promethazine",
+                "D": "Meclizine",
+                "E": "Pyridoxine"
+              },
+              "correct": "E",
+              "explanation": "Pyridoxine, or vitamin B6, is used to relieve nausea of pregnancy and is the first-line choice. Ondansetron is a 5-HT3 antagonist used for other antiemetic indications rather than the first-line agent named for pregnancy nausea. Metoclopramide is a D2 antagonist with prokinetic effects and is not first-line here. Promethazine is a phenothiazine D2 antagonist used when other measures fail. Meclizine is an H1 antihistamine and is not the first-line agent named for nausea of pregnancy. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: pyridoxine (vitamin B6) is first-line for nausea of pregnancy.",
+              "crossRef": "📎 SDL 11 → Obj 4 — dopamine D2 receptor pharmacology",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Ondansetron is a 5-HT3 antagonist used for other antiemetic indications rather than the first-line agent named for pregnancy nausea.",
+                "B": "Metoclopramide is a D2 antagonist with prokinetic effects and is not first-line here.",
+                "C": "Promethazine is a phenothiazine D2 antagonist used when other measures fail.",
+                "D": "Meclizine is an H1 antihistamine and is not the first-line agent named for nausea of pregnancy."
+              }
+            },
+            {
+              "id": "sdl22_q20",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Identify the pharmacologic treatment of nausea and vomiting of pregnancy.",
+              "batch": 1,
+              "stem": "A 39-year-old woman with a twin pregnancy at 8 weeks gestation is seen in urgent care because she continues to vomit several times a day. She has taken vitamin B6 since her symptoms began. Which combination is recommended next?",
+              "choices": {
+                "A": "Doxylamine succinate plus pyridoxine",
+                "B": "Diphenhydramine plus ondansetron tablets",
+                "C": "Metoclopramide plus vitamin B6 tablets",
+                "D": "Prochlorperazine plus doxylamine tablets",
+                "E": "Dimenhydrinate plus metoclopramide tablets"
+              },
+              "correct": "A",
+              "explanation": "If vitamin B6 alone is ineffective, a combination of doxylamine succinate plus vitamin B6 is recommended. Diphenhydramine plus ondansetron tablets is not the recommended next combination. Metoclopramide plus vitamin B6 tablets is not the combination named for this step. Prochlorperazine plus doxylamine tablets is not the recommended regimen. Dimenhydrinate plus metoclopramide tablets is not the recommended next step. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: when vitamin B6 alone fails, combine the H1 antihistamine doxylamine succinate with vitamin B6.",
+              "crossRef": "📎 SDL 11 → Obj 4 — dopamine D2 receptor pharmacology",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Diphenhydramine plus ondansetron tablets is not the recommended next combination.",
+                "C": "Metoclopramide plus vitamin B6 tablets is not the combination named for this step.",
+                "D": "Prochlorperazine plus doxylamine tablets is not the recommended regimen.",
+                "E": "Dimenhydrinate plus metoclopramide tablets is not the recommended next step."
+              }
+            },
+            {
+              "id": "sdl22_q21",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Identify the pharmacologic treatment of nausea and vomiting of pregnancy.",
+              "batch": 1,
+              "stem": "A 29-year-old woman at 11 weeks gestation asks how ondansetron reduces her symptoms. Which receptor action accounts for its antiemetic effect?",
+              "choices": {
+                "A": "Blockade of D2 receptors in the chemoreceptor trigger zone of the brainstem",
+                "B": "Blockade of H1 histamine receptors in the vestibular system and gut",
+                "C": "Blockade of 5-HT3 receptors on vagal afferents and centrally",
+                "D": "Activation of motilin receptors on gastrointestinal smooth muscle",
+                "E": "Activation of GABA receptors within the vestibular nuclei of the brainstem"
+              },
+              "correct": "C",
+              "explanation": "Ondansetron produces blockade of 5-HT3 receptors on vagal afferents and in the vomiting center and chemoreceptor trigger zone. Blockade of D2 receptors in the chemoreceptor trigger zone of the brainstem is the action of metoclopramide and phenothiazines. Blockade of H1 histamine receptors in the vestibular system and gut describes antihistamine antiemetics. Activation of motilin receptors on gastrointestinal smooth muscle describes motilin agonists rather than ondansetron. Activation of GABA receptors within the vestibular nuclei of the brainstem is not the ondansetron mechanism. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.407: ondansetron is a 5-HT3 receptor antagonist that also acts peripherally on vagal pathways; adverse effects include headache and constipation.",
+              "crossRef": "📎 SDL 11 → Obj 4 — dopamine D2 receptor pharmacology",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Blockade of D2 receptors in the chemoreceptor trigger zone of the brainstem is the action of metoclopramide and phenothiazines.",
+                "B": "Blockade of H1 histamine receptors in the vestibular system and gut describes antihistamine antiemetics.",
+                "D": "Activation of motilin receptors on gastrointestinal smooth muscle describes motilin agonists rather than ondansetron.",
+                "E": "Activation of GABA receptors within the vestibular nuclei of the brainstem is not the ondansetron mechanism."
+              }
+            },
+            {
+              "id": "sdl22_q22",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the role of human placental lactogen (called human chorionic somatomammotropin in Guyton) in insulin resistance during pregnancy and glucose availability to the fetus.",
+              "batch": 2,
+              "stem": "A 35-year-old woman at 28 weeks gestation has no history of diabetes. Her fasting plasma glucose is 91 mg/dL (reference range, pregnancy fasting: less than 95 mg/dL). Human placental lactogen lowers maternal insulin sensitivity and reduces glucose utilization in maternal tissues. Her blood pressure is 116/72 mm Hg. If her pancreatic insulin secretion fails to keep pace with this change, which clinical outcome follows?",
+              "choices": {
+                "A": "Maternal hypoglycemia from excessive insulin secretion",
+                "B": "Maternal hyperglycemia from uncompensated insulin resistance",
+                "C": "Fetal growth restriction from reduced placental glucose transfer",
+                "D": "Maternal ketoacidosis from suppressed fatty acid release",
+                "E": "Postpartum hyperglycemia that persists after placental delivery"
+              },
+              "correct": "B",
+              "explanation": "Because human placental lactogen lowers maternal insulin sensitivity, maternal glucose utilization falls; if pancreatic insulin secretion fails to keep pace, maternal hyperglycemia from uncompensated insulin resistance follows. Maternal hypoglycemia from excessive insulin secretion is the opposite of the reduced insulin sensitivity caused by this hormone. Fetal growth restriction from reduced placental glucose transfer does not follow, because the change keeps maternal glucose available for transfer. Maternal ketoacidosis from suppressed fatty acid release reverses the shift toward fatty acids and ketones. Postpartum hyperglycemia that persists after placental delivery does not follow, because the placental source of the hormone is removed at delivery. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: human placental lactogen lowers maternal insulin sensitivity, so a mother whose insulin secretion fails to compensate develops maternal hyperglycemia.",
+              "crossRef": "📎 SDL 20 → Obj 6 — syncytiotrophoblast as the placental endocrine layer",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Maternal hypoglycemia from excessive insulin secretion is the opposite of the reduced insulin sensitivity caused by this hormone.",
+                "C": "Fetal growth restriction from reduced placental glucose transfer does not follow, because the change keeps maternal glucose available for transfer.",
+                "D": "Maternal ketoacidosis from suppressed fatty acid release reverses the shift toward fatty acids and ketones.",
+                "E": "Postpartum hyperglycemia that persists after placental delivery does not follow, because the placental source of the hormone is removed at delivery."
+              }
+            },
+            {
+              "id": "sdl22_q23",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the role of human placental lactogen (called human chorionic somatomammotropin in Guyton) in insulin resistance during pregnancy and glucose availability to the fetus.",
+              "batch": 2,
+              "stem": "A 26-year-old woman at 32 weeks gestation has normal fetal growth on ultrasound. Her fasting plasma glucose is 86 mg/dL (reference range, pregnancy fasting: less than 95 mg/dL), and her hemoglobin is 11.6 g/dL (reference range, third trimester: 11.0 to 14.0 g/dL). Her clinician notes that the fetus depends on a steady supply of maternal nutrients across the placenta. Her blood pressure is 110/68 mm Hg, and she takes a prenatal vitamin daily. Which substrate is the primary energy source used by the fetus to support its growth?",
+              "choices": {
+                "A": "Glucose transferred from the maternal circulation",
+                "B": "Maternal lipids as the dominant fetal fuel",
+                "C": "Ketone bodies produced in the fetal liver",
+                "D": "Amino acids oxidized as the main fetal energy source",
+                "E": "Glucose stored as glycogen in the fetal liver"
+              },
+              "correct": "A",
+              "explanation": "Glucose is the primary energy substrate used by the fetus to energize its growth, so the main fuel is glucose transferred from the maternal circulation. Maternal lipids as the dominant fetal fuel is incorrect because lipids and ketones are substitute fuels that the fetus also uses and stores, not the primary growth substrate. Ketone bodies produced in the fetal liver are not the primary fetal energy source. Amino acids oxidized as the main fetal energy source does not match the role of glucose. Glucose stored as glycogen in the fetal liver does not supply the growing fetus. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: glucose is the primary energy substrate the fetus uses for growth, which is why maternal glucose is spared for placental transfer.",
+              "crossRef": "📎 SDL 20 → Obj 6 — syncytiotrophoblast as the placental endocrine layer",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Maternal lipids as the dominant fetal fuel is incorrect because lipids and ketones are substitute fuels that the fetus also uses and stores, not the primary growth substrate.",
+                "C": "Ketone bodies produced in the fetal liver are not the primary fetal energy source.",
+                "D": "Amino acids oxidized as the main fetal energy source does not match the role of glucose.",
+                "E": "Glucose stored as glycogen in the fetal liver does not supply the growing fetus."
+              }
+            },
+            {
+              "id": "sdl22_q24",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the role of human placental lactogen (called human chorionic somatomammotropin in Guyton) in insulin resistance during pregnancy and glucose availability to the fetus.",
+              "batch": 2,
+              "stem": "A 29-year-old woman at 34 weeks gestation has a fasting plasma glucose of 88 mg/dL (reference range, pregnancy fasting: less than 95 mg/dL). A nutrition consult reviews how late pregnancy changes maternal energy metabolism. Human placental lactogen shifts the substrates that maternal tissues oxidize. Her blood pressure is 114/72 mm Hg, and fetal growth is appropriate for gestational age. What does this shift provide for the mother?",
+              "choices": {
+                "A": "A rise in maternal insulin sensitivity that lowers blood glucose",
+                "B": "Direct conversion of maternal ketones into fetal glycogen stores",
+                "C": "Suppression of lipolysis so maternal fat stores remain unused",
+                "D": "An alternative maternal fuel that spares glucose for the fetus",
+                "E": "A fall in placental glucose transfer that protects maternal tissues"
+              },
+              "correct": "D",
+              "explanation": "Human placental lactogen provides an alternative maternal fuel that spares glucose for the fetus. A rise in maternal insulin sensitivity that lowers blood glucose is the opposite of the insulin resistance caused by this hormone. Direct conversion of maternal ketones into fetal glycogen stores is not the maternal fuel shift described. Suppression of lipolysis so maternal fat stores remain unused reverses the release of free fatty acids. A fall in placental glucose transfer that protects maternal tissues contradicts the purpose of sparing glucose for the fetus. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: human placental lactogen provides an alternative maternal fuel that spares glucose for the fetus.",
+              "crossRef": "📎 SDL 20 → Obj 6 — syncytiotrophoblast as the placental endocrine layer",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A rise in maternal insulin sensitivity that lowers blood glucose is the opposite of the insulin resistance caused by this hormone.",
+                "B": "Direct conversion of maternal ketones into fetal glycogen stores is not the maternal fuel shift described.",
+                "C": "Suppression of lipolysis so maternal fat stores remain unused reverses the release of free fatty acids.",
+                "E": "A fall in placental glucose transfer that protects maternal tissues contradicts the purpose of sparing glucose for the fetus."
+              }
+            },
+            {
+              "id": "sdl22_q25",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the hormonal regulation of labor, including the estrogen/progesterone ratio shift, prostaglandins, and the oxytocin positive feedback loop.",
+              "batch": 2,
+              "stem": "A 27-year-old woman at 39 weeks gestation is in active labor. Cervical examination shows progressive dilation, and contractions are occurring every 3 minutes. Fetal heart rate tracing is reassuring, and maternal blood pressure is 118/72 mm Hg. At the onset of labor, the fetal membranes release high concentrations of prostaglandins, including prostaglandin F2-alpha. Which effect do these prostaglandins have on the uterus?",
+              "choices": {
+                "A": "Amplifying myometrial responsiveness and contraction force",
+                "B": "Raising the threshold at which the uterus contracts",
+                "C": "Relaxing the cervix before any myometrial activity begins",
+                "D": "Blocking oxytocin receptors on myometrial smooth muscle",
+                "E": "Reducing electrical coupling between adjacent myometrial cells"
+              },
+              "correct": "A",
+              "explanation": "At the onset of labor, prostaglandins released from the fetal membranes amplify myometrial responsiveness and increase the intensity of uterine contractions. Raising the threshold at which the uterus contracts is an action of progesterone during most of pregnancy. Relaxing the cervix before any myometrial activity begins does not describe the prostaglandin effect at labor onset. Blocking oxytocin receptors on myometrial smooth muscle would oppose labor rather than intensify it. Reducing electrical coupling between adjacent myometrial cells would impair coordinated contractions. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: fetal membrane prostaglandins, including PGF2-alpha, amplify myometrial responsiveness and increase the intensity of labor contractions.",
+              "crossRef": "📎 SDL 2 → Obj 6 — progesterone and estrogen effects on uterine smooth muscle",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Raising the threshold at which the uterus contracts is an action of progesterone during most of pregnancy.",
+                "C": "Relaxing the cervix before any myometrial activity begins does not describe the prostaglandin effect at labor onset.",
+                "D": "Blocking oxytocin receptors on myometrial smooth muscle would oppose labor rather than intensify it.",
+                "E": "Reducing electrical coupling between adjacent myometrial cells would impair coordinated contractions."
+              }
+            },
+            {
+              "id": "sdl22_q26",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the hormonal regulation of labor, including the estrogen/progesterone ratio shift, prostaglandins, and the oxytocin positive feedback loop.",
+              "batch": 2,
+              "stem": "A 31-year-old woman at 40 weeks gestation has regular painful contractions. Cervical dilation has progressed from 4 cm to 7 cm over 3 hours. Maternal temperature is 36.8 C (reference range: 36.5 to 37.5 C), and the fetal heart rate is 140 beats per minute (reference range: 110 to 160 beats per minute). Oxytocin binds G protein-coupled receptors on uterine myofibrils. Which second-messenger pathway drives the rhythmic contractions of labor?",
+              "choices": {
+                "A": "Adenylyl cyclase signaling that raises cyclic AMP",
+                "B": "Guanylyl cyclase signaling that raises cyclic GMP",
+                "C": "Phospholipase C signaling that raises IP3 and calcium",
+                "D": "Tyrosine kinase signaling that opens potassium channels",
+                "E": "Nuclear receptor signaling that changes gene transcription"
+              },
+              "correct": "C",
+              "explanation": "Oxytocin binds G protein-coupled receptors linked to the phospholipase C and IP3-calcium second-messenger system, increasing intracellular calcium in uterine myofibrils to drive rhythmic contractions. Adenylyl cyclase signaling that raises cyclic AMP is not the pathway used by oxytocin in myometrium. Guanylyl cyclase signaling that raises cyclic GMP does not mediate oxytocin-driven uterine contraction. Tyrosine kinase signaling that opens potassium channels does not describe this receptor. Nuclear receptor signaling that changes gene transcription is used by steroid hormones rather than oxytocin. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: oxytocin acts through G protein-coupled receptors linked to phospholipase C, IP3, and increased intracellular calcium in myometrial cells.",
+              "crossRef": "📎 SDL 2 → Obj 6 — progesterone and estrogen effects on uterine smooth muscle",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Adenylyl cyclase signaling that raises cyclic AMP is not the pathway used by oxytocin in myometrium.",
+                "B": "Guanylyl cyclase signaling that raises cyclic GMP does not mediate oxytocin-driven uterine contraction.",
+                "D": "Tyrosine kinase signaling that opens potassium channels does not describe this receptor.",
+                "E": "Nuclear receptor signaling that changes gene transcription is used by steroid hormones rather than oxytocin."
+              }
+            },
+            {
+              "id": "sdl22_q27",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the hormonal regulation of labor, including the estrogen/progesterone ratio shift, prostaglandins, and the oxytocin positive feedback loop.",
+              "batch": 2,
+              "stem": "A 24-year-old woman at 39 weeks gestation is in labor, and the fetal head is descending against the cervix. The uterine contractions become more forceful over the next hour. Maternal blood pressure is 122/76 mm Hg, and the fetal heart rate tracing remains reassuring. Her cervix is 6 cm dilated, and she has had no bleeding. Which sequence sustains the positive feedback loop of labor until delivery?",
+              "choices": {
+                "A": "Cervical stretch lowers oxytocin, and weaker contractions allow the cervix to close",
+                "B": "Fundic relaxation increases progesterone, which stops further cervical stretch",
+                "C": "Placental separation releases oxytocin, which ends contractions before delivery",
+                "D": "Cervical stretch raises oxytocin, and stronger contractions stretch the cervix more",
+                "E": "Uterine stretch suppresses posterior pituitary secretion until the placenta separates"
+              },
+              "correct": "D",
+              "explanation": "The fetal head stretches the cervix, and cervical stretch triggers a neurogenic reflex that increases oxytocin from the posterior pituitary. Stronger fundic contractions then push the fetus downward and stretch the cervix more, so cervical stretch raises oxytocin, and stronger contractions stretch the cervix more. Cervical stretch lowers oxytocin, and weaker contractions allow the cervix to close reverses the feedback. Fundic relaxation increases progesterone, which stops further cervical stretch does not sustain labor. Placental separation releases oxytocin, which ends contractions before delivery misplaces the loop after birth. Uterine stretch suppresses posterior pituitary secretion until the placenta separates is the opposite of increased oxytocin release. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: labor is sustained by positive feedback in which cervical stretch increases posterior pituitary oxytocin, and stronger contractions stretch the cervix further.",
+              "crossRef": "📎 SDL 2 → Obj 6 — progesterone and estrogen effects on uterine smooth muscle",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Cervical stretch lowers oxytocin, and weaker contractions allow the cervix to close reverses the feedback.",
+                "B": "Fundic relaxation increases progesterone, which stops further cervical stretch does not sustain labor.",
+                "C": "Placental separation releases oxytocin, which ends contractions before delivery misplaces the loop after birth.",
+                "E": "Uterine stretch suppresses posterior pituitary secretion until the placenta separates is the opposite of increased oxytocin release."
+              }
+            },
+            {
+              "id": "sdl22_q28",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the roles of prolactin and oxytocin in lactation, including their mechanisms of action and feedback regulation.",
+              "batch": 2,
+              "stem": "A 30-year-old woman delivered 1 day ago and is breastfeeding. She produces only small amounts of thick yellowish fluid, and she worries that her milk has not come in. Serum prolactin is elevated, and she has no fever or breast redness. Her vital signs are normal, and the newborn is latching well. Which description fits the breast secretion produced around birth?",
+              "choices": {
+                "A": "Colostrum rich in protein and secretory IgA but low in fat",
+                "B": "Mature milk rich in fat and low in protein and antibodies",
+                "C": "Copious milk produced throughout pregnancy before delivery",
+                "D": "Watery fluid rich in glucose and low in secretory antibodies",
+                "E": "Thick secretion rich in casein and low in immunoglobulins"
+              },
+              "correct": "A",
+              "explanation": "Milk secretion is suppressed during pregnancy, limiting breast output around birth to small amounts of colostrum rich in protein and secretory IgA but low in fat. Mature milk rich in fat and low in protein and antibodies describes later milk rather than colostrum. Copious milk produced throughout pregnancy before delivery does not occur because breast secretion before delivery is limited to small amounts. Watery fluid rich in glucose and low in secretory antibodies reverses the protein and antibody content of colostrum. Thick secretion rich in casein and low in immunoglobulins does not match colostrum, which is rich in secretory IgA. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: around birth, breast output is limited to small amounts of colostrum, which is rich in protein and secretory IgA and low in fat.",
+              "crossRef": "📎 SDL 11 → Obj 4 — hypothalamic dopamine regulation of prolactin",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Mature milk rich in fat and low in protein and antibodies describes later milk rather than colostrum.",
+                "C": "Copious milk produced throughout pregnancy before delivery does not occur because breast secretion before delivery is limited to small amounts.",
+                "D": "Watery fluid rich in glucose and low in secretory antibodies reverses the protein and antibody content of colostrum.",
+                "E": "Thick secretion rich in casein and low in immunoglobulins does not match colostrum, which is rich in secretory IgA."
+              }
+            },
+            {
+              "id": "sdl22_q29",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the roles of prolactin and oxytocin in lactation, including their mechanisms of action and feedback regulation.",
+              "batch": 2,
+              "stem": "A 28-year-old woman is 3 months postpartum and breastfeeding on demand. She remains amenorrheic. Serum estradiol is 32 pg/mL (reference range, early follicular phase: 20 to 80 pg/mL), and a urine pregnancy test is negative. Suckling triggers intermittent surges of prolactin. Which reproductive effect of prolactin contributes to suppression of ovulation during breastfeeding?",
+              "choices": {
+                "A": "Direct stimulation of pituitary luteinizing hormone surges",
+                "B": "Increased ovarian sensitivity to follicle-stimulating hormone",
+                "C": "Inhibition of gonadotropin-releasing hormone secretion",
+                "D": "Blockade of dopamine release from the hypothalamus",
+                "E": "Stimulation of endometrial progesterone receptor expression"
+              },
+              "correct": "C",
+              "explanation": "Prolactin suppresses ovulation during breastfeeding by inhibiting GnRH secretion. Inhibition of gonadotropin-releasing hormone secretion therefore accounts for lactational suppression of ovulation. Direct stimulation of pituitary luteinizing hormone surges would favor ovulation rather than suppress it. Increased ovarian sensitivity to follicle-stimulating hormone would promote follicular development. Blockade of dopamine release from the hypothalamus is not how prolactin suppresses ovulation. Stimulation of endometrial progesterone receptor expression does not explain anovulation during breastfeeding. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: prolactin suppresses ovulation during breastfeeding by inhibiting GnRH secretion.",
+              "crossRef": "📎 SDL 11 → Obj 4 — hypothalamic dopamine regulation of prolactin",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Direct stimulation of pituitary luteinizing hormone surges would favor ovulation rather than suppress it.",
+                "B": "Increased ovarian sensitivity to follicle-stimulating hormone would promote follicular development.",
+                "D": "Blockade of dopamine release from the hypothalamus is not how prolactin suppresses ovulation.",
+                "E": "Stimulation of endometrial progesterone receptor expression does not explain anovulation during breastfeeding."
+              }
+            },
+            {
+              "id": "sdl22_q30",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the roles of prolactin and oxytocin in lactation, including their mechanisms of action and feedback regulation.",
+              "batch": 2,
+              "stem": "A 33-year-old woman is 2 weeks postpartum and breastfeeding. She notices milk leaking when she hears her infant cry, even before the infant latches. She has no breast pain, fever, or redness. Nipple stimulation and conditioned cues both release oxytocin. Which pathway carries afferent signals from nipple mechanoreceptors toward the hypothalamus to release oxytocin?",
+              "choices": {
+                "A": "The corticospinal tract directly to the anterior pituitary gland",
+                "B": "The spinothalamic tract to the brainstem and paraventricular nuclei",
+                "C": "The dorsal column pathway to the cerebral cortex and pituitary gland",
+                "D": "Vagal afferent fibers that inhibit oxytocin synthesis in the hypothalamus",
+                "E": "Sympathetic nerve fibers that release oxytocin from the adrenal medulla"
+              },
+              "correct": "B",
+              "explanation": "Suckling is the primary stimulus for oxytocin release. Nipple mechanoreceptors transmit afferent signals via the spinothalamic tract to the brainstem and hypothalamic paraventricular nuclei, triggering oxytocin release within seconds. The corticospinal tract directly to the anterior pituitary gland does not carry this sensory input. The dorsal column pathway to the cerebral cortex and pituitary gland is not the route described. Vagal afferent fibers that inhibit oxytocin synthesis in the hypothalamus would oppose letdown. Sympathetic nerve fibers that release oxytocin from the adrenal medulla do not mediate milk ejection. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: nipple mechanoreceptor signals travel by the spinothalamic tract to the brainstem and hypothalamic paraventricular nuclei, releasing oxytocin for milk ejection.",
+              "crossRef": "📎 SDL 11 → Obj 4 — hypothalamic dopamine regulation of prolactin",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The corticospinal tract directly to the anterior pituitary gland does not carry this sensory input.",
+                "C": "The dorsal column pathway to the cerebral cortex and pituitary gland is not the route described.",
+                "D": "Vagal afferent fibers that inhibit oxytocin synthesis in the hypothalamus would oppose letdown.",
+                "E": "Sympathetic nerve fibers that release oxytocin from the adrenal medulla do not mediate milk ejection."
+              }
+            },
+            {
+              "id": "sdl22_q31",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe changes in plasma volume and red blood cell mass during pregnancy and their effects on hemoglobin, hematocrit, and coagulation.",
+              "batch": 2,
+              "stem": "A 25-year-old woman at 28 weeks gestation has routine prenatal labs. Hemoglobin is 11.2 g/dL (reference range, third trimester: 11.0 to 14.0 g/dL), and hematocrit is 33% (reference range, third trimester: 33% to 39%). She asks what benefit her larger circulating blood volume provides when she delivers. Her blood pressure is 108/66 mm Hg, and she has no bleeding or fatigue. Which benefit does the expanded blood volume provide at delivery?",
+              "choices": {
+                "A": "A reserve that prevents any blood loss during childbirth",
+                "B": "A source of fetal red cells transferred across the placenta",
+                "C": "A store of clotting factors that prevents postpartum hemorrhage",
+                "D": "A reserve that keeps maternal hematocrit above nonpregnant levels",
+                "E": "A safety buffer against blood loss during childbirth"
+              },
+              "correct": "E",
+              "explanation": "The expanded blood volume provides a critical safety buffer for delivery. A reserve that prevents any blood loss during childbirth overstates the benefit, because some blood is normally lost. A source of fetal red cells transferred across the placenta does not describe the maternal buffer. A store of clotting factors that prevents postpartum hemorrhage is not the role of the expanded volume. A reserve that keeps maternal hematocrit above nonpregnant levels is incorrect because hematocrit falls by dilution. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the expanded blood volume of pregnancy provides a safety buffer for the blood loss of delivery.",
+              "crossRef": "📎 SDL 21 → Obj 5 — RAAS activation and renal sodium retention in pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A reserve that prevents any blood loss during childbirth overstates the benefit, because some blood is normally lost.",
+                "B": "A source of fetal red cells transferred across the placenta does not describe the maternal buffer.",
+                "C": "A store of clotting factors that prevents postpartum hemorrhage is not the role of the expanded volume.",
+                "D": "A reserve that keeps maternal hematocrit above nonpregnant levels is incorrect because hematocrit falls by dilution."
+              }
+            },
+            {
+              "id": "sdl22_q32",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe changes in plasma volume and red blood cell mass during pregnancy and their effects on hemoglobin, hematocrit, and coagulation.",
+              "batch": 2,
+              "stem": "A 36-year-old woman at 31 weeks gestation develops acute left calf pain and swelling. She has no chest pain or dyspnea. Doppler ultrasound shows a deep vein thrombosis in the left popliteal vein. Hemoglobin is 11.4 g/dL (reference range, third trimester: 11.0 to 14.0 g/dL), and platelets are 210 x 10^3/uL (reference range: 150 to 400 x 10^3/uL). Which venous factor especially favors deep vein thrombosis in the lower extremities?",
+              "choices": {
+                "A": "Uterine compression of pelvic veins causing venous stasis",
+                "B": "Increased antithrombin III activity that accelerates fibrinolysis",
+                "C": "Decreased platelet aggregation throughout normal pregnancy",
+                "D": "Lower fibrinogen concentration that reduces clot formation",
+                "E": "Increased venous return that prevents pooling in the legs"
+              },
+              "correct": "A",
+              "explanation": "In pregnancy, lower-extremity thrombosis is especially favored where uterine compression of pelvic veins causes venous stasis. Increased antithrombin III activity that accelerates fibrinolysis is incorrect because antithrombin III activity decreases. Decreased platelet aggregation throughout normal pregnancy reverses the rise in platelet aggregation. Lower fibrinogen concentration that reduces clot formation reverses the rise in fibrinogen. Increased venous return that prevents pooling in the legs does not explain lower-extremity stasis. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: as the uterus enlarges, it compresses pelvic veins, slowing blood flow in the legs.",
+              "crossRef": "📎 SDL 21 → Obj 5 — RAAS activation and renal sodium retention in pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Increased antithrombin III activity that accelerates fibrinolysis is incorrect because antithrombin III activity decreases.",
+                "C": "Decreased platelet aggregation throughout normal pregnancy reverses the rise in platelet aggregation.",
+                "D": "Lower fibrinogen concentration that reduces clot formation reverses the rise in fibrinogen.",
+                "E": "Increased venous return that prevents pooling in the legs does not explain lower-extremity stasis."
+              }
+            },
+            {
+              "id": "sdl22_q33",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe changes in plasma volume and red blood cell mass during pregnancy and their effects on hemoglobin, hematocrit, and coagulation.",
+              "batch": 2,
+              "stem": "A 23-year-old woman at 26 weeks gestation has a plasma osmolarity slightly below her prepregnancy value. Serum sodium is 136 mEq/L (reference range: 135 to 145 mEq/L). She asks why her body holds extra water during pregnancy. Her blood pressure is 106/64 mm Hg, and urinalysis shows no protein. In addition to hormonal sodium retention, which posterior pituitary secretion promotes the extra water held during pregnancy?",
+              "choices": {
+                "A": "Aldosterone released from the adrenal zona glomerulosa",
+                "B": "Antidiuretic hormone secreted by the posterior pituitary",
+                "C": "Atrial natriuretic peptide released from the cardiac atria",
+                "D": "Renin released from the renal juxtaglomerular apparatus",
+                "E": "Oxytocin released from the posterior pituitary gland"
+              },
+              "correct": "B",
+              "explanation": "Antidiuretic hormone from the posterior pituitary increases water reabsorption by the renal collecting ducts, promoting water retention and plasma volume expansion. Aldosterone released from the adrenal zona glomerulosa promotes sodium retention but is not secreted by the posterior pituitary. Atrial natriuretic peptide released from the cardiac atria promotes sodium excretion. Renin released from the renal juxtaglomerular apparatus activates angiotensin II and aldosterone rather than directly increasing collecting-duct water reabsorption. Oxytocin released from the posterior pituitary gland drives uterine contraction and milk ejection rather than water retention. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 4).",
+              "boardPrep": "Costanzo Physiology Ch. 10: ADH causes water to be reabsorbed by collecting ducts, resulting in decreased plasma osmolarity.",
+              "crossRef": "📎 SDL 21 → Obj 5 — RAAS activation and renal sodium retention in pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Aldosterone released from the adrenal zona glomerulosa promotes sodium retention but is not secreted by the posterior pituitary.",
+                "C": "Atrial natriuretic peptide released from the cardiac atria promotes sodium excretion.",
+                "D": "Renin released from the renal juxtaglomerular apparatus activates angiotensin II and aldosterone rather than directly increasing collecting-duct water reabsorption.",
+                "E": "Oxytocin released from the posterior pituitary gland drives uterine contraction and milk ejection rather than water retention."
+              }
+            },
+            {
+              "id": "sdl22_q34",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Discuss musculoskeletal changes during pregnancy, including the effects of progesterone and relaxin.",
+              "batch": 2,
+              "stem": "A 27-year-old woman at 34 weeks gestation has pelvic pressure and discomfort over the pubic symphysis. Pelvic examination shows increased mobility at the symphysis, and she has no fever. Hemoglobin is 11.5 g/dL (reference range, third trimester: 11.0 to 14.0 g/dL). Ligament loosening in the second half of pregnancy enlarges the interpubic disc and increases mobility at the pubic symphysis and sacroiliac joints. What change in pelvic dimensions results?",
+              "choices": {
+                "A": "A decrease in pelvic diameters as the ligaments shorten",
+                "B": "An increase limited to the anteroposterior pelvic inlet diameter",
+                "C": "No change in pelvic diameters despite ligament loosening",
+                "D": "A 10% to 15% increase in mainly transverse pelvic diameters",
+                "E": "A selective narrowing of the interspinous pelvic distance"
+              },
+              "correct": "D",
+              "explanation": "Relaxation of the pelvic ligaments permits a 10% to 15% increase in pelvic diameters, predominantly transverse, including the interspinous distance, plus posterior movement of the coccyx, while the anteroposterior pelvic inlet diameter remains unchanged. A decrease in pelvic diameters as the ligaments shorten reverses this change. An increase limited to the anteroposterior pelvic inlet diameter is incorrect because that diameter stays unchanged. No change in pelvic diameters despite ligament loosening misses the increase in transverse diameters. A selective narrowing of the interspinous pelvic distance reverses the widening of that distance. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: pelvic ligament relaxation allows a 10% to 15% increase in pelvic diameters, mainly transverse, while the anteroposterior pelvic inlet diameter remains unchanged.",
+              "crossRef": "📎 SDL 20 → Obj 4 — decidual relaxin and cervical softening",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A decrease in pelvic diameters as the ligaments shorten reverses this change.",
+                "B": "An increase limited to the anteroposterior pelvic inlet diameter is incorrect because that diameter stays unchanged.",
+                "C": "No change in pelvic diameters despite ligament loosening misses the increase in transverse diameters.",
+                "E": "A selective narrowing of the interspinous pelvic distance reverses the widening of that distance."
+              }
+            },
+            {
+              "id": "sdl22_q35",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Discuss musculoskeletal changes during pregnancy, including the effects of progesterone and relaxin.",
+              "batch": 2,
+              "stem": "A 34-year-old woman at 32 weeks gestation reports a waddling gait and low back pain. She has gained 28 pounds during pregnancy. Examination shows increased lumbar lordosis and no neurologic deficit. Loss of interlocking stability of the sacroiliac joints allows greater pelvic mobility. Which combination contributes to her lordosis and back pain?",
+              "choices": {
+                "A": "Sacroiliac joint fusion with weight loss and a backward shift of gravity",
+                "B": "Shortening of the pelvic ligaments with reduced weight and loss of lordosis",
+                "C": "Pelvic rotation with weight gain and a forward shift of gravity",
+                "D": "Decreased joint mobility with reduced gestational weight and stable posture",
+                "E": "Isolated abdominal wall weakness with unchanged pelvic stability and posture"
+              },
+              "correct": "C",
+              "explanation": "Loss of sacroiliac interlocking allows greater pelvic rotation, producing a waddling gait and contributing, alongside typical gestational weight gain and a forward shift in the center of gravity, to lumbar lordosis and lower back pain. Sacroiliac joint fusion with weight loss and a backward shift of gravity reverses these changes. Shortening of the pelvic ligaments with reduced weight and loss of lordosis does not occur. Decreased joint mobility with reduced gestational weight and stable posture is the opposite of ligamentous laxity and weight gain. Isolated abdominal wall weakness with unchanged pelvic stability and posture omits the pelvic and postural contributions. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: sacroiliac laxity, gestational weight gain, and a forward shift in the center of gravity contribute to the waddling gait, lumbar lordosis, and low back pain of pregnancy.",
+              "crossRef": "📎 SDL 20 → Obj 4 — decidual relaxin and cervical softening",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Sacroiliac joint fusion with weight loss and a backward shift of gravity reverses these changes.",
+                "B": "Shortening of the pelvic ligaments with reduced weight and loss of lordosis does not occur.",
+                "D": "Decreased joint mobility with reduced gestational weight and stable posture is the opposite of ligamentous laxity and weight gain.",
+                "E": "Isolated abdominal wall weakness with unchanged pelvic stability and posture omits the pelvic and postural contributions."
+              }
+            },
+            {
+              "id": "sdl22_q36",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Discuss musculoskeletal changes during pregnancy, including the effects of progesterone and relaxin.",
+              "batch": 2,
+              "stem": "A 30-year-old woman at 36 weeks gestation has discomfort in the ribs and coccyx and asks whether joints beyond the pelvis can loosen. She has no trauma history. Examination shows tenderness over the costal margins without swelling. Ligamentous laxity in pregnancy is not confined to the pelvis. What is the clinical consequence of this systemic laxity?",
+              "choices": {
+                "A": "Increased stability of peripheral joints throughout late pregnancy",
+                "B": "Restriction of rib cage motion that protects against chest wall pain",
+                "C": "Permanent fusion of the sacroiliac joints during and after delivery",
+                "D": "Selective stiffening of the coccygeal joints that prevents their movement",
+                "E": "Pain in other joints and a higher risk of joint dislocation"
+              },
+              "correct": "E",
+              "explanation": "Ligamentous laxity is systemic rather than limited to the pelvis, causing pain in other joints such as the ribs and coccyx and increasing the risk of joint dislocation in late pregnancy. Increased stability of peripheral joints throughout late pregnancy reverses this laxity. Restriction of rib cage motion that protects against chest wall pain does not match rib pain from laxity. Permanent fusion of the sacroiliac joints during and after delivery is not a consequence of pregnancy-related laxity. Selective stiffening of the coccygeal joints that prevents their movement contradicts coccygeal pain from loosened joints. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: ligamentous laxity in pregnancy is systemic, causing pain in joints such as the ribs and coccyx and increasing the risk of joint dislocation.",
+              "crossRef": "📎 SDL 20 → Obj 4 — decidual relaxin and cervical softening",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Increased stability of peripheral joints throughout late pregnancy reverses this laxity.",
+                "B": "Restriction of rib cage motion that protects against chest wall pain does not match rib pain from laxity.",
+                "C": "Permanent fusion of the sacroiliac joints during and after delivery is not a consequence of pregnancy-related laxity.",
+                "D": "Selective stiffening of the coccygeal joints that prevents their movement contradicts coccygeal pain from loosened joints."
+              }
+            },
+            {
+              "id": "sdl22_q37",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe gastrointestinal and dermatological changes during pregnancy",
+              "batch": 2,
+              "stem": "A 26-year-old woman at 28 weeks gestation reports burning chest discomfort after meals and when lying down. She has no dysphagia, weight loss, or vomiting of blood. Hemoglobin is 11.7 g/dL (reference range, third trimester: 11.0 to 14.0 g/dL). Hormonal relaxation of the lower esophageal sphincter promotes upward movement of gastric contents. Which symptom does this mechanism produce?",
+              "choices": {
+                "A": "Heartburn from gastroesophageal reflux",
+                "B": "Constipation from slowed colonic transit",
+                "C": "Nausea triggered by rising early-pregnancy hCG",
+                "D": "Pica with craving for ice or starch",
+                "E": "Darkening of the abdominal midline stripe"
+              },
+              "correct": "A",
+              "explanation": "Hormonal relaxation of the lower esophageal sphincter promotes gastric reflux and heartburn. Heartburn from gastroesophageal reflux is therefore the symptom of this sphincter change. Constipation from slowed colonic transit is caused by progesterone-related slowing of gut peristalsis. Nausea triggered by rising early-pregnancy hCG is a separate early-pregnancy symptom. Pica with craving for ice or starch is an altered food craving, not reflux. Darkening of the abdominal midline stripe is a pigment change. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 6).",
+              "boardPrep": "First Aid 2025 p.651: gastroesophageal reflux is a normal gastrointestinal change of pregnancy. COMLEX: relaxation of the lower esophageal sphincter promotes reflux and heartburn.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen-related skin and mucosal vascular changes",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Constipation from slowed colonic transit is caused by progesterone-related slowing of gut peristalsis.",
+                "C": "Nausea triggered by rising early-pregnancy hCG is a separate early-pregnancy symptom.",
+                "D": "Pica with craving for ice or starch is an altered food craving, not reflux.",
+                "E": "Darkening of the abdominal midline stripe is a pigment change."
+              }
+            },
+            {
+              "id": "sdl22_q38",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe gastrointestinal and dermatological changes during pregnancy",
+              "batch": 2,
+              "stem": "A 22-year-old woman at 16 weeks gestation reports craving and eating ice several times a day. She denies abdominal pain or bleeding. Hemoglobin is 10.4 g/dL (reference range, second trimester: 10.5 to 14.0 g/dL), and ferritin is 12 ng/mL (reference range: 15 to 150 ng/mL). Altered food preferences and aversions can occur in pregnancy. What term describes craving non-food substances such as ice, dirt, or starch?",
+              "choices": {
+                "A": "Melasma from ultraviolet light",
+                "B": "Linea nigra from melanocytes",
+                "C": "Pica of unclear etiology",
+                "D": "Heartburn from sphincter relaxation",
+                "E": "Morning sickness from rising hCG"
+              },
+              "correct": "C",
+              "explanation": "Altered food preferences and aversions and pica, the craving of non-food substances such as ice, dirt, or starch, may occur in pregnancy, and the etiology of pica is unclear. Pica of unclear etiology is therefore the term for this craving. Melasma from ultraviolet light is a facial pigment change. Linea nigra from melanocytes is darkening of the abdominal midline. Heartburn from sphincter relaxation is reflux. Morning sickness from rising hCG is nausea and vomiting. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: pica is craving non-food substances such as ice, dirt, or starch during pregnancy, and its etiology is unclear.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen-related skin and mucosal vascular changes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Melasma from ultraviolet light is a facial pigment change.",
+                "B": "Linea nigra from melanocytes is darkening of the abdominal midline.",
+                "D": "Heartburn from sphincter relaxation is reflux.",
+                "E": "Morning sickness from rising hCG is nausea and vomiting."
+              }
+            },
+            {
+              "id": "sdl22_q39",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe gastrointestinal and dermatological changes during pregnancy",
+              "batch": 2,
+              "stem": "A 31-year-old woman at 24 weeks gestation notices mask-like brown patches on both cheeks that darkened after a beach vacation. She has no rash, pruritus, or fever. The patches are more noticeable than similar pigmentation she had while taking oral contraceptives. She uses sunscreen inconsistently, and her blood pressure is 116/70 mm Hg. Which description fits this facial pigmentation of pregnancy?",
+              "choices": {
+                "A": "Linea nigra confined to the abdominal midline stripe",
+                "B": "Palmar erythema limited to the palms of both hands",
+                "C": "Spider angiomas caused by dilation of small arteries",
+                "D": "Striae gravidarum from stretching of abdominal skin",
+                "E": "Melasma that ultraviolet light exposure worsens"
+              },
+              "correct": "E",
+              "explanation": "Melasma, also called chloasma, is mask-like hyperpigmentation of the cheeks associated with pregnancy and oral contraceptives. It is more pronounced in individuals with darker complexions and is exacerbated by ultraviolet light exposure. Linea nigra confined to the abdominal midline stripe is a different pigment change. Palmar erythema limited to the palms of both hands is a vascular skin finding. Spider angiomas caused by dilation of small arteries are vascular lesions. Striae gravidarum from stretching of abdominal skin are stretch marks. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: melasma is mask-like cheek pigmentation associated with pregnancy and oral contraceptives, more pronounced in darker complexions and worsened by ultraviolet light.",
+              "crossRef": "📎 SDL 21 → Obj 3 — estrogen-related skin and mucosal vascular changes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Linea nigra confined to the abdominal midline stripe is a different pigment change.",
+                "B": "Palmar erythema limited to the palms of both hands is a vascular skin finding.",
+                "C": "Spider angiomas caused by dilation of small arteries are vascular lesions.",
+                "D": "Striae gravidarum from stretching of abdominal skin are stretch marks."
+              }
+            },
+            {
+              "id": "sdl22_q40",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Identify the pharmacologic treatment of nausea and vomiting of pregnancy.",
+              "batch": 2,
+              "stem": "A 27-year-old woman at 10 weeks gestation has persistent nausea and vomiting despite vitamin B6 plus doxylamine. She has lost 2 pounds, and urine ketones are trace. Serum potassium is 3.6 mEq/L (reference range: 3.5 to 5.0 mEq/L). She is started on metoclopramide. Which additional action distinguishes metoclopramide from other dopamine D2 receptor antagonists used as antiemetics?",
+              "choices": {
+                "A": "Blockade of histamine H1 receptors as its main action",
+                "B": "Prokinetic effect that enhances gastric emptying",
+                "C": "Blockade of serotonin 5-HT3 receptors in the vomiting center",
+                "D": "Stimulation of dopamine release in the chemoreceptor trigger zone",
+                "E": "Inhibition of prolactin release from the anterior pituitary"
+              },
+              "correct": "B",
+              "explanation": "Metoclopramide blocks D2 receptors in the chemoreceptor trigger zone and also acts as a prokinetic by removing dopaminergic inhibition of enteric cholinergic smooth muscle to enhance gastric emptying. Prokinetic effect that enhances gastric emptying therefore distinguishes it. Blockade of histamine H1 receptors as its main action describes antihistamine antiemetics. Blockade of serotonin 5-HT3 receptors in the vomiting center describes ondansetron. Stimulation of dopamine release in the chemoreceptor trigger zone would not reduce vomiting through D2 blockade. Inhibition of prolactin release from the anterior pituitary is incorrect because D2 antagonists can cause hyperprolactinemia. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: metoclopramide blocks D2 receptors in the chemoreceptor trigger zone and is also a prokinetic that enhances gastric emptying.",
+              "crossRef": "📎 SDL 11 → Obj 4 — D2 antagonist adverse effects including hyperprolactinemia",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Blockade of histamine H1 receptors as its main action describes antihistamine antiemetics.",
+                "C": "Blockade of serotonin 5-HT3 receptors in the vomiting center describes ondansetron.",
+                "D": "Stimulation of dopamine release in the chemoreceptor trigger zone would not reduce vomiting through D2 blockade.",
+                "E": "Inhibition of prolactin release from the anterior pituitary is incorrect because D2 antagonists can cause hyperprolactinemia."
+              }
+            },
+            {
+              "id": "sdl22_q41",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Identify the pharmacologic treatment of nausea and vomiting of pregnancy.",
+              "batch": 2,
+              "stem": "A 24-year-old woman at 9 weeks gestation receives prochlorperazine for nausea and vomiting of pregnancy. Two days later she develops neck stiffness, an upward gaze deviation, and restlessness. She has no fever or headache. Her temperature is 36.9 C (reference range: 36.5 to 37.5 C), and she has no rash. Which adverse-effect group explains these new neurologic findings?",
+              "choices": {
+                "A": "Drowsiness and dry mouth from histamine H1 receptor blockade",
+                "B": "Headache and constipation from serotonin 5-HT3 receptor blockade",
+                "C": "Hyperglycemia from glucocorticoid receptor activation",
+                "D": "Extrapyramidal symptoms from dopamine D2 receptor blockade",
+                "E": "Bradycardia from muscarinic receptor stimulation"
+              },
+              "correct": "D",
+              "explanation": "Dopamine D2 receptor antagonists such as metoclopramide, prochlorperazine, and promethazine can cause sedation, extrapyramidal symptoms including dystonia and akathisia, and hyperprolactinemia. Extrapyramidal symptoms from dopamine D2 receptor blockade therefore explain the neck stiffness, gaze deviation, and restlessness. Drowsiness and dry mouth from histamine H1 receptor blockade are antihistamine effects and do not produce dystonia. Headache and constipation from serotonin 5-HT3 receptor blockade are ondansetron effects. Hyperglycemia from glucocorticoid receptor activation is unrelated. Bradycardia from muscarinic receptor stimulation does not explain these findings. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: dopamine D2 receptor antagonist antiemetics can cause extrapyramidal symptoms such as dystonia and akathisia, as well as sedation and hyperprolactinemia.",
+              "crossRef": "📎 SDL 11 → Obj 4 — D2 antagonist adverse effects including hyperprolactinemia",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Drowsiness and dry mouth from histamine H1 receptor blockade are antihistamine effects and do not produce dystonia.",
+                "B": "Headache and constipation from serotonin 5-HT3 receptor blockade are ondansetron effects.",
+                "C": "Hyperglycemia from glucocorticoid receptor activation is unrelated.",
+                "E": "Bradycardia from muscarinic receptor stimulation does not explain these findings."
+              }
+            },
+            {
+              "id": "sdl22_q42",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Identify the pharmacologic treatment of nausea and vomiting of pregnancy.",
+              "batch": 2,
+              "stem": "A 29-year-old woman at 8 weeks gestation has nausea and is offered an H1 antihistamine antiemetic such as meclizine. She asks which side effects most often limit this drug class. She has no glaucoma, urinary retention, or known drug allergy. Her blood pressure is 112/68 mm Hg, and she has lost no weight. Which adverse effects most commonly limit H1 antihistamines used for nausea?",
+              "choices": {
+                "A": "Dystonia, akathisia, and tardive dyskinesia",
+                "B": "Headache and slowed colonic transit",
+                "C": "Hyperprolactinemia and galactorrhea",
+                "D": "Hypertension and reflex bradycardia",
+                "E": "Sedation, dizziness, and dry mouth"
+              },
+              "correct": "E",
+              "explanation": "H1 antihistamines such as diphenhydramine, dimenhydrinate, and meclizine block histamine H1 receptors and have variable anticholinergic activity. They are limited mainly by sedation, dizziness, and dry mouth. Dystonia, akathisia, and tardive dyskinesia are extrapyramidal effects of D2 antagonists. Headache and slowed colonic transit are adverse effects of ondansetron. Hyperprolactinemia and galactorrhea can follow D2 receptor blockade. Hypertension and reflex bradycardia are not the limiting effects of these antihistamines. Sources: OB/GYN Exam 2 SDL 22 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: H1 antihistamine antiemetics are limited mainly by sedation, dizziness, and dry mouth.",
+              "crossRef": "📎 SDL 11 → Obj 4 — D2 antagonist adverse effects including hyperprolactinemia",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Dystonia, akathisia, and tardive dyskinesia are extrapyramidal effects of D2 antagonists.",
+                "B": "Headache and slowed colonic transit are adverse effects of ondansetron.",
+                "C": "Hyperprolactinemia and galactorrhea can follow D2 receptor blockade.",
+                "D": "Hypertension and reflex bradycardia are not the limiting effects of these antihistamines."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 23,
           "title": "SDL 23 — Ectopic Pregnancy and Early Pregnancy Loss",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl23_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the pathophysiology of ectopic pregnancies, including the risks.",
+              "batch": 1,
+              "stem": "How does endometriosis raise the risk of a later ectopic pregnancy?",
+              "choices": {
+                "A": "Endometrial implants thicken the uterine lining and favor implantation there",
+                "B": "Endometrial implants on the tubal lining scar the tube and impair ovum transport",
+                "C": "Endometriosis increases tubal peristalsis and speeds passage of the conceptus",
+                "D": "Endometriosis blocks ovulation and prevents fertilization of the ovum inside the fallopian tube",
+                "E": "Endometriosis relaxes tubal smooth muscle through excess progesterone"
+              },
+              "correct": "B",
+              "explanation": "Endometriosis produces endometrial implants on the fallopian tube mucosa that cause scarring and impair ovum transport, so endometrial implants on the tubal lining scar the tube and impair ovum transport. Endometrial implants thicken the uterine lining and favor implantation there does not describe the tubal effect of endometriosis. Endometriosis increases tubal peristalsis and speeds passage of the conceptus reverses the impaired transport. Endometriosis blocks ovulation and prevents fertilization of the ovum inside the fallopian tube does not explain tubal implantation. Endometriosis relaxes tubal smooth muscle through excess progesterone is not the mechanism. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: endometriosis can cause endometrial implants on the fallopian tube mucosa that scar the tube and impair ovum transport.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Endometrial implants thicken the uterine lining and favor implantation there does not describe the tubal effect of endometriosis.",
+                "C": "Endometriosis increases tubal peristalsis and speeds passage of the conceptus reverses the impaired transport.",
+                "D": "Endometriosis blocks ovulation and prevents fertilization of the ovum inside the fallopian tube does not explain tubal implantation.",
+                "E": "Endometriosis relaxes tubal smooth muscle through excess progesterone is not the mechanism."
+              }
+            },
+            {
+              "id": "sdl23_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the pathophysiology of ectopic pregnancies, including the risks.",
+              "batch": 1,
+              "stem": "Which history is the strongest risk factor for a later tubal implantation outside the uterus?",
+              "choices": {
+                "A": "A previous ectopic pregnancy",
+                "B": "A prior first-trimester miscarriage",
+                "C": "A previous term vaginal delivery",
+                "D": "A history of bacterial vaginosis",
+                "E": "Past use of barrier contraception"
+              },
+              "correct": "A",
+              "explanation": "A previous ectopic pregnancy is the strongest risk factor for a subsequent ectopic pregnancy. A prior first-trimester miscarriage does not create tubal scarring and is not the leading risk factor. A previous term vaginal delivery is not the leading risk factor. A history of bacterial vaginosis is a lower-tract condition and is not the leading risk factor. Past use of barrier contraception is unrelated to tubal implantation. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.658: previous ectopic pregnancy is listed among the risk factors for ectopic pregnancy.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "A prior first-trimester miscarriage does not create tubal scarring and is not the leading risk factor.",
+                "C": "A previous term vaginal delivery is not the leading risk factor.",
+                "D": "A history of bacterial vaginosis is a lower-tract condition and is not the leading risk factor.",
+                "E": "Past use of barrier contraception is unrelated to tubal implantation."
+              }
+            },
+            {
+              "id": "sdl23_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the pathophysiology of ectopic pregnancies, including the risks.",
+              "batch": 1,
+              "stem": "How do cigarette smoking and age older than 35 years increase the risk of ectopic pregnancy?",
+              "choices": {
+                "A": "Both increase endometrial thickness and favor uterine implantation",
+                "B": "Both stimulate excess progesterone and relax the tubal muscle",
+                "C": "Both block sperm from entering the fallopian tube",
+                "D": "Both accelerate transport of the conceptus into the uterus",
+                "E": "Both impair tubal motility and ciliary function"
+              },
+              "correct": "E",
+              "explanation": "Smoking and age older than 35 years both impair tubal motility and ciliary function, which increases ectopic pregnancy risk. Both increase endometrial thickness and favor uterine implantation reverses the effect on implantation site. Both stimulate excess progesterone and relax the tubal muscle is not the mechanism described. Both block sperm from entering the fallopian tube does not explain implantation of an already fertilized conceptus. Both accelerate transport of the conceptus into the uterus would favor uterine implantation rather than ectopic implantation. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: smoking and age older than 35 years impair tubal motility and ciliary function, increasing the risk of ectopic pregnancy.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Both increase endometrial thickness and favor uterine implantation reverses the effect on implantation site.",
+                "B": "Both stimulate excess progesterone and relax the tubal muscle is not the mechanism described.",
+                "C": "Both block sperm from entering the fallopian tube does not explain implantation of an already fertilized conceptus.",
+                "D": "Both accelerate transport of the conceptus into the uterus would favor uterine implantation rather than ectopic implantation."
+              }
+            },
+            {
+              "id": "sdl23_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the locations of ectopic pregnancy, including the most common and know the anatomy of the fallopian tube locations (see Netter's figure 5.11).",
+              "batch": 1,
+              "stem": "In which organ do the great majority of ectopic implantations occur?",
+              "choices": {
+                "A": "The ovary, where ectopic pregnancy implants within a follicle",
+                "B": "The fallopian tube, which carries the ovum toward the uterus",
+                "C": "The abdominal cavity, where ectopic pregnancy implants on peritoneum",
+                "D": "The cervix, where ectopic pregnancy implants in the endocervical canal",
+                "E": "A cesarean scar, where ectopic pregnancy implants on the anterior uterus"
+              },
+              "correct": "B",
+              "explanation": "The large majority of ectopic pregnancies occur in the fallopian tube. The ovary, where ectopic pregnancy implants within a follicle accounts for less than 1% of cases. The abdominal cavity, where ectopic pregnancy implants on peritoneum accounts for 1% to 2% of cases. The cervix, where ectopic pregnancy implants in the endocervical canal accounts for about 0.15% of cases. A cesarean scar, where ectopic pregnancy implants on the anterior uterus is an uncommon extratubal site. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 2).",
+              "boardPrep": "Robbins Ch. 22 p. 100: the most common site of ectopic pregnancy is the fallopian tube.",
+              "crossRef": "📎 SDL 20 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The ovary, where ectopic pregnancy implants within a follicle accounts for less than 1% of cases.",
+                "C": "The abdominal cavity, where ectopic pregnancy implants on peritoneum accounts for 1% to 2% of cases.",
+                "D": "The cervix, where ectopic pregnancy implants in the endocervical canal accounts for about 0.15% of cases.",
+                "E": "A cesarean scar, where ectopic pregnancy implants on the anterior uterus is an uncommon extratubal site."
+              }
+            },
+            {
+              "id": "sdl23_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the locations of ectopic pregnancy, including the most common and know the anatomy of the fallopian tube locations (see Netter's figure 5.11).",
+              "batch": 1,
+              "stem": "Which segment of the fallopian tube is the most frequent location of an ectopic implantation?",
+              "choices": {
+                "A": "The isthmus, a tubal segment lying between the ampulla and the uterus",
+                "B": "The infundibulum, the funnel-shaped distal segment",
+                "C": "The interstitial part of the tube near the uterine cornu",
+                "D": "The fimbriae projecting from the distal tubal opening",
+                "E": "The ampulla, the widest and longest tubal segment"
+              },
+              "correct": "E",
+              "explanation": "The ampulla is the widest and longest segment of the fallopian tube and is the most frequent location of ectopic implantation, accounting for about 80% of cases. The isthmus, a tubal segment lying between the ampulla and the uterus is a less frequent site of ectopic implantation than the ampulla. The infundibulum, the funnel-shaped distal segment is a less frequent site of ectopic implantation. The interstitial part of the tube near the uterine cornu accounts for roughly 0.2% to 2% of cases. The fimbriae projecting from the distal tubal opening are part of the infundibulum rather than the most common implantation site. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.658: ectopic pregnancy implants most often in the ampulla of the fallopian tube.",
+              "crossRef": "📎 SDL 20 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The isthmus, a tubal segment lying between the ampulla and the uterus is a less frequent site of ectopic implantation than the ampulla.",
+                "B": "The infundibulum, the funnel-shaped distal segment is a less frequent site of ectopic implantation.",
+                "C": "The interstitial part of the tube near the uterine cornu accounts for roughly 0.2% to 2% of cases.",
+                "D": "The fimbriae projecting from the distal tubal opening are part of the infundibulum rather than the most common implantation site."
+              }
+            },
+            {
+              "id": "sdl23_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the locations of ectopic pregnancy, including the most common and know the anatomy of the fallopian tube locations (see Netter's figure 5.11).",
+              "batch": 1,
+              "stem": "Which tubal segment is narrow and thick-walled, lies next to the uterus, and accounts for roughly 12% of extrauterine implantations?",
+              "choices": {
+                "A": "The ampulla of the fallopian tube",
+                "B": "The infundibulum of the fallopian tube",
+                "C": "The interstitial portion of the tube",
+                "D": "The isthmus of the fallopian tube",
+                "E": "The fimbriated end of the tube"
+              },
+              "correct": "D",
+              "explanation": "The isthmus is the narrow, thick-walled medial segment adjacent to the uterus and accounts for roughly 12% of ectopic pregnancies. The ampulla of the fallopian tube is the broad middle segment. The infundibulum of the fallopian tube is the funnel-shaped distal segment and is a less frequent site of ectopic implantation. The interstitial portion of the tube accounts for roughly 0.2% to 2% of cases. The fimbriated end of the tube belongs to the distal infundibulum rather than the narrow medial segment. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: from distal to proximal, the fallopian tube segments run from the infundibulum through the ampulla and isthmus to the segment within the uterine wall; the isthmus is narrow and thick-walled and accounts for roughly 12% of ectopic pregnancies.",
+              "crossRef": "📎 SDL 20 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The ampulla of the fallopian tube is the broad middle segment.",
+                "B": "The infundibulum of the fallopian tube is the funnel-shaped distal segment and is a less frequent site of ectopic implantation.",
+                "C": "The interstitial portion of the tube accounts for roughly 0.2% to 2% of cases.",
+                "E": "The fimbriated end of the tube belongs to the distal infundibulum rather than the narrow medial segment."
+              }
+            },
+            {
+              "id": "sdl23_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the clinical presentation for ectopic pregnancies and presentation of a ruptured ectopic pregnancy and the difference in treatment for a stable ectopic pregnancy vs ruptured (methotrexate vs surgery)",
+              "batch": 1,
+              "stem": "Which presentation is typical of an early, unruptured ectopic pregnancy?",
+              "choices": {
+                "A": "Painless heavy bleeding with passage of tissue and an open cervical os on examination",
+                "B": "Sudden hemorrhagic shock without any preceding missed menstrual period",
+                "C": "Amenorrhea or spotting with pelvic pain at 6 to 8 weeks after the last period",
+                "D": "High fever with foul discharge and a tender uterus after a miscarriage",
+                "E": "Painless third-trimester bleeding from a low-lying placenta previa"
+              },
+              "correct": "C",
+              "explanation": "Patients with an unruptured ectopic pregnancy typically present 6 to 8 weeks after the last menstrual period with amenorrhea or abnormal vaginal spotting and lower abdominal or pelvic pain. Painless heavy bleeding with passage of tissue and an open cervical os on examination suggests miscarriage rather than early ectopic pregnancy. Sudden hemorrhagic shock without any preceding missed menstrual period describes rupture rather than the early unruptured presentation. High fever with foul discharge and a tender uterus after a miscarriage suggests septic abortion. Painless third-trimester bleeding from a low-lying placenta previa describes placenta previa. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.658: ectopic pregnancy presents with first-trimester bleeding and/or lower abdominal pain, with a history of amenorrhea and a lower-than-expected rise in hCG. Robbins Ch. 22 p. 101: abdominal pain and vaginal bleeding begin 6 to 8 weeks after the last menstrual period.",
+              "crossRef": "📎 SDL 15 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Painless heavy bleeding with passage of tissue and an open cervical os on examination suggests miscarriage rather than early ectopic pregnancy.",
+                "B": "Sudden hemorrhagic shock without any preceding missed menstrual period describes rupture rather than the early unruptured presentation.",
+                "D": "High fever with foul discharge and a tender uterus after a miscarriage suggests septic abortion.",
+                "E": "Painless third-trimester bleeding from a low-lying placenta previa describes placenta previa."
+              }
+            },
+            {
+              "id": "sdl23_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the clinical presentation for ectopic pregnancies and presentation of a ruptured ectopic pregnancy and the difference in treatment for a stable ectopic pregnancy vs ruptured (methotrexate vs surgery)",
+              "batch": 1,
+              "stem": "Which presentation indicates rupture of a tubal ectopic pregnancy?",
+              "choices": {
+                "A": "Mild unilateral discomfort with stable vital signs",
+                "B": "Sudden severe abdominal pain with signs of hemorrhagic shock",
+                "C": "Light spotting with a closed cervix and a viable fetus",
+                "D": "Gradual pelvic pressure without bleeding or tachycardia",
+                "E": "Painless passage of tissue followed by resolution of bleeding"
+              },
+              "correct": "B",
+              "explanation": "When a tubal pregnancy ruptures, patients present with sudden, severe abdominal or pelvic pain, signs of an acute abdomen, and hemorrhagic shock. Mild unilateral discomfort with stable vital signs fits an early unruptured ectopic pregnancy rather than rupture. Light spotting with a closed cervix and a viable fetus describes threatened abortion. Gradual pelvic pressure without bleeding or tachycardia does not indicate intraperitoneal hemorrhage. Painless passage of tissue followed by resolution of bleeding describes completed miscarriage. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 3).",
+              "boardPrep": "Robbins Ch. 22 p. 101: rupture of a tubal pregnancy is a medical emergency that can cause hemorrhagic shock and signs of an acute abdomen.",
+              "crossRef": "📎 SDL 15 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mild unilateral discomfort with stable vital signs fits an early unruptured ectopic pregnancy rather than rupture.",
+                "C": "Light spotting with a closed cervix and a viable fetus describes threatened abortion.",
+                "D": "Gradual pelvic pressure without bleeding or tachycardia does not indicate intraperitoneal hemorrhage.",
+                "E": "Painless passage of tissue followed by resolution of bleeding describes completed miscarriage."
+              }
+            },
+            {
+              "id": "sdl23_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the clinical presentation for ectopic pregnancies and presentation of a ruptured ectopic pregnancy and the difference in treatment for a stable ectopic pregnancy vs ruptured (methotrexate vs surgery)",
+              "batch": 1,
+              "stem": "How does treatment differ between a stable, unruptured ectopic pregnancy and a ruptured ectopic pregnancy?",
+              "choices": {
+                "A": "Methotrexate is used for stable unruptured cases, and emergent surgery for ruptured cases",
+                "B": "Emergent surgery is used for stable unruptured cases, and methotrexate for ruptured cases",
+                "C": "Expectant observation is used for ruptured cases, and surgery for stable unruptured cases",
+                "D": "Broad-spectrum antibiotics are used for both stable and ruptured ectopic pregnancies",
+                "E": "Dilation and curettage is the definitive treatment for both stable and ruptured cases"
+              },
+              "correct": "A",
+              "explanation": "Medical management with methotrexate is used when the ectopic pregnancy is caught early and the patient is hemodynamically stable and unruptured, whereas a ruptured or unstable ectopic pregnancy requires emergent surgical intervention. Emergent surgery is used for stable unruptured cases, and methotrexate for ruptured cases reverses the treatment choice. Expectant observation is used for ruptured cases, and surgery for stable unruptured cases is unsafe because rupture causes life-threatening hemorrhage. Broad-spectrum antibiotics are used for both stable and ruptured ectopic pregnancies treats infection rather than ectopic pregnancy. Dilation and curettage is the definitive treatment for both stable and ruptured cases evacuates the uterus and does not treat a tubal pregnancy. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.658: treatment of ectopic pregnancy is methotrexate or surgery.",
+              "crossRef": "📎 SDL 15 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Emergent surgery is used for stable unruptured cases, and methotrexate for ruptured cases reverses the treatment choice.",
+                "C": "Expectant observation is used for ruptured cases, and surgery for stable unruptured cases is unsafe because rupture causes life-threatening hemorrhage.",
+                "D": "Broad-spectrum antibiotics are used for both stable and ruptured ectopic pregnancies treats infection rather than ectopic pregnancy.",
+                "E": "Dilation and curettage is the definitive treatment for both stable and ruptured cases evacuates the uterus and does not treat a tubal pregnancy."
+              }
+            },
+            {
+              "id": "sdl23_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the mechanism of action of methotrexate, and its contraindications.",
+              "batch": 1,
+              "stem": "Which enzyme does methotrexate inhibit with high affinity?",
+              "choices": {
+                "A": "Thymidylate synthase, the enzyme that methylates deoxyuridine monophosphate",
+                "B": "Ribonucleotide reductase, the enzyme that forms deoxyribonucleotides",
+                "C": "Dihydrofolate reductase, the enzyme that regenerates tetrahydrofolate",
+                "D": "DNA polymerase, the enzyme that adds nucleotides to a growing strand",
+                "E": "Xanthine oxidase, the enzyme that oxidizes purines to uric acid"
+              },
+              "correct": "C",
+              "explanation": "Methotrexate is a folic acid analog that binds with high affinity and inhibits dihydrofolate reductase, the enzyme that regenerates tetrahydrofolate. Thymidylate synthase, the enzyme that methylates deoxyuridine monophosphate is affected indirectly because tetrahydrofolate is depleted, but it is not the enzyme methotrexate binds. Ribonucleotide reductase, the enzyme that forms deoxyribonucleotides is inhibited by hydroxyurea rather than methotrexate. DNA polymerase, the enzyme that adds nucleotides to a growing strand is not the direct target of methotrexate. Xanthine oxidase, the enzyme that oxidizes purines to uric acid is inhibited by allopurinol. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 4).",
+              "boardPrep": "First Aid 2025 p.444: methotrexate is a folic acid analog that competitively inhibits dihydrofolate reductase, decreasing dTMP and DNA synthesis.",
+              "crossRef": "📎 SDL 14 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Thymidylate synthase, the enzyme that methylates deoxyuridine monophosphate is affected indirectly because tetrahydrofolate is depleted, but it is not the enzyme methotrexate binds.",
+                "B": "Ribonucleotide reductase, the enzyme that forms deoxyribonucleotides is inhibited by hydroxyurea rather than methotrexate.",
+                "D": "DNA polymerase, the enzyme that adds nucleotides to a growing strand is not the direct target of methotrexate.",
+                "E": "Xanthine oxidase, the enzyme that oxidizes purines to uric acid is inhibited by allopurinol."
+              }
+            },
+            {
+              "id": "sdl23_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the mechanism of action of methotrexate, and its contraindications.",
+              "batch": 1,
+              "stem": "Which downstream consequence of methotrexate action explains why methotrexate stops trophoblast growth?",
+              "choices": {
+                "A": "Accumulation of tetrahydrofolate accelerates trophoblast DNA synthesis",
+                "B": "Loss of tetrahydrofolate blocks thymidylate and purine synthesis",
+                "C": "Direct cleavage of trophoblast DNA strands stops cell division",
+                "D": "Blockade of progesterone receptors removes support for trophoblast",
+                "E": "Inhibition of prostaglandin synthesis relaxes the growing trophoblast"
+              },
+              "correct": "B",
+              "explanation": "Tetrahydrofolate is the one-carbon carrier required for thymidylate synthase and de novo purine synthesis, so loss of tetrahydrofolate blocks thymidylate and purine synthesis needed for DNA. Accumulation of tetrahydrofolate accelerates trophoblast DNA synthesis reverses the effect of the drug. Direct cleavage of trophoblast DNA strands stops cell division is not the mechanism of methotrexate. Blockade of progesterone receptors removes support for trophoblast describes mifepristone rather than methotrexate. Inhibition of prostaglandin synthesis relaxes the growing trophoblast does not describe methotrexate. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 4).",
+              "boardPrep": "First Aid 2025 p.444: methotrexate is a folic acid analog used for ectopic pregnancy.",
+              "crossRef": "📎 SDL 14 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Accumulation of tetrahydrofolate accelerates trophoblast DNA synthesis reverses the effect of the drug.",
+                "C": "Direct cleavage of trophoblast DNA strands stops cell division is not the mechanism of methotrexate.",
+                "D": "Blockade of progesterone receptors removes support for trophoblast describes mifepristone rather than methotrexate.",
+                "E": "Inhibition of prostaglandin synthesis relaxes the growing trophoblast does not describe methotrexate."
+              }
+            },
+            {
+              "id": "sdl23_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the mechanism of action of methotrexate, and its contraindications.",
+              "batch": 1,
+              "stem": "Why is methotrexate contraindicated when an intrauterine pregnancy is present, including a heterotopic pregnancy?",
+              "choices": {
+                "A": "Methotrexate stimulates uterine contractions that expel an intrauterine pregnancy safely",
+                "B": "Methotrexate is inactivated by placental enzymes and does not act on trophoblast",
+                "C": "Methotrexate causes maternal hyperglycemia that harms the fetus",
+                "D": "Methotrexate is teratogenic and can cause neural tube defects and fetal loss",
+                "E": "Methotrexate promotes implantation of the intrauterine pregnancy in the tube"
+              },
+              "correct": "D",
+              "explanation": "Methotrexate is contraindicated in intrauterine pregnancy, including heterotopic pregnancy, because methotrexate is teratogenic and can cause neural tube defects and fetal loss. Methotrexate stimulates uterine contractions that expel an intrauterine pregnancy safely is not its action and does not make it safe. Methotrexate is inactivated by placental enzymes and does not act on trophoblast is false because it arrests trophoblast proliferation. Methotrexate causes maternal hyperglycemia that harms the fetus is not a recognized effect. Methotrexate promotes implantation of the intrauterine pregnancy in the tube does not occur. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 4).",
+              "boardPrep": "First Aid 2025 p.444: methotrexate can cause folate deficiency and is teratogenic.",
+              "crossRef": "📎 SDL 14 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Methotrexate stimulates uterine contractions that expel an intrauterine pregnancy safely is not its action and does not make it safe.",
+                "B": "Methotrexate is inactivated by placental enzymes and does not act on trophoblast is false because it arrests trophoblast proliferation.",
+                "C": "Methotrexate causes maternal hyperglycemia that harms the fetus is not a recognized effect.",
+                "E": "Methotrexate promotes implantation of the intrauterine pregnancy in the tube does not occur."
+              }
+            },
+            {
+              "id": "sdl23_q13",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Define all abortion types (including spontaneous, elective, and septic) and differentiate the subtypes of spontaneous abortion (threatened, inevitable, incomplete, complete, and missed) based on clinical presentation, cervical os status, and the location or passage of fetal tissue.",
+              "batch": 1,
+              "stem": "Before which gestational age is loss or termination of a pregnancy defined as an abortion?",
+              "choices": {
+                "A": "Before 12 weeks of gestation",
+                "B": "Before 28 weeks of gestation",
+                "C": "Before 20 weeks of gestation",
+                "D": "Before 37 weeks of gestation",
+                "E": "Before 8 weeks of gestation"
+              },
+              "correct": "C",
+              "explanation": "An abortion is defined as the loss or termination of a pregnancy before 20 weeks of gestation. Before 12 weeks of gestation is earlier than the defined cutoff. Before 28 weeks of gestation is later than the defined cutoff. Before 37 weeks of gestation would include preterm losses that are not abortions. Before 8 weeks of gestation is earlier than the defined cutoff. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 5).",
+              "boardPrep": "Robbins Ch. 22 p. 99: spontaneous abortion, or miscarriage, is defined as pregnancy loss before 20 weeks of gestation.",
+              "crossRef": "📎 SDL 10 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Before 12 weeks of gestation is earlier than the defined cutoff.",
+                "B": "Before 28 weeks of gestation is later than the defined cutoff.",
+                "D": "Before 37 weeks of gestation would include preterm losses that are not abortions.",
+                "E": "Before 8 weeks of gestation is earlier than the defined cutoff."
+              }
+            },
+            {
+              "id": "sdl23_q14",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Define all abortion types (including spontaneous, elective, and septic) and differentiate the subtypes of spontaneous abortion (threatened, inevitable, incomplete, complete, and missed) based on clinical presentation, cervical os status, and the location or passage of fetal tissue.",
+              "batch": 1,
+              "stem": "A pregnancy is ended on purpose, using medication or surgical evacuation. Which type of abortion does this describe?",
+              "choices": {
+                "A": "Spontaneous abortion, a natural pregnancy loss without intervention",
+                "B": "Threatened abortion, spotting with a closed cervix",
+                "C": "Missed abortion, retained nonviable tissue inside the uterus",
+                "D": "Elective abortion, an intentional termination of pregnancy",
+                "E": "Complete abortion, complete passage of the pregnancy tissue"
+              },
+              "correct": "D",
+              "explanation": "Elective abortion is the intentional termination of pregnancy by medication or surgical evacuation, so it is an elective abortion, an intentional termination of pregnancy. Spontaneous abortion, a natural pregnancy loss without intervention occurs without an intentional procedure. Threatened abortion, spotting with a closed cervix is a subtype of spontaneous abortion with a viable fetus. Missed abortion, retained nonviable tissue inside the uterus is a subtype of spontaneous abortion. Complete abortion, complete passage of the pregnancy tissue describes spontaneous expulsion rather than an intentional termination. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: elective abortion is the intentional termination of pregnancy, by medication in the first trimester or by surgical evacuation.",
+              "crossRef": "📎 SDL 10 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Spontaneous abortion, a natural pregnancy loss without intervention occurs without an intentional procedure.",
+                "B": "Threatened abortion, spotting with a closed cervix is a subtype of spontaneous abortion with a viable fetus.",
+                "C": "Missed abortion, retained nonviable tissue inside the uterus is a subtype of spontaneous abortion.",
+                "E": "Complete abortion, complete passage of the pregnancy tissue describes spontaneous expulsion rather than an intentional termination."
+              }
+            },
+            {
+              "id": "sdl23_q15",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Define all abortion types (including spontaneous, elective, and septic) and differentiate the subtypes of spontaneous abortion (threatened, inevitable, incomplete, complete, and missed) based on clinical presentation, cervical os status, and the location or passage of fetal tissue.",
+              "batch": 1,
+              "stem": "Which combination of findings defines a threatened abortion?",
+              "choices": {
+                "A": "Vaginal bleeding with a closed cervix and a viable fetus in the uterus",
+                "B": "Bleeding with an open cervix and products still inside the uterine cavity",
+                "C": "Bleeding with an open cervix and some products already expelled from it",
+                "D": "A closed cervix after the products of conception have been expelled",
+                "E": "A closed cervix with a dead embryo retained inside the uterine cavity"
+              },
+              "correct": "A",
+              "explanation": "Threatened abortion presents with vaginal spotting or bleeding, a viable pregnancy with fetal heart tones, a closed cervix, and all products of conception still inside the uterus. Bleeding with an open cervix and products still inside the uterine cavity describes a miscarriage that is underway but has not yet expelled tissue, with the cervix dilated. Bleeding with an open cervix and some products already expelled from it describes partial passage of tissue. A closed cervix after the products of conception have been expelled describes completed passage of tissue. A closed cervix with a dead embryo retained inside the uterine cavity describes retention of nonviable tissue. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: threatened abortion has vaginal bleeding, a closed cervix, and a viable fetus, with all products of conception still inside the uterus.",
+              "crossRef": "📎 SDL 10 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Bleeding with an open cervix and products still inside the uterine cavity describes a miscarriage that is underway but has not yet expelled tissue, with the cervix dilated.",
+                "C": "Bleeding with an open cervix and some products already expelled from it describes partial passage of tissue.",
+                "D": "A closed cervix after the products of conception have been expelled describes completed passage of tissue.",
+                "E": "A closed cervix with a dead embryo retained inside the uterine cavity describes retention of nonviable tissue."
+              }
+            },
+            {
+              "id": "sdl23_q16",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical manifestations of septic abortion, its causes, and treatment.",
+              "batch": 1,
+              "stem": "Which two routes most often lead to septic abortion?",
+              "choices": {
+                "A": "Hematogenous spread from a urinary tract infection, or lymphatic spread from cervicitis",
+                "B": "Direct extension from appendicitis, or spread from an adjacent ovarian abscess",
+                "C": "Reactivation of latent herpesvirus, or colonization by normal vaginal lactobacilli",
+                "D": "Contamination from a sterile speculum examination, or from routine Pap sampling",
+                "E": "Infection of retained products, or ascending infection from nonsterile instruments"
+              },
+              "correct": "E",
+              "explanation": "Septic abortion occurs when necrotic retained products of conception become infected inside the uterine cavity, or when nonsterile instrumentation introduces bacteria into the upper genital tract. Hematogenous spread from a urinary tract infection, or lymphatic spread from cervicitis is not the usual route. Direct extension from appendicitis, or spread from an adjacent ovarian abscess is not the usual route. Reactivation of latent herpesvirus, or colonization by normal vaginal lactobacilli does not cause septic abortion. Contamination from a sterile speculum examination, or from routine Pap sampling does not introduce the infection. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: septic abortion follows infection of retained products of conception or ascending infection from nonsterile instrumentation.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hematogenous spread from a urinary tract infection, or lymphatic spread from cervicitis is not the usual route.",
+                "B": "Direct extension from appendicitis, or spread from an adjacent ovarian abscess is not the usual route.",
+                "C": "Reactivation of latent herpesvirus, or colonization by normal vaginal lactobacilli does not cause septic abortion.",
+                "D": "Contamination from a sterile speculum examination, or from routine Pap sampling does not introduce the infection."
+              }
+            },
+            {
+              "id": "sdl23_q17",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical manifestations of septic abortion, its causes, and treatment.",
+              "batch": 1,
+              "stem": "Which microbiologic pattern is typical of septic abortion?",
+              "choices": {
+                "A": "A polymicrobial infection including Clostridium perfringens",
+                "B": "A single-organism infection limited to Lactobacillus species",
+                "C": "A viral infection limited to cytomegalovirus in the uterus",
+                "D": "A fungal infection limited to Candida albicans in the uterus",
+                "E": "A parasitic infection limited to Trichomonas vaginalis"
+              },
+              "correct": "A",
+              "explanation": "Infections in septic abortion are typically polymicrobial, involving organisms such as staphylococci, streptococci, coliforms, and Clostridium perfringens. A single-organism infection limited to Lactobacillus species does not match this pattern. A viral infection limited to cytomegalovirus in the uterus is not the typical cause. A fungal infection limited to Candida albicans in the uterus is not the typical cause. A parasitic infection limited to Trichomonas vaginalis is not the typical cause. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: septic abortion is typically polymicrobial, involving organisms such as staphylococci, streptococci, coliforms, and Clostridium perfringens.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "A single-organism infection limited to Lactobacillus species does not match this pattern.",
+                "C": "A viral infection limited to cytomegalovirus in the uterus is not the typical cause.",
+                "D": "A fungal infection limited to Candida albicans in the uterus is not the typical cause.",
+                "E": "A parasitic infection limited to Trichomonas vaginalis is not the typical cause."
+              }
+            },
+            {
+              "id": "sdl23_q18",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical manifestations of septic abortion, its causes, and treatment.",
+              "batch": 1,
+              "stem": "Which clinical picture is typical of septic abortion?",
+              "choices": {
+                "A": "Low-grade fever, painless vaginal bleeding, and clear vaginal discharge",
+                "B": "No fever, mild cramping, and a closed cervix with a viable fetus present",
+                "C": "High fever, severe pelvic pain, uterine tenderness, and foul discharge",
+                "D": "Afebrile pelvic pressure with watery discharge and no uterine tenderness",
+                "E": "High fever without pelvic pain and with normal vaginal discharge present"
+              },
+              "correct": "C",
+              "explanation": "Patients with septic abortion are acutely ill, with high fever, severe lower abdominal or pelvic pain and uterine tenderness, and foul-smelling vaginal discharge. Low-grade fever, painless vaginal bleeding, and clear vaginal discharge does not match this severe picture. No fever, mild cramping, and a closed cervix with a viable fetus present describes threatened abortion. Afebrile pelvic pressure with watery discharge and no uterine tenderness does not indicate intrauterine infection. High fever without pelvic pain and with normal vaginal discharge present lacks the uterine findings of septic abortion. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: septic abortion presents with high fever, severe pelvic pain, uterine tenderness, and foul-smelling vaginal discharge.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Low-grade fever, painless vaginal bleeding, and clear vaginal discharge does not match this severe picture.",
+                "B": "No fever, mild cramping, and a closed cervix with a viable fetus present describes threatened abortion.",
+                "D": "Afebrile pelvic pressure with watery discharge and no uterine tenderness does not indicate intrauterine infection.",
+                "E": "High fever without pelvic pain and with normal vaginal discharge present lacks the uterine findings of septic abortion."
+              }
+            },
+            {
+              "id": "sdl23_q19",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the pathophysiology of ectopic pregnancies, including the risks.",
+              "batch": 2,
+              "stem": "A 29-year-old woman undergoes laparoscopy for a suspected tubal pregnancy at 7 weeks after her last menstrual period. The surgeon finds a dilated tube filled with blood, and its wall is invaded by trophoblast. Her blood pressure is 118/74 mm Hg, and hemoglobin is 12.1 g/dL (reference range: 12.0–16.0 g/dL). Serum beta-hCG is 2,400 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Which local consequence of trophoblastic invasion explains the blood-filled tube?",
+              "choices": {
+                "A": "Hemorrhage into the tubal lumen and wall, producing a hematosalpinx",
+                "B": "Obstruction of lymphatic drainage, producing a chylous tubal effusion",
+                "C": "Secretion of mucus by tubal glands, producing a hydrosalpinx",
+                "D": "Torsion of the tube, producing venous congestion without invasion",
+                "E": "Reflux of menstrual blood through the tube, producing hematometra"
+              },
+              "correct": "A",
+              "explanation": "Trophoblastic cells and chorionic villi invade the thin tubal wall, causing hemorrhage into the tubal lumen and wall, producing a hematosalpinx. Obstruction of lymphatic drainage, producing a chylous tubal effusion is not the consequence of trophoblastic invasion. Secretion of mucus by tubal glands, producing a hydrosalpinx describes fluid accumulation rather than hemorrhage. Torsion of the tube, producing venous congestion without invasion does not explain trophoblastic invasion of the wall. Reflux of menstrual blood through the tube, producing hematometra describes uterine blood rather than a blood-filled tube from trophoblastic invasion. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 1).",
+              "boardPrep": "Robbins Ch. 22 p. 100: tubal pregnancy is the most common cause of hematosalpinx, and trophoblastic cells and chorionic villi invade the wall of the fallopian tube.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Obstruction of lymphatic drainage, producing a chylous tubal effusion is not the consequence of trophoblastic invasion.",
+                "C": "Secretion of mucus by tubal glands, producing a hydrosalpinx describes fluid accumulation rather than hemorrhage.",
+                "D": "Torsion of the tube, producing venous congestion without invasion does not explain trophoblastic invasion of the wall.",
+                "E": "Reflux of menstrual blood through the tube, producing hematometra describes uterine blood rather than a blood-filled tube from trophoblastic invasion."
+              }
+            },
+            {
+              "id": "sdl23_q20",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the pathophysiology of ectopic pregnancies, including the risks.",
+              "batch": 2,
+              "stem": "A 36-year-old woman has pelvic pain and a positive pregnancy test 7 weeks after her last menstrual period. She had surgery on both fallopian tubes 4 years ago to prevent future pregnancies. Serum beta-hCG is 2,900 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Transvaginal ultrasound shows an empty uterus and a left adnexal mass. Her blood pressure is 118/72 mm Hg, and hemoglobin is 12.3 g/dL (reference range: 12.0–16.0 g/dL). Which risk factor in her history increases the chance of tubal implantation?",
+              "choices": {
+                "A": "A prior condom use that blocked sperm from entering the uterus",
+                "B": "A prior operation that altered tubal transport integrity",
+                "C": "A prior term vaginal delivery that left both tubal lumens open",
+                "D": "A prior first-trimester miscarriage that scarred the uterine lining",
+                "E": "A prior bacterial vaginosis that stayed in the lower tract"
+              },
+              "correct": "B",
+              "explanation": "Prior tubal surgery or sterilization, including faulty tubal ligation, alters tubal transport integrity and raises the risk of ectopic pregnancy, so a prior operation that altered tubal transport integrity is the risk factor in her history. A prior condom use that blocked sperm from entering the uterus is not a risk factor for ectopic pregnancy. A prior term vaginal delivery that left both tubal lumens open does not alter tubal transport. A prior first-trimester miscarriage that scarred the uterine lining is not listed as a risk factor for tubal implantation. A prior bacterial vaginosis that stayed in the lower tract does not cause tubal scarring. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: prior tubal surgery or sterilization alters tubal transport integrity and increases the risk of ectopic pregnancy.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A prior condom use that blocked sperm from entering the uterus is not a risk factor for ectopic pregnancy.",
+                "C": "A prior term vaginal delivery that left both tubal lumens open does not alter tubal transport.",
+                "D": "A prior first-trimester miscarriage that scarred the uterine lining is not listed as a risk factor for tubal implantation.",
+                "E": "A prior bacterial vaginosis that stayed in the lower tract does not cause tubal scarring."
+              }
+            },
+            {
+              "id": "sdl23_q21",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the pathophysiology of ectopic pregnancies, including the risks.",
+              "batch": 2,
+              "stem": "A 36-year-old woman conceives after in vitro fertilization with transfer of two embryos. Transvaginal ultrasound later shows an intrauterine gestational sac and a separate adnexal gestational sac. Serum beta-hCG is 18,600 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Her blood pressure is 116/70 mm Hg, and she has mild pelvic discomfort. Which fertility treatment effect explains the increased chance of this combined gestation?",
+              "choices": {
+                "A": "Assisted reproductive technology lowers the risk of any extrauterine implantation",
+                "B": "Assisted reproductive technology prevents tubal scarring from prior pelvic infection",
+                "C": "Assisted reproductive technology ensures that transferred embryos implant within the uterus",
+                "D": "Assisted reproductive technology increases the risk of ectopic and heterotopic pregnancy",
+                "E": "Assisted reproductive technology reduces the chance of simultaneous intrauterine gestations"
+              },
+              "correct": "D",
+              "explanation": "Assisted reproductive technology and fertility treatments increase the risk of both ectopic and heterotopic pregnancies. Assisted reproductive technology lowers the risk of any extrauterine implantation reverses this effect. Assisted reproductive technology prevents tubal scarring from prior pelvic infection does not occur. Assisted reproductive technology ensures that transferred embryos implant within the uterus is incorrect because embryos can implant outside the uterus. Assisted reproductive technology reduces the chance of simultaneous intrauterine gestations is the opposite of the increased heterotopic risk. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.658: IVF is listed among the risk factors for ectopic pregnancy.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Assisted reproductive technology lowers the risk of any extrauterine implantation reverses this effect.",
+                "B": "Assisted reproductive technology prevents tubal scarring from prior pelvic infection does not occur.",
+                "C": "Assisted reproductive technology ensures that transferred embryos implant within the uterus is incorrect because embryos can implant outside the uterus.",
+                "E": "Assisted reproductive technology reduces the chance of simultaneous intrauterine gestations is the opposite of the increased heterotopic risk."
+              }
+            },
+            {
+              "id": "sdl23_q22",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the locations of ectopic pregnancy, including the most common and know the anatomy of the fallopian tube locations (see Netter's figure 5.11).",
+              "batch": 2,
+              "stem": "A 27-year-old woman at 6 weeks after her last menstrual period has pelvic discomfort and light bleeding. Serum beta-hCG is 1,850 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Transvaginal ultrasound shows no intrauterine pregnancy and a gestational sac within the uterine wall, at the point at which the fallopian tube opens into the uterine cavity. Her blood pressure is 120/76 mm Hg. Where is this gestational sac implanted?",
+              "choices": {
+                "A": "The ampullary segment",
+                "B": "The interstitial segment",
+                "C": "The isthmic segment",
+                "D": "The infundibular segment",
+                "E": "The fimbrial segment"
+              },
+              "correct": "B",
+              "explanation": "The interstitial, or cornual, part is the roughly 1 cm segment passing through the muscular uterine wall to open into the uterine cavity, so the interstitial segment contains this gestational sac. The ampullary segment lies outside the uterine wall in the wide middle part of the tube. The isthmic segment lies outside the uterine wall. The infundibular segment is the funnel-shaped distal part that opens into the peritoneal cavity near the ovary. The fimbrial segment lies at the outer end of the tube near the ovary. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: the interstitial, or cornual, part is the roughly 1 cm segment of the fallopian tube that passes through the muscular uterine wall.",
+              "crossRef": "📎 SDL 20 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The ampullary segment lies outside the uterine wall in the wide middle part of the tube.",
+                "C": "The isthmic segment lies outside the uterine wall.",
+                "D": "The infundibular segment is the funnel-shaped distal part that opens into the peritoneal cavity near the ovary.",
+                "E": "The fimbrial segment lies at the outer end of the tube near the ovary."
+              }
+            },
+            {
+              "id": "sdl23_q23",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the locations of ectopic pregnancy, including the most common and know the anatomy of the fallopian tube locations (see Netter's figure 5.11).",
+              "batch": 2,
+              "stem": "A 31-year-old woman at 9 weeks after her last menstrual period has abdominal pain. Ultrasound shows an empty uterus and a gestational sac implanted behind the uterus. Serum beta-hCG is 12,400 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Her blood pressure is 114/72 mm Hg, and hemoglobin is 11.8 g/dL (reference range: 12.0–16.0 g/dL). Which extratubal site is the most common location for an abdominal ectopic pregnancy?",
+              "choices": {
+                "A": "The anterior abdominal wall away from the pelvis",
+                "B": "The pleural surface of the lung in the chest",
+                "C": "The rectouterine pouch of the pelvic peritoneum",
+                "D": "The capsule of the spleen as the usual site",
+                "E": "The lumen of the urinary bladder in the pelvis"
+              },
+              "correct": "C",
+              "explanation": "Abdominal ectopic pregnancy occurs when a fertilized ovum drops out of the fimbriated end and implants on peritoneal surfaces, most commonly the rectouterine pouch, omentum, or abdominal viscera. The anterior abdominal wall away from the pelvis is not the most common abdominal site. The pleural surface of the lung in the chest is outside the peritoneal cavity. The capsule of the spleen as the usual site is not the most common location. The lumen of the urinary bladder in the pelvis is not a peritoneal implantation site. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 2).",
+              "boardPrep": "Robbins Ch. 22 p. 100: abdominal pregnancies occur when the fertilized ovum fails to enter or drops out of the fimbriated end of the tube.",
+              "crossRef": "📎 SDL 20 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The anterior abdominal wall away from the pelvis is not the most common abdominal site.",
+                "B": "The pleural surface of the lung in the chest is outside the peritoneal cavity.",
+                "D": "The capsule of the spleen as the usual site is not the most common location.",
+                "E": "The lumen of the urinary bladder in the pelvis is not a peritoneal implantation site."
+              }
+            },
+            {
+              "id": "sdl23_q24",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the locations of ectopic pregnancy, including the most common and know the anatomy of the fallopian tube locations (see Netter's figure 5.11).",
+              "batch": 2,
+              "stem": "A 30-year-old woman at 7 weeks after her last menstrual period has pelvic pain. Ultrasound shows an empty uterus and a gestational sac in the ovary. Serum beta-hCG is 3,100 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Her blood pressure is 118/72 mm Hg. Pathology after resection confirms chorionic villi within ovarian tissue. Which mechanism produces an ovarian ectopic pregnancy?",
+              "choices": {
+                "A": "Fertilization and trapping of the ovum inside the ruptured follicle",
+                "B": "Migration of an intrauterine pregnancy through the myometrium into the ovary",
+                "C": "Implantation of the blastocyst on the ovarian surface after tubal transport",
+                "D": "Fertilization inside the uterine cavity followed by reflux into the ovary",
+                "E": "Direct invasion of ovarian tissue by an endometrial implant"
+              },
+              "correct": "A",
+              "explanation": "Ovarian ectopic pregnancy results from fertilization and trapping of the ovum within the ruptured follicle. Migration of an intrauterine pregnancy through the myometrium into the ovary does not describe this mechanism. Implantation of the blastocyst on the ovarian surface after tubal transport is not the mechanism given for ovarian pregnancy. Fertilization inside the uterine cavity followed by reflux into the ovary is incorrect because fertilization normally occurs in the tube. Direct invasion of ovarian tissue by an endometrial implant describes endometriosis rather than ovarian pregnancy. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 2).",
+              "boardPrep": "Robbins Ch. 22 p. 100: ovarian pregnancy results from the fertilization and trapping of the ovum within the follicle just at the time of its rupture.",
+              "crossRef": "📎 SDL 20 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Migration of an intrauterine pregnancy through the myometrium into the ovary does not describe this mechanism.",
+                "C": "Implantation of the blastocyst on the ovarian surface after tubal transport is not the mechanism given for ovarian pregnancy.",
+                "D": "Fertilization inside the uterine cavity followed by reflux into the ovary is incorrect because fertilization normally occurs in the tube.",
+                "E": "Direct invasion of ovarian tissue by an endometrial implant describes endometriosis rather than ovarian pregnancy."
+              }
+            },
+            {
+              "id": "sdl23_q25",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the clinical presentation for ectopic pregnancies and presentation of a ruptured ectopic pregnancy and the difference in treatment for a stable ectopic pregnancy vs ruptured (methotrexate vs surgery)",
+              "batch": 2,
+              "stem": "A 26-year-old woman presents 7 weeks after her last menstrual period with light bleeding and left pelvic discomfort. She is hemodynamically stable, with blood pressure 112/70 mm Hg. Serum beta-hCG is 2,150 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Transvaginal ultrasound shows an empty uterus and a left adnexal mass with a ring of increased color Doppler flow. Which ultrasound finding supports an ectopic pregnancy in this stable patient?",
+              "choices": {
+                "A": "An intrauterine gestational sac with a yolk sac and fetal cardiac activity",
+                "B": "A thickened endometrial stripe without an adnexal mass on ultrasound",
+                "C": "Free fluid in the pelvis with a normal uterus and normal adnexa",
+                "D": "Peripheral hypervascular flow around an adnexal gestational sac",
+                "E": "A simple ovarian cyst without internal flow on Doppler imaging"
+              },
+              "correct": "D",
+              "explanation": "In early ectopic pregnancy, pelvic ultrasound shows an empty uterus and frequently an adnexal mass, sometimes with a ring of fire sign on color Doppler from trophoblastic neovascularization. An intrauterine gestational sac with a yolk sac and fetal cardiac activity indicates an intrauterine pregnancy. A thickened endometrial stripe without an adnexal mass on ultrasound does not identify an ectopic pregnancy. Free fluid in the pelvis with a normal uterus and normal adnexa is nonspecific. A simple ovarian cyst without internal flow on Doppler imaging does not show the trophoblastic ring of fire. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.658: ectopic pregnancy is confirmed with ultrasound, which may show an extraovarian adnexal mass.",
+              "crossRef": "📎 SDL 15 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "An intrauterine gestational sac with a yolk sac and fetal cardiac activity indicates an intrauterine pregnancy.",
+                "B": "A thickened endometrial stripe without an adnexal mass on ultrasound does not identify an ectopic pregnancy.",
+                "C": "Free fluid in the pelvis with a normal uterus and normal adnexa is nonspecific.",
+                "E": "A simple ovarian cyst without internal flow on Doppler imaging does not show the trophoblastic ring of fire."
+              }
+            },
+            {
+              "id": "sdl23_q26",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the clinical presentation for ectopic pregnancies and presentation of a ruptured ectopic pregnancy and the difference in treatment for a stable ectopic pregnancy vs ruptured (methotrexate vs surgery)",
+              "batch": 2,
+              "stem": "A 24-year-old woman presents 6 weeks after her last menstrual period with mild pelvic discomfort and light bleeding. She is stable, with blood pressure 110/68 mm Hg. Serum beta-hCG is 980 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Transvaginal ultrasound shows neither an intrauterine pregnancy nor an extrauterine pregnancy. Which management is appropriate for this pregnancy of unknown location?",
+              "choices": {
+                "A": "Immediate methotrexate without repeat laboratory testing or imaging studies",
+                "B": "Serial beta-hCG measurements and serial ultrasounds with close follow-up",
+                "C": "Immediate laparotomy because an ectopic pregnancy is already confirmed",
+                "D": "Reassurance and no further testing because pregnancy has been excluded",
+                "E": "Dilation and curettage on the same day without any later follow-up"
+              },
+              "correct": "B",
+              "explanation": "A positive beta-hCG with no visible intrauterine or extrauterine pregnancy is temporarily classified as a pregnancy of unknown location and followed with serial beta-hCG measurements and serial ultrasounds, while keeping heterotopic pregnancy in mind. Immediate methotrexate without repeat laboratory testing or imaging studies is not appropriate before the location is known. Immediate laparotomy because an ectopic pregnancy is already confirmed is incorrect because no ectopic pregnancy has been identified and the patient is stable. Reassurance and no further testing because pregnancy has been excluded is incorrect because beta-hCG is positive. Dilation and curettage on the same day without any later follow-up does not evaluate a possible ectopic pregnancy. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: a positive beta-hCG with no visible intrauterine or extrauterine pregnancy is a pregnancy of unknown location, followed with serial beta-hCG tests and ultrasounds.",
+              "crossRef": "📎 SDL 15 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Immediate methotrexate without repeat laboratory testing or imaging studies is not appropriate before the location is known.",
+                "C": "Immediate laparotomy because an ectopic pregnancy is already confirmed is incorrect because no ectopic pregnancy has been identified and the patient is stable.",
+                "D": "Reassurance and no further testing because pregnancy has been excluded is incorrect because beta-hCG is positive.",
+                "E": "Dilation and curettage on the same day without any later follow-up does not evaluate a possible ectopic pregnancy."
+              }
+            },
+            {
+              "id": "sdl23_q27",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the clinical presentation for ectopic pregnancies and presentation of a ruptured ectopic pregnancy and the difference in treatment for a stable ectopic pregnancy vs ruptured (methotrexate vs surgery)",
+              "batch": 2,
+              "stem": "A 28-year-old woman presents with sudden severe right lower quadrant pain and dizziness. Her last menstrual period was 7 weeks ago. Blood pressure is 86/50 mm Hg, and pulse is 124/min. Abdominal examination shows guarding and rebound tenderness. Serum beta-hCG is 4,600 mIU/mL (reference range, nonpregnant: <5 mIU/mL), and ultrasound shows free fluid and no intrauterine pregnancy. Which diagnosis can a right-sided ruptured ectopic pregnancy closely mimic?",
+              "choices": {
+                "A": "Acute cholecystitis, because rupture refers pain to the right shoulder",
+                "B": "Renal colic, because rupture causes painless hematuria",
+                "C": "Ovarian torsion, because rupture spares the peritoneal surfaces",
+                "D": "Uncomplicated gastroenteritis, because rupture causes diarrhea",
+                "E": "Acute appendicitis, because rupture can irritate the peritoneum"
+              },
+              "correct": "E",
+              "explanation": "Right-sided rupture of an ectopic pregnancy may mimic acute appendicitis because of peritoneal irritation. Acute cholecystitis, because rupture refers pain to the right shoulder is not the mimic described. Renal colic, because rupture causes painless hematuria does not match the acute abdomen of rupture. Ovarian torsion, because rupture spares the peritoneal surfaces is incorrect because rupture causes peritoneal irritation. Uncomplicated gastroenteritis, because rupture causes diarrhea does not match sudden severe pain and shock. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.658: ectopic pregnancy is often clinically mistaken for appendicitis.",
+              "crossRef": "📎 SDL 15 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Acute cholecystitis, because rupture refers pain to the right shoulder is not the mimic described.",
+                "B": "Renal colic, because rupture causes painless hematuria does not match the acute abdomen of rupture.",
+                "C": "Ovarian torsion, because rupture spares the peritoneal surfaces is incorrect because rupture causes peritoneal irritation.",
+                "D": "Uncomplicated gastroenteritis, because rupture causes diarrhea does not match sudden severe pain and shock."
+              }
+            },
+            {
+              "id": "sdl23_q28",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the mechanism of action of methotrexate, and its contraindications.",
+              "batch": 2,
+              "stem": "A 32-year-old woman has a confirmed unruptured ectopic pregnancy and is hemodynamically stable, with blood pressure 112/70 mm Hg. She is being considered for methotrexate, but she lives several hours away and says she cannot return for the scheduled visits and serial beta-hCG checks. Hemoglobin is 12.2 g/dL (reference range: 12.0–16.0 g/dL). She has no history of liver or kidney disease. Why is methotrexate not appropriate for her?",
+              "choices": {
+                "A": "Hemodynamic instability with signs of hemorrhagic shock",
+                "B": "Inability to adhere to reliable follow-up",
+                "C": "Suspected rupture of the fallopian tube",
+                "D": "Significant hepatic or renal disease",
+                "E": "Intrauterine pregnancy coexisting with the ectopic pregnancy"
+              },
+              "correct": "B",
+              "explanation": "Methotrexate requires reliable follow-up with serial beta-hCG monitoring, so inability to adhere to reliable follow-up makes methotrexate inappropriate for her. Hemodynamic instability with signs of hemorrhagic shock is a contraindication, but she is stable. Suspected rupture of the fallopian tube is a contraindication, but no rupture is described. Significant hepatic or renal disease is a contraindication, but she has no history of liver or kidney disease. Intrauterine pregnancy coexisting with the ectopic pregnancy is a contraindication, but no intrauterine pregnancy is described. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: methotrexate for ectopic pregnancy requires reliable follow-up, and inability to adhere to follow-up is a contraindication.",
+              "crossRef": "📎 SDL 14 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hemodynamic instability with signs of hemorrhagic shock is a contraindication, but she is stable.",
+                "C": "Suspected rupture of the fallopian tube is a contraindication, but no rupture is described.",
+                "D": "Significant hepatic or renal disease is a contraindication, but she has no history of liver or kidney disease.",
+                "E": "Intrauterine pregnancy coexisting with the ectopic pregnancy is a contraindication, but no intrauterine pregnancy is described."
+              }
+            },
+            {
+              "id": "sdl23_q29",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the mechanism of action of methotrexate, and its contraindications.",
+              "batch": 2,
+              "stem": "A 35-year-old woman with a stable unruptured ectopic pregnancy is evaluated for methotrexate. She has ascites from chronic liver disease. Serum creatinine is 0.8 mg/dL (reference range: 0.6–1.1 mg/dL), and ALT is 62 U/L (reference range: 7–56 U/L). Her blood pressure is 118/74 mm Hg. Which pharmacokinetic issue is a precaution with methotrexate in this setting?",
+              "choices": {
+                "A": "Clearance is accelerated by third-space fluid collections such as ascites",
+                "B": "Methotrexate is eliminated unchanged in bile and is unaffected by fluid shifts",
+                "C": "Ascites increases renal tubular secretion of methotrexate",
+                "D": "Methotrexate is inactivated in ascitic fluid before it reaches trophoblast",
+                "E": "Clearance is delayed by third-space fluid collections such as ascites"
+              },
+              "correct": "E",
+              "explanation": "Methotrexate clearance is delayed by third-space fluid collections such as ascites or pleural effusions. Clearance is accelerated by third-space fluid collections such as ascites reverses this effect. Methotrexate is eliminated unchanged in bile and is unaffected by fluid shifts is incorrect because methotrexate is renally excreted. Ascites increases renal tubular secretion of methotrexate is the opposite of delayed clearance. Methotrexate is inactivated in ascitic fluid before it reaches trophoblast does not occur. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: methotrexate clearance is delayed by third-space fluid collections such as ascites or pleural effusions, and the drug is renally excreted.",
+              "crossRef": "📎 SDL 14 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Clearance is accelerated by third-space fluid collections such as ascites reverses this effect.",
+                "B": "Methotrexate is eliminated unchanged in bile and is unaffected by fluid shifts is incorrect because methotrexate is renally excreted.",
+                "C": "Ascites increases renal tubular secretion of methotrexate is the opposite of delayed clearance.",
+                "D": "Methotrexate is inactivated in ascitic fluid before it reaches trophoblast does not occur."
+              }
+            },
+            {
+              "id": "sdl23_q30",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the mechanism of action of methotrexate, and its contraindications.",
+              "batch": 2,
+              "stem": "A 37-year-old woman has a stable unruptured ectopic pregnancy. She has advanced HIV infection with a low CD4 count and is not a surgical emergency. Blood pressure is 116/72 mm Hg. Serum creatinine is 0.7 mg/dL (reference range: 0.6–1.1 mg/dL), and hemoglobin is 12.4 g/dL (reference range: 12.0–16.0 g/dL). Which patient factor contraindicates methotrexate?",
+              "choices": {
+                "A": "A normal serum creatinine and normal blood pressure",
+                "B": "Reliable ability to return for follow-up visits",
+                "C": "Immunodeficiency that impairs host defenses",
+                "D": "Absence of liver, lung, or gastrointestinal disease",
+                "E": "Hemodynamic stability with an unruptured ectopic pregnancy"
+              },
+              "correct": "C",
+              "explanation": "Immunodeficiency, such as HIV, is a contraindication to methotrexate for ectopic pregnancy. A normal serum creatinine and normal blood pressure does not contraindicate methotrexate. Reliable ability to return for follow-up visits is required for methotrexate rather than a contraindication. Absence of liver, lung, or gastrointestinal disease removes, rather than creates, a contraindication. Hemodynamic stability with an unruptured ectopic pregnancy is a condition that can allow methotrexate. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 4).",
+              "boardPrep": "First Aid 2025 p.444: methotrexate adverse effects include myelosuppression, hepatotoxicity, mucositis, and pulmonary fibrosis. COMLEX: immunodeficiency such as HIV is a contraindication to methotrexate for ectopic pregnancy.",
+              "crossRef": "📎 SDL 14 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A normal serum creatinine and normal blood pressure does not contraindicate methotrexate.",
+                "B": "Reliable ability to return for follow-up visits is required for methotrexate rather than a contraindication.",
+                "D": "Absence of liver, lung, or gastrointestinal disease removes, rather than creates, a contraindication.",
+                "E": "Hemodynamic stability with an unruptured ectopic pregnancy is a condition that can allow methotrexate."
+              }
+            },
+            {
+              "id": "sdl23_q31",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Define all abortion types (including spontaneous, elective, and septic) and differentiate the subtypes of spontaneous abortion (threatened, inevitable, incomplete, complete, and missed) based on clinical presentation, cervical os status, and the location or passage of fetal tissue.",
+              "batch": 2,
+              "stem": "A 23-year-old woman at 10 weeks gestation has vaginal bleeding and cramping. Speculum examination shows an open cervical os. Ultrasound shows the gestational sac remaining in the uterus, and no tissue has been passed. Her blood pressure is 114/70 mm Hg. Which diagnosis fits this pattern of early pregnancy loss?",
+              "choices": {
+                "A": "Inevitable abortion with an open cervix and retained products",
+                "B": "Bleeding with a closed cervix and a live embryo in the uterus",
+                "C": "Bleeding with an open cervix and some products already expelled",
+                "D": "A closed cervix after the products have been expelled",
+                "E": "A closed cervix with a dead embryo retained in the uterus"
+              },
+              "correct": "A",
+              "explanation": "Inevitable abortion presents with vaginal bleeding and cramping, a dilated cervix, and tissue that remains inside the uterus and has not yet passed. Bleeding with a closed cervix and a live embryo in the uterus has a closed rather than open cervix. Bleeding with an open cervix and some products already expelled requires that some tissue has already passed. A closed cervix after the products have been expelled has a closed cervix and no retained tissue. A closed cervix with a dead embryo retained in the uterus has a closed cervix. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: inevitable abortion has bleeding and cramping, a dilated cervix, and tissue that remains inside the uterus.",
+              "crossRef": "📎 SDL 20 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Bleeding with a closed cervix and a live embryo in the uterus has a closed rather than open cervix.",
+                "C": "Bleeding with an open cervix and some products already expelled requires that some tissue has already passed.",
+                "D": "A closed cervix after the products have been expelled has a closed cervix and no retained tissue.",
+                "E": "A closed cervix with a dead embryo retained in the uterus has a closed cervix."
+              }
+            },
+            {
+              "id": "sdl23_q32",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Define all abortion types (including spontaneous, elective, and septic) and differentiate the subtypes of spontaneous abortion (threatened, inevitable, incomplete, complete, and missed) based on clinical presentation, cervical os status, and the location or passage of fetal tissue.",
+              "batch": 2,
+              "stem": "A 34-year-old woman at 11 weeks gestation has vaginal bleeding and cramping. She reports passing some products of conception at home. Speculum examination shows an open cervical os, and ultrasound shows retained products inside the uterus. Hemoglobin is 11.2 g/dL (reference range: 12.0–16.0 g/dL). Which diagnosis fits this pattern of early pregnancy loss?",
+              "choices": {
+                "A": "Bleeding with a closed cervix and a live embryo still inside the uterus",
+                "B": "An open cervix with no tissue remaining after complete expulsion",
+                "C": "Incomplete abortion with an open cervix and partial passage of tissue",
+                "D": "A closed cervix after the products of conception have been expelled",
+                "E": "A closed cervix with a dead embryo retained inside the uterine cavity"
+              },
+              "correct": "C",
+              "explanation": "Incomplete abortion presents with vaginal bleeding and cramping, a dilated cervix, and some tissue passed while retained tissue remains in the uterus. Bleeding with a closed cervix and a live embryo still inside the uterus has a closed cervix and no tissue passed. An open cervix with no tissue remaining after complete expulsion does not fit, because retained products remain in her uterus. A closed cervix after the products of conception have been expelled has no retained tissue and a closed cervix. A closed cervix with a dead embryo retained inside the uterine cavity has a closed cervix and no passage of tissue. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: incomplete abortion has an open cervix, with some tissue passed and retained tissue remaining in the uterus.",
+              "crossRef": "📎 SDL 20 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Bleeding with a closed cervix and a live embryo still inside the uterus has a closed cervix and no tissue passed.",
+                "B": "An open cervix with no tissue remaining after complete expulsion does not fit, because retained products remain in her uterus.",
+                "D": "A closed cervix after the products of conception have been expelled has no retained tissue and a closed cervix.",
+                "E": "A closed cervix with a dead embryo retained inside the uterine cavity has a closed cervix and no passage of tissue."
+              }
+            },
+            {
+              "id": "sdl23_q33",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Define all abortion types (including spontaneous, elective, and septic) and differentiate the subtypes of spontaneous abortion (threatened, inevitable, incomplete, complete, and missed) based on clinical presentation, cervical os status, and the location or passage of fetal tissue.",
+              "batch": 2,
+              "stem": "A 38-year-old woman at 9 weeks gestation comes for a routine prenatal visit and has had no bleeding or cramping. Ultrasound shows a gestational sac without fetal cardiac activity. Speculum examination shows a closed cervical os. Serum beta-hCG is 22,000 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Which diagnosis fits this pattern of early pregnancy loss?",
+              "choices": {
+                "A": "Bleeding with a closed cervix and a live embryo still inside the uterus",
+                "B": "Bleeding with an open cervix and products still inside the uterine cavity",
+                "C": "Bleeding with an open cervix and some products already expelled from it",
+                "D": "A closed cervix after the products of conception have been expelled",
+                "E": "Missed abortion with a closed cervix and retained nonviable tissue"
+              },
+              "correct": "E",
+              "explanation": "Missed abortion has no fetal heart tones, is often asymptomatic or causes minimal bleeding, has a closed cervix, and retains nonviable fetal and placental tissue inside the uterus. Bleeding with a closed cervix and a live embryo still inside the uterus requires fetal heart tones. Bleeding with an open cervix and products still inside the uterine cavity has an open cervix. Bleeding with an open cervix and some products already expelled from it has an open cervix and partial passage. A closed cervix after the products of conception have been expelled has no retained tissue. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: missed abortion has no fetal heartbeat, a closed cervix, and retained nonviable tissue inside the uterus.",
+              "crossRef": "📎 SDL 20 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Bleeding with a closed cervix and a live embryo still inside the uterus requires fetal heart tones.",
+                "B": "Bleeding with an open cervix and products still inside the uterine cavity has an open cervix.",
+                "C": "Bleeding with an open cervix and some products already expelled from it has an open cervix and partial passage.",
+                "D": "A closed cervix after the products of conception have been expelled has no retained tissue."
+              }
+            },
+            {
+              "id": "sdl23_q34",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical manifestations of septic abortion, its causes, and treatment.",
+              "batch": 2,
+              "stem": "A 25-year-old woman presents 3 days after an incomplete abortion with high fever and pelvic pain. Temperature is 39.4 C (reference range: 36.5–37.5 C), blood pressure is 84/46 mm Hg, and pulse is 128/min. She has uterine tenderness and foul discharge. White blood cell count is 19.6 x 10^3/uL (reference range: 4.5–11.0 x 10^3/uL). Without rapid treatment, which progression is the main danger?",
+              "choices": {
+                "A": "Progression to bacteremia and life-threatening septic shock",
+                "B": "Progression to chronic pelvic pain without systemic infection",
+                "C": "Spontaneous resolution without antibiotics or uterine evacuation",
+                "D": "Progression to a localized vaginal yeast infection",
+                "E": "Progression to painless cervical dilation without fever"
+              },
+              "correct": "A",
+              "explanation": "Without rapid intervention, septic abortion can progress to life-threatening bacteremia, septic shock, and death. Progression to chronic pelvic pain without systemic infection understates the acute danger. Spontaneous resolution without antibiotics or uterine evacuation does not occur in established septic abortion. Progression to a localized vaginal yeast infection does not describe this bacterial emergency. Progression to painless cervical dilation without fever does not match septic abortion. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: untreated septic abortion can progress to bacteremia, septic shock, and death.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Progression to chronic pelvic pain without systemic infection understates the acute danger.",
+                "C": "Spontaneous resolution without antibiotics or uterine evacuation does not occur in established septic abortion.",
+                "D": "Progression to a localized vaginal yeast infection does not describe this bacterial emergency.",
+                "E": "Progression to painless cervical dilation without fever does not match septic abortion."
+              }
+            },
+            {
+              "id": "sdl23_q35",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical manifestations of septic abortion, its causes, and treatment.",
+              "batch": 2,
+              "stem": "A 31-year-old woman presents with fever, uterine tenderness, and foul discharge after a missed abortion. Temperature is 39.1 C (reference range: 36.5–37.5 C), and blood pressure is 98/60 mm Hg. Ultrasound shows retained products of conception. White blood cell count is 18.2 x 10^3/uL (reference range: 4.5–11.0 x 10^3/uL). Which treatment is required?",
+              "choices": {
+                "A": "Oral antibiotics with delayed uterine evacuation after the fever resolves",
+                "B": "Methotrexate therapy without antibiotics or surgical uterine evacuation",
+                "C": "Expectant observation because retained tissue will pass spontaneously over time",
+                "D": "Broad-spectrum intravenous antibiotics plus emergent dilation and curettage",
+                "E": "Antifungal therapy without antibiotics or surgical uterine evacuation"
+              },
+              "correct": "D",
+              "explanation": "Septic abortion is a medical emergency requiring broad-spectrum intravenous antibiotics to cover polymicrobial aerobic and anaerobic pathogens, together with emergent dilation and curettage to evacuate retained infected gestational tissue. Oral antibiotics with delayed uterine evacuation after the fever resolves leaves infected tissue in the uterus. Methotrexate therapy without antibiotics or surgical uterine evacuation does not treat intrauterine infection. Expectant observation because retained tissue will pass spontaneously over time delays needed treatment. Antifungal therapy without antibiotics or surgical uterine evacuation does not cover the usual bacterial pathogens. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: septic abortion is treated as an emergency with broad-spectrum intravenous antibiotics and emergent dilation and curettage.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Oral antibiotics with delayed uterine evacuation after the fever resolves leaves infected tissue in the uterus.",
+                "B": "Methotrexate therapy without antibiotics or surgical uterine evacuation does not treat intrauterine infection.",
+                "C": "Expectant observation because retained tissue will pass spontaneously over time delays needed treatment.",
+                "E": "Antifungal therapy without antibiotics or surgical uterine evacuation does not cover the usual bacterial pathogens."
+              }
+            },
+            {
+              "id": "sdl23_q36",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the clinical manifestations of septic abortion, its causes, and treatment.",
+              "batch": 2,
+              "stem": "A 22-year-old woman presents with fever and foul discharge after an unsafe abortion performed outside medical care. Temperature is 38.9 C (reference range: 36.5–37.5 C). She has uterine tenderness. Hemoglobin is 10.8 g/dL (reference range: 12.0–16.0 g/dL). Public health review notes limited access to safe abortion services in her region. Where does septic abortion occur far more frequently?",
+              "choices": {
+                "A": "Where safe, legal abortion care is widely available",
+                "B": "Where routine prenatal care begins in the first trimester",
+                "C": "Where safe, legal abortion care is restricted",
+                "D": "Where sterile surgical technique is used in clinical care",
+                "E": "Where antibiotics are given before uterine instrumentation"
+              },
+              "correct": "C",
+              "explanation": "Septic abortion occurs far more frequently where safe, legal abortion care is restricted. Where safe, legal abortion care is widely available is the opposite setting. Where routine prenatal care begins in the first trimester does not increase septic abortion. Where sterile surgical technique is used in clinical care reduces infection from instrumentation. Where antibiotics are given before uterine instrumentation does not increase septic abortion. Sources: OB/GYN Exam 2 SDL 23 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: septic abortion occurs far more frequently where safe, legal abortion care is restricted.",
+              "crossRef": "📎 SDL 8 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Where safe, legal abortion care is widely available is the opposite setting.",
+                "B": "Where routine prenatal care begins in the first trimester does not increase septic abortion.",
+                "D": "Where sterile surgical technique is used in clinical care reduces infection from instrumentation.",
+                "E": "Where antibiotics are given before uterine instrumentation does not increase septic abortion."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 24,
           "title": "SDL 24 — TORCH Infections",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl24_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the epidemiology, transmission, and clinical manifestations of TORCH infections (toxoplasmosis, syphilis, parvovirus B19, varicella-zoster virus, listeria, rubella, cytomegalovirus, and HSV-2), covering: a. Maternal transmission routes, acquisition sources (e.g., cat litter, unpasteurized foods, lack of vaccination), and specific maternal symptoms. b. Comprehensive fetal and neonatal signs, symptoms, systemic complications, and pathognomonic findings (including pathogen-specific triads, calcifications, rashes, and structural defects).",
+              "batch": 1,
+              "stem": "A 23-year-old woman at 11 weeks gestation has cervical lymphadenopathy, and serologic testing shows a recently acquired protozoal infection. Which exposure most likely gave her this infection?",
+              "choices": {
+                "A": "Sitting beside a coughing child on a bus",
+                "B": "Cleaning a household cat's litter box",
+                "C": "Having unprotected intercourse with a new partner",
+                "D": "Eating deli turkey left open in the refrigerator",
+                "E": "Receiving a transplant from an infected donor"
+              },
+              "correct": "B",
+              "explanation": "Toxoplasma gondii is acquired through contact with cat feces, such as handling cat litter, or by eating undercooked meat, especially pork and lamb. Sitting beside a coughing child on a bus describes respiratory droplet spread, which is typical of parvovirus B19 and rubella. Having unprotected intercourse with a new partner describes sexual transmission, which is typical of syphilis and genital herpes. Eating deli turkey left open in the refrigerator describes a food exposure associated with Listeria monocytogenes rather than toxoplasmosis. Receiving a transplant from an infected donor describes a route associated with cytomegalovirus and is not the usual source of toxoplasmosis. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.180: Toxoplasma gondii is acquired by the mother from cat feces or ingestion of undercooked meat.",
+              "crossRef": "📎 SDL 8 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Sitting beside a coughing child on a bus describes respiratory droplet spread, which is typical of parvovirus B19 and rubella.",
+                "C": "Having unprotected intercourse with a new partner describes sexual transmission, which is typical of syphilis and genital herpes.",
+                "D": "Eating deli turkey left open in the refrigerator describes a food exposure associated with Listeria monocytogenes rather than toxoplasmosis.",
+                "E": "Receiving a transplant from an infected donor describes a route associated with cytomegalovirus and is not the usual source of toxoplasmosis."
+              }
+            },
+            {
+              "id": "sdl24_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the epidemiology, transmission, and clinical manifestations of TORCH infections (toxoplasmosis, syphilis, parvovirus B19, varicella-zoster virus, listeria, rubella, cytomegalovirus, and HSV-2), covering: a. Maternal transmission routes, acquisition sources (e.g., cat litter, unpasteurized foods, lack of vaccination), and specific maternal symptoms. b. Comprehensive fetal and neonatal signs, symptoms, systemic complications, and pathognomonic findings (including pathogen-specific triads, calcifications, rashes, and structural defects).",
+              "batch": 1,
+              "stem": "A 2-week-old girl is examined because her mother acquired a protozoal infection from undercooked lamb early in pregnancy. Which combination of findings is the classic triad of this infection?",
+              "choices": {
+                "A": "Chorioretinal scarring with hydrocephalus and brain calcifications",
+                "B": "Sensorineural deafness with bilateral cataracts and a cardiac defect",
+                "C": "Limb hypoplasia with microcephaly and cortical brain atrophy",
+                "D": "Profuse nasal discharge with osteochondritis and palm lesions",
+                "E": "Severe fetal anemia with ascites and placental enlargement"
+              },
+              "correct": "A",
+              "explanation": "Congenital toxoplasmosis is defined by chorioretinitis, hydrocephalus, and randomly distributed intracranial calcifications. Sensorineural deafness with bilateral cataracts and a cardiac defect is the classic triad of congenital rubella syndrome. Limb hypoplasia with microcephaly and cortical brain atrophy describes congenital varicella syndrome. Profuse nasal discharge with osteochondritis and palm lesions describes early congenital syphilis. Severe fetal anemia with ascites and placental enlargement describes the nonimmune hydrops caused by parvovirus B19. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.180: congenital toxoplasmosis has the classic triad of chorioretinitis, hydrocephalus, and intracranial calcifications.",
+              "crossRef": "📎 SDL 8 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Sensorineural deafness with bilateral cataracts and a cardiac defect is the classic triad of congenital rubella syndrome.",
+                "C": "Limb hypoplasia with microcephaly and cortical brain atrophy describes congenital varicella syndrome.",
+                "D": "Profuse nasal discharge with osteochondritis and palm lesions describes early congenital syphilis.",
+                "E": "Severe fetal anemia with ascites and placental enlargement describes the nonimmune hydrops caused by parvovirus B19."
+              }
+            },
+            {
+              "id": "sdl24_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the epidemiology, transmission, and clinical manifestations of TORCH infections (toxoplasmosis, syphilis, parvovirus B19, varicella-zoster virus, listeria, rubella, cytomegalovirus, and HSV-2), covering: a. Maternal transmission routes, acquisition sources (e.g., cat litter, unpasteurized foods, lack of vaccination), and specific maternal symptoms. b. Comprehensive fetal and neonatal signs, symptoms, systemic complications, and pathognomonic findings (including pathogen-specific triads, calcifications, rashes, and structural defects).",
+              "batch": 1,
+              "stem": "A 31-year-old woman delivered vaginally 6 days ago. Her newborn now has vesicular lesions on the scalp, and PCR of a lesion detects a herpesvirus. How did the infant most likely acquire the virus?",
+              "choices": {
+                "A": "Transplacental spread of virus during early pregnancy",
+                "B": "Exposure to the saliva or urine of a toddler sibling",
+                "C": "Inhalation of infected respiratory droplets from the mother",
+                "D": "Contact with infected genital secretions during birth",
+                "E": "Maternal ingestion of contaminated soft cheese"
+              },
+              "correct": "D",
+              "explanation": "HSV-2 is transmitted primarily during childbirth, when the neonate passes through infected vaginal secretions. Transplacental spread of virus during early pregnancy is the route typical of rubella, whereas neonatal herpes is usually acquired later. Exposure to the saliva or urine of a toddler sibling is a common source of maternal cytomegalovirus rather than the usual route of neonatal herpes. Inhalation of infected respiratory droplets from the mother is more typical of varicella-zoster, rubella, or parvovirus B19. Maternal ingestion of contaminated soft cheese describes maternal acquisition of Listeria monocytogenes. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.180: TORCH transmission is transplacental in most cases, or via vaginal delivery, especially for HSV-2.",
+              "crossRef": "📎 SDL 8 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Transplacental spread of virus during early pregnancy is the route typical of rubella, whereas neonatal herpes is usually acquired later.",
+                "B": "Exposure to the saliva or urine of a toddler sibling is a common source of maternal cytomegalovirus rather than the usual route of neonatal herpes.",
+                "C": "Inhalation of infected respiratory droplets from the mother is more typical of varicella-zoster, rubella, or parvovirus B19.",
+                "E": "Maternal ingestion of contaminated soft cheese describes maternal acquisition of Listeria monocytogenes."
+              }
+            },
+            {
+              "id": "sdl24_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the clinical stages of syphilis and their distinctive maternal manifestations (focusing on primary chancres, secondary condylomata lata and rash, and tertiary gummas).",
+              "batch": 1,
+              "stem": "A 21-year-old woman at 10 weeks gestation has a positive syphilis serology but no ulcers, rash, or lymphadenopathy. She recalls no earlier genital lesion and has never been treated. Which stage of syphilis fits this presentation?",
+              "choices": {
+                "A": "Primary syphilis, with a localized genital chancre",
+                "B": "Secondary syphilis, with a disseminated skin rash",
+                "C": "Latent syphilis, a dormant phase without symptoms",
+                "D": "Tertiary syphilis, with gummas or aortitis",
+                "E": "Congenital syphilis, acquired before birth"
+              },
+              "correct": "C",
+              "explanation": "Following resolution of secondary lesions, untreated patients enter latent syphilis, a dormant, asymptomatic phase, so latent syphilis, a dormant phase without symptoms, fits positive serology without symptoms. Primary syphilis, with a localized genital chancre, would show a genital ulcer. Secondary syphilis, with a disseminated skin rash, would show skin or mucosal lesions. Tertiary syphilis, with gummas or aortitis, occurs years later and produces tissue lesions. Congenital syphilis, acquired before birth, describes infection of the fetus rather than a maternal stage. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.145: latent syphilis is positive serology without symptoms and may follow secondary syphilis.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Primary syphilis, with a localized genital chancre, would show a genital ulcer.",
+                "B": "Secondary syphilis, with a disseminated skin rash, would show skin or mucosal lesions.",
+                "D": "Tertiary syphilis, with gummas or aortitis, occurs years later and produces tissue lesions.",
+                "E": "Congenital syphilis, acquired before birth, describes infection of the fetus rather than a maternal stage."
+              }
+            },
+            {
+              "id": "sdl24_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the clinical stages of syphilis and their distinctive maternal manifestations (focusing on primary chancres, secondary condylomata lata and rash, and tertiary gummas).",
+              "batch": 1,
+              "stem": "A 32-year-old woman at 20 weeks gestation with secondary syphilis has condylomata lata. Which description fits these lesions?",
+              "choices": {
+                "A": "Rough cauliflower-like growths on the labia",
+                "B": "Pearly papules with central umbilication on the trunk",
+                "C": "Itchy grouped vesicles along a single dermatome",
+                "D": "Broad smooth white plaques in moist skin folds",
+                "E": "Purple-blue raised marks over an infant's skin"
+              },
+              "correct": "D",
+              "explanation": "Condylomata lata are broad-based, smooth, white, painless, wart-like elevated plaques in moist areas such as the anogenital region, inner thighs, and axillae. Rough cauliflower-like growths on the labia describe condylomata acuminata caused by human papillomavirus. Pearly papules with central umbilication on the trunk describe molluscum contagiosum. Itchy grouped vesicles along a single dermatome describe dermatomal herpes zoster. Purple-blue raised marks over an infant's skin describe the blueberry muffin rash seen in several congenital infections. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.145: secondary syphilis includes condylomata lata, smooth, painless, wartlike white lesions on the genitals.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Rough cauliflower-like growths on the labia describe condylomata acuminata caused by human papillomavirus.",
+                "B": "Pearly papules with central umbilication on the trunk describe molluscum contagiosum.",
+                "C": "Itchy grouped vesicles along a single dermatome describe dermatomal herpes zoster.",
+                "E": "Purple-blue raised marks over an infant's skin describe the blueberry muffin rash seen in several congenital infections."
+              }
+            },
+            {
+              "id": "sdl24_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the clinical stages of syphilis and their distinctive maternal manifestations (focusing on primary chancres, secondary condylomata lata and rash, and tertiary gummas).",
+              "batch": 1,
+              "stem": "A 45-year-old woman with untreated syphilis for many years develops a rubbery subcutaneous nodule, diagnosed as a gumma. Which microscopic finding is expected within this nodule?",
+              "choices": {
+                "A": "Central necrosis rimmed by macrophages and plasma cells",
+                "B": "Superficial vesicles containing multinucleated epithelial cells",
+                "C": "Enlarged cells with owl-eye intranuclear inclusions",
+                "D": "Sheets of malignant squamous cells invading the dermis",
+                "E": "Acute neutrophilic abscesses containing gram-positive cocci"
+              },
+              "correct": "A",
+              "explanation": "Gummas of benign tertiary syphilis are rubbery granulomatous nodules with central coagulative necrosis surrounded by palisading macrophages, fibroblasts, and plasma cells. Superficial vesicles containing multinucleated epithelial cells are seen with herpes simplex virus infection. Enlarged cells with owl-eye intranuclear inclusions are seen with cytomegalovirus infection. Sheets of malignant squamous cells invading the dermis describe squamous cell carcinoma rather than a gumma. Acute neutrophilic abscesses containing gram-positive cocci describe a pyogenic staphylococcal or streptococcal infection. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.145: tertiary syphilis includes gummas, which are chronic granulomas.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Superficial vesicles containing multinucleated epithelial cells are seen with herpes simplex virus infection.",
+                "C": "Enlarged cells with owl-eye intranuclear inclusions are seen with cytomegalovirus infection.",
+                "D": "Sheets of malignant squamous cells invading the dermis describe squamous cell carcinoma rather than a gumma.",
+                "E": "Acute neutrophilic abscesses containing gram-positive cocci describe a pyogenic staphylococcal or streptococcal infection."
+              }
+            },
+            {
+              "id": "sdl24_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain the treatment of syphilis in pregnancy (benzathine penicillin G), management protocols for penicillin-allergic patients (skin testing and desensitization), and the cause and symptoms of the Jarisch-Herxheimer reaction.",
+              "batch": 1,
+              "stem": "A 24-year-old woman at 14 weeks gestation is diagnosed with secondary syphilis. She reports no drug allergies. Her clinician plans intramuscular benzathine penicillin G. How is this regimen scheduled?",
+              "choices": {
+                "A": "Once daily for 14 days",
+                "B": "Once monthly for 6 months",
+                "C": "A single intramuscular dose",
+                "D": "Three intramuscular doses given on consecutive days",
+                "E": "Twice weekly for 8 weeks"
+              },
+              "correct": "C",
+              "explanation": "Secondary syphilis is early syphilis, and CDC 2021 recommends a single intramuscular dose of benzathine penicillin G 2.4 million units for early syphilis, including the secondary stage, in pregnancy as in nonpregnant adults. Late latent syphilis or syphilis of unknown duration is treated instead with benzathine penicillin G once weekly for 3 weeks. Once daily for 14 days is not a schedule used for this intramuscular injection. Once monthly for 6 months is not a schedule used for this intramuscular injection. Three intramuscular doses given on consecutive days is not a schedule used for this intramuscular injection. Twice weekly for 8 weeks is not a schedule used for this intramuscular injection. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 3).",
+              "boardPrep": "CDC 2021 STI Treatment Guidelines: early syphilis, including the secondary stage, is treated with a single intramuscular dose of benzathine penicillin G 2.4 million units, while late latent syphilis or syphilis of unknown duration is treated with one dose weekly for 3 weeks. COMLEX: stage the infection before scheduling doses, because early syphilis and late latent syphilis use different schedules.",
+              "crossRef": "📎 SDL 8 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Once daily for 14 days is not a schedule used for this intramuscular injection.",
+                "B": "Once monthly for 6 months is not a schedule used for this intramuscular injection.",
+                "D": "Three intramuscular doses given on consecutive days is not a schedule used for this intramuscular injection.",
+                "E": "Twice weekly for 8 weeks is not a schedule used for this intramuscular injection."
+              }
+            },
+            {
+              "id": "sdl24_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain the treatment of syphilis in pregnancy (benzathine penicillin G), management protocols for penicillin-allergic patients (skin testing and desensitization), and the cause and symptoms of the Jarisch-Herxheimer reaction.",
+              "batch": 1,
+              "stem": "A 30-year-old woman at 22 weeks gestation has primary syphilis. Penicillin skin testing is positive. Which management is appropriate?",
+              "choices": {
+                "A": "Substitution of doxycycline for the penicillin course",
+                "B": "Substitution of azithromycin for the penicillin course",
+                "C": "Delay of antibiotic therapy until after childbirth",
+                "D": "Antibiotic treatment limited to her sexual partner",
+                "E": "Increasing doses of the drug followed by a full course"
+              },
+              "correct": "E",
+              "explanation": "A pregnant patient with confirmed penicillin allergy undergoes desensitization with gradually increasing doses of penicillin before receiving her full penicillin treatment. Substitution of doxycycline for the penicillin course uses a drug that is not proven for syphilis in pregnancy. Substitution of azithromycin for the penicillin course uses a macrolide that is not proven for syphilis in pregnancy. Delay of antibiotic therapy until after childbirth leaves the pregnancy untreated and allows infection of the fetus. Antibiotic treatment limited to her sexual partner does not treat the mother's infection or protect her fetus. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: perform desensitization where staff can treat an acute allergic reaction, and continue directly to the full treatment course once it is complete.",
+              "crossRef": "📎 SDL 8 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Substitution of doxycycline for the penicillin course uses a drug that is not proven for syphilis in pregnancy.",
+                "B": "Substitution of azithromycin for the penicillin course uses a macrolide that is not proven for syphilis in pregnancy.",
+                "C": "Delay of antibiotic therapy until after childbirth leaves the pregnancy untreated and allows infection of the fetus.",
+                "D": "Antibiotic treatment limited to her sexual partner does not treat the mother's infection or protect her fetus."
+              }
+            },
+            {
+              "id": "sdl24_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain the treatment of syphilis in pregnancy (benzathine penicillin G), management protocols for penicillin-allergic patients (skin testing and desensitization), and the cause and symptoms of the Jarisch-Herxheimer reaction.",
+              "batch": 1,
+              "stem": "A 34-year-old woman at 17 weeks gestation develops fever, chills, and myalgia 10 hours after her first penicillin injection for syphilis. She has no urticaria or wheezing. What best explains these symptoms?",
+              "choices": {
+                "A": "IgE-mediated release of histamine from mast cells",
+                "B": "Host response to released spirochetal antigens",
+                "C": "Deposition of immune complexes in small vessels",
+                "D": "Toxic accumulation of penicillin due to renal failure",
+                "E": "Overgrowth of toxin-producing bacteria in the colon"
+              },
+              "correct": "B",
+              "explanation": "These symptoms are the Jarisch-Herxheimer reaction, an acute febrile reaction that typically occurs within the first 24 hours after penicillin in early syphilis. The reaction is a host response to released bacterial antigens. IgE-mediated release of histamine from mast cells describes immediate penicillin allergy, which commonly causes urticaria or wheezing. Deposition of immune complexes in small vessels describes serum sickness, which occurs later after drug exposure. Toxic accumulation of penicillin due to renal failure would produce drug toxicity rather than this typical early febrile reaction. Overgrowth of toxin-producing bacteria in the colon describes antibiotic-associated colitis, which presents mainly with diarrhea. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.144: the Jarisch-Herxheimer reaction causes flulike symptoms after antibiotics are started, due to the host response to sudden release of bacterial antigens.",
+              "crossRef": "📎 SDL 8 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "IgE-mediated release of histamine from mast cells describes immediate penicillin allergy, which commonly causes urticaria or wheezing.",
+                "C": "Deposition of immune complexes in small vessels describes serum sickness, which occurs later after drug exposure.",
+                "D": "Toxic accumulation of penicillin due to renal failure would produce drug toxicity rather than this typical early febrile reaction.",
+                "E": "Overgrowth of toxin-producing bacteria in the colon describes antibiotic-associated colitis, which presents mainly with diarrhea."
+              }
+            },
+            {
+              "id": "sdl24_q10",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the epidemiology, transmission, and clinical manifestations of TORCH infections (toxoplasmosis, syphilis, parvovirus B19, varicella-zoster virus, listeria, rubella, cytomegalovirus, and HSV-2), covering: a. Maternal transmission routes, acquisition sources (e.g., cat litter, unpasteurized foods, lack of vaccination), and specific maternal symptoms. b. Comprehensive fetal and neonatal signs, symptoms, systemic complications, and pathognomonic findings (including pathogen-specific triads, calcifications, rashes, and structural defects).",
+              "batch": 2,
+              "stem": "A 27-year-old woman at 22 weeks gestation comes to the maternal-fetal medicine clinic after an ultrasound showed fetal ascites and generalized skin edema. Three weeks earlier, her 4-year-old son had a fever and a slapped-cheek rash. The mother then developed symmetric pain and stiffness in both hands. Her blood pressure is 114/70 mm Hg. Laboratory studies show a hemoglobin of 11.4 g/dL (reference range: 11.0–14.0 g/dL). Doppler ultrasound indicates severe fetal anemia. Which mechanism best explains the fetal findings?",
+              "choices": {
+                "A": "Maternal IgG against fetal red cells causing hemolysis",
+                "B": "Obstruction of the cerebral aqueduct causing ventricular enlargement",
+                "C": "Inflammation of the fetal thyroid causing reduced hormone output",
+                "D": "Premature closure of the ductus arteriosus causing pulmonary hypertension",
+                "E": "Loss of erythroid precursors causing high-output heart failure"
+              },
+              "correct": "E",
+              "explanation": "Parvovirus B19 targets fetal erythroid precursors and causes severe fetal anemia; compensatory high-output pumping raises intravascular pressure and leads to nonimmune hydrops fetalis. Maternal IgG against fetal red cells causing hemolysis describes immune hydrops fetalis, such as Rh alloimmunization, rather than this viral exposure. Obstruction of the cerebral aqueduct causing ventricular enlargement describes hydrocephalus rather than the cause of this fetal anemia and edema. Inflammation of the fetal thyroid causing reduced hormone output does not explain the fetal anemia or the maternal and household illness. Premature closure of the ductus arteriosus causing pulmonary hypertension does not explain the severe fetal anemia after this viral exposure. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.180: parvovirus B19 causes hydrops fetalis.",
+              "crossRef": "📖 SDL 20 Obj 6 — syncytiotrophoblast as the placental barrier to hematogenous infection",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Maternal IgG against fetal red cells causing hemolysis describes immune hydrops fetalis, such as Rh alloimmunization, rather than this viral exposure.",
+                "B": "Obstruction of the cerebral aqueduct causing ventricular enlargement describes hydrocephalus rather than the cause of this fetal anemia and edema.",
+                "C": "Inflammation of the fetal thyroid causing reduced hormone output does not explain the fetal anemia or the maternal and household illness.",
+                "D": "Premature closure of the ductus arteriosus causing pulmonary hypertension does not explain the severe fetal anemia after this viral exposure."
+              }
+            },
+            {
+              "id": "sdl24_q11",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the epidemiology, transmission, and clinical manifestations of TORCH infections (toxoplasmosis, syphilis, parvovirus B19, varicella-zoster virus, listeria, rubella, cytomegalovirus, and HSV-2), covering: a. Maternal transmission routes, acquisition sources (e.g., cat litter, unpasteurized foods, lack of vaccination), and specific maternal symptoms. b. Comprehensive fetal and neonatal signs, symptoms, systemic complications, and pathognomonic findings (including pathogen-specific triads, calcifications, rashes, and structural defects).",
+              "batch": 2,
+              "stem": "A 3-day-old girl is evaluated in the newborn nursery for jaundice and poor feeding. She was born at 38 weeks gestation with a low birth weight. Her mother, a daycare worker, had a mild illness with sore throat and swollen lymph nodes in the second trimester. The infant's temperature is 36.9 C. Examination shows microcephaly, hepatosplenomegaly, and petechiae. The platelet count is 68 x 10^3/uL (reference range: 150–400 x 10^3/uL). Head CT shows calcifications adjacent to the lateral ventricles. Which long-term complication should be monitored for most closely in this infant?",
+              "choices": {
+                "A": "Progressive sensorineural hearing loss in infancy",
+                "B": "Forward bowing of the tibiae during later childhood",
+                "C": "Development of notched permanent incisors in childhood",
+                "D": "Recurrent bacterial infections due to absent lymphoid tissue",
+                "E": "Progressive enlargement of a patent ductus arteriosus"
+              },
+              "correct": "A",
+              "explanation": "Congenital cytomegalovirus infection causes microcephaly and periventricular calcifications and can produce progressive sensorineural hearing loss, so hearing is monitored over time. Forward bowing of the tibiae during later childhood describes saber shins of late congenital syphilis. Development of notched permanent incisors in childhood describes Hutchinson teeth of late congenital syphilis. Recurrent bacterial infections due to absent lymphoid tissue is not a characteristic complication of this congenital infection. Progressive enlargement of a patent ductus arteriosus is associated with congenital rubella, which does not typically cause periventricular calcifications. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.180: congenital CMV causes hearing loss, seizures, petechial rash, blueberry muffin rash, chorioretinitis, and periventricular calcifications.",
+              "crossRef": "📖 SDL 20 Obj 6 — syncytiotrophoblast as the placental barrier to hematogenous infection",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Forward bowing of the tibiae during later childhood describes saber shins of late congenital syphilis.",
+                "C": "Development of notched permanent incisors in childhood describes Hutchinson teeth of late congenital syphilis.",
+                "D": "Recurrent bacterial infections due to absent lymphoid tissue is not a characteristic complication of this congenital infection.",
+                "E": "Progressive enlargement of a patent ductus arteriosus is associated with congenital rubella, which does not typically cause periventricular calcifications."
+              }
+            },
+            {
+              "id": "sdl24_q12",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the epidemiology, transmission, and clinical manifestations of TORCH infections (toxoplasmosis, syphilis, parvovirus B19, varicella-zoster virus, listeria, rubella, cytomegalovirus, and HSV-2), covering: a. Maternal transmission routes, acquisition sources (e.g., cat litter, unpasteurized foods, lack of vaccination), and specific maternal symptoms. b. Comprehensive fetal and neonatal signs, symptoms, systemic complications, and pathognomonic findings (including pathogen-specific triads, calcifications, rashes, and structural defects).",
+              "batch": 2,
+              "stem": "A 25-year-old woman at 28 weeks gestation comes to the emergency department with fever, diarrhea, and abdominal cramps that began yesterday. She ate cold cuts at a picnic 2 days ago. Her temperature is 38.9 C, and her blood pressure is 108/66 mm Hg. Her white blood cell count is 14.8 x 10^3/uL (reference range: 4.5–11.0 x 10^3/uL). Blood cultures grow gram-positive rods. She delivers prematurely, and the infant dies shortly after birth. Which neonatal autopsy finding is most likely?",
+              "choices": {
+                "A": "Atrophied limbs with scarring skin lesions in dermatomes",
+                "B": "Enlarged ventricles with calcifications scattered through the brain",
+                "C": "Bilateral cataracts with a patent ductus arteriosus",
+                "D": "Disseminated abscesses and necrotic nodules in internal organs",
+                "E": "Diffuse pulmonary fibrosis with anterior bowing of bones"
+              },
+              "correct": "D",
+              "explanation": "Listeria monocytogenes is acquired from contaminated foods such as deli meats and can cause granulomatosis infantiseptica, with disseminated abscesses and necrotic nodules in the lung, liver, spleen, and lymph nodes. Atrophied limbs with scarring skin lesions in dermatomes describe congenital varicella syndrome. Enlarged ventricles with calcifications scattered through the brain are not the characteristic neonatal finding of this bacterial infection. Bilateral cataracts with a patent ductus arteriosus describe congenital rubella syndrome. Diffuse pulmonary fibrosis with anterior bowing of bones describes features associated with congenital syphilis. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 1).",
+              "boardPrep": "First Aid 2025 p.137: Listeria monocytogenes is acquired by ingestion of unpasteurized dairy products and cold deli meats and can cause amnionitis, sepsis, spontaneous abortion, and granulomatosis infantiseptica.",
+              "crossRef": "📖 SDL 20 Obj 6 — syncytiotrophoblast as the placental barrier to hematogenous infection",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Atrophied limbs with scarring skin lesions in dermatomes describe congenital varicella syndrome.",
+                "B": "Enlarged ventricles with calcifications scattered through the brain are not the characteristic neonatal finding of this bacterial infection.",
+                "C": "Bilateral cataracts with a patent ductus arteriosus describe congenital rubella syndrome.",
+                "E": "Diffuse pulmonary fibrosis with anterior bowing of bones describes features associated with congenital syphilis."
+              }
+            },
+            {
+              "id": "sdl24_q13",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the clinical stages of syphilis and their distinctive maternal manifestations (focusing on primary chancres, secondary condylomata lata and rash, and tertiary gummas).",
+              "batch": 2,
+              "stem": "A 26-year-old woman at 16 weeks gestation comes to the prenatal clinic with 1 week of malaise and a rash. She recalls a painless vulvar sore that resolved without treatment 6 weeks ago. Her temperature is 37.8 C. Examination shows generalized lymphadenopathy, silvery gray superficial erosions on the oral mucosa, and a scaly rash on the trunk. Her hemoglobin is 11.8 g/dL (reference range: 11.0–14.0 g/dL). Treponemal antibody testing is positive. Where else is her rash most likely to be found?",
+              "choices": {
+                "A": "A single band of skin across the chest",
+                "B": "Palms of the hands and soles of the feet",
+                "C": "Extensor surfaces of both elbows",
+                "D": "Lesions on the face and scalp at different stages",
+                "E": "A line where clothing touched irritated skin"
+              },
+              "correct": "B",
+              "explanation": "Secondary syphilis produces a maculopapular or scaly rash that begins on the trunk and spreads to the palms and soles, along with mucous patches and generalized lymphadenopathy. A single band of skin across the chest describes the dermatomal distribution of herpes zoster. Extensor surfaces of both elbows are areas more typically affected by psoriasis. Lesions on the face and scalp at different stages describe varicella rather than secondary syphilis. A line where clothing touched irritated skin describes contact dermatitis rather than disseminated syphilis. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.145: secondary syphilis causes a maculopapular rash including the palms and soles.",
+              "crossRef": "📖 SDL 8 Obj 1 — genital ulcers: differentiating herpes, syphilis, and chancroid",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A single band of skin across the chest describes the dermatomal distribution of herpes zoster.",
+                "C": "Extensor surfaces of both elbows are areas more typically affected by psoriasis.",
+                "D": "Lesions on the face and scalp at different stages describe varicella rather than secondary syphilis.",
+                "E": "A line where clothing touched irritated skin describes contact dermatitis rather than disseminated syphilis."
+              }
+            },
+            {
+              "id": "sdl24_q14",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the clinical stages of syphilis and their distinctive maternal manifestations (focusing on primary chancres, secondary condylomata lata and rash, and tertiary gummas).",
+              "batch": 2,
+              "stem": "A 29-year-old woman at 12 weeks gestation comes to her first prenatal visit after learning that her partner has syphilis. She had syphilis 5 years ago and completed treatment at that time. She asks the clinician when, if she were reinfected, the infection would be most likely to pass to her fetus. Her blood pressure is 110/68 mm Hg. Her hemoglobin is 12.1 g/dL (reference range: 11.0–14.0 g/dL). Her current nontreponemal test is negative. During which maternal stages would the risk of vertical transmission be highest?",
+              "choices": {
+                "A": "Late latent syphilis and gummatous syphilis",
+                "B": "Cardiovascular syphilis and meningovascular syphilis",
+                "C": "Primary syphilis and secondary syphilis",
+                "D": "Tabes dorsalis and general paresis of syphilis",
+                "E": "Previous syphilis after successful antibiotic therapy"
+              },
+              "correct": "C",
+              "explanation": "Spirochetemia is highest during primary and secondary syphilis, so these stages carry the greatest risk of fetal transmission. Late latent syphilis and gummatous syphilis are later stages in which spirochetemia is lower. Cardiovascular syphilis and meningovascular syphilis are late manifestations with lower infectivity. Tabes dorsalis and general paresis of syphilis are late neurologic forms that are less infectious. Previous syphilis after successful antibiotic therapy carries little risk because prompt maternal treatment prevents congenital syphilis. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.180: chancre in primary syphilis and disseminated rash in secondary syphilis are the two stages likely to result in fetal infection.",
+              "crossRef": "📖 SDL 8 Obj 1 — genital ulcers: differentiating herpes, syphilis, and chancroid",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Late latent syphilis and gummatous syphilis are later stages in which spirochetemia is lower.",
+                "B": "Cardiovascular syphilis and meningovascular syphilis are late manifestations with lower infectivity.",
+                "D": "Tabes dorsalis and general paresis of syphilis are late neurologic forms that are less infectious.",
+                "E": "Previous syphilis after successful antibiotic therapy carries little risk because prompt maternal treatment prevents congenital syphilis."
+              }
+            },
+            {
+              "id": "sdl24_q15",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe the clinical stages of syphilis and their distinctive maternal manifestations (focusing on primary chancres, secondary condylomata lata and rash, and tertiary gummas).",
+              "batch": 2,
+              "stem": "A 38-year-old woman at 8 weeks gestation comes to the prenatal clinic with progressive dyspnea on exertion. She was told she had syphilis 15 years ago but never received treatment. Her blood pressure is 148/52 mm Hg, and her pulse is 88/min. Examination shows a bounding pulse and an early diastolic murmur at the right upper sternal border. Echocardiography shows dilation of the aortic root and aortic regurgitation. Her hemoglobin is 11.9 g/dL (reference range: 11.0–14.0 g/dL), and a treponemal test is positive. Which manifestation explains her cardiac findings?",
+              "choices": {
+                "A": "Syphilitic inflammation of the aorta",
+                "B": "Rheumatic inflammation of the mitral valve",
+                "C": "Infection of the aortic valve by staphylococci",
+                "D": "Peripartum dilation of the left ventricle",
+                "E": "Congenital narrowing of the descending aorta"
+              },
+              "correct": "A",
+              "explanation": "Cardiovascular syphilis causes syphilitic aortitis, with progressive dilation of the aortic root and arch and aortic valve insufficiency. Rheumatic inflammation of the mitral valve would affect the mitral valve and does not fit her history. Infection of the aortic valve by staphylococci would typically cause an acute febrile illness. Peripartum dilation of the left ventricle occurs late in pregnancy or after delivery and does not dilate the aortic root. Congenital narrowing of the descending aorta usually causes hypertension but not this history of aortic root dilation. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.145: tertiary syphilis includes aortitis from destruction of the vasa vasorum.",
+              "crossRef": "📖 SDL 8 Obj 1 — genital ulcers: differentiating herpes, syphilis, and chancroid",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Rheumatic inflammation of the mitral valve would affect the mitral valve and does not fit her history.",
+                "C": "Infection of the aortic valve by staphylococci would typically cause an acute febrile illness.",
+                "D": "Peripartum dilation of the left ventricle occurs late in pregnancy or after delivery and does not dilate the aortic root.",
+                "E": "Congenital narrowing of the descending aorta usually causes hypertension but not this history of aortic root dilation."
+              }
+            },
+            {
+              "id": "sdl24_q16",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain the treatment of syphilis in pregnancy (benzathine penicillin G), management protocols for penicillin-allergic patients (skin testing and desensitization), and the cause and symptoms of the Jarisch-Herxheimer reaction.",
+              "batch": 2,
+              "stem": "A 28-year-old woman at 30 weeks gestation returns to the prenatal clinic 10 weeks after receiving antibiotics for primary syphilis. She received the recommended antibiotic and tolerated it well. She feels well and has no rash or genital lesions. Her blood pressure is 116/74 mm Hg. Her RPR titer was 1:32 before antibiotics and is now 1:128. Fetal heart rate is normal. Which conclusion is most appropriate?",
+              "choices": {
+                "A": "Successful response to therapy with continued routine monitoring",
+                "B": "Nonspecific laboratory variation that needs no repeat evaluation",
+                "C": "Reinfection or failed therapy requiring another treatment course",
+                "D": "New drug allergy requiring an immediate switch to doxycycline",
+                "E": "Resolved maternal disease with negligible remaining fetal risk"
+              },
+              "correct": "C",
+              "explanation": "After treatment, a fourfold rise in nontreponemal titer indicates inadequate treatment or reinfection and requires retreatment. Successful response to therapy with continued routine monitoring would be expected if the titer had fallen rather than risen. Nonspecific laboratory variation that needs no repeat evaluation disregards a fourfold change, which is clinically significant. New drug allergy requiring an immediate switch to doxycycline is not indicated because she tolerated her antibiotic and had no allergic symptoms. Resolved maternal disease with negligible remaining fetal risk is incorrect because a rising maternal titer still requires another course of antibiotics and follow-up. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.146: VDRL and RPR are quantitative nontreponemal tests that revert to negative after treatment.",
+              "crossRef": "📖 SDL 8 Obj 1 — genital ulcer treatment and pregnancy safety",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Successful response to therapy with continued routine monitoring would be expected if the titer had fallen rather than risen.",
+                "B": "Nonspecific laboratory variation that needs no repeat evaluation disregards a fourfold change, which is clinically significant.",
+                "D": "New drug allergy requiring an immediate switch to doxycycline is not indicated because she tolerated her antibiotic and had no allergic symptoms.",
+                "E": "Resolved maternal disease with negligible remaining fetal risk is incorrect because a rising maternal titer still requires another course of antibiotics and follow-up."
+              }
+            },
+            {
+              "id": "sdl24_q17",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain the treatment of syphilis in pregnancy (benzathine penicillin G), management protocols for penicillin-allergic patients (skin testing and desensitization), and the cause and symptoms of the Jarisch-Herxheimer reaction.",
+              "batch": 2,
+              "stem": "A 36-year-old woman at 19 weeks gestation comes to the allergy clinic after testing positive for syphilis during prenatal screening. She reports that she had an unspecified rash after taking amoxicillin as a child. Her temperature is 36.8 C, and her blood pressure is 112/70 mm Hg. Her skin examination shows a maculopapular rash, and her RPR is positive. Penicillin skin testing today is negative. What is the next step?",
+              "choices": {
+                "A": "A multistep penicillin desensitization protocol",
+                "B": "Oral doxycycline for several weeks",
+                "C": "Postponement of antibiotic therapy until after delivery",
+                "D": "The usual curative penicillin course now",
+                "E": "A substitute course of oral erythromycin"
+              },
+              "correct": "D",
+              "explanation": "Pregnant patients with negative penicillin skin testing can generally receive penicillin safely. A multistep penicillin desensitization protocol is appropriate for a patient with confirmed true penicillin allergy. Oral doxycycline for several weeks is not proven for syphilis in pregnancy. Postponement of antibiotic therapy until after delivery would leave the fetus at risk of congenital infection. A substitute course of oral erythromycin is not proven for syphilis in pregnancy. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: ask patients with a reported childhood reaction what symptoms occurred and how soon, because the history helps distinguish an immediate allergy from a nonspecific rash.",
+              "crossRef": "📖 SDL 8 Obj 1 — genital ulcer treatment and pregnancy safety",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A multistep penicillin desensitization protocol is appropriate for a patient with confirmed true penicillin allergy.",
+                "B": "Oral doxycycline for several weeks is not proven for syphilis in pregnancy.",
+                "C": "Postponement of antibiotic therapy until after delivery would leave the fetus at risk of congenital infection.",
+                "E": "A substitute course of oral erythromycin is not proven for syphilis in pregnancy."
+              }
+            },
+            {
+              "id": "sdl24_q18",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain the treatment of syphilis in pregnancy (benzathine penicillin G), management protocols for penicillin-allergic patients (skin testing and desensitization), and the cause and symptoms of the Jarisch-Herxheimer reaction.",
+              "batch": 2,
+              "stem": "A 22-year-old woman at 33 weeks gestation is admitted to the labor and delivery unit 8 hours after receiving benzathine penicillin G for secondary syphilis. She has fever, headache, and muscle aches. She has never had an allergic reaction to medication. Her temperature is 38.7 C, and her blood pressure is 114/72 mm Hg. There is no rash or wheezing. Her white blood cell count is 12.1 x 10^3/uL (reference range: 4.5–11.0 x 10^3/uL). Which additional complication should the team watch for?",
+              "choices": {
+                "A": "Sudden loss of consciousness from aortic dissection",
+                "B": "Onset of uterine contractions and fetal distress",
+                "C": "Progressive jaundice from drug-induced liver failure",
+                "D": "Massive vaginal bleeding from uterine atony",
+                "E": "Gradual hearing loss from cranial nerve damage"
+              },
+              "correct": "B",
+              "explanation": "In pregnancy, the Jarisch-Herxheimer reaction may precipitate preterm labor or cause fetal distress. The mother and fetus need close observation after treatment. Sudden loss of consciousness from aortic dissection is not a typical consequence of this acute reaction to treatment. Progressive jaundice from drug-induced liver failure is not a typical consequence of this acute reaction to treatment. Massive vaginal bleeding from uterine atony is a postpartum complication and is not typical of this reaction. Gradual hearing loss from cranial nerve damage is not a typical consequence of this acute reaction to treatment. Sources: OB/GYN Exam 2 SDL 24 lecture notes (Obj 3).",
+              "boardPrep": "First Aid 2025 p.144: the Jarisch-Herxheimer reaction usually occurs during treatment of spirochetal infections. COMLEX: warn patients who are past midpregnancy to call about contractions or reduced fetal movement after their injection, but do not withhold the injection for fear of this reaction.",
+              "crossRef": "📖 SDL 8 Obj 1 — genital ulcer treatment and pregnancy safety",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Sudden loss of consciousness from aortic dissection is not a typical consequence of this acute reaction to treatment.",
+                "C": "Progressive jaundice from drug-induced liver failure is not a typical consequence of this acute reaction to treatment.",
+                "D": "Massive vaginal bleeding from uterine atony is a postpartum complication and is not typical of this reaction.",
+                "E": "Gradual hearing loss from cranial nerve damage is not a typical consequence of this acute reaction to treatment."
+              }
+            }
+          ]
         }
       ]
     },
