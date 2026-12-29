@@ -31,14 +31,14 @@ window.QUIZ_DATA = {
                 "E": "Intermediate mesoderm during the fourth week"
               },
               "correct": "C",
-              "explanation": "Primordial germ cells arise in the epiblast during the second week of development. The hypoblast is the ventral layer of the bilaminar disc and does not give rise to the germ line. Extraembryonic mesoderm forms later and lines the chorionic cavity rather than producing germ cells. Although the cells later settle among yolk sac endoderm, the yolk sac is a way station, not their site of origin. Intermediate mesoderm forms the genital ridges, which the germ cells colonize only after migrating there. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: trace the germ line from its epiblast origin, through the yolk sac wall, to the genital ridges when a question asks where gametes begin.",
-              "crossRef": "📎 SDL 9 → Obj 2 — gonad development and germ cell migration into the indifferent gonad",
+              "explanation": "Primordial germ cells arise in the epiblast during the second week of development. The hypoblast does not give rise to the germ line. Extraembryonic mesoderm forms later and lines the chorionic cavity rather than producing germ cells. The yolk sac endoderm does not generate the initial population of germ cells. Intermediate mesoderm forms the genital ridges, which the germ cells colonize only after migrating there. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: the epiblast gives rise to primordial germ cells during the second week.",
+              "crossRef": "📎 SDL 9 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "The hypoblast is the ventral layer of the bilaminar disc and does not give rise to the germ line.",
+                "A": "The hypoblast does not give rise to the germ line.",
                 "B": "Extraembryonic mesoderm forms later and lines the chorionic cavity rather than producing germ cells.",
-                "D": "Although the cells later settle among yolk sac endoderm, the yolk sac is a way station, not their site of origin.",
+                "D": "The yolk sac endoderm does not generate the initial population of germ cells.",
                 "E": "Intermediate mesoderm forms the genital ridges, which the germ cells colonize only after migrating there."
               }
             },
@@ -56,13 +56,13 @@ window.QUIZ_DATA = {
                 "E": "Within the mesenchyme of the connecting stalk"
               },
               "correct": "A",
-              "explanation": "During gastrulation the primordial germ cells pass through the primitive streak and come to lie in the yolk sac wall, among its endodermal cells and close to the allantois. The primitive gut tube is forming from yolk sac endoderm at this time, but the cells sit in its wall rather than its lumen. The amniotic cavity is lined by amnioblasts derived from epiblast and is not a germ cell site. The allantois is a landmark near this site, yet the cells do not occupy the allantoic lumen. The connecting stalk is likewise nearby, but the cells do not settle within its mesenchyme. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
+              "explanation": "During gastrulation the primordial germ cells pass through the primitive streak and come to lie in the yolk sac wall, among its endodermal cells and close to the allantois. These cells are in the wall of the yolk sac, not the gut tube lumen, because the gut forms later by folding. The amniotic cavity is not a residence site for primordial germ cells. The allantois is a landmark near this site, yet the cells do not occupy the allantoic lumen. The connecting stalk is likewise nearby, but the cells do not settle within its mesenchyme. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: the yolk sac wall is the temporary home of the germ line in week 3, so a misplaced germ cell there can later seed an extragonadal germ cell tumor.",
-              "crossRef": "📎 SDL 9 → Obj 2 — gonad development and germ cell migration into the indifferent gonad",
+              "crossRef": "📎 SDL 9 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "B": "The primitive gut tube is forming from yolk sac endoderm at this time, but the cells sit in its wall rather than its lumen.",
-                "C": "The amniotic cavity is lined by amnioblasts derived from epiblast and is not a germ cell site.",
+                "B": "These cells are in the wall of the yolk sac, not the gut tube lumen, because the gut forms later by folding.",
+                "C": "The amniotic cavity is not a residence site for primordial germ cells.",
                 "D": "The allantois is a landmark near this site, yet the cells do not occupy the allantoic lumen.",
                 "E": "The connecting stalk is likewise nearby, but the cells do not settle within its mesenchyme."
               }
@@ -83,7 +83,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Primordial germ cells exert an essential inductive influence on the indifferent gonad, so if they fail to arrive the gonads fail to develop and remain indifferent or absent. Streak ovaries are the result of missing sex chromosome material, as in Turner syndrome, not of absent germ cell migration. Gonadal sex is set by the presence or absence of SRY, so the ridges do not default to testes without germ cells. Hormone production depends on differentiated somatic cells, but the failure described is of the gonad itself. Ovotestes reflect disordered sex determination with both ovarian and testicular tissue, a different mechanism. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: germ cells are inducers as well as precursors, so failed migration means the gonad itself does not form.",
-              "crossRef": "📎 SDL 9 → Obj 2 — gonad development and germ cell migration into the indifferent gonad",
+              "crossRef": "📎 SDL 9 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Streak ovaries are the result of missing sex chromosome material, as in Turner syndrome, not of absent germ cell migration.",
@@ -106,13 +106,13 @@ window.QUIZ_DATA = {
                 "E": "Haploid, with 46 single-structured chromosomes"
               },
               "correct": "C",
-              "explanation": "Meiosis I is the reductional division: it begins with 46 double-structured chromosomes and ends at telophase I with 23 double-structured chromosomes in each daughter cell. A diploid cell with 46 double-structured chromosomes is the state after interphase I replication, before meiosis I begins. Haploid cells with 23 single chromosomes are the product of meiosis II, after the centromeres split. A diploid cell with 46 single chromosomes describes a somatic cell in G1. A haploid cell carrying 46 single chromosomes is not a stage of meiosis. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
+              "explanation": "Meiosis I is the reductional division: it begins with 46 double-structured chromosomes and ends at telophase I with 23 double-structured chromosomes in each daughter cell. A diploid cell with 46 double-structured chromosomes is the state after interphase I replication, before meiosis I begins. Haploid cells with 23 single chromosomes are the product of meiosis II. A diploid cell with 46 single chromosomes describes a somatic cell in G1. A haploid cell carrying 46 single chromosomes is not a stage of meiosis. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
               "boardPrep": "Step 1: the oogenesis diagram labels the primary oocyte as diploid with duplicated chromatids and the secondary oocyte as haploid with duplicated chromatids (First Aid 2025, p.649). COMLEX: count chromatids, not just chromosomes, when deciding which meiotic division has occurred.",
-              "crossRef": "📎 SDL 2 → Obj 2 — stages of ovarian follicular growth from the primordial follicle through ovulation",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "A diploid cell with 46 double-structured chromosomes is the state after interphase I replication, before meiosis I begins.",
-                "B": "Haploid cells with 23 single chromosomes are the product of meiosis II, after the centromeres split.",
+                "B": "Haploid cells with 23 single chromosomes are the product of meiosis II.",
                 "D": "A diploid cell with 46 single chromosomes describes a somatic cell in G1.",
                 "E": "A haploid cell carrying 46 single chromosomes is not a stage of meiosis."
               }
@@ -133,7 +133,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Synapsis and crossing over occur in prophase I, when homologs pair point for point, form chiasmata, and exchange 30 to 40 chromatid segments. Prophase II follows a brief interphase without DNA replication and involves no pairing of homologs, because each cell already holds only one member of each pair. In metaphase II the chromosomes simply line up on the equatorial plane. Anaphase I pulls homologs apart but is a separation step, not an exchange step. Telophase II is the end of the second division, when nuclei reform around single chromosomes. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: genetic exchange between homologs is a first-division event, which is why the four products of meiosis differ from one another.",
-              "crossRef": "📎 SDL 2 → Obj 2 — stages of ovarian follicular growth from the primordial follicle through ovulation",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "B": "Prophase II follows a brief interphase without DNA replication and involves no pairing of homologs, because each cell already holds only one member of each pair.",
@@ -156,15 +156,15 @@ window.QUIZ_DATA = {
                 "E": "Anaphase of meiosis II"
               },
               "correct": "E",
-              "explanation": "Meiosis II is the equatorial division: in anaphase II the centromeres split and sister chromatids separate to opposite poles. In anaphase I the centromeres stay intact and whole homologs, each still made of two chromatids, are pulled apart. Metaphase I aligns paired homologs at the spindle equator before that separation. Prophase I is the stage of synapsis and crossing over. Telophase I produces two haploid cells whose chromosomes are still double-structured. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: centromeres stay intact while homologs part in the first division and split when sister chromatids part in the second.",
-              "crossRef": "📎 SDL 2 → Obj 2 — stages of ovarian follicular growth from the primordial follicle through ovulation",
+              "explanation": "Meiosis II is the equatorial division: in anaphase II the centromeres split and sister chromatids separate to opposite poles. The first meiotic anaphase separates homologous chromosomes as units. Metaphase I aligns paired homologs at the spindle equator before that separation. Prophase I is an earlier stage at which sister chromatids stay together. Telophase I ends the first meiotic division without separating sister chromatids. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: sister chromatids separate during the equatorial division of meiosis.",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "In anaphase I the centromeres stay intact and whole homologs, each still made of two chromatids, are pulled apart.",
+                "A": "The first meiotic anaphase separates homologous chromosomes as units.",
                 "B": "Metaphase I aligns paired homologs at the spindle equator before that separation.",
-                "C": "Prophase I is the stage of synapsis and crossing over.",
-                "D": "Telophase I produces two haploid cells whose chromosomes are still double-structured."
+                "C": "Prophase I is an earlier stage at which sister chromatids stay together.",
+                "D": "Telophase I ends the first meiotic division without separating sister chromatids."
               }
             },
             {
@@ -174,22 +174,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "A primary oocyte in a primordial follicle of a newborn girl is arrested at which stage?",
               "choices": {
-                "A": "Metaphase stage of meiosis II",
+                "A": "Telophase stage of meiosis II",
                 "B": "Diakinesis stage of prophase I",
                 "C": "Diplotene stage of prophase I",
                 "D": "Metaphase stage of meiosis I",
-                "E": "Anaphase stage of meiosis II"
+                "E": "Prophase stage of meiosis II"
               },
               "correct": "C",
-              "explanation": "Late in fetal life, toward the seventh month and birth, the primary oocytes that survive become wrapped by flattened follicular cells and pause in the diplotene stage of prophase I. Metaphase II is the arrest point of the secondary oocyte at ovulation, long after birth. Diakinesis is a later substage of prophase I that the oocyte reaches only when meiosis resumes. Metaphase I is passed during the preovulatory surge, not held through childhood. Anaphase II occurs after fertilization, when meiosis II is completed. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
+              "explanation": "Late in fetal life, toward the seventh month and birth, the primary oocytes that survive become wrapped by flattened follicular cells and pause in the diplotene stage of prophase I. Telophase II is not the resting stage of a newborn primary oocyte. Diakinesis is a later substage of prophase I that the oocyte reaches only when meiosis resumes. Metaphase I is passed during the preovulatory surge, not held through childhood. Prophase II is not the stage at which primary oocytes pause in a newborn girl. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
               "boardPrep": "Step 1: primary oocytes are arrested in prophase I for years until ovulation (First Aid 2025, p.649). COMLEX: a newborn ovary holds oocytes that began meiosis before birth and paused partway through the first division.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Metaphase II is the arrest point of the secondary oocyte at ovulation, long after birth.",
+                "A": "Telophase II is not the resting stage of a newborn primary oocyte.",
                 "B": "Diakinesis is a later substage of prophase I that the oocyte reaches only when meiosis resumes.",
                 "D": "Metaphase I is passed during the preovulatory surge, not held through childhood.",
-                "E": "Anaphase II occurs after fertilization, when meiosis II is completed."
+                "E": "Prophase II is not the stage at which primary oocytes pause in a newborn girl."
               }
             },
             {
@@ -201,19 +201,19 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Luteinizing hormone from the anterior pituitary",
                 "B": "Maturation-promoting factor within the oocyte",
-                "C": "Phospholipase C zeta from the spermatozoon",
+                "C": "Oxytocin from the posterior pituitary",
                 "D": "Anti-Müllerian hormone from granulosa cells",
                 "E": "Follicular oocyte maturation inhibitor"
               },
               "correct": "E",
-              "explanation": "The prophase I arrest is maintained by oocyte maturation inhibitor, a peptide secreted by the surrounding follicular cells, and lasts until puberty or later. Luteinizing hormone acts in the opposite direction, since its midcycle surge ends the arrest at ovulation. Maturation-promoting factor rises with the LH surge and drives the oocyte to complete meiosis I. Phospholipase C zeta is delivered by the sperm and triggers completion of meiosis II at fertilization. Anti-Müllerian hormone regulates duct development in the embryo and is not the arrest signal. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
+              "explanation": "The prophase I arrest is maintained by oocyte maturation inhibitor, a peptide secreted by the surrounding follicular cells, and lasts until puberty or later. Luteinizing hormone ends the arrest rather than maintaining it throughout childhood. Maturation-promoting factor promotes cell-cycle progression rather than maintaining the arrest. Oxytocin is released from the posterior pituitary and does not maintain the arrest of primary oocytes. Anti-Müllerian hormone regulates duct development in the embryo and is not the arrest signal. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the long pause of the oocyte is imposed by its surrounding follicular cells, and the LH surge later overrides it.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Luteinizing hormone acts in the opposite direction, since its midcycle surge ends the arrest at ovulation.",
-                "B": "Maturation-promoting factor rises with the LH surge and drives the oocyte to complete meiosis I.",
-                "C": "Phospholipase C zeta is delivered by the sperm and triggers completion of meiosis II at fertilization.",
+                "A": "Luteinizing hormone ends the arrest rather than maintaining it throughout childhood.",
+                "B": "Maturation-promoting factor promotes cell-cycle progression rather than maintaining the arrest.",
+                "C": "Oxytocin is released from the posterior pituitary and does not maintain the arrest of primary oocytes.",
                 "D": "Anti-Müllerian hormone regulates duct development in the embryo and is not the arrest signal."
               }
             },
@@ -231,15 +231,15 @@ window.QUIZ_DATA = {
                 "E": "Telophase ending the first division"
               },
               "correct": "D",
-              "explanation": "After completing meiosis I, the secondary oocyte moves straight into meiosis II but stops in metaphase II shortly before it is released, and it leaves the ovary in that state. Prophase I is the arrest of the primary oocyte during fetal life and childhood. Metaphase I is a transient step during the preovulatory completion of meiosis I, not a sustained arrest. Anaphase II follows sperm penetration, when meiosis II resumes. Telophase I is passed as meiosis I ends and the first polar body is formed. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: secondary oocytes are arrested in metaphase II until fertilization (First Aid 2025, p.649). COMLEX: the egg released at ovulation has finished one meiotic division and paused in the middle of the second.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "explanation": "The secondary oocyte stops in metaphase II before it is released and leaves the ovary in that state. Prophase I is the arrest of the primary oocyte during fetal life and childhood. Metaphase I is a transient step during the preovulatory completion of meiosis I, not a sustained arrest. Anaphase II is a later step and is not the stage of the ovulated secondary oocyte. Telophase I has already passed by the time the secondary oocyte is ovulated. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: secondary oocytes are arrested in metaphase II at ovulation (First Aid 2025, p.649). COMLEX: the egg released at ovulation has finished one meiotic division and paused in the middle of the second.",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Prophase I is the arrest of the primary oocyte during fetal life and childhood.",
                 "B": "Metaphase I is a transient step during the preovulatory completion of meiosis I, not a sustained arrest.",
-                "C": "Anaphase II follows sperm penetration, when meiosis II resumes.",
-                "E": "Telophase I is passed as meiosis I ends and the first polar body is formed."
+                "C": "Anaphase II is a later step and is not the stage of the ovulated secondary oocyte.",
+                "E": "Telophase I has already passed by the time the secondary oocyte is ovulated."
               }
             },
             {
@@ -257,8 +257,8 @@ window.QUIZ_DATA = {
               },
               "correct": "A",
               "explanation": "Nondisjunction is the failure of homologous chromosomes in meiosis I, or of sister chromatids in meiosis II, to separate, so one daughter cell receives 24 chromosomes and the other 22. Breakage with loss of a fragment is a deletion, a structural change rather than a segregation error. Exchange between nonhomologous chromosomes is a translocation. Duplication adds a segment during replication but does not change how chromosomes are distributed. Fusion of two abnormal gametes is not required, since a single 24-chromosome gamete joining a normal 23-chromosome gamete produces the trisomy. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: aneuploidy is most commonly due to meiotic nondisjunction (First Aid 2025, p.655). COMLEX: nondisjunction is a failure to separate, producing one gamete with an extra chromosome and one missing it.",
-              "crossRef": "📎 SDL 23 → Obj 5 — spontaneous abortion and its subtypes in early pregnancy loss",
+              "boardPrep": "Step 1: nondisjunction can produce aneuploid daughter cells (First Aid 2025, p.655). COMLEX: nondisjunction is a failure to separate, producing one gamete with an extra chromosome and one missing it.",
+              "crossRef": "📎 SDL 23 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "Breakage with loss of a fragment is a deletion, a structural change rather than a segregation error.",
@@ -281,15 +281,15 @@ window.QUIZ_DATA = {
                 "E": "Postzygotic loss of one chromosome 21"
               },
               "correct": "D",
-              "explanation": "Meiotic nondisjunction causes about 95% of trisomy 21, and in about 75% of those cases the error occurs during oocyte formation. A Robertsonian translocation of chromosome 21 accounts for about 4%. Mitotic nondisjunction in the early embryo produces mosaicism, about 1% of cases. A balanced translocation in a parent can be transmitted as an unbalanced one, but the balanced carrier is phenotypically normal. Loss of a chromosome 21 from a trisomic conception can produce mosaicism, but it is not the main route to Down syndrome. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: 95% of Down syndrome is due to meiotic nondisjunction, most commonly in meiosis I and linked to advanced maternal age (First Aid 2025, p.61). COMLEX: most children with Down syndrome have three free copies of chromosome 21 from a segregation error in meiosis.",
-              "crossRef": "📎 SDL 23 → Obj 5 — spontaneous abortion and its subtypes in early pregnancy loss",
+              "explanation": "Meiotic nondisjunction causes about 95% of trisomy 21, and in about 75% of those cases the error occurs during oocyte formation. A Robertsonian translocation of chromosome 21 accounts for about 4%. Mitotic nondisjunction after fertilization accounts for about 1% of Down syndrome cases. A balanced translocation in a parent can be transmitted as an unbalanced one, but the balanced carrier is phenotypically normal. Postzygotic loss of one chromosome 21 is not the main route to Down syndrome. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: 95% of Down syndrome is due to meiotic nondisjunction, most commonly in meiosis I and linked to advanced maternal age (First Aid 2025, p.61). COMLEX: the most common cause of Down syndrome accounts for about 95% of cases.",
+              "crossRef": "📎 SDL 23 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "A Robertsonian translocation of chromosome 21 accounts for about 4%.",
-                "B": "Mitotic nondisjunction in the early embryo produces mosaicism, about 1% of cases.",
+                "B": "Mitotic nondisjunction after fertilization accounts for about 1% of Down syndrome cases.",
                 "C": "A balanced translocation in a parent can be transmitted as an unbalanced one, but the balanced carrier is phenotypically normal.",
-                "E": "Loss of a chromosome 21 from a trisomic conception can produce mosaicism, but it is not the main route to Down syndrome."
+                "E": "Postzygotic loss of one chromosome 21 is not the main route to Down syndrome."
               }
             },
             {
@@ -306,15 +306,15 @@ window.QUIZ_DATA = {
                 "E": "It is independent of maternal age"
               },
               "correct": "E",
-              "explanation": "Translocation trisomy 21, about 4% of cases, can be inherited from a phenotypically normal parent who carries a balanced Robertsonian translocation, and it is independent of maternal age. The phenotype is the same as in standard trisomy 21 because the gene dosage of the long arm is the same. The error is a structural rearrangement, not a meiosis II segregation failure. The 95% figure belongs to meiotic nondisjunction. Mosaicism has two cell populations, whereas a translocation is present in every cell. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: 4% of Down syndrome is due to a Robertsonian translocation that is unbalanced, most typically between chromosomes 14 and 21 (First Aid 2025, p.61). COMLEX: a young mother with a child with Down syndrome raises the question of a parental translocation.",
-              "crossRef": "📎 SDL 23 → Obj 5 — spontaneous abortion and its subtypes in early pregnancy loss",
+              "explanation": "This cause of trisomy 21, about 4% of cases, can be inherited from a phenotypically normal parent with a balanced rearrangement, and it is independent of maternal age. The phenotype is the same as in standard trisomy 21 because the gene dosage of the long arm is the same. The error is a structural rearrangement, not a meiosis II segregation failure. This cause accounts for far fewer than 95% of Down syndrome cases. This child does not have mosaicism in two cell lines. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: 4% of Down syndrome is due to this less common cause (First Aid 2025, p.61). COMLEX: a young mother with a child with Down syndrome raises the question of an inherited cause.",
+              "crossRef": "📎 SDL 23 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "The phenotype is the same as in standard trisomy 21 because the gene dosage of the long arm is the same.",
                 "B": "The error is a structural rearrangement, not a meiosis II segregation failure.",
-                "C": "The 95% figure belongs to meiotic nondisjunction.",
-                "D": "Mosaicism has two cell populations, whereas a translocation is present in every cell."
+                "C": "This cause accounts for far fewer than 95% of Down syndrome cases.",
+                "D": "This child does not have mosaicism in two cell lines."
               }
             },
             {
@@ -333,7 +333,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Phase 1 of fertilization is penetration of the corona radiata, the layer of granulosa cells around the oocyte, which capacitated, hyperactivated sperm pass through freely. The zona pellucida is crossed in phase 2, after the acrosome reaction. The oocyte plasma membrane fuses with the sperm membrane in phase 3. The perivitelline space lies between the zona and the oocyte membrane and is reached after the zona is crossed. The cumulus stalk anchors the oocyte complex but is not one of the three barriers crossed. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: fertilization proceeds in three steps, through the granulosa cell layer, then the glycoprotein coat, then fusion of the two cell membranes.",
-              "crossRef": "📎 SDL 1 → Obj 6 — timing of the second meiotic division at fertilization",
+              "crossRef": "📎 SDL 1 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "The zona pellucida is crossed in phase 2, after the acrosome reaction.",
@@ -356,12 +356,12 @@ window.QUIZ_DATA = {
                 "E": "Swelling of the sperm head into a pronucleus"
               },
               "correct": "C",
-              "explanation": "In phase 2, sperm bind ZP1, ZP3, and ZP4 on the zona pellucida, which induces the acrosome reaction; the released enzymes, such as acrosin, let one sperm digest a path through the zona. The cortical reaction is an oocyte response that follows membrane fusion and blocks polyspermy. Capacitation occurs earlier, in the female tract, before the sperm reaches the oocyte. Membrane fusion is phase 3, after the zona has been crossed. Pronucleus formation occurs after the sperm head has entered the cytoplasm. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
+              "explanation": "In phase 2, sperm bind ZP1, ZP3, and ZP4 on the zona pellucida, which induces the acrosome reaction; the released enzymes, such as acrosin, let one sperm digest a path through the zona. The cortical reaction is an oocyte response that follows membrane fusion. Capacitation occurs earlier, in the female tract, before the sperm reaches the oocyte. Membrane fusion is phase 3, after the zona has been crossed. Pronucleus formation occurs after the sperm head has entered the cytoplasm. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: the zona is a glycoprotein coat whose binding triggers the sperm to release the enzymes that digest through it.",
-              "crossRef": "📎 SDL 1 → Obj 6 — timing of the second meiotic division at fertilization",
+              "crossRef": "📎 SDL 1 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "The cortical reaction is an oocyte response that follows membrane fusion and blocks polyspermy.",
+                "A": "The cortical reaction is an oocyte response that follows membrane fusion.",
                 "B": "Capacitation occurs earlier, in the female tract, before the sperm reaches the oocyte.",
                 "D": "Membrane fusion is phase 3, after the zona has been crossed.",
                 "E": "Pronucleus formation occurs after the sperm head has entered the cytoplasm."
@@ -374,21 +374,21 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "In the third phase of fertilization, which molecules mediate the initial contact between the sperm and the oocyte surface?",
               "choices": {
-                "A": "Sperm selectins binding oocyte carbohydrates",
+                "A": "Sperm claudins binding oocyte carbohydrates",
                 "B": "Sperm disintegrins binding oocyte integrins",
                 "C": "Sperm ZP3 receptors binding zona glycoproteins",
                 "D": "Sperm hyaluronidase binding corona matrix",
                 "E": "Sperm cadherins binding oocyte cadherins"
               },
               "correct": "B",
-              "explanation": "In phase 3, sperm disintegrins bind oocyte integrins, and the oocyte membrane fuses with the membrane over the posterior part of the sperm head. Selectins mediate attachment of the trophoblast to the uterine lining at implantation, not sperm binding. ZP3 binding occurs at the zona pellucida in phase 2. Hyaluronidase is an acrosomal enzyme released at the zona pellucida in phase 2. Cadherins mediate cell adhesion in compaction, not gamete fusion. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
+              "explanation": "In phase 3, sperm disintegrins bind oocyte integrins, and the oocyte membrane fuses with the membrane over the posterior part of the sperm head. Claudins are junctional proteins and do not mediate the initial contact between sperm and oocyte. ZP3 binding occurs at the zona pellucida in phase 2. Hyaluronidase is an acrosomal enzyme and does not mediate the initial contact of the third phase. Cadherins mediate cell adhesion in compaction, not gamete fusion. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: fusion of the gamete membranes depends on adhesion molecules on each cell recognizing one another.",
-              "crossRef": "📎 SDL 1 → Obj 6 — timing of the second meiotic division at fertilization",
+              "crossRef": "📎 SDL 1 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Selectins mediate attachment of the trophoblast to the uterine lining at implantation, not sperm binding.",
+                "A": "Claudins are junctional proteins and do not mediate the initial contact between sperm and oocyte.",
                 "C": "ZP3 binding occurs at the zona pellucida in phase 2.",
-                "D": "Hyaluronidase is an acrosomal enzyme released at the zona pellucida in phase 2.",
+                "D": "Hyaluronidase is an acrosomal enzyme and does not mediate the initial contact of the third phase.",
                 "E": "Cadherins mediate cell adhesion in compaction, not gamete fusion."
               }
             },
@@ -397,24 +397,24 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Describe the timing of the second meiotic division.",
               "batch": 1,
-              "stem": "When does the secondary oocyte arrest in metaphase II relative to ovulation?",
+              "stem": "When does the secondary oocyte pause its second meiotic division relative to ovulation?",
               "choices": {
                 "A": "About 6 hours after the LH surge begins",
                 "B": "About 24 hours before ovulation",
                 "C": "Roughly 12 hours before ovulation",
                 "D": "About 3 hours before ovulation",
-                "E": "About 30 hours after fertilization"
+                "E": "About 48 hours after fertilization"
               },
               "correct": "D",
-              "explanation": "The second meiotic division starts as soon as the first is finished, yet the secondary oocyte pauses in metaphase II roughly 3 hours before it is ovulated. About 6 hours after the LH surge begins is too early, because the primary oocyte is still completing meiosis I. About 24 hours before ovulation is well before the LH surge has driven the oocyte through meiosis I. Roughly 12 hours before ovulation precedes the point at which the second division pauses. The interval of roughly a day and a quarter after fertilization is when the two-cell stage appears, long after ovulation. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: the egg is already paused in the second meiotic division by the time it leaves the follicle.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "explanation": "The secondary oocyte pauses in its second meiotic division about 3 hours before it is ovulated. About 6 hours after the LH surge begins is too early for the second meiotic division to pause. About 24 hours before ovulation is earlier than the pause in the second meiotic division. Roughly 12 hours before ovulation precedes the point at which the second division pauses. About 48 hours after fertilization is long after the oocyte has left the ovary. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: the pause in the second meiotic division begins shortly before the egg leaves the follicle.",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "About 6 hours after the LH surge begins is too early, because the primary oocyte is still completing meiosis I.",
-                "B": "About 24 hours before ovulation is well before the LH surge has driven the oocyte through meiosis I.",
+                "A": "About 6 hours after the LH surge begins is too early for the second meiotic division to pause.",
+                "B": "About 24 hours before ovulation is earlier than the pause in the second meiotic division.",
                 "C": "Roughly 12 hours before ovulation precedes the point at which the second division pauses.",
-                "E": "The interval of roughly a day and a quarter after fertilization is when the two-cell stage appears, long after ovulation."
+                "E": "About 48 hours after fertilization is long after the oocyte has left the ovary."
               }
             },
             {
@@ -431,15 +431,15 @@ window.QUIZ_DATA = {
                 "E": "Entry into the uterine cavity"
               },
               "correct": "C",
-              "explanation": "The secondary oocyte completes meiosis II immediately upon penetration by a spermatozoon. The LH surge causes the primary oocyte to finish meiosis I and start meiosis II, but the second division then pauses. Release from the follicle occurs with the oocyte still arrested. Contact with the tubal epithelium does not restart meiosis in an unfertilized oocyte. Entry into the uterine cavity likewise leaves the arrested oocyte unchanged, and it degenerates. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
-              "boardPrep": "Step 1: the ovulated egg waits in metaphase of its second division until a sperm enters (First Aid 2025, p.649). COMLEX: the second polar body appears because a sperm has entered the egg.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "explanation": "The secondary oocyte completes meiosis II immediately upon penetration by a spermatozoon. The LH surge acts before ovulation and does not cause the ovulated oocyte to finish meiosis II. Release from the follicle occurs with the oocyte still arrested. Contact with the tubal epithelium does not restart meiosis. Entry into the uterine cavity does not cause the secondary oocyte to finish meiosis II. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: the ovulated egg requires a spermatozoon to finish its second meiotic division.",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "The LH surge causes the primary oocyte to finish meiosis I and start meiosis II, but the second division then pauses.",
+                "A": "The LH surge acts before ovulation and does not cause the ovulated oocyte to finish meiosis II.",
                 "B": "Release from the follicle occurs with the oocyte still arrested.",
-                "D": "Contact with the tubal epithelium does not restart meiosis in an unfertilized oocyte.",
-                "E": "Entry into the uterine cavity likewise leaves the arrested oocyte unchanged, and it degenerates."
+                "D": "Contact with the tubal epithelium does not restart meiosis.",
+                "E": "Entry into the uterine cavity does not cause the secondary oocyte to finish meiosis II."
               }
             },
             {
@@ -449,20 +449,20 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which sperm-derived signal, acting through a rise in intracellular calcium, triggers completion of meiosis II?",
               "choices": {
-                "A": "Oocyte maturation inhibitor",
+                "A": "Follicle-stimulating hormone",
                 "B": "Phospholipase C zeta 1",
                 "C": "Maturation-promoting factor",
                 "D": "Acrosomal hyaluronidase",
                 "E": "Zona glycoprotein ZP3"
               },
               "correct": "B",
-              "explanation": "When a sperm fertilizes the oocyte, a sperm-derived signal, phospholipase C zeta 1, together with release of calcium inside the cell, drives meiosis II to completion. Oocyte maturation inhibitor maintains the earlier prophase I arrest. Maturation-promoting factor increases after the LH surge and pushes the oocyte through the first meiotic division. Hyaluronidase comes from the acrosome and is released onto the zona pellucida during phase 2. ZP3 is an oocyte zona protein that sperm bind, not a signal delivered into the oocyte. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: the sperm brings a phospholipase into the egg, and the calcium rise that follows lets the second meiotic division finish.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "explanation": "A sperm-derived signal, phospholipase C zeta 1, together with release of calcium inside the cell, drives meiosis II to completion. Follicle-stimulating hormone comes from the pituitary and is not a sperm-derived signal. Maturation-promoting factor is present within the oocyte and is not delivered by the sperm. Hyaluronidase comes from the acrosome and is released onto the zona pellucida during phase 2. ZP3 is an oocyte zona protein that sperm bind, not a signal delivered into the oocyte. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: a sperm-derived phospholipase and the calcium rise that follows drive completion of meiosis II.",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Oocyte maturation inhibitor maintains the earlier prophase I arrest.",
-                "C": "Maturation-promoting factor increases after the LH surge and pushes the oocyte through the first meiotic division.",
+                "A": "Follicle-stimulating hormone comes from the pituitary and is not a sperm-derived signal.",
+                "C": "Maturation-promoting factor is present within the oocyte and is not delivered by the sperm.",
                 "D": "Hyaluronidase comes from the acrosome and is released onto the zona pellucida during phase 2.",
                 "E": "ZP3 is an oocyte zona protein that sperm bind, not a signal delivered into the oocyte."
               }
@@ -481,15 +481,15 @@ window.QUIZ_DATA = {
                 "E": "4 days"
               },
               "correct": "D",
-              "explanation": "Cleavage first produces two cells roughly 30 hours after the sperm fertilizes the egg. Twelve hours is too early, since the pronuclei are still forming and replicating their DNA. Four cells are present at roughly 40 hours. A morula of 12 to 16 cells appears around day 3. The late morula stage follows around day 4. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
+              "explanation": "Cleavage first produces two cells roughly 30 hours after the sperm fertilizes the egg. Twelve hours is too early, since the pronuclei are still forming and replicating their DNA. By 40 hours after fertilization, the embryo has reached the four-cell stage. By 3 days after fertilization, the embryo has divided well beyond two cells. By 4 days after fertilization, the embryo has undergone several cleavages. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: early cleavage is slow, with the first division taking a little more than a day after fertilization.",
-              "crossRef": "📎 SDL 20 → Obj 2 — transport of the oocyte through the tube and its implantation in the endometrium",
+              "crossRef": "📎 SDL 20 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Twelve hours is too early, since the pronuclei are still forming and replicating their DNA.",
-                "B": "Four cells are present at roughly 40 hours.",
-                "C": "A morula of 12 to 16 cells appears around day 3.",
-                "E": "The late morula stage follows around day 4."
+                "B": "By 40 hours after fertilization, the embryo has reached the four-cell stage.",
+                "C": "By 3 days after fertilization, the embryo has divided well beyond two cells.",
+                "E": "By 4 days after fertilization, the embryo has undergone several cleavages."
               }
             },
             {
@@ -506,15 +506,15 @@ window.QUIZ_DATA = {
                 "E": "Third cleavage, at the 8-cell stage"
               },
               "correct": "E",
-              "explanation": "After the third cleavage, at the 8-cell stage, the blastomeres undergo compaction, maximizing cell contact so that cell outlines become indistinct. At the 2-cell stage the blastomeres are still a loosely arranged pair with distinct outlines. At the 4-cell stage the blastomeres likewise remain a loose clump with visible cell borders. The 16-cell stage is the morula, which forms from the already compacted embryo. A 32-cell stage is later still, around blastocyst formation. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
+              "explanation": "After the third cleavage, at the 8-cell stage, the blastomeres undergo compaction, maximizing cell contact so that cell outlines become indistinct. At the 2-cell stage the blastomeres are still a loosely arranged pair with distinct outlines. At the 4-cell stage the blastomeres likewise remain a loose clump with visible cell borders. The fourth cleavage occurs in an embryo whose cells have already compacted. The fifth cleavage occurs after the blastomeres have already formed a tight ball. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: compaction turns the loose cluster of early blastomeres into a tight ball and separates outer cells from inner cells.",
-              "crossRef": "📎 SDL 20 → Obj 2 — transport of the oocyte through the tube and its implantation in the endometrium",
+              "crossRef": "📎 SDL 20 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "At the 2-cell stage the blastomeres are still a loosely arranged pair with distinct outlines.",
                 "B": "At the 4-cell stage the blastomeres likewise remain a loose clump with visible cell borders.",
-                "C": "The 16-cell stage is the morula, which forms from the already compacted embryo.",
-                "D": "A 32-cell stage is later still, around blastocyst formation."
+                "C": "The fourth cleavage occurs in an embryo whose cells have already compacted.",
+                "D": "The fifth cleavage occurs after the blastomeres have already formed a tight ball."
               }
             },
             {
@@ -524,20 +524,20 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which structure is formed by the compacted embryo at about 3 days after fertilization?",
               "choices": {
-                "A": "A 4-cell cleavage-stage embryo",
+                "A": "A four-celled cleavage embryo",
                 "B": "A 12- to 16-cell morula",
                 "C": "A blastocyst with a fluid cavity",
                 "D": "A bilaminar embryonic disc",
                 "E": "An implanted trophoblastic vesicle"
               },
               "correct": "B",
-              "explanation": "About 3 days after fertilization, further division of the compacted embryo produces a morula of 12 to 16 cells. The 4-cell stage occurs at about 40 hours. The blastocyst, with its fluid-filled cavity, forms by about day 4.5. The bilaminar disc forms during the second week. Implantation begins around day 6. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
+              "explanation": "About 3 days after fertilization, further division of the compacted embryo produces a morula of 12 to 16 cells. The four-cell stage occurs before the embryo has compacted. The blastocyst develops after the compacted embryo becomes a morula. The bilaminar disc forms during the second week. Implantation begins around day 6. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
               "boardPrep": "Step 1: the morula is shown at day 4 and the blastocyst at day 5 (First Aid 2025, p.630). COMLEX: the mulberry-like morula is the solid ball that precedes the fluid-filled blastocyst.",
-              "crossRef": "📎 SDL 20 → Obj 2 — transport of the oocyte through the tube and its implantation in the endometrium",
+              "crossRef": "📎 SDL 20 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "The 4-cell stage occurs at about 40 hours.",
-                "C": "The blastocyst, with its fluid-filled cavity, forms by about day 4.5.",
+                "A": "The four-cell stage occurs before the embryo has compacted.",
+                "C": "The blastocyst develops after the compacted embryo becomes a morula.",
                 "D": "The bilaminar disc forms during the second week.",
                 "E": "Implantation begins around day 6."
               }
@@ -558,7 +558,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "The epiblast is positioned dorsally within the bilaminar disc and forms the floor of the developing amniotic cavity. The hypoblast lies ventrally, adjacent to the blastocyst cavity. Extraembryonic mesoderm lies outside the disc, between the cytotrophoblast and the yolk sac and amnion. The cytotrophoblast is a trophoblast layer of the implanting blastocyst, not a layer of the disc. The syncytiotrophoblast is the invasive outer trophoblast and is likewise outside the disc. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
               "boardPrep": "Step 1: in week 2 the bilaminar embryonic disc forms from two layers, the epiblast and the hypoblast (First Aid 2025, p.630). COMLEX: the layer facing the amniotic cavity is the dorsal layer of the disc.",
-              "crossRef": "📎 SDL 20 → Obj 4 — structure of the amnion and chorion after implantation",
+              "crossRef": "📎 SDL 20 → Obj 4",
               "isHighYield": false,
               "whyNot": {
                 "B": "The hypoblast lies ventrally, adjacent to the blastocyst cavity.",
@@ -574,19 +574,19 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which cell shape characterizes the hypoblast layer of the bilaminar disc?",
               "choices": {
-                "A": "Tall columnar epithelium",
+                "A": "Stratified squamous epithelium",
                 "B": "Squamous flattened cells",
                 "C": "Pseudostratified columnar cells",
                 "D": "Small cuboidal cells",
                 "E": "Transitional epithelial cells"
               },
               "correct": "D",
-              "explanation": "The hypoblast is composed of small cuboidal cells. Tall columnar epithelium makes up the epiblast. Flattened squamous cells describe the trophoblast wall of the blastocyst or the lining cells of cavities, not the hypoblast. Pseudostratified columnar epithelium lines the respiratory tract and does not describe the hypoblast. Transitional epithelium lines the urinary tract and is not a bilaminar disc layer. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
-              "boardPrep": "COMLEX: the ventral layer of the bilaminar disc is made of small cuboidal cells, while the dorsal layer is tall and columnar.",
-              "crossRef": "📎 SDL 20 → Obj 4 — structure of the amnion and chorion after implantation",
+              "explanation": "The hypoblast is composed of small cuboidal cells. Stratified squamous epithelium does not describe the hypoblast. Flattened squamous cells describe the trophoblast wall of the blastocyst or the lining cells of cavities, not the hypoblast. Pseudostratified columnar epithelium lines the respiratory tract and does not describe the hypoblast. Transitional epithelium lines the urinary tract and is not a bilaminar disc layer. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
+              "boardPrep": "COMLEX: the ventral layer of the bilaminar disc is made of small cuboidal cells.",
+              "crossRef": "📎 SDL 20 → Obj 4",
               "isHighYield": false,
               "whyNot": {
-                "A": "Tall columnar epithelium makes up the epiblast.",
+                "A": "Stratified squamous epithelium does not describe the hypoblast.",
                 "B": "Flattened squamous cells describe the trophoblast wall of the blastocyst or the lining cells of cavities, not the hypoblast.",
                 "C": "Pseudostratified columnar epithelium lines the respiratory tract and does not describe the hypoblast.",
                 "E": "Transitional epithelium lines the urinary tract and is not a bilaminar disc layer."
@@ -608,7 +608,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "During gastrulation in week 3, the epiblast gives rise to the ectoderm, mesoderm, and endoderm of the embryo proper; earlier it also gives rise to the amnioblasts. The hypoblast is continuous with the lining of the primitive yolk sac and does not form the definitive germ layers. The trophoblast forms placental tissue. Extraembryonic mesoderm supports the chorion, amnion, and yolk sac. The cranial patterning hypoblast subset specifies the head end of the embryo. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
               "boardPrep": "Step 1: week 3 brings formation of the trilaminar disc by gastrulation, as epiblast cells invaginate through the primitive streak (First Aid 2025, p.630). COMLEX: every tissue of the embryo proper traces back to the dorsal layer of the bilaminar disc.",
-              "crossRef": "📎 SDL 20 → Obj 4 — structure of the amnion and chorion after implantation",
+              "crossRef": "📎 SDL 20 → Obj 4",
               "isHighYield": false,
               "whyNot": {
                 "A": "The hypoblast is continuous with the lining of the primitive yolk sac and does not form the definitive germ layers.",
@@ -633,7 +633,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "In week 4, primordial germ cells crawl by ameboid motion through the mesentery that suspends the hindgut, heading for the developing gonads. They travel through tissue planes rather than through the gut lumen. The ventral mesentery of the foregut is far from the hindgut region where the cells start. The connecting stalk becomes part of the umbilical cord and is a landmark near where the cells rested, not their route. The lateral body wall mesoderm does not carry the germ cells to the ridges. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: germ cells crawl through the mesentery suspending the hindgut on their way to the gonadal ridges.",
-              "crossRef": "📖 SDL 9 Obj 2 — germ cell migration and differentiation of the indifferent gonad into ovary or testis",
+              "crossRef": "📎 SDL 9 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "They travel through tissue planes rather than through the gut lumen.",
@@ -656,14 +656,14 @@ window.QUIZ_DATA = {
                 "E": "During the ninth week"
               },
               "correct": "A",
-              "explanation": "The primordial germ cells reach the primitive gonads as the fifth week ends and enter the genital ridges during the sixth week. In the second week the cells first arise in the epiblast. In the third week they reside in the yolk sac wall. In the fourth week they begin migrating along the dorsal mesentery. By the ninth week the gonads are already differentiating and the migration is complete. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
+              "explanation": "The primordial germ cells reach the primitive gonads as the fifth week ends and enter the genital ridges during the sixth week. The second week is too early for primordial germ cells to invade the genital ridges. During the third week, primordial germ cells have not yet reached the genital ridges. During the fourth week, primordial germ cells have not yet invaded the genital ridges. By the ninth week the gonads are already differentiating and the migration is complete. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: colonization of the genital ridges is a sixth-week event, after arrival at the primitive gonads at the end of week 5.",
-              "crossRef": "📖 SDL 9 Obj 2 — germ cell migration and differentiation of the indifferent gonad into ovary or testis",
+              "crossRef": "📎 SDL 9 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "B": "In the second week the cells first arise in the epiblast.",
-                "C": "In the third week they reside in the yolk sac wall.",
-                "D": "In the fourth week they begin migrating along the dorsal mesentery.",
+                "B": "The second week is too early for primordial germ cells to invade the genital ridges.",
+                "C": "During the third week, primordial germ cells have not yet reached the genital ridges.",
+                "D": "During the fourth week, primordial germ cells have not yet invaded the genital ridges.",
                 "E": "By the ninth week the gonads are already differentiating and the migration is complete."
               }
             },
@@ -683,7 +683,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Upon arriving in the gonad, primordial germ cells are the precursors for gametes, undergoing meiosis and cytodifferentiation to form oocytes in females or spermatozoa in males. Granulosa cells arise from the surface epithelium of the genital ridge or nearby mesenchyme, not from germ cells. Sertoli cells likewise derive from the ridge epithelium and support the germ cells. Theca cells are steroid-producing somatic cells of the ovarian stroma, not germ cell descendants. Leydig cells are the steroid-producing somatic cells of the testis and are likewise of mesodermal origin. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: the supporting and steroid-secreting cells of the gonad are somatic, while the gametes themselves descend from the migrated germ cells.",
-              "crossRef": "📖 SDL 9 Obj 2 — germ cell migration and differentiation of the indifferent gonad into ovary or testis",
+              "crossRef": "📎 SDL 9 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Granulosa cells arise from the surface epithelium of the genital ridge or nearby mesenchyme, not from germ cells.",
@@ -697,7 +697,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Contrast Meiosis I and Meiosis II in terms of diploid vs. haploid status, cellular events (crossing over vs. chromatid separation), and polar body formation (refer to Figure 2.6 and Table 2.2).",
               "batch": 2,
-              "stem": "A 33-year-old woman undergoes oocyte retrieval for in vitro fertilization after 3 years of infertility attributed to tubal scarring. Eighteen oocytes are collected 36 hours after an hCG trigger, and most are judged mature. The embryologist notes a small cell lying between the zona pellucida and the oocyte membrane of one mature oocyte. She explains that this small cell formed when the primary oocyte divided unequally. Which division produced this small cell?",
+              "stem": "A 33-year-old woman undergoes oocyte retrieval for in vitro fertilization after 3 years of infertility attributed to tubal scarring. Eighteen oocytes are collected 36 hours after an hCG trigger, and most are judged mature. The embryologist notes a small cell lying between the zona pellucida and the oocyte membrane of one mature oocyte. Which division produced this small cell?",
               "choices": {
                 "A": "Meiosis II, yielding the second polar body",
                 "B": "Mitosis, yielding a second oocyte",
@@ -706,12 +706,12 @@ window.QUIZ_DATA = {
                 "E": "Meiosis I, yielding the first polar body"
               },
               "correct": "E",
-              "explanation": "Asymmetric cytokinesis in meiosis I gives one large secondary oocyte, which retains nearly all of the cytoplasm, and one tiny first polar body with very little. The second polar body is produced later, when the fertilized secondary oocyte completes meiosis II. Oocytes do not divide by mitosis at this stage, so no second oocyte is produced that way. Meiosis I does not produce a second primary oocyte, because the division is unequal and yields a secondary oocyte. The first polar body is a product of meiosis I, not meiosis II. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
+              "explanation": "Asymmetric cytokinesis in meiosis I gives one large secondary oocyte, which retains nearly all of the cytoplasm, and one tiny first polar body with very little. The retrieved oocytes have not been fertilized, so this small cell is not a second polar body. Oocytes do not divide by mitosis at this stage, so no second oocyte is produced that way. Meiosis I does not produce a second primary oocyte, because the division is unequal and yields a secondary oocyte. The first polar body is a product of meiosis I, not meiosis II. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the first small cell cast off beside the oocyte marks completion of the first meiotic division.",
-              "crossRef": "📖 SDL 2 Obj 2 — follicular stages that surround the oocyte through its meiotic arrests",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "The second polar body is produced later, when the fertilized secondary oocyte completes meiosis II.",
+                "A": "The retrieved oocytes have not been fertilized, so this small cell is not a second polar body.",
                 "B": "Oocytes do not divide by mitosis at this stage, so no second oocyte is produced that way.",
                 "C": "Meiosis I does not produce a second primary oocyte, because the division is unequal and yields a secondary oocyte.",
                 "D": "The first polar body is a product of meiosis I, not meiosis II."
@@ -731,12 +731,12 @@ window.QUIZ_DATA = {
                 "E": "They remain intact as sister chromatids move apart"
               },
               "correct": "D",
-              "explanation": "In anaphase I the centromeres do not split; homologous chromosomes, each still composed of two chromatids, are pulled to opposite poles. Centromeres split and sister chromatids separate in anaphase II. Homologs separate with their centromeres intact, so the centromeres do not split at that step. Centromeres do not duplicate before homologs separate; DNA replication occurred earlier, in interphase I. Sister chromatids do not move apart in the first division. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
+              "explanation": "In anaphase I the centromeres do not split; homologous chromosomes, each still composed of two chromatids, are pulled to opposite poles. Separating sister chromatids would require centromere splitting, which does not occur when homologs separate. Homologs separate with their centromeres intact, so the centromeres do not split at that step. Centromeres do not duplicate before homologs separate; DNA replication occurred earlier, in interphase I. Sister chromatids do not move apart in the first division. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: in the reductional division each homolog keeps its two chromatids joined at the centromere.",
-              "crossRef": "📖 SDL 2 Obj 2 — follicular stages that surround the oocyte through its meiotic arrests",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "Centromeres split and sister chromatids separate in anaphase II.",
+                "A": "Separating sister chromatids would require centromere splitting, which does not occur when homologs separate.",
                 "B": "Homologs separate with their centromeres intact, so the centromeres do not split at that step.",
                 "C": "Centromeres do not duplicate before homologs separate; DNA replication occurred earlier, in interphase I.",
                 "E": "Sister chromatids do not move apart in the first division."
@@ -758,7 +758,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "In oogenesis the first polar body sometimes divides once more, so as many as three polar bodies arise and then undergo apoptosis, leaving a single functional gamete, unlike spermatogenesis, which yields four functional spermatids. Four equal functional gametes is the outcome of spermatogenesis. Two functional gametes are not produced, because the small cells receive too little cytoplasm to function. A single polar body undercounts the products, since the second division and sometimes the first polar body add more. Three functional gametes are not produced in oogenesis. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: unequal cytokinesis concentrates cytoplasm in one cell, so oogenesis ends with a single usable egg.",
-              "crossRef": "📖 SDL 2 Obj 2 — follicular stages that surround the oocyte through its meiotic arrests",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "B": "Four equal functional gametes is the outcome of spermatogenesis.",
@@ -778,18 +778,18 @@ window.QUIZ_DATA = {
                 "B": "Between the third and fifth months",
                 "C": "During the seventh month near birth",
                 "D": "At puberty with the first LH surge",
-                "E": "During the sixth week in the genital ridges"
+                "E": "During the fourth week after fertilization"
               },
               "correct": "B",
-              "explanation": "Oogonia start the first meiotic division and become primary oocytes beginning in the third to fifth month of fetal development. In the second week, primordial germ cells arise in the epiblast, long before the gonads form. Later, around the seventh month and close to birth, surviving primary oocytes are enclosed in primordial follicles and arrested in diplotene. At puberty, the LH surge makes arrested primary oocytes resume and complete meiosis I rather than enter it. In the sixth week, primordial germ cells invade the genital ridges, before oogonia start meiosis. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
+              "explanation": "Oogonia start the first meiotic division and become primary oocytes beginning in the third to fifth month of fetal development. During the second week after fertilization, oogonia have not yet begun meiosis. By the seventh month, many primary oocytes have already begun meiosis and are enclosed in primordial follicles. Oogonia do not wait until puberty to enter the first meiotic division. During the fourth week after fertilization, oogonia have not yet started the first meiotic division. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: female germ cells start the first meiotic division during fetal life, months before birth, and then pause until puberty.",
-              "crossRef": "📖 SDL 3 Obj 4 — the midcycle LH surge that resumes the first meiotic division",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "In the second week, primordial germ cells arise in the epiblast, long before the gonads form.",
-                "C": "Later, around the seventh month and close to birth, surviving primary oocytes are enclosed in primordial follicles and arrested in diplotene.",
-                "D": "At puberty, the LH surge makes arrested primary oocytes resume and complete meiosis I rather than enter it.",
-                "E": "In the sixth week, primordial germ cells invade the genital ridges, before oogonia start meiosis."
+                "A": "During the second week after fertilization, oogonia have not yet begun meiosis.",
+                "C": "By the seventh month, many primary oocytes have already begun meiosis and are enclosed in primordial follicles.",
+                "D": "Oogonia do not wait until puberty to enter the first meiotic division.",
+                "E": "During the fourth week after fertilization, oogonia have not yet started the first meiotic division."
               }
             },
             {
@@ -802,18 +802,18 @@ window.QUIZ_DATA = {
                 "A": "Completion of meiosis I by the primary oocyte",
                 "B": "Entry of oogonia into meiosis I",
                 "C": "Completion of meiosis II by the secondary oocyte",
-                "D": "Onset of the diplotene arrest in the primary oocyte",
+                "D": "Onset of meiotic arrest in the primary oocyte",
                 "E": "Resumption of mitosis in the follicular oogonia"
               },
               "correct": "A",
-              "explanation": "At midcycle the LH surge elevates maturation-promoting factor, which drives the preovulatory primary oocyte through the rest of meiosis I, producing the secondary oocyte and the first polar body. Oogonia enter meiosis I during fetal life, months before birth. Meiosis II is completed only after fertilization. The diplotene arrest begins in fetal life and is maintained by oocyte maturation inhibitor. Oogonia proliferate by mitosis in the fetus, not in the adult follicle at midcycle. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
+              "explanation": "At midcycle the LH surge elevates maturation-promoting factor, which drives the preovulatory primary oocyte through the rest of meiosis I. Oogonia enter meiosis I during fetal life, months before birth. The LH surge does not drive the secondary oocyte to finish meiosis II. Meiotic arrest of the primary oocyte begins in fetal life and is reversed rather than induced by this surge. Oogonia proliferate by mitosis in the fetus, not in the adult follicle at midcycle. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
               "boardPrep": "Step 1: primary oocytes begin meiosis I during fetal life and complete meiosis I just prior to ovulation (First Aid 2025, p.649). COMLEX: the midcycle surge moves the oocyte out of its long first-division pause.",
-              "crossRef": "📖 SDL 3 Obj 4 — the midcycle LH surge that resumes the first meiotic division",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Oogonia enter meiosis I during fetal life, months before birth.",
-                "C": "Meiosis II is completed only after fertilization.",
-                "D": "The diplotene arrest begins in fetal life and is maintained by oocyte maturation inhibitor.",
+                "C": "The LH surge does not drive the secondary oocyte to finish meiosis II.",
+                "D": "Meiotic arrest of the primary oocyte begins in fetal life and is reversed rather than induced by this surge.",
                 "E": "Oogonia proliferate by mitosis in the fetus, not in the adult follicle at midcycle."
               }
             },
@@ -825,19 +825,19 @@ window.QUIZ_DATA = {
               "stem": "A 38-year-old woman comes for preconception counseling before stopping her oral contraceptive. She has a history of one miscarriage at 8 weeks and wants to understand the timing of conception. She learns that an egg released from the ovary has a limited window during which sperm can fertilize it. Her physician explains that the egg is still in the uterine tube during this window. If fertilization does not occur, what happens to the secondary oocyte?",
               "choices": {
                 "A": "It completes meiosis II and becomes an ovum",
-                "B": "It returns to the diplotene stage of prophase I",
+                "B": "It returns to the arrest of the primary oocyte",
                 "C": "It degenerates about 24 hours after ovulation",
                 "D": "It divides into two equal daughter oocytes",
                 "E": "It remains viable in the tube for about 5 days"
               },
               "correct": "C",
-              "explanation": "If fertilization does not occur, the secondary oocyte degenerates approximately 24 hours after ovulation. It does not complete meiosis II without sperm penetration. It does not revert to the earlier prophase I arrest. It does not divide into equal daughter cells, since its divisions are asymmetric. It does not remain viable for several days. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
+              "explanation": "If fertilization does not occur, the secondary oocyte degenerates approximately 24 hours after ovulation. The secondary oocyte does not become a mature ovum if it is unfertilized. It does not revert to the earlier arrest of the primary oocyte. It does not divide into equal daughter cells, since its divisions are asymmetric. It does not remain viable for several days. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 3).",
               "boardPrep": "Step 1: if fertilization does not occur within 1 day, the secondary oocyte degenerates (First Aid 2025, p.649). COMLEX: the fertile window after ovulation is short because the unfertilized egg breaks down within about a day.",
-              "crossRef": "📖 SDL 3 Obj 4 — the midcycle LH surge that resumes the first meiotic division",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "It does not complete meiosis II without sperm penetration.",
-                "B": "It does not revert to the earlier prophase I arrest.",
+                "A": "The secondary oocyte does not become a mature ovum if it is unfertilized.",
+                "B": "It does not revert to the earlier arrest of the primary oocyte.",
                 "D": "It does not divide into equal daughter cells, since its divisions are asymmetric.",
                 "E": "It does not remain viable for several days."
               }
@@ -856,14 +856,14 @@ window.QUIZ_DATA = {
                 "E": "Unbalanced segregation of a parental inversion"
               },
               "correct": "D",
-              "explanation": "Mosaicism, about 1% of trisomy 21, arises from mitotic nondisjunction during early embryogenesis, or from a trisomic zygote that drops the extra chromosome in some lineages, leaving a mix of normal and trisomic cells. Meiotic nondisjunction during maternal oogenesis produces trisomy in every cell, not two populations. Meiotic nondisjunction during paternal spermatogenesis likewise affects the whole zygote rather than a subset of cells. A Robertsonian translocation gives 46 chromosomes in every cell, with the extra 21 material attached to another acrocentric chromosome. An unbalanced inversion would also be present uniformly. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
+              "explanation": "Mosaicism, about 1% of trisomy 21, arises from mitotic nondisjunction during early embryogenesis, or from a trisomic zygote that undergoes an additional mitotic error and drops the extra chromosome in some lineages, leaving a mix of normal and trisomic cells. Maternal meiotic nondisjunction alone gives trisomy in every cell; two populations require an additional mitotic error after fertilization. Paternal meiotic nondisjunction alone gives trisomy in every cell; two populations require an additional mitotic error after fertilization. An inherited Robertsonian translocation does not account for the two different cell populations in this child. An unbalanced inversion would also be present uniformly. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
               "boardPrep": "Step 1: 1% of Down syndrome is due to a postfertilization mitotic error (First Aid 2025, p.61). COMLEX: two cell lines on karyotyping point to an error that happened after the zygote formed.",
-              "crossRef": "📖 SDL 23 Obj 5 — early pregnancy loss, in which chromosomal errors are a frequent cause",
+              "crossRef": "📎 SDL 23 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Meiotic nondisjunction during maternal oogenesis produces trisomy in every cell, not two populations.",
-                "B": "A Robertsonian translocation gives 46 chromosomes in every cell, with the extra 21 material attached to another acrocentric chromosome.",
-                "C": "Meiotic nondisjunction during paternal spermatogenesis likewise affects the whole zygote rather than a subset of cells.",
+                "A": "Maternal meiotic nondisjunction alone gives trisomy in every cell; two populations require an additional mitotic error after fertilization.",
+                "B": "An inherited Robertsonian translocation does not account for the two different cell populations in this child.",
+                "C": "Paternal meiotic nondisjunction alone gives trisomy in every cell; two populations require an additional mitotic error after fertilization.",
                 "E": "An unbalanced inversion would also be present uniformly."
               }
             },
@@ -875,19 +875,19 @@ window.QUIZ_DATA = {
               "stem": "A 3-day-old girl is evaluated in the newborn nursery for poor feeding and low muscle tone. Examination shows a flat facial profile, upslanting palpebral fissures, and a single palmar crease, and echocardiography shows an atrioventricular septal defect. Her mother is 22 years old, and her older brother is healthy. Karyotype shows 46 chromosomes, with one chromosome 14 carrying the long arm of chromosome 21 fused at the centromere, plus two separate copies of chromosome 21. Which mechanism best explains her condition?",
               "choices": {
                 "A": "Meiotic nondisjunction of chromosome 21",
-                "B": "Mitotic nondisjunction in early embryogenesis",
+                "B": "Mitotic nondisjunction after the zygote forms",
                 "C": "Balanced reciprocal translocation",
                 "D": "Isochromosome of chromosome 21",
                 "E": "Unbalanced Robertsonian translocation"
               },
               "correct": "E",
-              "explanation": "A translocation karyotype of trisomy 21 shows 46 chromosomes, with one acrocentric chromosome such as 14 bearing the long arm of 21 joined at the centromere, together with two separate normal copies of 21, giving triple dosage of 21 long-arm material. Meiotic nondisjunction gives 47 chromosomes with three free copies of 21. Mitotic nondisjunction produces mosaicism with two cell populations. A balanced reciprocal translocation would not add extra 21 material. An isochromosome is not the rearrangement described for this karyotype. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
+              "explanation": "This karyotype is an unbalanced Robertsonian translocation, which gives triple dosage of chromosome 21 long-arm material. Meiotic nondisjunction does not explain the fusion of two chromosomes at their centromeres. Mitotic nondisjunction after the zygote forms does not explain the chromosomal fusion seen in this patient. A balanced reciprocal translocation would not add extra 21 material. An isochromosome is not the rearrangement described for this karyotype. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: a Down syndrome karyotype with 46 chromosomes and extra 21 material attached to chromosome 14 indicates a translocation, which may be inherited.",
-              "crossRef": "📖 SDL 23 Obj 5 — early pregnancy loss, in which chromosomal errors are a frequent cause",
+              "crossRef": "📎 SDL 23 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Meiotic nondisjunction gives 47 chromosomes with three free copies of 21.",
-                "B": "Mitotic nondisjunction produces mosaicism with two cell populations.",
+                "A": "Meiotic nondisjunction does not explain the fusion of two chromosomes at their centromeres.",
+                "B": "Mitotic nondisjunction after the zygote forms does not explain the chromosomal fusion seen in this patient.",
                 "C": "A balanced reciprocal translocation would not add extra 21 material.",
                 "D": "An isochromosome is not the rearrangement described for this karyotype."
               }
@@ -906,13 +906,13 @@ window.QUIZ_DATA = {
                 "E": "Chromosome 21 deletion in the father"
               },
               "correct": "B",
-              "explanation": "The standard trisomy 21 karyotype shows 47 chromosomes with three separate, free copies of chromosome 21, the result of meiotic nondisjunction, which accounts for about 95% of cases and rises sharply with maternal age; this mother is 41. A Robertsonian translocation gives 46 chromosomes with the 21 material attached to another chromosome. Mitotic nondisjunction produces mosaicism. An unbalanced reciprocal translocation would show rearranged chromosomes. A deletion would remove material rather than add a chromosome. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
+              "explanation": "The standard trisomy 21 karyotype shows 47 chromosomes with three separate, free copies of chromosome 21, the result of meiotic nondisjunction during oogenesis, a risk that rises sharply with maternal age; this mother is 41. A Robertsonian translocation would involve chromosomes joined together, whereas this karyotype shows separate copies. The advanced maternal age and the uniform karyotype favor an error during oocyte formation over a mitotic error after fertilization. An unbalanced reciprocal translocation would show rearranged chromosomes. A deletion would remove material rather than add a chromosome. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 4).",
               "boardPrep": "Step 1: Down syndrome risk rises with advanced maternal age (First Aid 2025, p.61). COMLEX: three free copies of chromosome 21 in an older mother's newborn point to a meiotic segregation error.",
-              "crossRef": "📖 SDL 23 Obj 5 — early pregnancy loss, in which chromosomal errors are a frequent cause",
+              "crossRef": "📎 SDL 23 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "A Robertsonian translocation gives 46 chromosomes with the 21 material attached to another chromosome.",
-                "C": "Mitotic nondisjunction produces mosaicism.",
+                "A": "A Robertsonian translocation would involve chromosomes joined together, whereas this karyotype shows separate copies.",
+                "C": "The advanced maternal age and the uniform karyotype favor an error during oocyte formation over a mitotic error after fertilization.",
                 "D": "An unbalanced reciprocal translocation would show rearranged chromosomes.",
                 "E": "A deletion would remove material rather than add a chromosome."
               }
@@ -925,20 +925,20 @@ window.QUIZ_DATA = {
               "stem": "A 32-year-old woman is undergoing IVF because of severe male factor infertility in her partner. After conventional insemination, the embryologist examines the oocytes 18 hours later under an inverted microscope. Shortly after a sperm enters an oocyte, changes appear in the oocyte membrane and zona pellucida that prevent additional sperm from entering. She asks which oocyte response accounts for this change. Which process produces this block?",
               "choices": {
                 "A": "Acrosomal release of enzymes such as acrosin",
-                "B": "Binding of sperm disintegrins to oocyte integrins",
+                "B": "Fusion of the two parental pronuclei",
                 "C": "Calcium-triggered cortical granule exocytosis",
                 "D": "Loss of the sperm plasma membrane on the oocyte",
                 "E": "Capacitation of sperm within the female tract"
               },
               "correct": "C",
-              "explanation": "Sperm entry triggers the cortical and zona reactions, in which calcium-mediated exocytosis of cortical granule lysosomal enzymes alters the oolemma and zona pellucida to block polyspermy. Acrosomal enzymes help the sperm penetrate the zona before fusion. Disintegrin-integrin binding mediates fusion itself. The sperm plasma membrane remaining on the oocyte surface is part of fusion, not the block. Capacitation prepares sperm before they reach the oocyte. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
+              "explanation": "Sperm entry triggers the cortical and zona reactions, in which calcium-mediated exocytosis of cortical granule lysosomal enzymes alters the oolemma and zona pellucida to block polyspermy. Acrosomal enzymes help the sperm penetrate the zona before fusion. Fusion of the parental pronuclei does not alter the oocyte coat to prevent additional sperm from entering. Changes involving the sperm plasma membrane do not produce the block to additional sperm. Capacitation prepares sperm before they reach the oocyte. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: after one sperm fuses, granules released from the egg cortex change its coat so other sperm are kept out.",
-              "crossRef": "📖 SDL 1 Obj 7 — cleavage from the two-cell stage onward after the zygote forms",
+              "crossRef": "📎 SDL 1 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "Acrosomal enzymes help the sperm penetrate the zona before fusion.",
-                "B": "Disintegrin-integrin binding mediates fusion itself.",
-                "D": "The sperm plasma membrane remaining on the oocyte surface is part of fusion, not the block.",
+                "B": "Fusion of the parental pronuclei does not alter the oocyte coat to prevent additional sperm from entering.",
+                "D": "Changes involving the sperm plasma membrane do not produce the block to additional sperm.",
                 "E": "Capacitation prepares sperm before they reach the oocyte."
               }
             },
@@ -958,7 +958,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "When the gametes fuse, the sperm head and tail pass into the ooplasm, but the plasma membrane of the sperm is left on the oocyte surface. The male pronucleus forms when the sperm head swells inside the oocyte, not from the plasma membrane. Cortical granule enzymes modify the oocyte membrane and zona rather than digesting the sperm membrane into the egg. The sperm membrane does not fuse with zona glycoproteins. The second polar body is an oocyte product of meiosis II. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: the sperm contributes its nucleus and tail contents to the egg but leaves its outer membrane outside.",
-              "crossRef": "📖 SDL 1 Obj 7 — cleavage from the two-cell stage onward after the zygote forms",
+              "crossRef": "📎 SDL 1 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "The male pronucleus forms when the sperm head swells inside the oocyte, not from the plasma membrane.",
@@ -981,14 +981,14 @@ window.QUIZ_DATA = {
                 "E": "The zona pellucida"
               },
               "correct": "B",
-              "explanation": "The two haploid pronuclei copy their DNA and their nuclear envelopes break down, after which the 23 maternal and 23 paternal duplicated chromosomes line up on the first mitotic spindle, which is organized by the paternal centrosome. The oocyte does not supply the centrosome for this spindle. The sperm plasma membrane stays on the oocyte surface. Cortical granules mediate the block to polyspermy. The zona pellucida surrounds the embryo during cleavage but does not organize the spindle. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
+              "explanation": "The two haploid pronuclei copy their DNA and their nuclear envelopes break down, after which the 23 maternal and 23 paternal duplicated chromosomes line up on the first mitotic spindle, which is organized by the paternal centrosome. The oocyte does not supply the centrosome for this spindle. The sperm plasma membrane does not organize a mitotic spindle. Cortical granules release enzymes from the oocyte cortex and do not organize the spindle. The zona pellucida surrounds the embryo during cleavage but does not organize the spindle. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: the first mitotic spindle of the zygote is organized by a structure brought in by the sperm.",
-              "crossRef": "📖 SDL 1 Obj 7 — cleavage from the two-cell stage onward after the zygote forms",
+              "crossRef": "📎 SDL 1 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "The oocyte does not supply the centrosome for this spindle.",
-                "C": "The sperm plasma membrane stays on the oocyte surface.",
-                "D": "Cortical granules mediate the block to polyspermy.",
+                "C": "The sperm plasma membrane does not organize a mitotic spindle.",
+                "D": "Cortical granules release enzymes from the oocyte cortex and do not organize the spindle.",
                 "E": "The zona pellucida surrounds the embryo during cleavage but does not organize the spindle."
               }
             },
@@ -1006,12 +1006,12 @@ window.QUIZ_DATA = {
                 "E": "After the oocyte enters the uterine cavity"
               },
               "correct": "C",
-              "explanation": "The second meiotic division starts right after the first one finishes, in response to the midcycle LH surge, and the secondary oocyte then arrests in metaphase II. Sperm penetration causes the already-started meiosis II to finish, rather than to begin. Implantation occurs days after fertilization. Meiosis II does not begin in fetal life, when oocytes arrest in prophase I. Entry into the uterus is an embryonic event. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: the second meiotic division starts before ovulation and pauses until a sperm arrives.",
-              "crossRef": "📖 SDL 1 Obj 3 — the meiotic timeline of the oocyte from fetal life to fertilization",
+              "explanation": "In response to the midcycle LH surge, the second meiotic division starts right after the first one finishes. Sperm penetration occurs after the second meiotic division has already begun. Implantation occurs days after fertilization. Meiosis II does not begin in fetal life, when oocytes arrest in prophase I. Entry into the uterus is an embryonic event. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: the second meiotic division starts before ovulation.",
+              "crossRef": "📎 SDL 1 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Sperm penetration causes the already-started meiosis II to finish, rather than to begin.",
+                "A": "Sperm penetration occurs after the second meiotic division has already begun.",
                 "B": "Implantation occurs days after fertilization.",
                 "D": "Meiosis II does not begin in fetal life, when oocytes arrest in prophase I.",
                 "E": "Entry into the uterus is an embryonic event."
@@ -1031,13 +1031,13 @@ window.QUIZ_DATA = {
                 "E": "It remains unfinished, and the oocyte degenerates"
               },
               "correct": "E",
-              "explanation": "An unfertilized secondary oocyte stays arrested in its second meiotic division and breaks down about a day after it is released. Meiosis II is not completed at ovulation, since the oocyte is released still arrested in metaphase II. It does not finish in the tube without a sperm. Corpus luteum formation does not restart the division. Entry into the uterus does not complete it. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
+              "explanation": "An unfertilized secondary oocyte does not finish meiosis II and breaks down. Ovulation does not cause completion of meiosis II. Transport through the uterine tube does not complete meiosis II. Corpus luteum formation does not restart the division. Entry into the uterus does not complete it. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: without sperm entry the egg stays stuck in the second meiotic division until it degenerates.",
-              "crossRef": "📖 SDL 1 Obj 3 — the meiotic timeline of the oocyte from fetal life to fertilization",
+              "crossRef": "📎 SDL 1 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Meiosis II is not completed at ovulation, since the oocyte is released still arrested in metaphase II.",
-                "B": "It does not finish in the tube without a sperm.",
+                "A": "Ovulation does not cause completion of meiosis II.",
+                "B": "Transport through the uterine tube does not complete meiosis II.",
                 "C": "Corpus luteum formation does not restart the division.",
                 "D": "Entry into the uterus does not complete it."
               }
@@ -1056,15 +1056,15 @@ window.QUIZ_DATA = {
                 "E": "Breakdown of cortical granules before sperm entry"
               },
               "correct": "A",
-              "explanation": "When a spermatozoon penetrates the oocyte, the second meiotic division finishes at once, yielding the definitive oocyte and the second polar body. Expulsion of a polar body at the LH surge follows completion of the first meiotic division, before ovulation. The first mitotic cleavage follows pronuclear fusion and produces the two-cell stage, not a polar body. The male pronucleus arises as the sperm head swells within the ooplasm. Cortical granules are released after sperm entry to block polyspermy and do not produce a polar body. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
+              "explanation": "Completion of meiosis II after fertilization yields the definitive oocyte and the second polar body. The polar body expelled in response to the LH surge is a different structure from the second polar body. The first mitotic cleavage follows pronuclear fusion and produces the two-cell stage, not a polar body. The male pronucleus arises as the sperm head swells within the ooplasm. Breakdown of cortical granules does not produce the second polar body. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: the small body that appears beside the female pronucleus after fertilization is the product of the finished second meiotic division.",
-              "crossRef": "📖 SDL 1 Obj 3 — the meiotic timeline of the oocyte from fetal life to fertilization",
+              "crossRef": "📎 SDL 1 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "B": "Expulsion of a polar body at the LH surge follows completion of the first meiotic division, before ovulation.",
+                "B": "The polar body expelled in response to the LH surge is a different structure from the second polar body.",
                 "C": "The first mitotic cleavage follows pronuclear fusion and produces the two-cell stage, not a polar body.",
                 "D": "The male pronucleus arises as the sperm head swells within the ooplasm.",
-                "E": "Cortical granules are released after sperm entry to block polyspermy and do not produce a polar body."
+                "E": "Breakdown of cortical granules does not produce the second polar body."
               }
             },
             {
@@ -1072,7 +1072,7 @@ window.QUIZ_DATA = {
               "objective": 7,
               "objectiveLabel": "Objective 7 — Explain the progression from 2-cell stage to morula to blastocyst. (Fig 3.8, 3.9)",
               "batch": 2,
-              "stem": "A 29-year-old woman reviews the timeline of her IVF cycle with the embryology team. Fertilization was confirmed by the presence of two pronuclei on day 1. On day 4 after fertilization, the embryo is a late morula that has reached the uterine lumen, still enclosed by its glycoprotein coat. The team plans transfer at the blastocyst stage. When does this coat disappear?",
+              "stem": "A 29-year-old woman reviews the timeline of her IVF cycle with the embryology team. Fertilization was confirmed by the presence of two pronuclei on day 1. The embryo is enclosed by its glycoprotein coat. The team plans transfer at the blastocyst stage. When does this coat disappear?",
               "choices": {
                 "A": "At the end of day 2",
                 "B": "At the end of day 4",
@@ -1081,15 +1081,15 @@ window.QUIZ_DATA = {
                 "E": "At the end of day 3"
               },
               "correct": "B",
-              "explanation": "The zona pellucida is lost as day 4 ends, allowing the blastocyst to expand and later attach. At the end of day 2 the embryo is still at the early cleavage stage inside the zona. By the end of day 6 implantation has begun, which requires the zona to be gone already. The end of the first week is after implantation starts. At the end of day 3 the morula is still enclosed. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
+              "explanation": "The zona pellucida is lost as day 4 ends, allowing the blastocyst to expand and later attach. At the end of day 2 the embryo is still at the early cleavage stage inside the zona. By the end of day 6 implantation has begun, which requires the zona to be gone already. The end of the first week is after implantation starts. At the end of day 3, the embryo is still enclosed by the zona pellucida. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: shedding of the zona lets the blastocyst hatch before it attaches to the endometrium.",
-              "crossRef": "📖 SDL 20 Obj 2 — transport through the tube and implantation in the endometrium",
+              "crossRef": "📎 SDL 20 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "At the end of day 2 the embryo is still at the early cleavage stage inside the zona.",
                 "C": "By the end of day 6 implantation has begun, which requires the zona to be gone already.",
                 "D": "The end of the first week is after implantation starts.",
-                "E": "At the end of day 3 the morula is still enclosed."
+                "E": "At the end of day 3, the embryo is still enclosed by the zona pellucida."
               }
             },
             {
@@ -1099,20 +1099,20 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 25-year-old woman asks her fertility specialist what happens to the embryo as it travels into the uterus. She is 6 days past oocyte retrieval and is waiting for a pregnancy test. The specialist explains that as the morula enters the uterine cavity, fluid seeps into spaces among the inner cells. These spaces then merge into a single cavity. At about what time does this cavity form?",
               "choices": {
-                "A": "About 30 hours after fertilization",
+                "A": "About 12 hours after fertilization",
                 "B": "About day 3 after fertilization",
                 "C": "About day 6 after fertilization",
                 "D": "About day 4.5 after fertilization",
                 "E": "About day 8 after fertilization"
               },
               "correct": "D",
-              "explanation": "As the morula enters the uterine cavity, fluid seeps between the cells of the inner cell mass and merges into the blastocyst cavity around day 4.5. At roughly a day and a quarter after fertilization the embryo is at the two-cell stage. At about day 3 the morula is forming. At about day 6 the trophoblast begins attaching to the uterine mucosa. Day 8 is after implantation has begun. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
+              "explanation": "As the morula enters the uterine cavity, fluid seeps between the cells of the inner cell mass and merges into the blastocyst cavity around day 4.5. At about 12 hours after fertilization, the blastocyst cavity has not formed. At about day 3, the blastocyst cavity has not yet formed. At about day 6 the trophoblast begins attaching to the uterine mucosa. Day 8 is after implantation has begun. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
               "boardPrep": "Step 1: the blastocyst is shown at day 5, and it sticks to the endometrium on day six (First Aid 2025, p.630). COMLEX: the fluid-filled cavity marks the change from morula to blastocyst.",
-              "crossRef": "📖 SDL 20 Obj 2 — transport through the tube and implantation in the endometrium",
+              "crossRef": "📎 SDL 20 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "At roughly a day and a quarter after fertilization the embryo is at the two-cell stage.",
-                "B": "At about day 3 the morula is forming.",
+                "A": "At about 12 hours after fertilization, the blastocyst cavity has not formed.",
+                "B": "At about day 3, the blastocyst cavity has not yet formed.",
                 "C": "At about day 6 the trophoblast begins attaching to the uterine mucosa.",
                 "E": "Day 8 is after implantation has begun."
               }
@@ -1133,7 +1133,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Once the zona has been shed, trophoblast at the embryonic pole attaches to the uterine lining and starts to invade it around day 6, a step mediated by L-selectin and integrins. Cadherins mediate compaction of blastomeres. ZP3 and acrosin act during sperm penetration of the zona. Disintegrins and zona glycoproteins act at fertilization. Claudins and occludins are tight junction proteins that seal epithelial barriers and do not mediate trophoblast attachment to the uterine lining. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: attachment of the blastocyst to the uterine lining depends on selectin and integrin adhesion molecules on the trophoblast.",
-              "crossRef": "📖 SDL 20 Obj 2 — transport through the tube and implantation in the endometrium",
+              "crossRef": "📎 SDL 20 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Cadherins mediate compaction of blastomeres.",
@@ -1150,21 +1150,21 @@ window.QUIZ_DATA = {
               "stem": "A 22-year-old woman attends an embryology review session during her first year of medical school. She is comparing the two layers of the bilaminar germ disc that form during the second week. She notes that the dorsal layer of the disc forms the floor of the amniotic cavity. She asks her tutor to confirm how that layer's cells are classified by shape. Which cell shape characterizes that layer?",
               "choices": {
                 "A": "High columnar cells",
-                "B": "Low cuboidal epithelium",
+                "B": "Cuboidal ciliated epithelium",
                 "C": "Flat squamous cells",
                 "D": "Pseudostratified columnar cells",
                 "E": "Transitional epithelial cells"
               },
               "correct": "A",
-              "explanation": "The epiblast, the dorsal layer forming the floor of the amniotic cavity, is composed of high columnar cells. Low cuboidal epithelium makes up the hypoblast. Flat squamous cells are not the morphology of the epiblast. Pseudostratified columnar epithelium is an adult airway tissue type not used to describe the bilaminar disc. Transitional epithelium lines the urinary tract and is not an epiblast morphology. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
+              "explanation": "The dorsal layer of the bilaminar disc is composed of high columnar cells. Cuboidal ciliated epithelium does not describe the dorsal layer of the bilaminar disc. Flat squamous cells are not the morphology of the dorsal layer. Pseudostratified columnar epithelium is an adult airway tissue type not used to describe the bilaminar disc. Transitional epithelium lines the urinary tract and does not form the dorsal layer. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
               "boardPrep": "COMLEX: the dorsal layer of the bilaminar disc is built of tall columnar cells.",
-              "crossRef": "📖 SDL 20 Obj 4 — the amnion, whose floor is formed by the dorsal layer of the bilaminar disc",
+              "crossRef": "📎 SDL 20 → Obj 4",
               "isHighYield": false,
               "whyNot": {
-                "B": "Low cuboidal epithelium makes up the hypoblast.",
-                "C": "Flat squamous cells are not the morphology of the epiblast.",
+                "B": "Cuboidal ciliated epithelium does not describe the dorsal layer of the bilaminar disc.",
+                "C": "Flat squamous cells are not the morphology of the dorsal layer.",
                 "D": "Pseudostratified columnar epithelium is an adult airway tissue type not used to describe the bilaminar disc.",
-                "E": "Transitional epithelium lines the urinary tract and is not an epiblast morphology."
+                "E": "Transitional epithelium lines the urinary tract and does not form the dorsal layer."
               }
             },
             {
@@ -1183,7 +1183,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "The hypoblast is continuous with the exocoelomic membrane, also called the Heuser membrane, which surrounds the primitive yolk sac. The amniotic membrane lines the amniotic cavity above the epiblast. The chorionic plate is part of the chorion outside the disc. The cytotrophoblast shell lies at the periphery of the implanting conceptus. The cloacal membrane forms later, at the caudal end of the disc. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
               "boardPrep": "COMLEX: the ventral layer of the disc continues into the lining of the primitive yolk sac.",
-              "crossRef": "📖 SDL 20 Obj 4 — the amnion, whose floor is formed by the dorsal layer of the bilaminar disc",
+              "crossRef": "📎 SDL 20 → Obj 4",
               "isHighYield": false,
               "whyNot": {
                 "A": "The amniotic membrane lines the amniotic cavity above the epiblast.",
@@ -1208,7 +1208,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "A specialized subset of hypoblast cells forms the anterior visceral endoderm, which moves toward the future head end and releases cerberus and lefty1, antagonists of nodal signaling, to specify the cranial-caudal axis. The primitive node is an epiblast structure that appears during gastrulation. Notochordal process cells form the midline mesoderm later. Amnioblasts line the amniotic cavity and derive from epiblast. Syncytiotrophoblast is placental tissue. Sources: OB/GYN Exam 1 SDL 1 lecture notes (Obj 8).",
               "boardPrep": "COMLEX: the head end of the embryo is specified by signaling from a subset of the ventral layer of the bilaminar disc.",
-              "crossRef": "📖 SDL 20 Obj 4 — the amnion, whose floor is formed by the dorsal layer of the bilaminar disc",
+              "crossRef": "📎 SDL 20 → Obj 4",
               "isHighYield": false,
               "whyNot": {
                 "A": "The primitive node is an epiblast structure that appears during gastrulation.",
@@ -1239,7 +1239,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "At about gestational week 7 in XY embryos, SRY, located at Yp11 on the short arm of the Y chromosome, encodes testis-determining factor, which starts testicular development. SOX9 is an autosomal gene downstream of SRY, not a Y-chromosome gene. DAX1 is on the X chromosome and inhibits SOX9, favoring ovarian development. WNT4 is expressed in XX embryos and directs ovarian development. SF1 is another downstream factor in testis development, not the Y-linked trigger. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
               "boardPrep": "Step 1: the SRY gene on the Y chromosome produces testis-determining factor, which leads to testis development (First Aid 2025, p.639). COMLEX: genetic sex is set by the sex chromosomes, and the Y-linked trigger decides whether the indifferent gonad becomes a testis.",
-              "crossRef": "📎 SDL 9 → Obj 1 — normal sexual differentiation and the roles of SRY, AMH, and testosterone",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "SOX9 is an autosomal gene downstream of SRY, not a Y-chromosome gene.",
@@ -1262,14 +1262,14 @@ window.QUIZ_DATA = {
                 "E": "Level of circulating placental estrogen"
               },
               "correct": "B",
-              "explanation": "Gonadal sex is defined by the histologic presence of either testes or ovaries, each made of germ cells and steroid-secreting somatic cells. The sex chromosome complement establishes genetic sex at fertilization. The external genitalia are part of phenotypic sex. The internal genital ducts are also part of phenotypic sex, shaped by gonadal hormones. Placental estrogen does not define gonadal sex. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
+              "explanation": "Gonadal sex is defined by the histologic presence of either testes or ovaries, each made of germ cells and steroid-secreting somatic cells. The sex chromosome complement establishes genetic sex at fertilization. The external genitalia are part of phenotypic sex. The internal genital ducts are also part of phenotypic sex. Placental estrogen does not define gonadal sex. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: separate the three levels of sex: chromosomes give genetic sex, the gonad histology gives gonadal sex, and the ducts and external genitalia give phenotypic sex.",
-              "crossRef": "📎 SDL 9 → Obj 1 — normal sexual differentiation and the roles of SRY, AMH, and testosterone",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "The sex chromosome complement establishes genetic sex at fertilization.",
                 "C": "The external genitalia are part of phenotypic sex.",
-                "D": "The internal genital ducts are also part of phenotypic sex, shaped by gonadal hormones.",
+                "D": "The internal genital ducts are also part of phenotypic sex.",
                 "E": "Placental estrogen does not define gonadal sex."
               }
             },
@@ -1288,8 +1288,8 @@ window.QUIZ_DATA = {
               },
               "correct": "C",
               "explanation": "Phenotypic sex depends on what the gonads secrete, not on the chromosomes themselves. The sex chromosome complement sets genetic sex, which normally determines the gonad, but it does not act on the ducts directly. The number of germ cells does not determine duct or genital differentiation. Gonadal descent occurs later and does not set the phenotype. Maternal gonadotropins do not direct fetal duct differentiation. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: without androgens and Müllerian-inhibiting substance, development follows the female pathway by default (First Aid 2025, p.639). COMLEX: the phenotype follows what the gonad secretes, which is why androgen resistance produces a female phenotype in an XY person.",
-              "crossRef": "📎 SDL 9 → Obj 1 — normal sexual differentiation and the roles of SRY, AMH, and testosterone",
+              "boardPrep": "Step 1: without androgens and Müllerian-inhibiting substance, development follows the female pathway by default (First Aid 2025, p.639). COMLEX: the phenotype follows what the gonad secretes, rather than the chromosomes directly.",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "The sex chromosome complement sets genetic sex, which normally determines the gonad, but it does not act on the ducts directly.",
@@ -1312,12 +1312,12 @@ window.QUIZ_DATA = {
                 "E": "Oogonium surrounded by theca interna cells"
               },
               "correct": "A",
-              "explanation": "A primordial follicle consists of a primary oocyte wrapped by one layer of flat follicular (granulosa) cells. A stratified layer of cuboidal granulosa cells marks the primary, or preantral, follicle. A secondary oocyte inside an antral cavity belongs to the mature follicle near ovulation. The cells immediately around the oocyte of a mature follicle are not the single flat layer of the primordial follicle. An oogonium has not yet entered meiosis, and theca cells form outside growing follicles, not around oogonia. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
+              "explanation": "A primordial follicle consists of a primary oocyte wrapped by one layer of flat follicular (granulosa) cells. A stratified layer of cuboidal granulosa cells does not describe a primordial follicle. A secondary oocyte inside an antral cavity belongs to the mature follicle near ovulation. The cells immediately around the oocyte of a mature follicle are not the single flat layer of the primordial follicle. An oogonium has not yet entered meiosis, and theca cells form outside growing follicles, not around oogonia. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the resting follicle of the ovary is the one whose oocyte is wrapped by a single layer of flattened cells.",
-              "crossRef": "📎 SDL 1 → Obj 3 — the meiotic timeline of the oocyte during follicular life",
+              "crossRef": "📎 SDL 1 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "B": "A stratified layer of cuboidal granulosa cells marks the primary, or preantral, follicle.",
+                "B": "A stratified layer of cuboidal granulosa cells does not describe a primordial follicle.",
                 "C": "A secondary oocyte inside an antral cavity belongs to the mature follicle near ovulation.",
                 "D": "The cells immediately around the oocyte of a mature follicle are not the single flat layer of the primordial follicle.",
                 "E": "An oogonium has not yet entered meiosis, and theca cells form outside growing follicles, not around oogonia."
@@ -1331,19 +1331,19 @@ window.QUIZ_DATA = {
               "stem": "At which follicular stage is the zona pellucida first secreted around the oocyte?",
               "choices": {
                 "A": "Primordial resting follicle",
-                "B": "Secondary antral follicle",
+                "B": "Secondary follicle of the ovary",
                 "C": "Primary preantral follicle",
                 "D": "Mature Graafian follicle",
                 "E": "Corpus luteum stage"
               },
               "correct": "C",
-              "explanation": "In the primary (preantral) follicle, the oocyte enlarges, granulosa cells become cuboidal and stratify, and the zona pellucida is secreted around the oocyte. The primordial follicle has a single flat cell layer and no zona described at that stage. The secondary antral follicle is defined by formation of the antrum, after the zona has appeared. The mature Graafian follicle is the preovulatory stage. The corpus luteum forms after ovulation from the ruptured follicle. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
+              "explanation": "In the primary (preantral) follicle, the oocyte enlarges, granulosa cells become cuboidal and stratify, and the zona pellucida is secreted around the oocyte. The primordial follicle is an earlier resting stage and is not where the zona first appears. The secondary follicle of the ovary is a later stage, after the zona has appeared. The mature Graafian follicle is the preovulatory stage. The corpus luteum forms after ovulation from the ruptured follicle. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the glycoprotein coat around the oocyte appears when the follicle first starts to grow and its granulosa cells become cuboidal.",
-              "crossRef": "📎 SDL 1 → Obj 3 — the meiotic timeline of the oocyte during follicular life",
+              "crossRef": "📎 SDL 1 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "The primordial follicle has a single flat cell layer and no zona described at that stage.",
-                "B": "The secondary antral follicle is defined by formation of the antrum, after the zona has appeared.",
+                "A": "The primordial follicle is an earlier resting stage and is not where the zona first appears.",
+                "B": "The secondary follicle of the ovary is a later stage, after the zona has appeared.",
                 "D": "The mature Graafian follicle is the preovulatory stage.",
                 "E": "The corpus luteum forms after ovulation from the ruptured follicle."
               }
@@ -1362,15 +1362,15 @@ window.QUIZ_DATA = {
                 "E": "Single flat follicular layer"
               },
               "correct": "D",
-              "explanation": "In the secondary follicle, granulosa cells secrete estrogen-rich fluid that coalesces into a single cavity, the antrum, forming a vesicular follicle. The zona pellucida is secreted earlier, in the primary follicle. The theca begins to organize around the primary follicle. The corpus albicans is the scar left after the corpus luteum regresses. A single flat follicular layer describes the primordial follicle. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
+              "explanation": "In the secondary follicle, granulosa cells secrete estrogen-rich fluid that coalesces into a single cavity, the antrum, forming a vesicular follicle. The zona pellucida surrounds the oocyte but is not the structure that marks the secondary follicle. The theca begins to organize around the primary follicle. The corpus albicans is not the structure whose formation marks the secondary follicle. A single flat follicular layer is not the structure whose formation marks the secondary follicle. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the antrum is the fluid cavity that turns a growing follicle into a vesicular, or antral, follicle.",
-              "crossRef": "📎 SDL 1 → Obj 3 — the meiotic timeline of the oocyte during follicular life",
+              "crossRef": "📎 SDL 1 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "The zona pellucida is secreted earlier, in the primary follicle.",
+                "A": "The zona pellucida surrounds the oocyte but is not the structure that marks the secondary follicle.",
                 "B": "The theca begins to organize around the primary follicle.",
-                "C": "The corpus albicans is the scar left after the corpus luteum regresses.",
-                "E": "A single flat follicular layer describes the primordial follicle."
+                "C": "The corpus albicans is not the structure whose formation marks the secondary follicle.",
+                "E": "A single flat follicular layer is not the structure whose formation marks the secondary follicle."
               }
             },
             {
@@ -1387,14 +1387,14 @@ window.QUIZ_DATA = {
                 "E": "17β-hydroxysteroid dehydrogenase"
               },
               "correct": "B",
-              "explanation": "Theca interna cells take up cholesterol from LDL and convert it to pregnenolone through cholesterol desmolase. 3β-hydroxysteroid dehydrogenase converts pregnenolone to progesterone, or DHEA to an androgen. 17α-hydroxylase converts pregnenolone to 17-hydroxypregnenolone. Aromatase converts testosterone to 17β-estradiol. 17β-hydroxysteroid dehydrogenase converts the theca androgen to testosterone. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
+              "explanation": "Theca interna cells convert cholesterol to pregnenolone through cholesterol desmolase. 3β-hydroxysteroid dehydrogenase converts pregnenolone to progesterone, or DHEA to an androgen. 17α-hydroxylase converts pregnenolone to 17-hydroxypregnenolone. Aromatase is not the enzyme that converts cholesterol to pregnenolone. 17β-hydroxysteroid dehydrogenase converts the theca androgen to testosterone. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
               "boardPrep": "Step 1: in the ovarian steroid pathway, cholesterol is converted by desmolase in theca cells (First Aid 2025, p.648). COMLEX: the first step from cholesterol is the rate-limiting one stimulated by LH.",
-              "crossRef": "📎 SDL 12 → Obj 1 — androgen production and its regulation",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "3β-hydroxysteroid dehydrogenase converts pregnenolone to progesterone, or DHEA to an androgen.",
                 "C": "17α-hydroxylase converts pregnenolone to 17-hydroxypregnenolone.",
-                "D": "Aromatase converts testosterone to 17β-estradiol.",
+                "D": "Aromatase is not the enzyme that converts cholesterol to pregnenolone.",
                 "E": "17β-hydroxysteroid dehydrogenase converts the theca androgen to testosterone."
               }
             },
@@ -1414,7 +1414,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Theca cells lack aromatase, so the androgen crosses the basal lamina into neighboring granulosa cells, which can aromatize androgens. Granulosa cells do not need LDL receptors for this transfer, because the androgen is supplied by theca cells. Theca cells do express LH receptors. Granulosa cells contain 17β-hydroxysteroid dehydrogenase. Theca cells contain cholesterol desmolase, which LH stimulates. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the two-cell diagram shows the theca androgen passing from theca cells to granulosa cells, where aromatase makes estrone and estradiol (First Aid 2025, p.648). COMLEX: estrogen production needs both cell types because the enzyme that makes estrogen is missing from theca cells.",
-              "crossRef": "📎 SDL 12 → Obj 1 — androgen production and its regulation",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Granulosa cells do not need LDL receptors for this transfer, because the androgen is supplied by theca cells.",
@@ -1437,9 +1437,9 @@ window.QUIZ_DATA = {
                 "E": "Posterior pituitary oxytocin"
               },
               "correct": "C",
-              "explanation": "FSH stimulates aromatase gene expression and activity in granulosa cells, converting testosterone into 17β-estradiol. LH acts on theca cells and stimulates cholesterol desmolase. hCG acts on LH receptors of the corpus luteum to maintain it in pregnancy. Prolactin acts on the breast and is not the aromatase stimulus. Oxytocin causes milk ejection and uterine contraction. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
+              "explanation": "FSH stimulates aromatase gene expression and activity in granulosa cells. LH acts on theca cells and stimulates cholesterol desmolase. hCG acts on LH receptors of the corpus luteum to maintain it in pregnancy. Prolactin acts on the breast and is not the aromatase stimulus. Oxytocin causes milk ejection and uterine contraction. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the granulosa cell is the FSH target, and FSH drives the aromatase step that produces estradiol.",
-              "crossRef": "📎 SDL 12 → Obj 1 — androgen production and its regulation",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "LH acts on theca cells and stimulates cholesterol desmolase.",
@@ -1453,7 +1453,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Describe the roles of GnRH, FSH, LH, estrogen, progesterone, activin, and inhibin in regulating the hypothalamic-pituitary-ovarian (HPO) axis, and distinguish their sites of secretion (hypothalamus, anterior pituitary, or ovary).",
               "batch": 1,
-              "stem": "Where is GnRH secreted, and how does its delivery pattern affect gonadotropes?",
+              "stem": "Where is GnRH secreted, and in what pattern is it delivered?",
               "choices": {
                 "A": "Hypothalamus, in pulses via portal vessels",
                 "B": "Anterior pituitary, in pulses via portal vessels",
@@ -1462,13 +1462,13 @@ window.QUIZ_DATA = {
                 "E": "Ovary, by continuous local release"
               },
               "correct": "A",
-              "explanation": "GnRH is secreted by hypothalamic preoptic and arcuate neurons and delivered in a pulsatile pattern through the hypophysial portal vessels to anterior pituitary gonadotropes. The anterior pituitary secretes FSH and LH, not GnRH. Steady, non-pulsatile exposure downregulates GnRH receptors and suppresses gonadotropins, so continuous release is not the normal pattern. The posterior pituitary releases oxytocin and vasopressin. The ovary secretes steroids and granulosa peptides, not GnRH. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
-              "boardPrep": "COMLEX: GnRH works only when it arrives in pulses; steady exposure turns the gonadotropes off.",
-              "crossRef": "📎 SDL 3 → Obj 3 — ovarian and hormonal changes across the menstrual cycle",
+              "explanation": "GnRH is secreted by hypothalamic preoptic and arcuate neurons and delivered in a pulsatile pattern through the hypophysial portal vessels to anterior pituitary gonadotropes. The anterior pituitary secretes FSH and LH, not GnRH. Continuous systemic release is not the normal delivery pattern of GnRH. The posterior pituitary releases oxytocin and vasopressin. The ovary secretes steroids and granulosa peptides, not GnRH. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: GnRH reaches the anterior pituitary in pulses through the hypophysial portal vessels.",
+              "crossRef": "📎 SDL 3 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "B": "The anterior pituitary secretes FSH and LH, not GnRH.",
-                "C": "Steady, non-pulsatile exposure downregulates GnRH receptors and suppresses gonadotropins, so continuous release is not the normal pattern.",
+                "C": "Continuous systemic release is not the normal delivery pattern of GnRH.",
                 "D": "The posterior pituitary releases oxytocin and vasopressin.",
                 "E": "The ovary secretes steroids and granulosa peptides, not GnRH."
               }
@@ -1489,7 +1489,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Activin, a granulosa cell member of the TGF-β superfamily, raises pituitary FSH output and thereby promotes folliculogenesis. The other granulosa peptide, also from granulosa cells, has the opposite effect on FSH. Progesterone exerts negative feedback on GnRH, FSH, and LH. Follistatin binds activin and does not itself increase FSH secretion. Prolactin is an anterior pituitary hormone that acts on the breast, not a stimulus for FSH release. Oxytocin is a posterior pituitary hormone for milk ejection and uterine contraction, not an FSH regulator. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: two granulosa peptides act on FSH in opposite directions, and the one that raises FSH is activin.",
-              "crossRef": "📎 SDL 3 → Obj 3 — ovarian and hormonal changes across the menstrual cycle",
+              "crossRef": "📎 SDL 3 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "The other granulosa peptide, also from granulosa cells, has the opposite effect on FSH.",
@@ -1514,7 +1514,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Inhibin is secreted by granulosa cells and selectively decreases FSH secretion from the anterior pituitary. The other granulosa peptide listed has the opposite effect on FSH secretion. Estradiol feeds back on GnRH, FSH, and LH, and its effect is not selective for FSH in the way inhibin is. Prolactin is a pituitary hormone that does not selectively suppress FSH. Oxytocin is a posterior pituitary hormone that likewise does not selectively suppress FSH. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: a selective fall in FSH from the pituitary points to inhibin from the granulosa cells.",
-              "crossRef": "📎 SDL 3 → Obj 3 — ovarian and hormonal changes across the menstrual cycle",
+              "crossRef": "📎 SDL 3 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "The other granulosa peptide listed has the opposite effect on FSH secretion.",
@@ -1539,7 +1539,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "During most of the first half of the cycle, circulating estradiol exerts negative feedback on the hypothalamus, reducing GnRH, and on the anterior pituitary, suppressing FSH and LH. Positive feedback occurs at midcycle, when estradiol reaches a critical threshold. Estradiol stimulates prolactin secretion rather than reducing it. Estradiol does not increase progesterone output by feedback on the pituitary. Estradiol feedback is active during the follicular phase, not absent until the luteal phase. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
               "boardPrep": "Step 1: estrogen causes feedback inhibition of FSH and LH, followed later by the LH surge (First Aid 2025, p.648). COMLEX: for most of the first half of the cycle, rising estradiol holds gonadotropins down.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Positive feedback occurs at midcycle, when estradiol reaches a critical threshold.",
@@ -1564,7 +1564,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Once plasma estradiol reaches at least 200 pg/mL, the critical threshold, feedback reverses to positive feedback and the LH surge follows. A threshold of 20 pg/mL is far below the level described for this switch. A threshold of 50 pg/mL is likewise below the critical level. A threshold of 800 pg/mL is well above the stated level. A threshold of 2,000 pg/mL is also far above the level at which the switch occurs. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: the midcycle switch from negative to positive feedback depends on estradiol staying high enough for long enough.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "A threshold of 20 pg/mL is far below the level described for this switch.",
@@ -1587,15 +1587,15 @@ window.QUIZ_DATA = {
                 "E": "Progesterone from the corpus luteum"
               },
               "correct": "E",
-              "explanation": "After ovulation, the corpus luteum secretes large amounts of progesterone, which exerts potent negative feedback on GnRH, FSH, and LH and blocks a second LH surge in the luteal phase. Estradiol from the dominant follicle drives the midcycle surge before ovulation. This granulosa peptide acts on FSH and does not dominate the luteal phase. GnRH is the hypothalamic releasing hormone, not the luteal feedback hormone. The corpus albicans is an inactive scar and does not secrete follicular peptides. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
+              "explanation": "After ovulation, the corpus luteum secretes large amounts of progesterone, which exerts potent negative feedback on GnRH, FSH, and LH and blocks a second LH surge in the luteal phase. Estradiol from the dominant follicle drives the midcycle surge before ovulation. This granulosa peptide acts on FSH and does not dominate the luteal phase. GnRH is the hypothalamic releasing hormone, not the luteal feedback hormone. The corpus albicans does not secrete follicular peptides. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
               "boardPrep": "Step 1: in the luteal phase, progesterone lowers gonadotropin secretion (First Aid 2025, p.648). COMLEX: after ovulation, the corpus luteum's progesterone keeps the axis suppressed so another surge does not occur.",
-              "crossRef": "📎 SDL 3 → Obj 4 — the midcycle LH surge and ovulation",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Estradiol from the dominant follicle drives the midcycle surge before ovulation.",
                 "B": "This granulosa peptide acts on FSH and does not dominate the luteal phase.",
                 "C": "GnRH is the hypothalamic releasing hormone, not the luteal feedback hormone.",
-                "D": "The corpus albicans is an inactive scar and does not secrete follicular peptides."
+                "D": "The corpus albicans does not secrete follicular peptides."
               }
             },
             {
@@ -1614,7 +1614,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Estrogen thins cervical mucus to facilitate sperm transport. Thickening the mucus to block sperm entry is a progesterone effect. Progesterone also makes cervical mucus thick and nonelastic. Glycogen vacuoles form in the uterine glands under progesterone, not in cervical mucus under estrogen. Loss of ferning is associated with the thick progesterone-type mucus. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: around ovulation, estrogen makes cervical mucus thin and stretchy so sperm can pass.",
-              "crossRef": "📎 SDL 3 → Obj 5 — endometrial changes across the menstrual cycle",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Thickening the mucus to block sperm entry is a progesterone effect.",
@@ -1637,13 +1637,13 @@ window.QUIZ_DATA = {
                 "E": "Formation of a single layer of flat surface cells"
               },
               "correct": "A",
-              "explanation": "Progesterone maintains secretory activity: it halts proliferation, makes the glands tortuous, fills them with glycogen, and makes them secrete mucus, causes stromal edema, and lengthens and coils the spiral arteries. Proliferative growth of straight glands is driven by estrogen. Thinning of cervical mucus is an estrogen effect. Menstrual shedding follows withdrawal of progesterone and estrogen. A single flat layer is not the secretory endometrium. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
+              "explanation": "Progesterone maintains secretory activity: it halts proliferation, makes the glands tortuous, fills them with glycogen, and makes them secrete mucus, causes stromal edema, and lengthens and coils the spiral arteries. Proliferative growth of straight glands is driven by estrogen. Thinning of cervical mucus is not the endometrial change produced by progesterone in the luteal phase. Menstrual shedding follows withdrawal of progesterone and estrogen. A single flat layer is not the secretory endometrium. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
               "boardPrep": "Step 1: progesterone stimulates endometrial glandular secretions and spiral artery development, and the secretory phase shows tortuous glands (First Aid 2025, p.648 and p.650). COMLEX: the secretory endometrium is the progesterone-prepared lining ready for implantation.",
-              "crossRef": "📎 SDL 3 → Obj 5 — endometrial changes across the menstrual cycle",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "Proliferative growth of straight glands is driven by estrogen.",
-                "C": "Thinning of cervical mucus is an estrogen effect.",
+                "C": "Thinning of cervical mucus is not the endometrial change produced by progesterone in the luteal phase.",
                 "D": "Menstrual shedding follows withdrawal of progesterone and estrogen.",
                 "E": "A single flat layer is not the secretory endometrium."
               }
@@ -1664,7 +1664,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Progesterone promotes breast development by stimulating growth and proliferation of the mammary alveoli and lobules in preparation for lactation. Branching of the lactiferous ducts is an estrogen effect. Fat deposition in the breast is also an estrogen effect. Milk ejection is caused by oxytocin. Estrogen stimulates prolactin secretion from the anterior pituitary. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: estrogen builds the ducts, while progesterone develops the lobules and alveoli.",
-              "crossRef": "📎 SDL 3 → Obj 5 — endometrial changes across the menstrual cycle",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Branching of the lactiferous ducts is an estrogen effect.",
@@ -1687,13 +1687,13 @@ window.QUIZ_DATA = {
                 "E": "Descent of the testes into the scrotum"
               },
               "correct": "B",
-              "explanation": "AMH released by Sertoli cells makes the müllerian (paramesonephric) ducts regress, which is why this patient has no uterus. Development of the wolffian ducts is driven by the Leydig cell androgen, and androgen resistance prevents that response. Masculinization of the external genitalia also depends on androgen action, which is absent in androgen resistance. The tunica albuginea forms during testicular differentiation under SRY influence. Testicular descent is a later event and is not the Sertoli cell hormone effect on the ducts. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
+              "explanation": "AMH released by Sertoli cells makes the müllerian (paramesonephric) ducts regress, which is why this patient has no uterus. Development of the wolffian ducts is not explained by Sertoli cell hormone production. Masculinization of the external genitalia is not the feature explained by Sertoli cell hormone production. The tunica albuginea forms during testicular differentiation under SRY influence. Testicular descent is a later event and is not the Sertoli cell hormone effect on the ducts. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
               "boardPrep": "Step 1: Sertoli cells secrete Müllerian-inhibiting substance, which suppresses development of the paramesonephric ducts (First Aid 2025, p.639). COMLEX: a 46,XY patient with testes but no uterus has had müllerian regression from Sertoli cell AMH.",
-              "crossRef": "📖 SDL 9 Obj 4 — androgen insensitivity syndrome and its effect on sexual development",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Development of the wolffian ducts is driven by the Leydig cell androgen, and androgen resistance prevents that response.",
-                "C": "Masculinization of the external genitalia also depends on androgen action, which is absent in androgen resistance.",
+                "A": "Development of the wolffian ducts is not explained by Sertoli cell hormone production.",
+                "C": "Masculinization of the external genitalia is not the feature explained by Sertoli cell hormone production.",
                 "D": "The tunica albuginea forms during testicular differentiation under SRY influence.",
                 "E": "Testicular descent is a later event and is not the Sertoli cell hormone effect on the ducts."
               }
@@ -1712,12 +1712,12 @@ window.QUIZ_DATA = {
                 "E": "Dihydrotestosterone from the placenta"
               },
               "correct": "A",
-              "explanation": "Leydig cell testosterone drives the wolffian (mesonephric) ducts to differentiate into the male internal genital tract. Anti-Müllerian hormone from Sertoli cells causes the müllerian ducts to regress but does not build the wolffian ducts. Estradiol from granulosa cells is an ovarian product and does not form male ducts. Progesterone is not the hormone that differentiates wolffian ducts. The placenta is not the source of the androgen that forms the male internal ducts. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: Leydig cells secrete androgens that stimulate development of the mesonephric ducts (First Aid 2025, p.639). COMLEX: the male internal ducts are a testosterone effect, while loss of the uterus is an AMH effect.",
-              "crossRef": "📖 SDL 9 Obj 4 — androgen insensitivity syndrome and its effect on sexual development",
+              "explanation": "Leydig cell testosterone drives the wolffian (mesonephric) ducts to differentiate into the male internal genital tract. Anti-Müllerian hormone from Sertoli cells does not build the wolffian ducts. Estradiol from granulosa cells is an ovarian product and does not form male ducts. Progesterone is not the hormone that differentiates wolffian ducts. The placenta is not the source of the androgen that forms the male internal ducts. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: Leydig cells secrete androgens that stimulate development of the mesonephric ducts (First Aid 2025, p.639). COMLEX: the male internal ducts are a testosterone effect.",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Anti-Müllerian hormone from Sertoli cells causes the müllerian ducts to regress but does not build the wolffian ducts.",
+                "B": "Anti-Müllerian hormone from Sertoli cells does not build the wolffian ducts.",
                 "C": "Estradiol from granulosa cells is an ovarian product and does not form male ducts.",
                 "D": "Progesterone is not the hormone that differentiates wolffian ducts.",
                 "E": "The placenta is not the source of the androgen that forms the male internal ducts."
@@ -1737,14 +1737,14 @@ window.QUIZ_DATA = {
                 "E": "Target tissues cannot respond to androgens"
               },
               "correct": "E",
-              "explanation": "When target tissues are resistant to androgens, as in androgen insensitivity syndrome, the embryo develops a female phenotype by default, even though the testes produce testosterone. The testosterone level is in the male range, so the testes did produce testosterone. SRY is present in a 46,XY fetus, and the inguinal masses are testes, not ovaries. Müllerian ducts regress under AMH, so no uterus forms. Excess adrenal estrogen is not the mechanism of the female phenotype. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: in androgen insensitivity, testes make testosterone and AMH, but the androgen-dependent structures do not respond, so the external phenotype is female and there is no uterus.",
-              "crossRef": "📖 SDL 9 Obj 4 — androgen insensitivity syndrome and its effect on sexual development",
+              "explanation": "When target tissues are resistant to androgens, as in androgen insensitivity syndrome, the embryo develops a female phenotype by default, even though the testes produce testosterone. The testosterone level is in the male range, so the testes did produce testosterone. SRY is present in a 46,XY fetus, and the inguinal masses are testes, not ovaries. The absence of a uterus is not explained by müllerian ducts developing into a uterus. Excess adrenal estrogen is not the mechanism of the female phenotype. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: in androgen insensitivity, testes make testosterone and AMH, but the androgen-dependent structures do not respond, so the external phenotype is female.",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "The testosterone level is in the male range, so the testes did produce testosterone.",
                 "B": "SRY is present in a 46,XY fetus, and the inguinal masses are testes, not ovaries.",
-                "C": "Müllerian ducts regress under AMH, so no uterus forms.",
+                "C": "The absence of a uterus is not explained by müllerian ducts developing into a uterus.",
                 "D": "Excess adrenal estrogen is not the mechanism of the female phenotype."
               }
             },
@@ -1762,15 +1762,15 @@ window.QUIZ_DATA = {
                 "E": "They enlarge because inhibin stimulates FSH"
               },
               "correct": "D",
-              "explanation": "By days 5 to 7, one dominant follicle is selected. Rising estrogen from it suppresses pituitary FSH by negative feedback, so the smaller, less mature follicles regress while the dominant follicle keeps maturing. A rise in LH does not rescue the smaller follicles at this stage. The smaller follicles do not ovulate together with the dominant follicle. They degenerate into scars, but they do not become corpora albicantia, which follow corpus luteum regression. The peptide in this choice lowers FSH rather than raising it. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
+              "explanation": "By days 5 to 7, one dominant follicle is selected. FSH falls, so the smaller, less mature follicles regress while the dominant follicle keeps maturing. A rise in LH does not rescue the smaller follicles at this stage. The smaller follicles do not ovulate together with the dominant follicle. They degenerate into scars, but they do not become corpora albicantia. The smaller follicles do not enlarge at this stage of the cycle. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: selection of the dominant follicle depends on falling FSH, which the smaller follicles do not tolerate.",
-              "crossRef": "📖 SDL 3 Obj 1 — cycle length and the timing of ovulation",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "A rise in LH does not rescue the smaller follicles at this stage.",
                 "B": "The smaller follicles do not ovulate together with the dominant follicle.",
-                "C": "They degenerate into scars, but they do not become corpora albicantia, which follow corpus luteum regression.",
-                "E": "The peptide in this choice lowers FSH rather than raising it."
+                "C": "They degenerate into scars, but they do not become corpora albicantia.",
+                "E": "The smaller follicles do not enlarge at this stage of the cycle."
               }
             },
             {
@@ -1787,12 +1787,12 @@ window.QUIZ_DATA = {
                 "E": "Zygote with a surrounding zona pellucida"
               },
               "correct": "C",
-              "explanation": "At ovulation, the secondary oocyte, with the granulosa cells clinging to it, is expelled and the fimbriae sweep it into the uterine tube. A primary oocyte with flat follicular cells is the primordial follicle, not the ovulated structure. An oogonium is a fetal cell and is not released at ovulation. The corpus luteum forms in the ovary after rupture and is not expelled. A zygote forms only after fertilization, which usually occurs in the tube after ovulation. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
+              "explanation": "At ovulation, the secondary oocyte, with the granulosa cells clinging to it, is expelled and the fimbriae sweep it into the uterine tube. A primary oocyte with flat follicular cells is not the structure expelled at ovulation. An oogonium is a fetal cell and is not released at ovulation. The corpus luteum forms in the ovary after rupture and is not expelled. A zygote forms only after fertilization, which usually occurs in the tube after ovulation. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the ovulated egg is a secondary oocyte carried out with the granulosa cells that cling to it.",
-              "crossRef": "📖 SDL 3 Obj 1 — cycle length and the timing of ovulation",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "A primary oocyte with flat follicular cells is the primordial follicle, not the ovulated structure.",
+                "A": "A primary oocyte with flat follicular cells is not the structure expelled at ovulation.",
                 "B": "An oogonium is a fetal cell and is not released at ovulation.",
                 "D": "The corpus luteum forms in the ovary after rupture and is not expelled.",
                 "E": "A zygote forms only after fertilization, which usually occurs in the tube after ovulation."
@@ -1814,7 +1814,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "If fertilization does not happen, the corpus luteum involutes and stops making hormones about 12 days after ovulation, becoming a white fibrous scar, the corpus albicans, and menstruation follows. The corpus hemorrhagicum is the brief blood-filled stage just after rupture, before luteinization. The corpus luteum does not become the next dominant follicle. It does not revert to an antral follicle. It does not persist as a progesterone-secreting gland unless pregnancy supplies hCG. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 2).",
               "boardPrep": "Step 1: the luteal phase ends with the corpus luteum regressing to the corpus albicans (First Aid 2025, p.650). COMLEX: without pregnancy, the corpus luteum has a fixed lifespan and ends as a scar.",
-              "crossRef": "📖 SDL 3 Obj 1 — cycle length and the timing of ovulation",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "The corpus hemorrhagicum is the brief blood-filled stage just after rupture, before luteinization.",
@@ -1828,7 +1828,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe ovarian steroidogenesis from cholesterol to 17β-estradiol, specifying: (a) the pathway from cholesterol to androgens, and (b) the distinct roles of LH-stimulated theca cells versus FSH-stimulated granulosa cells (Fig. 10.8).",
               "batch": 2,
-              "stem": "A 26-year-old woman is undergoing ovulation induction with gonadotropins for unexplained infertility. Her physician explains that estradiol synthesis begins with cholesterol taken up from circulating lipoproteins. Laboratory teaching notes that one follicular cell type expresses LH receptors and LDL receptors. She asks which lipoprotein supplies the cholesterol used by these cells. Which lipoprotein supplies the cholesterol taken up by theca interna cells?",
+              "stem": "A 26-year-old woman is undergoing ovulation induction with gonadotropins for unexplained infertility. Her physician explains that estradiol synthesis begins with cholesterol taken up from circulating lipoproteins. Which lipoprotein supplies the cholesterol taken up by theca interna cells?",
               "choices": {
                 "A": "High-density lipoprotein",
                 "B": "Very-low-density lipoprotein",
@@ -1839,7 +1839,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Theca interna cells obtain the cholesterol used for ovarian steroidogenesis by taking up LDL through their LDL receptors. High-density lipoprotein is not the source named for theca cell cholesterol uptake. Very-low-density lipoprotein mainly carries triglycerides from the liver. Intermediate-density lipoprotein is a remnant of VLDL metabolism and is not the named source. Chylomicron particles carry dietary lipid from the intestine and are not the named source. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: theca cells take up cholesterol from LDL through LDL receptors before LH-stimulated steroid synthesis begins.",
-              "crossRef": "📖 SDL 12 Obj 1 — excess androgen production in hyperandrogenic disorders",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "High-density lipoprotein is not the source named for theca cell cholesterol uptake.",
@@ -1864,7 +1864,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Granulosa cells convert the theca-derived androgen into testosterone, and aromatase converts testosterone into 17β-estradiol. Desmolase cleavage of cholesterol occurs in theca cells as the first step. 17α-hydroxylation of pregnenolone is part of the androgen pathway in theca cells. 3β-hydroxysteroid dehydrogenase converts DHEA to the theca androgen earlier in the pathway. 17,20-lyase cleavage produces DHEA, not estradiol. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the last step to estradiol is aromatization, and granulosa cells carry out about 99% of follicular aromatization.",
-              "crossRef": "📖 SDL 12 Obj 1 — excess androgen production in hyperandrogenic disorders",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Desmolase cleavage of cholesterol occurs in theca cells as the first step.",
@@ -1889,7 +1889,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Theca cells convert cholesterol through the androgen pathway to androstenedione, with smaller amounts of testosterone, and androstenedione diffuses into neighboring granulosa cells. Pregnenolone is an early intermediate within the steroid pathway. Progesterone is secreted by theca cells but is not the androgen transferred for aromatization. 17-hydroxypregnenolone is an intermediate before DHEA. Estrone is an estrogen product, not the androgen supplied by theca cells. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the two-cell diagram shows androstenedione moving from theca cells into granulosa cells (First Aid 2025, p.648). COMLEX: the androgen handed from theca to granulosa is androstenedione.",
-              "crossRef": "📖 SDL 12 Obj 1 — excess androgen production in hyperandrogenic disorders",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "Pregnenolone is an early intermediate within the steroid pathway.",
@@ -1908,19 +1908,19 @@ window.QUIZ_DATA = {
                 "A": "Upregulates GnRH receptors and raises gonadotropins",
                 "B": "Downregulates GnRH receptors in the pituitary",
                 "C": "Increases GnRH pulse frequency and favors LH",
-                "D": "Stimulates activin release and raises FSH",
-                "E": "Blocks inhibin and raises FSH secretion"
+                "D": "Stimulates prolactin release and raises FSH",
+                "E": "Blocks oxytocin release and raises FSH secretion"
               },
               "correct": "B",
-              "explanation": "Continuous, non-pulsatile GnRH exposure downregulates GnRH receptors and suppresses gonadotropins. Upregulation of receptors would increase, not suppress, gonadotropin secretion. Continuous exposure is not an increase in pulse frequency. This granulosa peptide acts on FSH, but that is not the effect of continuous GnRH. Blocking a granulosa peptide that restrains FSH would tend to raise FSH, which is not what continuous GnRH does. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
+              "explanation": "Continuous, non-pulsatile GnRH exposure downregulates GnRH receptors and suppresses gonadotropins. Upregulation of receptors would increase, not suppress, gonadotropin secretion. Continuous exposure is not an increase in pulse frequency. Stimulating prolactin release is not the effect of continuous GnRH exposure on gonadotropes. Blocking oxytocin release is not the effect of continuous GnRH exposure on gonadotropes. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
               "boardPrep": "Step 1: continuous GnRH analogs downregulate pituitary GnRH receptors, lowering FSH and LH (First Aid 2025, p.674). COMLEX: pulsatile GnRH stimulates gonadotropes, while continuous GnRH suppresses them.",
-              "crossRef": "📖 SDL 7 Obj 2 — pulsatile versus continuous GnRH analog effects on gonadotropin secretion",
+              "crossRef": "📎 SDL 7 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Upregulation of receptors would increase, not suppress, gonadotropin secretion.",
                 "C": "Continuous exposure is not an increase in pulse frequency.",
-                "D": "This granulosa peptide acts on FSH, but that is not the effect of continuous GnRH.",
-                "E": "Blocking a granulosa peptide that restrains FSH would tend to raise FSH, which is not what continuous GnRH does."
+                "D": "Stimulating prolactin release is not the effect of continuous GnRH exposure on gonadotropes.",
+                "E": "Blocking oxytocin release is not the effect of continuous GnRH exposure on gonadotropes."
               }
             },
             {
@@ -1937,15 +1937,15 @@ window.QUIZ_DATA = {
                 "E": "Triggering regression of the corpus luteum to the corpus albicans"
               },
               "correct": "A",
-              "explanation": "LH maintains steroid hormone production by the corpus luteum during the luteal phase. Aromatase in granulosa cells is stimulated by FSH. LH does not increase FSH secretion. LH supports, rather than inhibits, progesterone production by luteal cells. Regression to the corpus albicans occurs when LH support is lost, not because LH triggers it. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
+              "explanation": "LH maintains steroid hormone production by the corpus luteum during the luteal phase. Stimulating aromatase activity in granulosa cells is not the action of LH that maintains the corpus luteum. LH does not increase FSH secretion. LH supports, rather than inhibits, progesterone production by luteal cells. LH does not trigger regression of the corpus luteum. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
               "boardPrep": "Step 1: the luteal phase and corpus luteum formation are stimulated by LH (First Aid 2025, p.650). COMLEX: LH is the luteotropic pituitary hormone that keeps the corpus luteum producing progesterone.",
-              "crossRef": "📖 SDL 7 Obj 1 — pulsatile GnRH secretion and activation of the HPO axis at puberty",
+              "crossRef": "📎 SDL 7 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "B": "Aromatase in granulosa cells is stimulated by FSH.",
+                "B": "Stimulating aromatase activity in granulosa cells is not the action of LH that maintains the corpus luteum.",
                 "C": "LH does not increase FSH secretion.",
                 "D": "LH supports, rather than inhibits, progesterone production by luteal cells.",
-                "E": "Regression to the corpus albicans occurs when LH support is lost, not because LH triggers it."
+                "E": "LH does not trigger regression of the corpus luteum."
               }
             },
             {
@@ -1964,7 +1964,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "GnRH is secreted by hypothalamic preoptic and arcuate neurons, modulated by kisspeptin/KNDy neurons. Sertoli cells are testicular supporting cells and do not modulate GnRH neurons. Theca interna cells are ovarian steroidogenic cells. Lactotrophs secrete prolactin from the anterior pituitary. Pinealocytes secrete melatonin and are not the modulators named for GnRH neurons. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: kisspeptin signaling upstream of GnRH is part of the hypothalamic control of puberty and the cycle.",
-              "crossRef": "📖 SDL 7 Obj 1 — pulsatile GnRH secretion and activation of the HPO axis at puberty",
+              "crossRef": "📎 SDL 7 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Sertoli cells are testicular supporting cells and do not modulate GnRH neurons.",
@@ -1987,14 +1987,14 @@ window.QUIZ_DATA = {
                 "E": "Continued progesterone suppression of GnRH"
               },
               "correct": "D",
-              "explanation": "Without fertilization, the corpus luteum regresses and progesterone and estradiol fall, so the HPO axis is released from negative feedback and FSH and LH rise to start the next cycle. Positive feedback from midcycle estradiol occurs before ovulation, not at the end of the luteal phase. Withdrawal of a granulosa peptide is not the described cause. This choice has the peptide acting to stimulate FSH, but its action is to restrain FSH. Continued progesterone suppression would keep gonadotropins low. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
+              "explanation": "Without fertilization, the corpus luteum regresses and progesterone and estradiol fall, so the HPO axis is released from negative feedback and FSH and LH rise to start the next cycle. Positive feedback from midcycle estradiol occurs before ovulation, not at the end of the luteal phase. Withdrawal of a granulosa peptide is not the described cause. Stimulation of pituitary FSH release is not the cause of the gonadotropin rise at the end of the luteal phase. Continued progesterone suppression would keep gonadotropins low. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: the drop in luteal steroids at the end of the cycle removes negative feedback, so FSH rises and a new cohort of follicles starts.",
-              "crossRef": "📖 SDL 3 Obj 4 — the mechanism of the midcycle LH surge",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Positive feedback from midcycle estradiol occurs before ovulation, not at the end of the luteal phase.",
                 "B": "Withdrawal of a granulosa peptide is not the described cause.",
-                "C": "This choice has the peptide acting to stimulate FSH, but its action is to restrain FSH.",
+                "C": "Stimulation of pituitary FSH release is not the cause of the gonadotropin rise at the end of the luteal phase.",
                 "E": "Continued progesterone suppression would keep gonadotropins low."
               }
             },
@@ -2012,14 +2012,14 @@ window.QUIZ_DATA = {
                 "E": "Loss of estrogen receptors on gonadotropes"
               },
               "correct": "B",
-              "explanation": "High estradiol stimulates GnRH secretion from the hypothalamus and increases the number of GnRH receptors on the gonadotropes of the anterior pituitary, markedly increasing pituitary sensitivity to GnRH, which produces the LH surge. Decreased sensitivity would blunt the surge. Reduced GnRH secretion is the negative-feedback pattern, not the surge. Progesterone blockade of GnRH receptors is not the mechanism of the surge; a preovulatory progesterone rise augments the response. Loss of estrogen receptors is not described. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
+              "explanation": "High estradiol stimulates GnRH secretion from the hypothalamus and increases the number of GnRH receptors on the gonadotropes of the anterior pituitary, markedly increasing pituitary sensitivity to GnRH, which produces the LH surge. Decreased sensitivity would blunt the surge. Reduced GnRH secretion is the negative-feedback pattern, not the surge. Progesterone blockade of GnRH receptors is not the pituitary change that contributes to the midcycle LH surge. Loss of estrogen receptors is not described. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: at midcycle, high estradiol makes the pituitary more responsive to GnRH, so LH surges.",
-              "crossRef": "📖 SDL 3 Obj 4 — the mechanism of the midcycle LH surge",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Decreased sensitivity would blunt the surge.",
                 "C": "Reduced GnRH secretion is the negative-feedback pattern, not the surge.",
-                "D": "Progesterone blockade of GnRH receptors is not the mechanism of the surge; a preovulatory progesterone rise augments the response.",
+                "D": "Progesterone blockade of GnRH receptors is not the pituitary change that contributes to the midcycle LH surge.",
                 "E": "Loss of estrogen receptors is not described."
               }
             },
@@ -2028,7 +2028,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Analyze the positive and negative feedback loops by which estradiol and progesterone regulate GnRH, FSH, and LH secretion across the follicular phase, midcycle surge, and luteal phase.",
               "batch": 2,
-              "stem": "A 36-year-old woman is having cycle monitoring before intrauterine insemination. On cycle day 12, her plasma estradiol has risen sharply, and a small rise in progesterone from the granulosa cells is detected. A urinary LH surge follows the next morning. Her physician explains that this small progesterone rise adds to the effect of high estradiol. What does the preovulatory rise in progesterone do to the midcycle surge?",
+              "stem": "A 36-year-old woman is having cycle monitoring before intrauterine insemination. On cycle day 12, her plasma estradiol has risen sharply, and a small rise in progesterone from the granulosa cells is detected. A urinary LH surge follows the next morning. Her physician explains that this small progesterone rise occurs before ovulation. What does the preovulatory rise in progesterone do to the midcycle surge?",
               "choices": {
                 "A": "It blocks the ovulatory LH surge",
                 "B": "It delays the surge until the luteal phase",
@@ -2039,7 +2039,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "The small preovulatory rise in progesterone from granulosa cells further augments the response that produces the ovulatory surge of LH. Blocking the ovulatory LH surge is the opposite of the augmenting effect described. The surge occurs before ovulation, not in the luteal phase. The preovulatory progesterone rise adds to positive feedback rather than converting it to negative feedback. Suppression of GnRH by progesterone occurs later, during the luteal phase. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: just before ovulation, a small rise in progesterone from the follicle strengthens the LH surge.",
-              "crossRef": "📖 SDL 3 Obj 4 — the mechanism of the midcycle LH surge",
+              "crossRef": "📎 SDL 3 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Blocking the ovulatory LH surge is the opposite of the augmenting effect described.",
@@ -2062,15 +2062,15 @@ window.QUIZ_DATA = {
                 "E": "It stimulates growth of mammary alveoli and lobules"
               },
               "correct": "C",
-              "explanation": "Estrogen helps maintain pregnancy and lowers the uterine threshold to contractile stimuli. Promoting myometrial quiescence during pregnancy is a progesterone effect. Decreasing fallopian tube motility is a progesterone effect. Thickening cervical mucus is a progesterone effect. Stimulating mammary alveolar growth is a progesterone effect. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
+              "explanation": "Estrogen helps maintain pregnancy and lowers the uterine threshold to contractile stimuli. Promoting myometrial quiescence during pregnancy is a progesterone effect. Decreasing fallopian tube motility is a progesterone effect. Thickening cervical mucus is a progesterone effect. Stimulating mammary alveolar growth is not the uterine effect produced by estrogen. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
               "boardPrep": "Step 1: estrogen increases myometrial excitability (First Aid 2025, p.648). COMLEX: estrogen makes the uterus more responsive to contractile stimuli, while progesterone keeps it quiet.",
-              "crossRef": "📖 SDL 4 Obj 3 — endometrial histology across the cycle",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Promoting myometrial quiescence during pregnancy is a progesterone effect.",
                 "B": "Decreasing fallopian tube motility is a progesterone effect.",
                 "D": "Thickening cervical mucus is a progesterone effect.",
-                "E": "Stimulating mammary alveolar growth is a progesterone effect."
+                "E": "Stimulating mammary alveolar growth is not the uterine effect produced by estrogen."
               }
             },
             {
@@ -2087,13 +2087,13 @@ window.QUIZ_DATA = {
                 "E": "Increases fallopian tube motility"
               },
               "correct": "D",
-              "explanation": "During pregnancy, progesterone raises the uterine threshold to contractile stimuli, promoting myometrial quiescence. Increasing baseline uterine tone and contractility is an estrogen effect, not a progesterone effect. Thinning cervical mucus is an estrogen effect. Stimulating endometrial proliferation is an estrogen effect. Progesterone decreases fallopian tube motility. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
+              "explanation": "During pregnancy, progesterone raises the uterine threshold to contractile stimuli, promoting myometrial quiescence. Increasing baseline uterine tone and contractility is an estrogen effect, not a progesterone effect. Thinning cervical mucus is not the uterine effect of progesterone that helps maintain pregnancy. Stimulating endometrial proliferation is an estrogen effect. Progesterone decreases fallopian tube motility. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
               "boardPrep": "Step 1: during pregnancy, progesterone maintains the endometrial lining and pregnancy and reduces myometrial excitability (First Aid 2025, p.648). COMLEX: progesterone keeps the pregnant uterus quiet.",
-              "crossRef": "📖 SDL 4 Obj 3 — endometrial histology across the cycle",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Increasing baseline uterine tone and contractility is an estrogen effect, not a progesterone effect.",
-                "B": "Thinning cervical mucus is an estrogen effect.",
+                "B": "Thinning cervical mucus is not the uterine effect of progesterone that helps maintain pregnancy.",
                 "C": "Stimulating endometrial proliferation is an estrogen effect.",
                 "E": "Progesterone decreases fallopian tube motility."
               }
@@ -2112,15 +2112,15 @@ window.QUIZ_DATA = {
                 "E": "Decreases LDL cholesterol and limits bone loss"
               },
               "correct": "E",
-              "explanation": "Estrogen lowers LDL cholesterol and protects bone by preventing accelerated bone loss. Increasing LDL and accelerating bone loss are the opposite of estrogen's systemic effects. Thickening cervical mucus and lowering tube motility are progesterone effects. Raising the uterine threshold to contraction is a progesterone effect. Stimulating mammary alveolar proliferation is a progesterone effect. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
+              "explanation": "Estrogen lowers LDL cholesterol and protects bone by preventing accelerated bone loss. Increasing LDL and accelerating bone loss are the opposite of estrogen's systemic effects. Thickening cervical mucus and lowering tube motility are progesterone effects. Raising the uterine threshold to contraction is not a systemic effect of estrogen. Stimulating mammary alveolar proliferation is not a systemic effect of estrogen. Sources: OB/GYN Exam 1 SDL 2 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: after menopause, loss of estrogen contributes to bone loss and less favorable lipid changes.",
-              "crossRef": "📖 SDL 4 Obj 3 — endometrial histology across the cycle",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Increasing LDL and accelerating bone loss are the opposite of estrogen's systemic effects.",
                 "B": "Thickening cervical mucus and lowering tube motility are progesterone effects.",
-                "C": "Raising the uterine threshold to contraction is a progesterone effect.",
-                "D": "Stimulating mammary alveolar proliferation is a progesterone effect."
+                "C": "Raising the uterine threshold to contraction is not a systemic effect of estrogen.",
+                "D": "Stimulating mammary alveolar proliferation is not a systemic effect of estrogen."
               }
             }
           ]
@@ -2145,7 +2145,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "A normal menstrual cycle length ranges from 21 to 35 days. A range of 10 to 18 days is shorter than the lower limit of normal. A range of 40 to 55 days is longer than the upper limit of normal. A range of 56 to 70 days is far longer than a normal cycle. A range of 14 to 20 days falls below the lower limit of normal. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: cycles shorter than about 3 weeks or longer than about 5 weeks fall outside the usual adult range.",
-              "crossRef": "📎 SDL 4 → Obj 1 — normal menstrual frequency and duration versus abnormal uterine bleeding",
+              "crossRef": "📎 SDL 4 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "A range of 10 to 18 days is shorter than the lower limit of normal.",
@@ -2159,7 +2159,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Describe the menstrual cycle regarding: a) normal total cycle duration and range, b) timing of ovulation, and c) the contrasting durations of the follicular and luteal phases.",
               "batch": 1,
-              "stem": "In a classic 28-day menstrual cycle, on which day does ovulation occur?",
+              "stem": "In a classic 28-day menstrual cycle, when does ovulation occur?",
               "choices": {
                 "A": "At the middle of the cycle",
                 "B": "Early in the follicular phase",
@@ -2168,15 +2168,15 @@ window.QUIZ_DATA = {
                 "E": "During menstrual bleeding"
               },
               "correct": "A",
-              "explanation": "In a classic 28-day cycle, ovulation occurs at the middle of the cycle. The early follicular phase is a time of follicular recruitment and growth, before the dominant follicle matures. The late luteal phase follows ovulation, as the corpus luteum is active. The end of the cycle is just before the next menses, after the luteal phase. Menstrual bleeding marks the start of the cycle, well before the follicle ruptures. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
+              "explanation": "In a classic 28-day cycle, ovulation occurs at the middle of the cycle. The early follicular phase is a time of follicular recruitment and growth, before the dominant follicle matures. The late luteal phase follows ovulation, as the corpus luteum is active. The end of the cycle is just before the next menses, after the luteal phase. Menstrual bleeding occurs well before the follicle ruptures. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
               "boardPrep": "Step 1: ovulation follows the midcycle LH surge, which is triggered by high estrogen (First Aid 2025, p.649). COMLEX: in a textbook 28-day cycle, the egg is released halfway through.",
-              "crossRef": "📎 SDL 4 → Obj 1 — normal menstrual frequency and duration versus abnormal uterine bleeding",
+              "crossRef": "📎 SDL 4 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "The early follicular phase is a time of follicular recruitment and growth, before the dominant follicle matures.",
                 "C": "The late luteal phase follows ovulation, as the corpus luteum is active.",
                 "D": "The end of the cycle is just before the next menses, after the luteal phase.",
-                "E": "Menstrual bleeding marks the start of the cycle, well before the follicle ruptures."
+                "E": "Menstrual bleeding occurs well before the follicle ruptures."
               }
             },
             {
@@ -2186,22 +2186,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which phase of the menstrual cycle has a nearly constant duration of about 14 days?",
               "choices": {
-                "A": "The variable first half of the cycle",
+                "A": "The first few days of menstrual flow",
                 "B": "The days of menstrual bleeding",
                 "C": "The preovulatory endometrial phase",
                 "D": "The phase after ovulation",
                 "E": "The brief ovulatory surge period"
               },
               "correct": "D",
-              "explanation": "The phase after ovulation, the luteal phase, stays constant at about 14 days in normal ovulatory cycles. The variable first half of the cycle is the follicular phase, which varies in length from cycle to cycle. The days of menstrual bleeding are the bleeding portion at the start of the cycle and are not the phase described as constant. The preovulatory endometrial phase corresponds to the follicular phase and varies in length. The brief ovulatory surge period is a midcycle event, not a 14-day phase. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: the luteal phase lasts a fixed 14 days, while the follicular phase can fluctuate in length (First Aid 2025, p.650). COMLEX: the second half of a normal ovulatory cycle stays about 14 days.",
-              "crossRef": "📎 SDL 4 → Obj 1 — normal menstrual frequency and duration versus abnormal uterine bleeding",
+              "explanation": "The phase after ovulation, the luteal phase, stays constant in normal ovulatory cycles. The first few days of menstrual flow are not the phase with a nearly constant duration. The days of menstrual bleeding are not the phase described as constant. The preovulatory endometrial phase is not the phase with a nearly constant duration. The brief ovulatory surge period is not a 14-day phase. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the luteal phase lasts a fixed 14 days (First Aid 2025, p.650). COMLEX: the second half of a normal ovulatory cycle stays about 14 days.",
+              "crossRef": "📎 SDL 4 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "The variable first half of the cycle is the follicular phase, which varies in length from cycle to cycle.",
-                "B": "The days of menstrual bleeding are the bleeding portion at the start of the cycle and are not the phase described as constant.",
-                "C": "The preovulatory endometrial phase corresponds to the follicular phase and varies in length.",
-                "E": "The brief ovulatory surge period is a midcycle event, not a 14-day phase."
+                "A": "The first few days of menstrual flow are not the phase with a nearly constant duration.",
+                "B": "The days of menstrual bleeding are not the phase described as constant.",
+                "C": "The preovulatory endometrial phase is not the phase with a nearly constant duration.",
+                "E": "The brief ovulatory surge period is not a 14-day phase."
               }
             },
             {
@@ -2218,13 +2218,13 @@ window.QUIZ_DATA = {
                 "E": "The pituitary lactogen"
               },
               "correct": "C",
-              "explanation": "Progesterone, the main luteal steroid secreted in large quantities by the corpus luteum after ovulation, has a mild thermogenic action that elevates basal body temperature throughout the luteal phase. Estradiol dominates the follicular phase and does not produce the luteal temperature rise. Luteinizing hormone triggers ovulation and supports the corpus luteum but is not the thermogenic hormone. The granulosa cell gonadotropin drives follicular growth and does not raise body temperature. Pituitary prolactin acts on the breast and is not responsible for the luteal temperature rise. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: progesterone raises body temperature (First Aid 2025, p.648). COMLEX: the warmth of the second half of the cycle comes from the corpus luteum hormone.",
-              "crossRef": "📎 SDL 2 → Obj 6 — physiologic effects of progesterone on target organs",
+              "explanation": "The main luteal steroid raises basal body temperature during the second half of the cycle. Estradiol dominates the follicular phase and does not produce the luteal temperature rise. Luteinizing hormone triggers ovulation but does not raise basal body temperature. The granulosa cell gonadotropin drives follicular growth and does not raise body temperature. Pituitary prolactin acts on the breast and is not responsible for the luteal temperature rise. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: progesterone raises body temperature (First Aid 2025, p.648). COMLEX: the hormone that dominates the second half of the cycle raises basal body temperature.",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Estradiol dominates the follicular phase and does not produce the luteal temperature rise.",
-                "B": "Luteinizing hormone triggers ovulation and supports the corpus luteum but is not the thermogenic hormone.",
+                "B": "Luteinizing hormone triggers ovulation but does not raise basal body temperature.",
                 "D": "The granulosa cell gonadotropin drives follicular growth and does not raise body temperature.",
                 "E": "Pituitary prolactin acts on the breast and is not responsible for the luteal temperature rise."
               }
@@ -2243,15 +2243,15 @@ window.QUIZ_DATA = {
                 "E": "At the selection of the dominant follicle"
               },
               "correct": "D",
-              "explanation": "Because the rise in basal body temperature is driven by luteal-phase progesterone, the elevation occurs after ovulation has already taken place. A rise several days before ovulation would require a preovulatory signal, but estrogen does not raise temperature. The LH surge precedes ovulation, while the temperature rise follows it. The first day of menses marks the end of the luteal phase, when temperature falls. Selection of the dominant follicle occurs early in the follicular phase, before any luteal progesterone is produced. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: the temperature shift is a retrospective marker, recorded once the corpus luteum is already producing progesterone.",
-              "crossRef": "📎 SDL 2 → Obj 6 — physiologic effects of progesterone on target organs",
+              "explanation": "The elevation in basal body temperature occurs after ovulation has already taken place. A rise several days before ovulation would require a preovulatory signal, but estrogen does not raise temperature. The LH surge precedes ovulation, while the temperature rise follows it. The first day of menses marks the end of the luteal phase, when temperature falls. Selection of the dominant follicle occurs early in the follicular phase, before ovulation. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: basal body temperature rises after ovulation.",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "A rise several days before ovulation would require a preovulatory signal, but estrogen does not raise temperature.",
                 "B": "The LH surge precedes ovulation, while the temperature rise follows it.",
                 "C": "The first day of menses marks the end of the luteal phase, when temperature falls.",
-                "E": "Selection of the dominant follicle occurs early in the follicular phase, before any luteal progesterone is produced."
+                "E": "Selection of the dominant follicle occurs early in the follicular phase, before ovulation."
               }
             },
             {
@@ -2268,12 +2268,12 @@ window.QUIZ_DATA = {
                 "E": "To diagnose tubal blockage"
               },
               "correct": "B",
-              "explanation": "A basal body temperature chart is useful retrospectively, to confirm that ovulation occurred and to identify its timing across cycles. Because the temperature rises after ovulation, the chart does not prospectively predict ovulation before it happens. The chart records temperature, not the LH peak itself. Endometrial thickness is assessed by ultrasound, not by temperature. Tubal patency is assessed by imaging studies, not by temperature charting. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: a sustained temperature rise tells the patient that ovulation has already happened, which is the basis of the rhythm method.",
-              "crossRef": "📎 SDL 2 → Obj 6 — physiologic effects of progesterone on target organs",
+              "explanation": "A basal body temperature chart is useful retrospectively, to confirm that ovulation occurred. The chart does not prospectively predict ovulation before it happens. The chart records temperature, not the LH peak itself. Endometrial thickness is assessed by ultrasound, not by temperature. Tubal patency is assessed by imaging studies, not by temperature charting. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: a basal body temperature chart confirms ovulation retrospectively.",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Because the temperature rises after ovulation, the chart does not prospectively predict ovulation before it happens.",
+                "A": "The chart does not prospectively predict ovulation before it happens.",
                 "C": "The chart records temperature, not the LH peak itself.",
                 "D": "Endometrial thickness is assessed by ultrasound, not by temperature.",
                 "E": "Tubal patency is assessed by imaging studies, not by temperature charting."
@@ -2295,7 +2295,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Early in the cycle, a slight-to-moderate rise in FSH, the granulosa-stimulating gonadotropin, rescues 6 to 20 primary follicles from atresia and stimulates granulosa cell proliferation. LH rises a few days after FSH and acts mainly on theca cells. The placental gonadotropin of pregnancy is produced by the trophoblast. Prolactin acts on the breast and does not rescue follicles. Oxytocin causes uterine contraction and milk ejection. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 3).",
               "boardPrep": "Step 1: late stages of follicular development are stimulated by FSH (First Aid 2025, p.650). COMLEX: the early rise in the pituitary hormone that acts on granulosa cells saves a group of small follicles from dying.",
-              "crossRef": "📎 SDL 2 → Obj 2 — stages of follicular growth through corpus luteum formation and degradation",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "LH rises a few days after FSH and acts mainly on theca cells.",
@@ -2320,7 +2320,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Immediately after ovulation, the ruptured follicle fills with blood and is called the corpus hemorrhagicum. The corpus luteum forms afterward, as the remaining cells luteinize. The corpus albicans is the fibrous scar left after the corpus luteum regresses. A corpus atreticum is a follicle that degenerated without ovulating. The Graafian follicle is the mature follicle before rupture. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: right after the follicle ruptures, it is a blood-filled structure that then luteinizes.",
-              "crossRef": "📎 SDL 2 → Obj 2 — stages of follicular growth through corpus luteum formation and degradation",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "The corpus luteum forms afterward, as the remaining cells luteinize.",
@@ -2343,12 +2343,12 @@ window.QUIZ_DATA = {
                 "E": "Human chorionic gonadotropin"
               },
               "correct": "E",
-              "explanation": "When pregnancy occurs, hCG from the trophoblast stimulates LH receptors on the corpus luteum, rescuing it and maintaining progesterone and estrogen production. FSH recruits follicles early in the cycle and does not rescue the corpus luteum. Prolactin acts on the breast. Oxytocin acts on the uterus and breast myoepithelium. Inhibin from granulosa cells suppresses FSH and does not maintain the corpus luteum. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 3).",
+              "explanation": "When pregnancy occurs, hCG from the trophoblast stimulates LH receptors on the corpus luteum, rescuing it and maintaining progesterone and estrogen production. Other pituitary gonadotropins do not maintain the corpus luteum in pregnancy. Prolactin acts on the breast. Oxytocin acts on the uterus and breast myoepithelium. Inhibin from granulosa cells suppresses FSH and does not maintain the corpus luteum. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the trophoblast signal keeps the corpus luteum alive until the placenta can take over steroid production.",
-              "crossRef": "📎 SDL 2 → Obj 2 — stages of follicular growth through corpus luteum formation and degradation",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "FSH recruits follicles early in the cycle and does not rescue the corpus luteum.",
+                "A": "Other pituitary gonadotropins do not maintain the corpus luteum in pregnancy.",
                 "B": "Prolactin acts on the breast.",
                 "C": "Oxytocin acts on the uterus and breast myoepithelium.",
                 "D": "Inhibin from granulosa cells suppresses FSH and does not maintain the corpus luteum."
@@ -2359,7 +2359,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the physiologic mechanisms responsible for the midcycle LH surge and ovulation, and the accompanying cervical changes.",
               "batch": 1,
-              "stem": "About how long before ovulation does the midcycle LH surge occur?",
+              "stem": "About how long before ovulation does the LH surge occur?",
               "choices": {
                 "A": "About 1 day",
                 "B": "About 2 hours",
@@ -2369,8 +2369,8 @@ window.QUIZ_DATA = {
               },
               "correct": "A",
               "explanation": "The abrupt ovulatory surge of LH occurs about 24 hours, or about 1 day, before ovulation. A surge about 2 hours before ovulation is much closer to rupture than the interval described. A surge about 8 hours before ovulation is still shorter than the stated interval. A surge about 72 hours before ovulation is longer than the stated interval. A surge about 5 days before ovulation is far longer than the interval between the surge and ovulation. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: follicular rupture and release of the secondary oocyte are caused by the sudden LH surge halfway through the cycle (First Aid 2025, p.649). COMLEX: the LH surge comes about a day before the follicle ruptures.",
-              "crossRef": "📎 SDL 2 → Obj 5 — estradiol feedback across the follicular phase, midcycle surge, and luteal phase",
+              "boardPrep": "Step 1: follicular rupture and release of the secondary oocyte are caused by the sudden LH surge (First Aid 2025, p.649). COMLEX: the LH surge comes about a day before the follicle ruptures.",
+              "crossRef": "📎 SDL 2 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "A surge about 2 hours before ovulation is much closer to rupture than the interval described.",
@@ -2395,12 +2395,12 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Prostaglandins trigger contraction of smooth muscle fibers within the theca externa, the outer thecal layer, helping the follicle rupture. The theca interna is the steroidogenic layer and is not the layer whose smooth muscle contraction is described. The stratum granulosum is made of granulosa cells, not smooth muscle. The corona radiata is the granulosa cell coat around the oocyte. The ovarian surface epithelium covers the ovary but is not the contractile layer named in rupture. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: prostaglandins make the outer theca contract, helping the follicle burst at the stigma.",
-              "crossRef": "📎 SDL 2 → Obj 5 — estradiol feedback across the follicular phase, midcycle surge, and luteal phase",
+              "crossRef": "📎 SDL 2 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "The theca interna is the steroidogenic layer and is not the layer whose smooth muscle contraction is described.",
-                "B": "The corona radiata is the granulosa cell coat around the oocyte.",
-                "C": "The stratum granulosum is made of granulosa cells, not smooth muscle.",
+                "B": "The stratum granulosum is made of granulosa cells, not smooth muscle.",
+                "C": "The corona radiata is the granulosa cell coat around the oocyte.",
                 "D": "The ovarian surface epithelium covers the ovary but is not the contractile layer named in rupture."
               }
             },
@@ -2418,12 +2418,12 @@ window.QUIZ_DATA = {
                 "E": "Mucus containing subnuclear glycogen vacuoles"
               },
               "correct": "D",
-              "explanation": "Rising estradiol stimulates the cervical glands to produce copious, thin, watery, elastic mucus that forms a ferning pattern when dried on a glass slide. Thick, viscous mucus that blocks sperm is the progesterone pattern of the luteal phase. Scant, nonelastic mucus is also a progesterone effect. Loss of ferning occurs under progesterone. Mucus containing subnuclear glycogen vacuoles is not a cervical pattern; those vacuoles are an endometrial finding of the early secretory phase. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
+              "explanation": "Rising estradiol stimulates the cervical glands to produce copious, thin, watery, elastic mucus that forms a ferning pattern when dried on a glass slide. Thick, viscous mucus that blocks sperm is not the cervical mucus pattern produced by estrogen in the follicular phase. Scant, nonelastic mucus is also a progesterone effect. Loss of ferning occurs under progesterone. Mucus containing subnuclear glycogen vacuoles is not a cervical pattern; those vacuoles are an endometrial finding of the early secretory phase. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: before ovulation, estrogen makes cervical mucus thin and stretchy, and dried mucus shows a fern-like pattern.",
-              "crossRef": "📎 SDL 2 → Obj 5 — estradiol feedback across the follicular phase, midcycle surge, and luteal phase",
+              "crossRef": "📎 SDL 2 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Thick, viscous mucus that blocks sperm is the progesterone pattern of the luteal phase.",
+                "A": "Thick, viscous mucus that blocks sperm is not the cervical mucus pattern produced by estrogen in the follicular phase.",
                 "B": "Scant, nonelastic mucus is also a progesterone effect.",
                 "C": "Loss of ferning occurs under progesterone.",
                 "E": "Mucus containing subnuclear glycogen vacuoles is not a cervical pattern; those vacuoles are an endometrial finding of the early secretory phase."
@@ -2443,14 +2443,14 @@ window.QUIZ_DATA = {
                 "E": "Necrotic tissue shed from the functional layer"
               },
               "correct": "C",
-              "explanation": "The proliferative endometrium shows straight, tubular glands whose lining is pseudostratified columnar epithelium with numerous mitotic figures and no secretory vacuoles. Tortuous sawtooth glands secreting uterine milk appear in the late secretory phase. Subnuclear glycogen vacuoles appear early after ovulation. Stromal predecidualization occurs in the secretory phase. Necrotic tissue shed from the functional layer is the menstrual phase. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
+              "explanation": "The proliferative endometrium shows straight, tubular glands whose lining is pseudostratified columnar epithelium with numerous mitotic figures and no secretory vacuoles. Tortuous sawtooth glands secreting uterine milk are not the finding that marks the proliferative phase. Subnuclear glycogen vacuoles appear early after ovulation. Stromal predecidualization is not the finding that marks the proliferative phase. Necrotic tissue shed from the functional layer is the menstrual phase. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
               "boardPrep": "Step 1: the proliferative phase, stimulated by estrogen, shows straight and narrow endometrial glands (First Aid 2025, p.650). COMLEX: before ovulation the lining rebuilds with straight glands that are dividing.",
-              "crossRef": "📎 SDL 2 → Obj 6 — estrogen and progesterone effects on the endometrium",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Tortuous sawtooth glands secreting uterine milk appear in the late secretory phase.",
+                "A": "Tortuous sawtooth glands secreting uterine milk are not the finding that marks the proliferative phase.",
                 "B": "Subnuclear glycogen vacuoles appear early after ovulation.",
-                "D": "Stromal predecidualization occurs in the secretory phase.",
+                "D": "Stromal predecidualization is not the finding that marks the proliferative phase.",
                 "E": "Necrotic tissue shed from the functional layer is the menstrual phase."
               }
             },
@@ -2470,7 +2470,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Withdrawal of progesterone and estrogen causes prolonged, intermittent constriction of the spiral arteries, which produces ischemia and breakdown of the stratum functionale. Dilation of the spiral arteries is not the mechanism of menstrual shedding. Rupture of the ovarian surface releases the oocyte and does not shed the endometrium. The stratum basale keeps its supply from straight arteries and remains intact. Proliferation of glands under estrogen rebuilds the endometrium after menses. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: when luteal hormones fall, the coiled arteries of the lining clamp down, and the ischemic functional layer is shed.",
-              "crossRef": "📎 SDL 2 → Obj 6 — estrogen and progesterone effects on the endometrium",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Dilation of the spiral arteries is not the mechanism of menstrual shedding.",
@@ -2493,13 +2493,13 @@ window.QUIZ_DATA = {
                 "E": "Persistent proliferative glands"
               },
               "correct": "E",
-              "explanation": "If ovulation fails, no corpus luteum forms and progesterone is absent, so the endometrium remains under unopposed estrogen and shows persistent proliferative or mildly dilated glands. Secretory glands with stromal predecidualization require progesterone after ovulation. Sawtooth glands secreting uterine milk are a late secretory finding. Decidualized stroma is a progesterone-driven secretory change. Subnuclear vacuoles are an early secretory finding that also requires progesterone. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: without ovulation there is no progesterone, so the lining keeps the preovulatory pattern until estrogen-withdrawal bleeding occurs.",
-              "crossRef": "📎 SDL 2 → Obj 6 — estrogen and progesterone effects on the endometrium",
+              "explanation": "If ovulation fails, no corpus luteum forms and progesterone is absent, so the endometrium remains under unopposed estrogen and shows persistent proliferative or mildly dilated glands. Secretory glands with stromal predecidualization require progesterone after ovulation. Sawtooth glands secreting uterine milk do not persist when ovulation fails. Decidualized stroma is a progesterone-driven secretory change. Subnuclear vacuoles are an early secretory finding that also requires progesterone. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: without ovulation there is no progesterone, so the lining keeps the preovulatory pattern until estrogen breakdown bleeding occurs.",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Secretory glands with stromal predecidualization require progesterone after ovulation.",
-                "B": "Sawtooth glands secreting uterine milk are a late secretory finding.",
+                "B": "Sawtooth glands secreting uterine milk do not persist when ovulation fails.",
                 "C": "Decidualized stroma is a progesterone-driven secretory change.",
                 "D": "Subnuclear vacuoles are an early secretory finding that also requires progesterone."
               }
@@ -2511,19 +2511,19 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 29-year-old woman keeps a menstrual calendar while trying to conceive. Her cycles range from 24 to 33 days over the past year. She asks her physician which part of the cycle accounts for most of the change in total cycle length. Her physician reviews how the two halves of the cycle contribute to cycle length. Which phase is responsible for most of the variation in cycle length?",
               "choices": {
-                "A": "The fixed second half of the cycle",
+                "A": "The luteal phase",
                 "B": "The days of menstrual bleeding",
-                "C": "The variable preovulatory half",
+                "C": "The follicular phase",
                 "D": "The brief midcycle LH surge",
                 "E": "The short implantation window"
               },
               "correct": "C",
-              "explanation": "Variability in total menstrual cycle length is due mainly to variability in the duration of the variable preovulatory half, the follicular phase. The fixed second half of the cycle, the luteal phase, has a constant duration of about 14 days in normal ovulatory cycles. The days of menstrual bleeding are part of the follicular phase and do not independently explain cycle-length variation. The brief midcycle LH surge is a short midcycle event. The short implantation window is a brief interval in the luteal phase and does not determine cycle length. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: the follicular phase can fluctuate in length, whereas the luteal phase lasts a fixed 14 days (First Aid 2025, p.650). COMLEX: when cycles vary, look to the first half of the cycle.",
-              "crossRef": "📖 SDL 2 Obj 2 — follicular growth and ovulation within the cycle",
+              "explanation": "Variability in total menstrual cycle length is due mainly to variability in the duration of the variable preovulatory half, the follicular phase. The luteal phase does not account for most of the variation in cycle length. The days of menstrual bleeding are part of the follicular phase and do not independently explain cycle-length variation. The brief midcycle LH surge is a short midcycle event. The short implantation window is a brief interval in the luteal phase and does not determine cycle length. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the follicular phase can fluctuate in length (First Aid 2025, p.650). COMLEX: when cycles vary, look to the first half of the cycle.",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "The fixed second half of the cycle, the luteal phase, has a constant duration of about 14 days in normal ovulatory cycles.",
+                "A": "The luteal phase does not account for most of the variation in cycle length.",
                 "B": "The days of menstrual bleeding are part of the follicular phase and do not independently explain cycle-length variation.",
                 "D": "The brief midcycle LH surge is a short midcycle event.",
                 "E": "The short implantation window is a brief interval in the luteal phase and does not determine cycle length."
@@ -2534,24 +2534,24 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Describe the menstrual cycle regarding: a) normal total cycle duration and range, b) timing of ovulation, and c) the contrasting durations of the follicular and luteal phases.",
               "batch": 2,
-              "stem": "A 34-year-old woman has regular 30-day cycles and is planning pregnancy. She asks how long before her next period ovulation usually happens. Her last period began 16 days ago, and a home LH test was positive yesterday. Ultrasound today shows a collapsed dominant follicle. How many days before the onset of the next menses does ovulation consistently occur?",
+              "stem": "A 34-year-old woman is planning pregnancy and has kept a menstrual calendar for the past year. Her cycles have ranged from 27 to 31 days. Which amount of cycle-to-cycle variation is still considered regular?",
               "choices": {
-                "A": "Roughly a fortnight earlier",
-                "B": "Roughly a single week earlier",
-                "C": "Roughly three weeks earlier",
-                "D": "Roughly three days earlier",
-                "E": "Roughly four weeks earlier"
+                "A": "Up to 7 to 9 days",
+                "B": "Up to 2 to 3 days",
+                "C": "Up to 14 to 16 days",
+                "D": "Up to 21 to 24 days",
+                "E": "Up to 28 to 30 days"
               },
               "correct": "A",
-              "explanation": "Ovulation consistently occurs about 14 days, roughly a fortnight earlier, before the onset of the next menses. An interval of about 1 week would place ovulation in the middle of the luteal phase. An interval of about 3 weeks would place ovulation early in the follicular phase. An interval of about 3 days would place ovulation just before menses. An interval of about 4 weeks would place ovulation at the start of the preceding cycle. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: counting backward from the next period, ovulation falls about 2 weeks earlier, whatever the total cycle length.",
-              "crossRef": "📖 SDL 2 Obj 2 — follicular growth and ovulation within the cycle",
+              "explanation": "Cycles are considered regular when cycle-to-cycle variation is up to 7 to 9 days. A limit of 2 to 3 days is stricter than the variation allowed for regular cycles. A limit of 14 to 16 days is greater than the variation allowed for regular cycles. A limit of 21 to 24 days is greater than the variation allowed for regular cycles. A limit of 28 to 30 days is greater than the variation allowed for regular cycles. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: cycles are regular when their length varies by no more than about a week from cycle to cycle.",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "B": "An interval of about 1 week would place ovulation in the middle of the luteal phase.",
-                "C": "An interval of about 3 weeks would place ovulation early in the follicular phase.",
-                "D": "An interval of about 3 days would place ovulation just before menses.",
-                "E": "An interval of about 4 weeks would place ovulation at the start of the preceding cycle."
+                "B": "A limit of 2 to 3 days is stricter than the variation allowed for regular cycles.",
+                "C": "A limit of 14 to 16 days is greater than the variation allowed for regular cycles.",
+                "D": "A limit of 21 to 24 days is greater than the variation allowed for regular cycles.",
+                "E": "A limit of 28 to 30 days is greater than the variation allowed for regular cycles."
               }
             },
             {
@@ -2568,12 +2568,12 @@ window.QUIZ_DATA = {
                 "E": "Formation of the corpus luteum"
               },
               "correct": "D",
-              "explanation": "By convention, day 1 marks the onset of menses. The day of ovulation is midcycle, around day 14 in a 28-day cycle. The peak of the LH surge occurs just before ovulation, not at the start of the cycle. The end of menstrual bleeding is several days after the cycle begins. Formation of the corpus luteum follows ovulation. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
+              "explanation": "By convention, day 1 marks the onset of menses. The day of ovulation occurs later in the cycle. The peak of the LH surge occurs just before ovulation, not at the start of the cycle. The end of menstrual bleeding is several days after the cycle begins. Formation of the corpus luteum follows ovulation. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: cycle day counting starts on the first day of bleeding.",
-              "crossRef": "📖 SDL 2 Obj 2 — follicular growth and ovulation within the cycle",
+              "crossRef": "📎 SDL 2 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "The day of ovulation is midcycle, around day 14 in a 28-day cycle.",
+                "A": "The day of ovulation occurs later in the cycle.",
                 "B": "The peak of the LH surge occurs just before ovulation, not at the start of the cycle.",
                 "C": "The end of menstrual bleeding is several days after the cycle begins.",
                 "E": "Formation of the corpus luteum follows ovulation."
@@ -2593,14 +2593,14 @@ window.QUIZ_DATA = {
                 "E": "The luteinized postovulatory follicle"
               },
               "correct": "E",
-              "explanation": "Progesterone secreted in large quantities by the corpus luteum, the luteinized postovulatory follicle, elevates basal body temperature throughout the luteal phase. The dominant follicle secretes estradiol, which does not produce the temperature rise. The corpus albicans is a fibrous scar and does not secrete progesterone. The anterior pituitary secretes LH and FSH, not the thermogenic steroid. The adrenal cortex is not the source of the luteal temperature rise. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: progesterone made by the corpus luteum elevates body temperature (First Aid 2025, p.648). COMLEX: the postovulatory temperature rise comes from the structure that forms from the ruptured follicle.",
-              "crossRef": "📖 SDL 4 Obj 1 — normal menstrual parameters",
+              "explanation": "The luteinized postovulatory follicle secretes the hormone that elevates basal body temperature. The dominant follicle secretes estradiol, which does not produce the temperature rise. The corpus albicans is a fibrous scar and does not secrete progesterone. The anterior pituitary secretes LH and FSH, not the hormone that elevates basal body temperature. The adrenal cortex is not the source of the luteal temperature rise. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: the luteinized postovulatory follicle secretes the hormone that elevates basal body temperature.",
+              "crossRef": "📎 SDL 4 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "The dominant follicle secretes estradiol, which does not produce the temperature rise.",
                 "B": "The corpus albicans is a fibrous scar and does not secrete progesterone.",
-                "C": "The anterior pituitary secretes LH and FSH, not the thermogenic steroid.",
+                "C": "The anterior pituitary secretes LH and FSH, not the hormone that elevates basal body temperature.",
                 "D": "The adrenal cortex is not the source of the luteal temperature rise."
               }
             },
@@ -2609,24 +2609,24 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Apply basal body temperature changes during the menstrual cycle to fertility tracking, ovulation, and luteal phase physiology.",
               "batch": 2,
-              "stem": "A 26-year-old woman has been charting basal body temperature for 3 months while trying to conceive. This cycle, her temperature rose on cycle day 16 and remained elevated for 12 days. She asks what property of the luteal hormone produces this rise. Her physician explains how the hormone acts on body temperature. Which action of the luteal hormone produces the rise in basal body temperature?",
+              "stem": "A 26-year-old woman has been charting basal body temperature for 3 months while trying to conceive. This cycle, her temperature rose on cycle day 16 and remained elevated for 12 days. She asks what property of the hormone involved produces this rise. Her physician explains how the hormone acts on body temperature. Which action produces the rise in basal body temperature?",
               "choices": {
-                "A": "A mild hypothermic action",
+                "A": "A mild reduction in heat production",
                 "B": "A mild heat-producing effect",
-                "C": "A direct stimulation of sweating",
-                "D": "A suppression of thyroid hormone release",
-                "E": "A peripheral vasodilation that lowers core temperature"
+                "C": "A decrease in thyroid hormone release",
+                "D": "A decrease in peripheral vascular tone",
+                "E": "A decrease in respiratory rate"
               },
               "correct": "B",
-              "explanation": "Progesterone from the corpus luteum has a mild heat-producing effect that raises basal body temperature throughout the luteal phase. A mild hypothermic action would lower rather than raise temperature. Direct stimulation of sweating would dissipate heat rather than raise basal temperature. Suppression of thyroid hormone release is not the mechanism of the luteal temperature rise. Peripheral vasodilation that lowers core temperature is not the action that raises basal body temperature. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: the luteal hormone has a mild heat-producing effect, which is why morning temperature rises in the second half of the cycle.",
-              "crossRef": "📖 SDL 4 Obj 1 — normal menstrual parameters",
+              "explanation": "A mild heat-producing effect raises basal body temperature. A mild reduction in heat production is not the action that raises basal body temperature. A decrease in thyroid hormone release is not the action that raises basal body temperature. A decrease in peripheral vascular tone is not the action that raises basal body temperature. A decrease in respiratory rate is not the action that raises basal body temperature. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: a mild heat-producing effect raises basal body temperature.",
+              "crossRef": "📎 SDL 4 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "A mild hypothermic action would lower rather than raise temperature.",
-                "C": "Direct stimulation of sweating would dissipate heat rather than raise basal temperature.",
-                "D": "Suppression of thyroid hormone release is not the mechanism of the luteal temperature rise.",
-                "E": "Peripheral vasodilation that lowers core temperature is not the action that raises basal body temperature."
+                "A": "A mild reduction in heat production is not the action that raises basal body temperature.",
+                "C": "A decrease in thyroid hormone release is not the action that raises basal body temperature.",
+                "D": "A decrease in peripheral vascular tone is not the action that raises basal body temperature.",
+                "E": "A decrease in respiratory rate is not the action that raises basal body temperature."
               }
             },
             {
@@ -2643,12 +2643,12 @@ window.QUIZ_DATA = {
                 "E": "Estimating the thickness of the endometrium"
               },
               "correct": "D",
-              "explanation": "Tracking basal body temperature shows when ovulation tends to occur from month to month, which is the physiological basis of the rhythm method. Predicting ovulation several days before it occurs is not possible from the temperature rise, which follows ovulation. Measuring the size of the dominant follicle requires ultrasound, not temperature charting. Detecting the day of implantation is not a use of basal body temperature. Estimating the thickness of the endometrium requires imaging, not a temperature chart. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
+              "explanation": "Tracking basal body temperature shows when ovulation tends to occur from month to month, which is the physiological basis of the rhythm method. Predicting ovulation several days before it occurs is not the use of temperature charting that underlies the rhythm method, because the charts show when ovulation tends to occur across cycles. Measuring the size of the dominant follicle requires ultrasound, not temperature charting. Detecting the day of implantation is not a use of basal body temperature. Estimating the thickness of the endometrium requires imaging, not a temperature chart. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: comparing temperature charts over several cycles shows when ovulation tends to occur, which is how the rhythm method is timed.",
-              "crossRef": "📖 SDL 4 Obj 1 — normal menstrual parameters",
+              "crossRef": "📎 SDL 4 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Predicting ovulation several days before it occurs is not possible from the temperature rise, which follows ovulation.",
+                "A": "Predicting ovulation several days before it occurs is not the use of temperature charting that underlies the rhythm method, because the charts show when ovulation tends to occur across cycles.",
                 "B": "Measuring the size of the dominant follicle requires ultrasound, not temperature charting.",
                 "C": "Detecting the day of implantation is not a use of basal body temperature.",
                 "E": "Estimating the thickness of the endometrium requires imaging, not a temperature chart."
@@ -2670,7 +2670,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "After the midcycle LH surge, granulosa-cell LH receptors become downregulated, and follicular estrogen synthesis falls. Loss of FSH receptors on theca interna cells is not the change described, because theca cells respond to LH. Depletion of cholesterol stores in the corpus albicans occurs after luteal regression, not right after the surge. Blockade of aromatase by rising inhibin is not the mechanism of the post-surge estrogen drop. Exhaustion of androgen production by granulosa cells is not the mechanism, because theca cells supply the androgens. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: after the midcycle surge, the granulosa cells become less responsive to LH, and follicular estrogen output falls.",
-              "crossRef": "📖 SDL 2 Obj 5 — feedback regulation of FSH and LH across the cycle",
+              "crossRef": "📎 SDL 2 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Loss of FSH receptors on theca interna cells is not the change described, because theca cells respond to LH.",
@@ -2684,7 +2684,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Correlate ovarian follicular development with hormonal changes during the follicular phase, ovulation, luteal phase, and menses during the menstrual cycle.",
               "batch": 2,
-              "stem": "A 33-year-old woman had ovulation confirmed by ultrasound on cycle day 14. She did not conceive, and she asks what happens to the corpus luteum late in the cycle. On cycle day 26 her progesterone has fallen, and bleeding begins soon afterward. Imaging shows the luteal structure shrinking. About how long after ovulation does the corpus luteum involute if pregnancy does not occur?",
+              "stem": "A 33-year-old woman had ovulation confirmed by ultrasound on cycle day 14. She did not conceive, and she asks what happens to the corpus luteum late in the cycle. At that point her progesterone has fallen, and bleeding begins soon afterward. Imaging shows the luteal structure shrinking. About how long after ovulation does the corpus luteum involute if pregnancy does not occur?",
               "choices": {
                 "A": "About 2 to 3 days",
                 "B": "About 5 to 6 days",
@@ -2695,7 +2695,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Without fertilization and implantation, the corpus luteum loses its secretory function and involutes about 10 to 12 days after ovulation. An interval of about 2 to 3 days is much shorter than the luteal lifespan. An interval of about 5 to 6 days is still shorter than the stated interval. An interval of about 18 to 20 days is longer than the luteal phase. An interval of about 24 to 28 days would extend beyond the next menses. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: without pregnancy, the corpus luteum lasts less than 2 weeks after ovulation and then regresses.",
-              "crossRef": "📖 SDL 2 Obj 5 — feedback regulation of FSH and LH across the cycle",
+              "crossRef": "📎 SDL 2 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "An interval of about 2 to 3 days is much shorter than the luteal lifespan.",
@@ -2720,7 +2720,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "The corpus luteum reaches about 1.5 cm by days 7 to 8 after ovulation and secretes large amounts of progesterone and estrogen. A size of about 0.2 cm is far smaller than the peak size described. A size of about 0.5 cm is still well below the peak size. A size of about 4 cm is larger than the peak size described. A size of about 8 cm is far larger than the peak size. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the yellow luteal structure reaches its greatest size about a week after ovulation.",
-              "crossRef": "📖 SDL 2 Obj 5 — feedback regulation of FSH and LH across the cycle",
+              "crossRef": "📎 SDL 2 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "A size of about 0.2 cm is far smaller than the peak size described.",
@@ -2743,15 +2743,15 @@ window.QUIZ_DATA = {
                 "E": "Contraction of granulosa cell smooth muscle"
               },
               "correct": "B",
-              "explanation": "Follicle rupture is driven in part by fluid gain from plasma transudation into the follicle, which raises pressure. Falling follicular fluid volume would lower pressure and would not promote rupture. The follicular stigma is the avascular site where rupture occurs, and it does not close. Thickening of the zona pellucida is not a mechanism of follicular rupture. Granulosa cells are not the smooth muscle layer; prostaglandins contract smooth muscle in the theca externa. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
+              "explanation": "Follicle rupture is driven in part by fluid gain from plasma transudation into the follicle, which raises pressure. Falling follicular fluid volume would lower pressure and would not promote rupture. The follicular stigma is the avascular site where rupture occurs, and it does not close. Thickening of the zona pellucida is not a mechanism of follicular rupture. Granulosa cells are not the smooth muscle layer involved in follicular rupture. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: fluid builds up inside the follicle before it bursts at the stigma.",
-              "crossRef": "📖 SDL 2 Obj 5 — estradiol feedback across the follicular phase, midcycle surge, and luteal phase",
+              "crossRef": "📎 SDL 2 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Falling follicular fluid volume would lower pressure and would not promote rupture.",
                 "C": "The follicular stigma is the avascular site where rupture occurs, and it does not close.",
                 "D": "Thickening of the zona pellucida is not a mechanism of follicular rupture.",
-                "E": "Granulosa cells are not the smooth muscle layer; prostaglandins contract smooth muscle in the theca externa."
+                "E": "Granulosa cells are not the smooth muscle layer involved in follicular rupture."
               }
             },
             {
@@ -2759,24 +2759,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the physiologic mechanisms responsible for the midcycle LH surge and ovulation, and the accompanying cervical changes.",
               "batch": 2,
-              "stem": "A 27-year-old woman is undergoing ovulation induction before intrauterine insemination. Ultrasound shows a mature dominant follicle on cycle day 13, and her LH surge begins that evening. She asks which change helps free the oocyte from the follicular wall before rupture. Her physician reviews the coordinated events that release the oocyte. Which change loosens the oocyte for release at ovulation?",
+              "stem": "A 27-year-old woman is undergoing ovulation induction before intrauterine insemination. Ultrasound shows a mature dominant follicle on cycle day 13, and her LH surge begins that evening. She asks which change helps free the oocyte from the follicular wall before rupture. Her physician reviews the coordinated events that release the oocyte. Which change helps free the oocyte before its release at ovulation?",
               "choices": {
                 "A": "Collagen deposition binding the oocyte to the follicular wall",
                 "B": "Resorption of antral follicular fluid before rupture",
                 "C": "Thickening of the follicular wall at the stigma",
-                "D": "Glycosaminoglycan deposition loosening the oocyte",
-                "E": "Relaxation of smooth muscle fibers in the theca externa"
+                "D": "Glycosaminoglycan deposition around the oocyte",
+                "E": "Relaxation of smooth muscle fibers around the follicle"
               },
               "correct": "D",
-              "explanation": "Hormonally directed glycosaminoglycan deposition between the oocyte-cumulus complex and the stratum granulosum loosens the oocyte for release. Collagen deposition binding the oocyte to the follicular wall is not the change that loosens the oocyte. Resorption of antral follicular fluid before rupture would lower follicular pressure rather than loosen the oocyte. Thickening of the follicular wall at the stigma would oppose rupture where the follicle breaks. Relaxation of smooth muscle fibers in the theca externa is the opposite of the prostaglandin-triggered contraction that helps expel the oocyte. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
+              "explanation": "Hormonally directed glycosaminoglycan deposition between the oocyte-cumulus complex and the stratum granulosum loosens the oocyte for release. Collagen deposition binding the oocyte to the follicular wall is not the change that loosens the oocyte. Resorption of antral follicular fluid before rupture is not the change that loosens the oocyte. Thickening of the follicular wall at the stigma would oppose rupture where the follicle breaks. Relaxation of smooth muscle fibers around the follicle is not the change that loosens the oocyte. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: before the follicle ruptures, glycosaminoglycans deposited around the oocyte and its surrounding cells help free it for release.",
-              "crossRef": "📖 SDL 2 Obj 6 — estrogen and progesterone effects on cervical mucus",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Collagen deposition binding the oocyte to the follicular wall is not the change that loosens the oocyte.",
-                "B": "Resorption of antral follicular fluid before rupture would lower follicular pressure rather than loosen the oocyte.",
+                "B": "Resorption of antral follicular fluid before rupture is not the change that loosens the oocyte.",
                 "C": "Thickening of the follicular wall at the stigma would oppose rupture where the follicle breaks.",
-                "E": "Relaxation of smooth muscle fibers in the theca externa is the opposite of the prostaglandin-triggered contraction that helps expel the oocyte."
+                "E": "Relaxation of smooth muscle fibers around the follicle is not the change that loosens the oocyte."
               }
             },
             {
@@ -2793,14 +2793,14 @@ window.QUIZ_DATA = {
                 "E": "It forms channels along the canal"
               },
               "correct": "A",
-              "explanation": "After ovulation, high progesterone lowers mucus volume and makes it thick, viscous, and nonelastic, so it becomes thick and blocks sperm. Thin mucus that guides sperm is the estrogen pattern of the follicular phase. Copious, elastic mucus is also an estrogen effect. A ferning pattern appears when estrogen-type mucus dries on a slide. Channels along the cervical canal are formed by the aligned strands of estrogen-type mucus. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
+              "explanation": "After ovulation, high progesterone lowers mucus volume and makes it thick, viscous, and nonelastic, so it becomes thick and blocks sperm. Thin mucus that guides sperm is not the change produced by progesterone. Copious, elastic mucus is also an estrogen effect. A ferning pattern is not the change produced by progesterone. Channels along the cervical canal are formed by the aligned strands of estrogen-type mucus. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 4).",
               "boardPrep": "Step 1: progesterone produces thick cervical mucus that inhibits sperm entry into the uterus (First Aid 2025, p.648). COMLEX: after ovulation, the luteal hormone turns cervical mucus into a plug that blocks sperm.",
-              "crossRef": "📖 SDL 2 Obj 6 — estrogen and progesterone effects on cervical mucus",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "B": "Thin mucus that guides sperm is the estrogen pattern of the follicular phase.",
+                "B": "Thin mucus that guides sperm is not the change produced by progesterone.",
                 "C": "Copious, elastic mucus is also an estrogen effect.",
-                "D": "A ferning pattern appears when estrogen-type mucus dries on a slide.",
+                "D": "A ferning pattern is not the change produced by progesterone.",
                 "E": "Channels along the cervical canal are formed by the aligned strands of estrogen-type mucus."
               }
             },
@@ -2820,7 +2820,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "In the late secretory phase, the stroma becomes edematous and stromal cells undergo predecidualization, with hypertrophy and increased cytoplasmic eosinophilia, preparing the endometrium for blastocyst implantation. Spindle-cell stroma with scant cytoplasm is the proliferating stroma of the preovulatory phase. Stromal breakdown with ischemic necrosis occurs during menstrual shedding. Decidual necrosis after progesterone withdrawal is not the change that prepares the lining for implantation. Compact stroma with sparse ground substance does not match the edematous late secretory stroma. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: late in the luteal phase the stroma swells and its cells enlarge, readying the lining for an implanting blastocyst.",
-              "crossRef": "📖 SDL 4 Obj 3 — endometrial histology in the proliferative, secretory, and menstrual phases",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Spindle-cell stroma with scant cytoplasm is the proliferating stroma of the preovulatory phase.",
@@ -2834,7 +2834,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Integrate ovarian changes, hormone fluctuations, and endometrial changes (proliferative, secretory, and menstrual) across the menstrual cycle to determine cycle phase and timing.",
               "batch": 2,
-              "stem": "A 32-year-old woman undergoes endometrial sampling on cycle day 24. She has regular 28-day cycles and ovulated on cycle day 14. The biopsy shows tortuous, serrated glands secreting nutrient-rich fluid, coiled spiral arteries, and edematous stroma. She asks which phase this pattern represents. Which cycle phase does this biopsy represent?",
+              "stem": "A 32-year-old woman undergoes endometrial sampling on cycle day 24. She has regular cycles. The biopsy shows tortuous, serrated glands secreting nutrient-rich fluid, coiled spiral arteries, and edematous stroma. She asks which phase this pattern represents. Which cycle phase does this biopsy represent?",
               "choices": {
                 "A": "The preovulatory phase of endometrial rebuilding",
                 "B": "The shedding phase at cycle onset",
@@ -2843,15 +2843,15 @@ window.QUIZ_DATA = {
                 "E": "The unopposed-estrogen pattern"
               },
               "correct": "C",
-              "explanation": "The postovulatory glandular phase, the secretory phase, shows tortuous and serrated glands secreting nutrient-rich uterine milk by week 4, while spiral arteries become highly coiled and the stroma becomes edematous. The proliferative phase shows straight tubular glands without secretory vacuoles. The shedding phase at cycle onset shows ischemic breakdown and shedding. The early recruitment phase of the ovary is an ovarian event at the start of the cycle, not this endometrial pattern. The unopposed-estrogen pattern remains proliferative because progesterone is absent. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
+              "explanation": "The postovulatory glandular phase, the secretory phase, shows tortuous and serrated glands secreting nutrient-rich uterine milk by week 4, while spiral arteries become highly coiled and the stroma becomes edematous. The preovulatory phase of endometrial rebuilding is not the phase this biopsy represents. The shedding phase at cycle onset is not the phase this biopsy represents. The early recruitment phase of the ovary is an ovarian event at the start of the cycle, not this endometrial pattern. The unopposed-estrogen pattern is not the biopsy pattern shown here. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
               "boardPrep": "Step 1: the secretory phase, stimulated by progesterone, shows tortuous, dilated endometrial glands (First Aid 2025, p.650). COMLEX: sawtooth glands and coiled arteries after ovulation mark the lining prepared for implantation.",
-              "crossRef": "📖 SDL 4 Obj 3 — endometrial histology in the proliferative, secretory, and menstrual phases",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "The early recruitment phase of the ovary is an ovarian event at the start of the cycle, not this endometrial pattern.",
-                "B": "The shedding phase at cycle onset shows ischemic breakdown and shedding.",
-                "D": "The proliferative phase shows straight tubular glands without secretory vacuoles.",
-                "E": "The unopposed-estrogen pattern remains proliferative because progesterone is absent."
+                "A": "The preovulatory phase of endometrial rebuilding is not the phase this biopsy represents.",
+                "B": "The shedding phase at cycle onset is not the phase this biopsy represents.",
+                "D": "The early recruitment phase of the ovary is an ovarian event at the start of the cycle, not this endometrial pattern.",
+                "E": "The unopposed-estrogen pattern is not the biopsy pattern shown here."
               }
             },
             {
@@ -2859,7 +2859,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Integrate ovarian changes, hormone fluctuations, and endometrial changes (proliferative, secretory, and menstrual) across the menstrual cycle to determine cycle phase and timing.",
               "batch": 2,
-              "stem": "A 19-year-old woman has regular 28-day cycles and is having endometrial thickness measured before fertility treatment. Ultrasound on cycle day 14, just before ovulation, shows a trilaminar endometrium. Her serum estradiol is near its preovulatory peak. She asks how thick the endometrium typically is at this point. Which endometrial thickness is typically reached by ovulation?",
+              "stem": "A 19-year-old woman has regular cycles and is having endometrial thickness measured before fertility treatment. Ultrasound just before ovulation shows a trilaminar endometrium. Her serum estradiol is near its preovulatory peak. She asks how thick the endometrium typically is at this point. Which endometrial thickness is typically reached by ovulation?",
               "choices": {
                 "A": "A thickness of 1 mm",
                 "B": "A thickness of 8 to 10 mm",
@@ -2870,7 +2870,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "During the proliferative phase, re-epithelialization completes and the endometrium thickens to 3 to 5 mm by ovulation. A thickness of 1 mm is about the thickness of the stratum basale left after menses. A thickness of 8 to 10 mm exceeds the thickness reached by ovulation. A thickness of 12 to 14 mm is far above the thickness reached by ovulation. A thickness of 15 to 18 mm is far above the thickness reached by ovulation. Sources: OB/GYN Exam 1 SDL 3 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: by the time of ovulation, the rebuilt lining is only a few millimeters thick.",
-              "crossRef": "📖 SDL 4 Obj 3 — endometrial histology in the proliferative, secretory, and menstrual phases",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "A thickness of 1 mm is about the thickness of the stratum basale left after menses.",
@@ -2899,9 +2899,9 @@ window.QUIZ_DATA = {
                 "E": "A flow lasting twenty to twenty-four days"
               },
               "correct": "D",
-              "explanation": "The usual length of normal menstrual flow is 3 to 5 days, and the upper limit still considered normal is 8 days. A flow lasting one to two days is shorter than the typical normal duration. A flow lasting nine to twelve days exceeds the upper normal limit of 8 days. A flow lasting fourteen to sixteen days is far longer than normal menstrual flow. A flow lasting twenty to twenty-four days is far longer than normal menstrual flow. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: abnormal uterine bleeding is a deviation from normal menstrual volume, duration, frequency, or regularity (First Aid 2025, p.651). COMLEX: normal periods last a few days, and bleeding beyond about 8 days is prolonged.",
-              "crossRef": "📎 SDL 3 → Obj 1 — normal menstrual cycle duration and range",
+              "explanation": "The usual length of normal menstrual flow is 3 to 5 days. A flow lasting one to two days is shorter than the typical normal duration. A flow lasting nine to twelve days exceeds the upper normal limit of 8 days. A flow lasting fourteen to sixteen days is far longer than normal menstrual flow. A flow lasting twenty to twenty-four days is far longer than normal menstrual flow. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: abnormal uterine bleeding is a deviation from normal menstrual volume, duration, frequency, or regularity (First Aid 2025, p.651). COMLEX: normal periods last a few days.",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "A flow lasting one to two days is shorter than the typical normal duration.",
@@ -2924,14 +2924,14 @@ window.QUIZ_DATA = {
                 "E": "Loss exceeding one hundred fifty milliliters"
               },
               "correct": "A",
-              "explanation": "Heavy menstrual bleeding is excessive menstrual flow of more than 80 mL per menses, occurring at regular intervals, although current FIGO usage defines it clinically by interference with quality of life. Loss exceeding twenty milliliters is below the average normal blood loss. Loss exceeding thirty-five milliliters is at the lower end of average normal blood loss. Loss exceeding fifty milliliters is within the average normal range of 35 to 50 mL. Loss exceeding one hundred fifty milliliters is well above the level used to define heavy bleeding. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
+              "explanation": "Heavy menstrual bleeding is excessive menstrual flow of more than 80 mL per menses, occurring at regular intervals, although current FIGO usage defines it clinically by interference with quality of life. Loss exceeding twenty milliliters is below the average normal blood loss. Loss exceeding thirty-five milliliters is at the lower end of average normal blood loss. Loss exceeding fifty milliliters is above the average 35–50 mL but still below the 80 mL threshold for heavy bleeding. Loss exceeding one hundred fifty milliliters is well above the level used to define heavy bleeding. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: average menstrual blood loss is about 35 to 50 mL, and loss above 80 mL is heavy.",
-              "crossRef": "📎 SDL 3 → Obj 1 — normal menstrual cycle duration and range",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "B": "Loss exceeding twenty milliliters is below the average normal blood loss.",
                 "C": "Loss exceeding thirty-five milliliters is at the lower end of average normal blood loss.",
-                "D": "Loss exceeding fifty milliliters is within the average normal range of 35 to 50 mL.",
+                "D": "Loss exceeding fifty milliliters is above the average 35–50 mL but still below the 80 mL threshold for heavy bleeding.",
                 "E": "Loss exceeding one hundred fifty milliliters is well above the level used to define heavy bleeding."
               }
             },
@@ -2949,15 +2949,15 @@ window.QUIZ_DATA = {
                 "E": "A gap between periods longer than 38 days"
               },
               "correct": "E",
-              "explanation": "Infrequent uterine bleeding, formerly called oligomenorrhea, is a menstrual interval of more than 38 days. A gap between periods shorter than 24 days defines frequent uterine bleeding. A gap of 21 to 27 days is not infrequent; gaps under 24 days are frequent uterine bleeding. A gap between periods of 30 to 38 days stays at or below the threshold and is not defined as longer than 38 days. A gap between periods of exactly 38 days is at the threshold and is not defined as longer than 38 days. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: cycles spaced more than about 38 days apart are infrequent, while cycles closer than about 24 days are frequent.",
-              "crossRef": "📎 SDL 3 → Obj 1 — normal menstrual cycle duration and range",
+              "explanation": "Infrequent uterine bleeding, formerly called oligomenorrhea, is a menstrual interval of more than 38 days. A gap between periods shorter than 24 days is not longer than 38 days. A gap of 21 to 27 days is not infrequent. A gap of 30 to 38 days stays at or below the threshold and is not longer than 38 days. A gap of exactly 38 days is at the threshold and is not longer than 38 days. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: cycles spaced more than about 38 days apart are infrequent.",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": false,
               "whyNot": {
-                "A": "A gap between periods shorter than 24 days defines frequent uterine bleeding.",
-                "B": "A gap between periods of 30 to 38 days stays at or below the threshold and is not defined as longer than 38 days.",
-                "C": "A gap between periods of exactly 38 days is at the threshold and is not defined as longer than 38 days.",
-                "D": "A gap of 21 to 27 days is not infrequent; gaps under 24 days are frequent uterine bleeding."
+                "A": "A gap between periods shorter than 24 days is not longer than 38 days.",
+                "B": "A gap of 21 to 27 days is not infrequent.",
+                "C": "A gap of 30 to 38 days stays at or below the threshold and is not longer than 38 days.",
+                "D": "A gap of exactly 38 days is at the threshold and is not longer than 38 days."
               }
             },
             {
@@ -2976,7 +2976,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Submucosal leiomyomas bulge into the uterine cavity and thin the endometrium over them, and they are most likely to cause heavy menstrual bleeding. A fibroid lying within the myometrial wall is intramural and less likely to cause abnormal uterine bleeding. A fibroid projecting from the outer uterine surface is subserosal and less likely to cause abnormal uterine bleeding. A stalked fibroid outside the uterine wall is pedunculated subserosal and less likely to cause abnormal uterine bleeding. A fibroid arising on the cervical serosa is not the location most associated with heavy menstrual bleeding. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
               "boardPrep": "Step 1: leiomyomas are subclassified by location as submucosal, intramural, or subserosal, and can cause abnormal uterine bleeding (First Aid 2025, p.666). COMLEX: the fibroid that bulges into the cavity is the one most tied to heavy bleeding.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
+              "crossRef": "📎 SDL 6 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "A fibroid lying within the myometrial wall is intramural and less likely to cause abnormal uterine bleeding.",
@@ -3000,8 +3000,8 @@ window.QUIZ_DATA = {
               },
               "correct": "A",
               "explanation": "Among systemic disorders of hemostasis causing heavy menstrual bleeding, von Willebrand disease is the most common, followed by disorders of platelet function, low platelet counts, and clotting factor deficiencies. Inherited deficiency of coagulation factor VIII is hemophilia A, which is rare in females. Inherited deficiency of coagulation factor VII is an uncommon clotting factor deficiency. Inherited deficiency of the anticoagulant antithrombin causes thrombosis rather than bleeding. Inherited deficiency of the anticoagulant protein C causes thrombosis rather than bleeding. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: an adolescent with heavy periods since menarche and easy bruising should be screened for von Willebrand disease.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
+              "boardPrep": "COMLEX: von Willebrand disease is the most common coagulopathy behind heavy menstrual bleeding.",
+              "crossRef": "📎 SDL 6 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "Inherited deficiency of coagulation factor VIII is hemophilia A, which is rare in females.",
@@ -3024,12 +3024,12 @@ window.QUIZ_DATA = {
                 "E": "Progestin contraceptive pills without estrogen"
               },
               "correct": "B",
-              "explanation": "A 3 to 6 month course of GnRH agonists shrinks fibroids and, together with iron supplementation, corrects anemia before myomectomy or hysterectomy. Tamoxifen therapy for estrogen-sensitive breast cancer has weak pro-estrogenic effects and is associated with endometrial polyps rather than fibroid shrinkage. Estrogen replacement therapy after menopause does not shrink estrogen-sensitive fibroids. Combined estrogen and progestin contraceptive pills are not the preoperative fibroid-shrinking treatment described. Progestin contraceptive pills without estrogen are not the preoperative fibroid-shrinking treatment described. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
+              "explanation": "A 3 to 6 month course of GnRH agonists shrinks fibroids and, together with iron supplementation, corrects anemia before myomectomy or hysterectomy. Tamoxifen therapy for estrogen-sensitive breast cancer is not the treatment used to shrink fibroids before myomectomy. Estrogen replacement therapy after menopause does not shrink estrogen-sensitive fibroids. Combined estrogen and progestin contraceptive pills are not the preoperative fibroid-shrinking treatment described. Progestin contraceptive pills without estrogen are not the preoperative fibroid-shrinking treatment described. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
               "boardPrep": "Step 1: GnRH analogs are used for uterine fibroids (First Aid 2025, p.674). COMLEX: a few months of GnRH agonist treatment shrinks fibroids and improves anemia before surgery.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
+              "crossRef": "📎 SDL 6 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Tamoxifen therapy for estrogen-sensitive breast cancer has weak pro-estrogenic effects and is associated with endometrial polyps rather than fibroid shrinkage.",
+                "A": "Tamoxifen therapy for estrogen-sensitive breast cancer is not the treatment used to shrink fibroids before myomectomy.",
                 "C": "Estrogen replacement therapy after menopause does not shrink estrogen-sensitive fibroids.",
                 "D": "Combined estrogen and progestin contraceptive pills are not the preoperative fibroid-shrinking treatment described.",
                 "E": "Progestin contraceptive pills without estrogen are not the preoperative fibroid-shrinking treatment described."
@@ -3049,15 +3049,15 @@ window.QUIZ_DATA = {
                 "E": "Predecidual stromal cells with sparse leukocytes"
               },
               "correct": "C",
-              "explanation": "Soon after ovulation, the defining change is the appearance of glycogen secretory vacuoles located beneath the nuclei of the glandular epithelium. Numerous mitoses in straight tubular glands characterize the proliferative phase. Serrated glands with stromal edema and coiling characterize the late secretory phase. Ischemic necrosis of the functional layer characterizes the menstrual phase. Predecidual stromal cells with sparse leukocytes characterize the late secretory phase. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
+              "explanation": "Soon after ovulation, the defining change is the appearance of glycogen secretory vacuoles located beneath the nuclei of the glandular epithelium. Numerous mitoses in straight tubular glands characterize the proliferative phase. Serrated glands with stromal edema and coiling are not the hallmark of the early secretory phase. Ischemic necrosis of the functional layer is not the hallmark of the early secretory phase. Predecidual stromal cells with sparse leukocytes are not the hallmark of the early secretory phase. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: just after ovulation, glycogen collects at the base of the gland cells, beneath the nuclei.",
-              "crossRef": "📎 SDL 3 → Obj 5 — endometrial changes across the menstrual cycle",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Numerous mitoses in straight tubular glands characterize the proliferative phase.",
-                "B": "Serrated glands with stromal edema and coiling characterize the late secretory phase.",
-                "D": "Ischemic necrosis of the functional layer characterizes the menstrual phase.",
-                "E": "Predecidual stromal cells with sparse leukocytes characterize the late secretory phase."
+                "B": "Serrated glands with stromal edema and coiling are not the hallmark of the early secretory phase.",
+                "D": "Ischemic necrosis of the functional layer is not the hallmark of the early secretory phase.",
+                "E": "Predecidual stromal cells with sparse leukocytes are not the hallmark of the early secretory phase."
               }
             },
             {
@@ -3075,8 +3075,8 @@ window.QUIZ_DATA = {
               },
               "correct": "B",
               "explanation": "The permanent stratum basale is supplied by straight arteries, while the hormone-responsive stratum functionale is supplied by coiled spiral arteries. Coiled spiral arteries of the functional layer supply the stratum functionale and constrict at menses. Radial arteries within the ovarian stroma are not the supply of the endometrial basale. Arcuate veins draining the uterine wall do not supply the basale. Capillaries of the endocervical mucosa supply the cervix, not the endometrial basale. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: the basal layer that survives menses is fed by straight arteries, while the layer that sheds is fed by coiled arteries.",
-              "crossRef": "📎 SDL 3 → Obj 5 — endometrial changes across the menstrual cycle",
+              "boardPrep": "COMLEX: the permanent basal layer is fed by straight arteries.",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Coiled spiral arteries of the functional layer supply the stratum functionale and constrict at menses.",
@@ -3099,15 +3099,15 @@ window.QUIZ_DATA = {
                 "E": "Fragmented glands with stromal hemorrhage"
               },
               "correct": "D",
-              "explanation": "Late in the cycle, the glands become markedly tortuous and take on a serrated sawtooth contour as secretions are exhausted and the glands shrink. Straight tubular glands lined by mitotic columnar cells characterize the proliferative phase. Coiled glands with basal glycogen secretory vacuoles characterize the early secretory phase. Thin inactive glands with scant surrounding stroma are a postmenopausal finding. Fragmented glands with stromal hemorrhage characterize the menstrual phase. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
+              "explanation": "Late in the cycle, the glands become markedly tortuous and take on a serrated sawtooth contour as secretions are exhausted and the glands shrink. Straight tubular glands lined by mitotic columnar cells characterize the proliferative phase. Coiled glands with basal glycogen secretory vacuoles are not the glandular appearance of the late secretory phase. Thin inactive glands with scant surrounding stroma are a postmenopausal finding. Fragmented glands with stromal hemorrhage are not the glandular appearance of the late secretory phase. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the secretory phase shows tortuous, dilated endometrial glands (First Aid 2025, p.650). COMLEX: late in the cycle the glands look sawtoothed as they exhaust their secretions.",
-              "crossRef": "📎 SDL 3 → Obj 5 — endometrial changes across the menstrual cycle",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Straight tubular glands lined by mitotic columnar cells characterize the proliferative phase.",
-                "B": "Coiled glands with basal glycogen secretory vacuoles characterize the early secretory phase.",
+                "B": "Coiled glands with basal glycogen secretory vacuoles are not the glandular appearance of the late secretory phase.",
                 "C": "Thin inactive glands with scant surrounding stroma are a postmenopausal finding.",
-                "E": "Fragmented glands with stromal hemorrhage characterize the menstrual phase."
+                "E": "Fragmented glands with stromal hemorrhage are not the glandular appearance of the late secretory phase."
               }
             },
             {
@@ -3124,15 +3124,15 @@ window.QUIZ_DATA = {
                 "E": "Malignant change in the uterine lining"
               },
               "correct": "A",
-              "explanation": "In prepuberty, the primary cause of abnormal uterine bleeding is precocious puberty of hypothalamic, pituitary, or ovarian origin. Thin fragile lining after loss of estrogen is a postmenopausal cause. Pregnancy loss or trophoblastic disease are causes in reproductive-age women. Cycles without ovulation soon after menarche are a primary cause in adolescence. Malignant change in the uterine lining is a cause in perimenopausal and postmenopausal women. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
+              "explanation": "In prepuberty, the primary cause of abnormal uterine bleeding is precocious puberty of hypothalamic, pituitary, or ovarian origin. Thin fragile lining after loss of estrogen is not the primary cause in prepubertal girls. Pregnancy loss or trophoblastic disease is not the primary cause in prepubertal girls. Cycles without ovulation soon after menarche are not the primary cause in prepubertal girls. Malignant change in the uterine lining is not the primary cause in prepubertal girls. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: bleeding before puberty points to early sex hormone production from precocious puberty.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen from anovulation and its endometrial effects",
+              "crossRef": "📎 SDL 7 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Thin fragile lining after loss of estrogen is a postmenopausal cause.",
-                "C": "Pregnancy loss or trophoblastic disease are causes in reproductive-age women.",
-                "D": "Cycles without ovulation soon after menarche are a primary cause in adolescence.",
-                "E": "Malignant change in the uterine lining is a cause in perimenopausal and postmenopausal women."
+                "B": "Thin fragile lining after loss of estrogen is not the primary cause in prepubertal girls.",
+                "C": "Pregnancy loss or trophoblastic disease is not the primary cause in prepubertal girls.",
+                "D": "Cycles without ovulation soon after menarche are not the primary cause in prepubertal girls.",
+                "E": "Malignant change in the uterine lining is not the primary cause in prepubertal girls."
               }
             },
             {
@@ -3151,7 +3151,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "In reproductive-age women, pregnancy must be excluded first with hCG testing. Endometrial sampling to exclude carcinoma evaluates hyperplasia or carcinoma but is not the first test. Pelvic magnetic resonance imaging for adenomyosis can assess a structural lesion but is not the first test. Coagulation studies for a bleeding disorder are not the first test in reproductive-age bleeding. Thyroid testing for ovulatory dysfunction is not the first test. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: in a woman of reproductive age with abnormal bleeding, rule out pregnancy before looking for other causes.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen from anovulation and its endometrial effects",
+              "crossRef": "📎 SDL 5 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Endometrial sampling to exclude carcinoma evaluates hyperplasia or carcinoma but is not the first test.",
@@ -3174,15 +3174,15 @@ window.QUIZ_DATA = {
                 "E": "Thinning of the lining after estrogen loss"
               },
               "correct": "E",
-              "explanation": "In postmenopause, loss of ovarian estrogen causes an atrophic endometrium that is prone to bleeding, although postmenopausal bleeding must prompt evaluation to rule out hyperplasia or carcinoma. Premature sex hormone production in childhood is a prepubertal cause. Anovulation from an immature hypothalamic axis causes bleeding in adolescents. Gestational trophoblastic disease or miscarriage occurs in reproductive-age women. Early maturation of the hypothalamic axis causes bleeding before puberty. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
-              "boardPrep": "COMLEX: after menopause the lining is thin and fragile from loss of estrogen, but bleeding still requires evaluation for cancer.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen from anovulation and its endometrial effects",
+              "explanation": "In postmenopause, loss of ovarian estrogen causes an atrophic endometrium that is prone to bleeding, although bleeding at this age still needs clinical evaluation. Premature sex hormone production in childhood is not a postmenopausal endometrial change. Anovulation from an immature hypothalamic axis is not a postmenopausal endometrial change. Gestational trophoblastic disease or miscarriage is not a postmenopausal endometrial change. Early maturation of the hypothalamic axis is not a postmenopausal endometrial change. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: after menopause the lining is thin and fragile from loss of estrogen.",
+              "crossRef": "📎 SDL 5 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Premature sex hormone production in childhood is a prepubertal cause.",
-                "B": "Anovulation from an immature hypothalamic axis causes bleeding in adolescents.",
-                "C": "Gestational trophoblastic disease or miscarriage occurs in reproductive-age women.",
-                "D": "Early maturation of the hypothalamic axis causes bleeding before puberty."
+                "A": "Premature sex hormone production in childhood is not a postmenopausal endometrial change.",
+                "B": "Anovulation from an immature hypothalamic axis is not a postmenopausal endometrial change.",
+                "C": "Gestational trophoblastic disease or miscarriage is not a postmenopausal endometrial change.",
+                "D": "Early maturation of the hypothalamic axis is not a postmenopausal endometrial change."
               }
             },
             {
@@ -3199,14 +3199,14 @@ window.QUIZ_DATA = {
                 "E": "Multinucleated giant cells in granulomas"
               },
               "correct": "D",
-              "explanation": "Acute endometritis shows a nonspecific acute inflammatory response of neutrophils chiefly limited to the endometrial stroma. Plasma cells chiefly within the endometrial stroma establish the diagnosis of chronic endometritis. Eosinophils chiefly within the myometrial wall are not the key finding of acute endometritis. Macrophages laden with hemosiderin pigment indicate old hemorrhage in endometriosis. Multinucleated giant cells in granulomas suggest granulomatous inflammation, not acute endometritis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
+              "explanation": "Acute endometritis shows a nonspecific acute inflammatory response of neutrophils chiefly limited to the endometrial stroma. Plasma cells chiefly within the endometrial stroma are not the key finding of acute endometritis. Eosinophils chiefly within the myometrial wall are not the key finding of acute endometritis. Macrophages laden with hemosiderin pigment are not the key finding of acute endometritis. Multinucleated giant cells in granulomas suggest granulomatous inflammation, not acute endometritis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: acute endometrial inflammation is recognized by neutrophils in the stroma.",
-              "crossRef": "📎 SDL 8 → Obj 4 — ascending pelvic infection and its complications",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Plasma cells chiefly within the endometrial stroma establish the diagnosis of chronic endometritis.",
+                "A": "Plasma cells chiefly within the endometrial stroma are not the key finding of acute endometritis.",
                 "B": "Eosinophils chiefly within the myometrial wall are not the key finding of acute endometritis.",
-                "C": "Macrophages laden with hemosiderin pigment indicate old hemorrhage in endometriosis.",
+                "C": "Macrophages laden with hemosiderin pigment are not the key finding of acute endometritis.",
                 "E": "Multinucleated giant cells in granulomas suggest granulomatous inflammation, not acute endometritis."
               }
             },
@@ -3224,12 +3224,12 @@ window.QUIZ_DATA = {
                 "E": "Mast cells in the myometrium"
               },
               "correct": "C",
-              "explanation": "Plasma cells in the endometrial stroma are required for the diagnosis of chronic endometritis, because the late secretory and menstrual endometrium normally contains lymphocytes and a few neutrophils. Neutrophils in the stroma indicate acute inflammation and can be normally present in small numbers. Lymphocytes in the glands are normally present in late secretory and menstrual endometrium. Macrophages in the stroma are not the diagnostic cell for chronic endometritis. Mast cells in the myometrium are not the diagnostic cell for chronic endometritis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
+              "explanation": "Plasma cells in the endometrial stroma are required for the diagnosis of chronic endometritis, because the late secretory and menstrual endometrium normally contains lymphocytes and a few neutrophils. Neutrophils in the stroma can be normally present in small numbers and are not required for this diagnosis. Lymphocytes in the glands are normally present in late secretory and menstrual endometrium. Macrophages in the stroma are not the diagnostic cell for chronic endometritis. Mast cells in the myometrium are not the diagnostic cell for chronic endometritis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: chronic endometritis is diagnosed by finding plasma cells in the endometrial stroma.",
-              "crossRef": "📎 SDL 8 → Obj 4 — ascending pelvic infection and its complications",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Neutrophils in the stroma indicate acute inflammation and can be normally present in small numbers.",
+                "A": "Neutrophils in the stroma can be normally present in small numbers and are not required for this diagnosis.",
                 "B": "Lymphocytes in the glands are normally present in late secretory and menstrual endometrium.",
                 "D": "Macrophages in the stroma are not the diagnostic cell for chronic endometritis.",
                 "E": "Mast cells in the myometrium are not the diagnostic cell for chronic endometritis."
@@ -3249,12 +3249,12 @@ window.QUIZ_DATA = {
                 "E": "Retained tissue of a submucosal uterine fibroid"
               },
               "correct": "B",
-              "explanation": "Acute endometritis most often follows delivery or miscarriage because retained products of conception serve as a nidus for bacterial growth. Retained fragments of an intrauterine contraceptive device are associated with chronic endometritis rather than acute endometritis. Retained cervical mucus at the external cervical os is not a nidus for acute endometritis. Retained fragments of an endometrial polyp in the cavity cause bleeding but are not the nidus for acute endometritis. Retained tissue of a submucosal uterine fibroid is not the nidus for acute endometritis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
+              "explanation": "Retained products of conception serve as a nidus for bacterial growth in acute endometritis. Retained fragments of an intrauterine contraceptive device are not the retained tissue that most often serves as a nidus for acute endometritis. Retained cervical mucus at the external cervical os is not a nidus for acute endometritis. Retained fragments of an endometrial polyp in the cavity cause bleeding but are not the nidus for acute endometritis. Retained tissue of a submucosal uterine fibroid is not the nidus for acute endometritis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
               "boardPrep": "Step 1: endometritis usually occurs after delivery, and necrotic tissue acts as a nidus for infection (First Aid 2025, p.666). COMLEX: leftover placental tissue after delivery or miscarriage is the usual setting for acute endometritis.",
-              "crossRef": "📎 SDL 8 → Obj 4 — ascending pelvic infection and its complications",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Retained fragments of an intrauterine contraceptive device are associated with chronic endometritis rather than acute endometritis.",
+                "A": "Retained fragments of an intrauterine contraceptive device are not the retained tissue that most often serves as a nidus for acute endometritis.",
                 "C": "Retained cervical mucus at the external cervical os is not a nidus for acute endometritis.",
                 "D": "Retained fragments of an endometrial polyp in the cavity cause bleeding but are not the nidus for acute endometritis.",
                 "E": "Retained tissue of a submucosal uterine fibroid is not the nidus for acute endometritis."
@@ -3267,22 +3267,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which site is the most common location of endometriosis?",
               "choices": {
-                "A": "The uterine ligaments, which lie beside the uterus",
-                "B": "The rectovaginal septum, which lies between the vagina and rectum",
-                "C": "The pouch of Douglas, which lies behind the uterus",
-                "D": "The pelvic peritoneum, which lines the pelvic cavity",
-                "E": "The ovaries, involved in about two thirds of cases"
+                "A": "Bowel serosa",
+                "B": "Bladder wall",
+                "C": "Cervical mucosa",
+                "D": "Episiotomy scars",
+                "E": "The ovaries"
               },
               "correct": "E",
-              "explanation": "The ovaries are the most common location of endometriosis, involved in 67% of cases. The uterine ligaments, which lie beside the uterus, are a less common site than the ovaries. The rectovaginal septum, which lies between the vagina and rectum, is a less common site than the ovaries. The pouch of Douglas, which lies behind the uterus, is a less common site than the ovaries. The pelvic peritoneum, which lines the pelvic cavity, is a less common site than the ovaries. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
+              "explanation": "The ovaries are the most common location of endometriosis, involved in 67% of cases. Bowel serosa is a less common site of endometriosis than the ovaries. Bladder wall is a less common site of endometriosis than the ovaries. Cervical mucosa is a less common site of endometriosis than the ovaries. Episiotomy scars are a less common site of endometriosis than the ovaries. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
               "boardPrep": "Step 1: endometriosis typically involves pelvic sites such as the superficial peritoneum and the ovaries (First Aid 2025, p.666). COMLEX: the ovary is the most frequent site of ectopic endometrial tissue.",
-              "crossRef": "📎 SDL 5 → Obj 1 — adenomyosis versus endometriosis",
+              "crossRef": "📎 SDL 5 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "The uterine ligaments, which lie beside the uterus, are a less common site than the ovaries.",
-                "B": "The rectovaginal septum, which lies between the vagina and rectum, is a less common site than the ovaries.",
-                "C": "The pouch of Douglas, which lies behind the uterus, is a less common site than the ovaries.",
-                "D": "The pelvic peritoneum, which lines the pelvic cavity, is a less common site than the ovaries."
+                "A": "Bowel serosa is a less common site of endometriosis than the ovaries.",
+                "B": "Bladder wall is a less common site of endometriosis than the ovaries.",
+                "C": "Cervical mucosa is a less common site of endometriosis than the ovaries.",
+                "D": "Episiotomy scars are a less common site of endometriosis than the ovaries."
               }
             },
             {
@@ -3301,7 +3301,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "The regurgitation theory holds that viable fragments of endometrium pass backward through the tubes at menses and implant on the peritoneal and ovarian surfaces, and it is the most widely accepted mechanism for pelvic disease. Metaplasia of peritoneal mesothelial cells into endometrium is the coelomic metaplasia theory. Spread of endometrial tissue through blood vessels accounts for distant extrapelvic implants. Spread of endometrial tissue through lymphatic channels also accounts for distant extrapelvic implants. Origin from endometrial or marrow-derived stem cells is the stem cell theory. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
               "boardPrep": "Step 1: endometriosis may be due to ectopic implantation via retrograde menses, lymphatics, or blood vessels (First Aid 2025, p.666). COMLEX: menstrual tissue flowing backward through the tubes is the leading explanation for pelvic endometriosis.",
-              "crossRef": "📎 SDL 5 → Obj 1 — adenomyosis versus endometriosis",
+              "crossRef": "📎 SDL 5 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Metaplasia of peritoneal mesothelial cells into endometrium is the coelomic metaplasia theory.",
@@ -3324,14 +3324,14 @@ window.QUIZ_DATA = {
                 "E": "Laminated calcified psammoma bodies"
               },
               "correct": "A",
-              "explanation": "Diagnosing endometriosis requires ectopic endometrial glands and stroma, typically with hemosiderin-laden macrophages and secondary fibrosis as evidence of earlier bleeding. Plasma cells scattered through the ectopic stroma indicate chronic inflammation rather than endometriosis. Neutrophils scattered through the ectopic stroma indicate acute inflammation. Caseating granulomas with central necrosis suggest tuberculosis. Laminated calcified psammoma bodies are seen in other tumors, not endometriosis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
+              "explanation": "Diagnosing endometriosis requires ectopic endometrial glands and stroma, typically with hemosiderin-laden macrophages and secondary fibrosis as evidence of earlier bleeding. Plasma cells scattered through the ectopic stroma indicate chronic inflammation rather than endometriosis. Neutrophils scattered through the ectopic stroma are not the microscopic finding that accompanies ectopic endometrial glands and stroma. Caseating granulomas with central necrosis are not the microscopic finding that accompanies ectopic endometrial glands and stroma. Laminated calcified psammoma bodies are seen in other tumors, not endometriosis. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: old bleeding in an endometriotic implant leaves pigment-laden macrophages and fibrosis.",
-              "crossRef": "📎 SDL 5 → Obj 1 — adenomyosis versus endometriosis",
+              "crossRef": "📎 SDL 5 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "Plasma cells scattered through the ectopic stroma indicate chronic inflammation rather than endometriosis.",
-                "C": "Neutrophils scattered through the ectopic stroma indicate acute inflammation.",
-                "D": "Caseating granulomas with central necrosis suggest tuberculosis.",
+                "C": "Neutrophils scattered through the ectopic stroma are not the microscopic finding that accompanies ectopic endometrial glands and stroma.",
+                "D": "Caseating granulomas with central necrosis are not the microscopic finding that accompanies ectopic endometrial glands and stroma.",
                 "E": "Laminated calcified psammoma bodies are seen in other tumors, not endometriosis."
               }
             },
@@ -3340,7 +3340,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Distinguish normal menstrual parameters such as duration and frequency from abnormal presentations of AUB.",
               "batch": 2,
-              "stem": "A 24-year-old woman reports bleeding between her periods for the past 4 months. Her cycles are otherwise regular at 28 days, and she uses no hormonal contraception. Pelvic examination is normal, and a urine pregnancy test is negative. She asks how bleeding that occurs between periods is classified. Which bleeding pattern is defined by bleeding between menstrual periods?",
+              "stem": "A 24-year-old woman reports bleeding between her periods for the past 4 months. Her cycles are otherwise regular at 28 days, and she uses no hormonal contraception. Pelvic examination is normal, and a urine pregnancy test is negative. She asks how her bleeding is classified. Which bleeding pattern best describes this patient's bleeding?",
               "choices": {
                 "A": "The intermenstrual type of uterine bleeding",
                 "B": "The heavy menstrual type of uterine bleeding",
@@ -3349,15 +3349,15 @@ window.QUIZ_DATA = {
                 "E": "The frequent type of uterine bleeding"
               },
               "correct": "A",
-              "explanation": "Intermenstrual bleeding is the FIGO bleeding pattern defined by bleeding that occurs between menstrual periods. The heavy menstrual type of uterine bleeding is excessive flow at regular intervals. The prolonged type of uterine bleeding is menses lasting more than 8 days. The infrequent type of uterine bleeding is a menstrual interval of more than 38 days. The frequent type of uterine bleeding is a menstrual interval of less than 24 days. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
+              "explanation": "Intermenstrual bleeding is the FIGO bleeding pattern that fits bleeding outside the menstrual flow. The heavy menstrual type of uterine bleeding is excessive flow at regular intervals. The prolonged type of uterine bleeding describes the length of menses, not bleeding that falls outside them. The infrequent type of uterine bleeding describes widely spaced cycles, not bleeding that falls outside menses. The frequent type of uterine bleeding describes closely spaced cycles, not bleeding that falls outside menses. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
               "boardPrep": "Step 1: abnormal uterine bleeding includes intermenstrual bleeding (First Aid 2025, p.651). COMLEX: spotting between otherwise regular periods is bleeding between menses.",
-              "crossRef": "📖 SDL 3 Obj 1 — normal cycle length as the baseline for abnormal frequency",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "B": "The heavy menstrual type of uterine bleeding is excessive flow at regular intervals.",
-                "C": "The prolonged type of uterine bleeding is menses lasting more than 8 days.",
-                "D": "The infrequent type of uterine bleeding is a menstrual interval of more than 38 days.",
-                "E": "The frequent type of uterine bleeding is a menstrual interval of less than 24 days."
+                "C": "The prolonged type of uterine bleeding describes the length of menses, not bleeding that falls outside them.",
+                "D": "The infrequent type of uterine bleeding describes widely spaced cycles, not bleeding that falls outside menses.",
+                "E": "The frequent type of uterine bleeding describes closely spaced cycles, not bleeding that falls outside menses."
               }
             },
             {
@@ -3365,24 +3365,24 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Distinguish normal menstrual parameters such as duration and frequency from abnormal presentations of AUB.",
               "batch": 2,
-              "stem": "A 31-year-old woman says her periods have lasted 10 to 11 days for the past 6 months. Her cycles occur every 29 days, and she soaks fewer pads than before. Hemoglobin is 12.8 g/dL (reference range: 12.0–16.0 g/dL), and a pregnancy test is negative. She asks how menses of this length are classified. Which term describes menses lasting more than 8 days?",
+              "stem": "A 31-year-old woman says her periods have lasted 10 to 11 days for the past 6 months. Her cycles occur every 29 days, and she soaks fewer pads than before. Hemoglobin is 12.8 g/dL (reference range: 12.0–16.0 g/dL), and a pregnancy test is negative. She asks how her bleeding is classified. Which term best describes this patient's bleeding?",
               "choices": {
                 "A": "Heavy menstrual bleeding with excessive flow",
-                "B": "Intermenstrual bleeding between periods",
+                "B": "Bleeding that occurs outside scheduled menses",
                 "C": "Infrequent uterine bleeding with long cycles",
                 "D": "The prolonged bleeding pattern",
                 "E": "Secondary amenorrhea with absent menses"
               },
               "correct": "D",
-              "explanation": "Prolonged uterine bleeding is menses lasting more than 8 days. Heavy menstrual bleeding with excessive flow means loss of more than 80 mL at regular intervals. Intermenstrual bleeding between periods occurs outside of menses. Infrequent uterine bleeding with long cycles means gaps of more than 38 days. Secondary amenorrhea with absent menses means no periods for more than 3 cycles or 6 months. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
+              "explanation": "Prolonged uterine bleeding is menses lasting more than 8 days. Heavy menstrual bleeding with excessive flow is defined by the amount of blood lost, not by how long menses last. Bleeding that occurs outside scheduled menses is a different pattern from menses that last too long. Infrequent uterine bleeding with long cycles is defined by the spacing of cycles, not by how long menses last. Secondary amenorrhea with absent menses is the absence of periods, not menses that last too long. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: periods that drag on beyond 8 days are prolonged, even if the flow is not heavy.",
-              "crossRef": "📖 SDL 3 Obj 1 — normal cycle length as the baseline for abnormal frequency",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": false,
               "whyNot": {
-                "A": "Heavy menstrual bleeding with excessive flow means loss of more than 80 mL at regular intervals.",
-                "B": "Intermenstrual bleeding between periods occurs outside of menses.",
-                "C": "Infrequent uterine bleeding with long cycles means gaps of more than 38 days.",
-                "E": "Secondary amenorrhea with absent menses means no periods for more than 3 cycles or 6 months."
+                "A": "Heavy menstrual bleeding with excessive flow is defined by the amount of blood lost, not by how long menses last.",
+                "B": "Bleeding that occurs outside scheduled menses is a different pattern from menses that last too long.",
+                "C": "Infrequent uterine bleeding with long cycles is defined by the spacing of cycles, not by how long menses last.",
+                "E": "Secondary amenorrhea with absent menses is the absence of periods, not menses that last too long."
               }
             },
             {
@@ -3390,24 +3390,24 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Distinguish normal menstrual parameters such as duration and frequency from abnormal presentations of AUB.",
               "batch": 2,
-              "stem": "A 27-year-old woman reports that her periods now come every 18 to 20 days. Previously her cycles were 28 days, and each period lasts 4 days. She has no bleeding between periods, and a pregnancy test is negative. She asks how cycles this close together are classified. Which term describes a menstrual interval of less than 24 days?",
+              "stem": "A 27-year-old woman reports that her periods now come every 18 to 20 days. Previously her cycles were 28 days, and each period lasts 4 days. She has no bleeding between periods, and a pregnancy test is negative. She asks how her cycles are classified. Which term best describes this patient's cycles?",
               "choices": {
                 "A": "Infrequent uterine bleeding with widely spaced cycles",
                 "B": "Prolonged uterine bleeding with long-lasting menses",
                 "C": "The frequent bleeding pattern of short cycles",
                 "D": "Heavy menstrual bleeding with excessive flow",
-                "E": "Intermenstrual bleeding between periods"
+                "E": "Bleeding that occurs outside scheduled menses"
               },
               "correct": "C",
-              "explanation": "Frequent uterine bleeding, formerly called polymenorrhea, is a menstrual interval of less than 24 days. Infrequent uterine bleeding with widely spaced cycles means gaps longer than 38 days. Prolonged uterine bleeding with long-lasting menses means flow continuing beyond 8 days. Heavy menstrual bleeding with excessive flow describes abnormally large blood loss during menses that arrive on schedule. Intermenstrual bleeding between periods occurs outside of menses. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
+              "explanation": "Frequent uterine bleeding, formerly called polymenorrhea, is a menstrual interval of less than 24 days. Infrequent uterine bleeding with widely spaced cycles is the opposite pattern from cycles that come too close together. Prolonged uterine bleeding with long-lasting menses is defined by how long each period lasts, not by how often periods come. Heavy menstrual bleeding with excessive flow describes abnormally large blood loss during menses that arrive on schedule. Bleeding that occurs outside scheduled menses is not a pattern of closely spaced cycles. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: periods that arrive closer than about 24 days apart are frequent.",
-              "crossRef": "📖 SDL 3 Obj 1 — normal cycle length as the baseline for abnormal frequency",
+              "crossRef": "📎 SDL 3 → Obj 1",
               "isHighYield": false,
               "whyNot": {
-                "A": "Infrequent uterine bleeding with widely spaced cycles means gaps longer than 38 days.",
-                "B": "Prolonged uterine bleeding with long-lasting menses means flow continuing beyond 8 days.",
+                "A": "Infrequent uterine bleeding with widely spaced cycles is the opposite pattern from cycles that come too close together.",
+                "B": "Prolonged uterine bleeding with long-lasting menses is defined by how long each period lasts, not by how often periods come.",
                 "D": "Heavy menstrual bleeding with excessive flow describes abnormally large blood loss during menses that arrive on schedule.",
-                "E": "Intermenstrual bleeding between periods occurs outside of menses."
+                "E": "Bleeding that occurs outside scheduled menses is not a pattern of closely spaced cycles."
               }
             },
             {
@@ -3421,18 +3421,18 @@ window.QUIZ_DATA = {
                 "B": "A smooth muscle tumor on the outer uterine surface",
                 "C": "Glandular crowding from unopposed estrogen exposure",
                 "D": "Endometrial glands growing into the myometrium",
-                "E": "Chronic inflammation of the lining with plasma cells"
+                "E": "Chronic inflammation of the uterine lining"
               },
               "correct": "D",
-              "explanation": "Adenomyosis is down-growth of endometrial glands and stroma into the myometrium and causes a diffusely enlarged, globular, tender boggy uterus, with heavy menstrual bleeding and dysmenorrhea. A hyperplastic protrusion into the uterine cavity is an endometrial polyp and does not diffusely enlarge the uterus. A smooth muscle tumor on the outer uterine surface produces a nodular contour rather than a diffusely boggy uterus. Glandular crowding from unopposed estrogen exposure is endometrial hyperplasia, diagnosed by sampling. Chronic inflammation of the lining with plasma cells is chronic endometritis and does not produce a boggy globular uterus. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
+              "explanation": "Adenomyosis is down-growth of endometrial glands and stroma into the myometrium and causes a diffusely enlarged, globular, tender boggy uterus, with heavy menstrual bleeding and dysmenorrhea. A hyperplastic protrusion into the uterine cavity is an endometrial polyp and does not diffusely enlarge the uterus. A smooth muscle tumor on the outer uterine surface produces a nodular contour rather than a diffusely boggy uterus. Glandular crowding from unopposed estrogen exposure is endometrial hyperplasia, diagnosed by sampling. Chronic inflammation of the lining is chronic endometritis and does not produce a boggy globular uterus. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
               "boardPrep": "Step 1: adenomyosis presents with abnormal uterine bleeding and dysmenorrhea, with a diffusely enlarged, globular, soft boggy uterus (First Aid 2025, p.666). COMLEX: a uniformly enlarged, tender, boggy uterus with heavy painful periods suggests adenomyosis.",
-              "crossRef": "📖 SDL 5 Obj 1 — adenomyosis versus endometriosis on examination",
+              "crossRef": "📎 SDL 5 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "A hyperplastic protrusion into the uterine cavity is an endometrial polyp and does not diffusely enlarge the uterus.",
                 "B": "A smooth muscle tumor on the outer uterine surface produces a nodular contour rather than a diffusely boggy uterus.",
                 "C": "Glandular crowding from unopposed estrogen exposure is endometrial hyperplasia, diagnosed by sampling.",
-                "E": "Chronic inflammation of the lining with plasma cells is chronic endometritis and does not produce a boggy globular uterus."
+                "E": "Chronic inflammation of the lining is chronic endometritis and does not produce a boggy globular uterus."
               }
             },
             {
@@ -3440,24 +3440,24 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Analyze the structural and non-structural causes of abnormal uterine bleeding using the PALM-COEIN mnemonic, and relate them to their underlying mechanisms and treatments.",
               "batch": 2,
-              "stem": "A 52-year-old woman has spotting between periods and occasional bleeding after intercourse. She takes tamoxifen for breast cancer and has no pelvic pain. Transvaginal ultrasound shows a 1.5 cm echogenic mass protruding into the endometrial cavity. She asks which lesion fits this finding. Which lesion is a hyperplastic protrusion of the endometrium that causes intermenstrual bleeding?",
+              "stem": "A 52-year-old woman has spotting between periods and occasional bleeding after intercourse. She takes tamoxifen for breast cancer and has no pelvic pain. Transvaginal ultrasound shows a 1.5 cm echogenic mass protruding into the endometrial cavity. She asks which lesion fits this finding. Which lesion best explains this ultrasound finding?",
               "choices": {
                 "A": "Endometrial tissue extending into the myometrium",
                 "B": "A leiomyoma confined to the myometrial wall",
                 "C": "A localized outgrowth of the uterine lining",
                 "D": "Thinning of the postmenopausal endometrial lining",
-                "E": "Chronic plasma cell inflammation of the lining"
+                "E": "Chronic inflammation of the uterine lining"
               },
               "correct": "C",
-              "explanation": "An endometrial polyp is a hyperplastic, exophytic protrusion of the endometrium, 0.5 to 3 cm, that causes intermenstrual bleeding or postcoital spotting and is associated with tamoxifen. Endometrial tissue extending into the myometrium is adenomyosis and causes a boggy uterus. A leiomyoma confined to the myometrial wall is intramural. Thinning of the postmenopausal endometrial lining is atrophy and does not form a protruding mass. Chronic plasma cell inflammation of the lining is chronic endometritis without a focal protrusion. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
+              "explanation": "An endometrial polyp is a hyperplastic, exophytic protrusion of the endometrium, 0.5 to 3 cm, that causes intermenstrual bleeding or postcoital spotting and is associated with tamoxifen. Endometrial tissue extending into the myometrium does not form the protruding intracavitary mass seen here. A leiomyoma confined to the myometrial wall is intramural. Thinning of the postmenopausal endometrial lining does not form a protruding mass. Chronic inflammation of the lining is chronic endometritis without a focal protrusion. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: a small protruding endometrial growth, sometimes linked to tamoxifen, causes spotting between periods and is removed by hysteroscopy.",
-              "crossRef": "📖 SDL 5 Obj 1 — adenomyosis versus endometriosis on examination",
+              "crossRef": "📎 SDL 5 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Endometrial tissue extending into the myometrium is adenomyosis and causes a boggy uterus.",
+                "A": "Endometrial tissue extending into the myometrium does not form the protruding intracavitary mass seen here.",
                 "B": "A leiomyoma confined to the myometrial wall is intramural.",
-                "D": "Thinning of the postmenopausal endometrial lining is atrophy and does not form a protruding mass.",
-                "E": "Chronic plasma cell inflammation of the lining is chronic endometritis without a focal protrusion."
+                "D": "Thinning of the postmenopausal endometrial lining does not form a protruding mass.",
+                "E": "Chronic inflammation of the lining is chronic endometritis without a focal protrusion."
               }
             },
             {
@@ -3474,15 +3474,15 @@ window.QUIZ_DATA = {
                 "E": "Bleeding caused by contraception or anticoagulation"
               },
               "correct": "A",
-              "explanation": "Coagulopathy is a systemic disorder of blood clotting that presents with heavy menstrual bleeding, often since menarche, together with easy bruising, gingival bleeding, or epistaxis. Failure of ovulation with unopposed estrogen causes irregular bleeding, not regular cycles with mucosal bleeding. A focal protrusion of the endometrial lining would be seen on ultrasound. A fibroid protruding into the uterine cavity is uncommon at this age and would be seen on ultrasound. Bleeding caused by contraception or anticoagulation is iatrogenic, and she uses neither. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
+              "explanation": "Coagulopathy is a systemic disorder of blood clotting that presents with heavy menstrual bleeding, often since menarche, together with easy bruising, gingival bleeding, or epistaxis. Failure of ovulation with unopposed estrogen causes irregular bleeding, not regular cycles with mucosal bleeding. A focal protrusion of the endometrial lining would be seen on ultrasound. A fibroid protruding into the uterine cavity is uncommon at this age and would be seen on ultrasound. Bleeding caused by contraception or anticoagulation is iatrogenic and is not suggested by this lifelong mucosal bleeding pattern. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: heavy periods since menarche plus bruising and nosebleeds point to a systemic bleeding disorder.",
-              "crossRef": "📖 SDL 5 Obj 1 — adenomyosis versus endometriosis on examination",
+              "crossRef": "📎 SDL 6 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "Failure of ovulation with unopposed estrogen causes irregular bleeding, not regular cycles with mucosal bleeding.",
                 "C": "A focal protrusion of the endometrial lining would be seen on ultrasound.",
                 "D": "A fibroid protruding into the uterine cavity is uncommon at this age and would be seen on ultrasound.",
-                "E": "Bleeding caused by contraception or anticoagulation is iatrogenic, and she uses neither."
+                "E": "Bleeding caused by contraception or anticoagulation is iatrogenic and is not suggested by this lifelong mucosal bleeding pattern."
               }
             },
             {
@@ -3490,21 +3490,21 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Identify the histologic features of the endometrium during the proliferative, early secretory, late secretory, and menstrual phases, and correlate them with changing estrogen and progesterone levels throughout the menstrual cycle.",
               "batch": 2,
-              "stem": "A 29-year-old woman is followed with serial transvaginal ultrasound after her period began 5 days ago. She has regular 28-day cycles and is being evaluated before fertility treatment. The endometrium is thin and is beginning to thicken again as the surface is restored. Her serum estradiol is starting to rise. She asks which layer supplies the cells that restore the surface. From which layer does re-epithelialization of the endometrium occur after menses?",
+              "stem": "A 29-year-old woman is followed with serial transvaginal ultrasound after her period began 5 days ago. She has regular 28-day cycles and is being evaluated before fertility treatment. The endometrium is thin and is beginning to thicken again as the surface is restored. Her serum estradiol is starting to rise. Which layer supplies the cells that restore the surface in this patient?",
               "choices": {
-                "A": "The stratum functionale that is shed during menstrual bleeding",
-                "B": "The stratum basale that survives menstrual shedding",
+                "A": "The stratum functionale of the endometrium",
+                "B": "The stratum basale of the endometrium",
                 "C": "The myometrium lying beneath the endometrial lining",
                 "D": "The endocervical mucosa lining the cervical canal",
                 "E": "The surface epithelium covering the ovary"
               },
               "correct": "B",
-              "explanation": "After menses, re-epithelialization of the endometrium occurs from the stratum basale, which remains intact, and is completed within 4 to 7 days of the onset of menses. The stratum functionale that is shed during menstrual bleeding is lost and does not supply the new surface. The myometrium lying beneath the endometrial lining is smooth muscle and does not restore the endometrial surface. The endocervical mucosa lining the cervical canal does not restore the endometrial surface. The surface epithelium covering the ovary does not restore the endometrial surface. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
+              "explanation": "After menses, re-epithelialization of the endometrium occurs from the stratum basale, which remains intact, and is completed within 4 to 7 days of the onset of menses. The stratum functionale of the endometrium is lost during menstrual bleeding and does not supply the new surface. The myometrium lying beneath the endometrial lining is smooth muscle and does not restore the endometrial surface. The endocervical mucosa lining the cervical canal does not restore the endometrial surface. The surface epithelium covering the ovary does not restore the endometrial surface. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the basal layer that remains after menses regenerates the surface of the lining within about a week.",
-              "crossRef": "📖 SDL 3 Obj 5 — ovarian and endometrial changes that define cycle phase",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "The stratum functionale that is shed during menstrual bleeding is lost and does not supply the new surface.",
+                "A": "The stratum functionale of the endometrium is lost during menstrual bleeding and does not supply the new surface.",
                 "C": "The myometrium lying beneath the endometrial lining is smooth muscle and does not restore the endometrial surface.",
                 "D": "The endocervical mucosa lining the cervical canal does not restore the endometrial surface.",
                 "E": "The surface epithelium covering the ovary does not restore the endometrial surface."
@@ -3515,23 +3515,23 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Identify the histologic features of the endometrium during the proliferative, early secretory, late secretory, and menstrual phases, and correlate them with changing estrogen and progesterone levels throughout the menstrual cycle.",
               "batch": 2,
-              "stem": "A 33-year-old woman had an endometrial biopsy taken on cycle day 25. She has regular cycles and ovulated on cycle day 14, confirmed by ultrasound. The biopsy shows an edematous stroma with tortuous, serrated glands and stromal predecidual change. Her serum progesterone is high. Which vascular change in this biopsy is characteristic of the late secretory endometrium?",
+              "stem": "A 33-year-old woman had an endometrial biopsy taken on cycle day 25. She has regular cycles and ovulated on cycle day 14, confirmed by ultrasound. The biopsy shows an edematous stroma with tortuous, serrated glands and stromal predecidual change. Her serum progesterone is high. Which vascular change in this biopsy is characteristic of the phase it represents?",
               "choices": {
                 "A": "Tight coiling of the spiral arterioles",
-                "B": "Elongation of straight spiral arterioles",
+                "B": "Elongation of spiral arterioles",
                 "C": "Constriction of spiral arterioles with ischemia",
-                "D": "Straight arterioles supplying the basal layer",
+                "D": "Straight arterioles of the basal layer",
                 "E": "Thrombosis of the uterine arcuate arteries"
               },
               "correct": "A",
-              "explanation": "In the late secretory phase, spiral arterioles become prominent and highly coiled, with stromal edema and predecidual change. Elongation of straight spiral arterioles occurs during the proliferative phase. Constriction of spiral arterioles with ischemia occurs at the onset of menses after hormone withdrawal. Straight arterioles supplying the basal layer supply the permanent basal layer rather than the late secretory functional layer. Thrombosis of the uterine arcuate arteries is not a feature of the late secretory endometrium. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
+              "explanation": "In the late secretory phase, spiral arterioles become prominent and highly coiled, with stromal edema and predecidual change. Elongation of spiral arterioles occurs during the proliferative phase. Constriction of spiral arterioles with ischemia occurs at the onset of menses after hormone withdrawal. Straight arterioles of the basal layer are not the vascular change characteristic of this biopsy. Thrombosis of the uterine arcuate arteries is not a feature of the late secretory endometrium. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: late in the luteal phase, the arterioles of the lining become prominent and tightly coiled within an edematous stroma.",
-              "crossRef": "📖 SDL 3 Obj 5 — ovarian and endometrial changes that define cycle phase",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "B": "Elongation of straight spiral arterioles occurs during the proliferative phase.",
+                "B": "Elongation of spiral arterioles occurs during the proliferative phase.",
                 "C": "Constriction of spiral arterioles with ischemia occurs at the onset of menses after hormone withdrawal.",
-                "D": "Straight arterioles supplying the basal layer supply the permanent basal layer rather than the late secretory functional layer.",
+                "D": "Straight arterioles of the basal layer are not the vascular change characteristic of this biopsy.",
                 "E": "Thrombosis of the uterine arcuate arteries is not a feature of the late secretory endometrium."
               }
             },
@@ -3543,19 +3543,19 @@ window.QUIZ_DATA = {
               "stem": "A 38-year-old woman received an endometrial biopsy on cycle day 2. She reports heavy bleeding that began yesterday, and her cycles are regular. The biopsy shows stromal hemorrhage, apoptotic debris, and fragments of necrotic stratum functionale, with intact basal glands. Her serum progesterone and estradiol have fallen. Which cycle phase does this biopsy represent?",
               "choices": {
                 "A": "The estrogen-driven rebuilding phase before ovulation",
-                "B": "The early postovulatory phase with basal vacuoles",
+                "B": "The early postovulatory phase",
                 "C": "The late luteal phase with stromal predecidual change",
                 "D": "Menstrual shedding of the functional layer",
                 "E": "The inactive postmenopausal lining without shedding"
               },
               "correct": "D",
-              "explanation": "The menstrual phase shows stromal hemorrhage, apoptosis, and desquamation of the stratum functionale after ischemic injury from spiral artery constriction, while the stratum basale remains intact. The estrogen-driven rebuilding phase before ovulation is the proliferative phase. The early postovulatory phase with basal vacuoles corresponds to early secretion. The late luteal phase with stromal predecidual change is the late secretory phase. The inactive postmenopausal lining without shedding is atrophic. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
+              "explanation": "The menstrual phase shows stromal hemorrhage, apoptosis, and desquamation of the stratum functionale after ischemic injury from spiral artery constriction, while the stratum basale remains intact. The estrogen-driven rebuilding phase before ovulation is the proliferative phase. The early postovulatory phase does not show stromal hemorrhage and necrotic functional tissue. The late luteal phase with stromal predecidual change is the late secretory phase. The inactive postmenopausal lining without shedding is atrophic. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: bleeding, necrotic functional tissue, and a preserved basal layer place the biopsy at the start of the cycle.",
-              "crossRef": "📖 SDL 3 Obj 5 — ovarian and endometrial changes that define cycle phase",
+              "crossRef": "📎 SDL 3 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "The estrogen-driven rebuilding phase before ovulation is the proliferative phase.",
-                "B": "The early postovulatory phase with basal vacuoles corresponds to early secretion.",
+                "B": "The early postovulatory phase does not show stromal hemorrhage and necrotic functional tissue.",
                 "C": "The late luteal phase with stromal predecidual change is the late secretory phase.",
                 "E": "The inactive postmenopausal lining without shedding is atrophic."
               }
@@ -3565,24 +3565,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Correlate the primary causes of abnormal uterine bleeding (AUB) across distinct age groups: prepuberty, adolescence, reproductive age, perimenopause, and postmenopause. (Robbins Table 22.2)",
               "batch": 2,
-              "stem": "A 14-year-old girl has heavy, irregular periods since menarche 18 months ago. She has no bruising or nosebleeds, and pelvic ultrasound is normal. Her cycles vary from 21 to 45 days. Hematocrit is 30% (reference range: 36–46%). Which cause of abnormal uterine bleeding is primary in adolescence?",
+              "stem": "A 14-year-old girl has heavy, irregular periods since menarche 18 months ago. She has no bruising or nosebleeds, and pelvic ultrasound is normal. Her cycles vary from 21 to 45 days. Hematocrit is 30% (reference range: 36–46%). Which cause of abnormal uterine bleeding best explains this patient's bleeding?",
               "choices": {
                 "A": "Anovulation from an immature reproductive axis",
-                "B": "Thinning of the lining after the menopause",
-                "C": "Premature puberty with early hormone production",
-                "D": "Ectopic pregnancy or gestational trophoblastic disease",
-                "E": "Carcinoma arising in the lining after menopause"
+                "B": "Chronic pelvic infection with adhesions",
+                "C": "Endometrial polyps with focal bleeding",
+                "D": "Pregnancy complications such as miscarriage",
+                "E": "Endometrial hyperplasia from prolonged estrogen exposure"
               },
               "correct": "A",
-              "explanation": "In adolescence, the primary causes of abnormal uterine bleeding are anovulatory cycles from an immature hypothalamic-pituitary-ovarian axis and coagulation disorders. Thinning of the lining after the menopause is a postmenopausal cause. Premature puberty with early hormone production is a prepubertal cause. Ectopic pregnancy or gestational trophoblastic disease are causes in reproductive-age women. Carcinoma arising in the lining after menopause is a cause in perimenopausal and postmenopausal women. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
+              "explanation": "In adolescence, the primary causes of abnormal uterine bleeding are anovulatory cycles from an immature hypothalamic-pituitary-ovarian axis and coagulation disorders. Chronic pelvic infection with adhesions would cause pelvic pain and discharge, which are not described here. Endometrial polyps with focal bleeding would usually be seen on ultrasound, which is normal here. Pregnancy complications such as miscarriage are unlikely in this patient, whose bleeding has continued since menarche. Endometrial hyperplasia from prolonged estrogen exposure is uncommon at this age and is diagnosed by sampling. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: soon after menarche, irregular heavy bleeding often reflects cycles without ovulation.",
-              "crossRef": "📖 SDL 5 Obj 2 — unopposed estrogen and progression toward hyperplasia",
+              "crossRef": "📎 SDL 5 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "B": "Thinning of the lining after the menopause is a postmenopausal cause.",
-                "C": "Premature puberty with early hormone production is a prepubertal cause.",
-                "D": "Ectopic pregnancy or gestational trophoblastic disease are causes in reproductive-age women.",
-                "E": "Carcinoma arising in the lining after menopause is a cause in perimenopausal and postmenopausal women."
+                "B": "Chronic pelvic infection with adhesions would cause pelvic pain and discharge, which are not described here.",
+                "C": "Endometrial polyps with focal bleeding would usually be seen on ultrasound, which is normal here.",
+                "D": "Pregnancy complications such as miscarriage are unlikely in this patient, whose bleeding has continued since menarche.",
+                "E": "Endometrial hyperplasia from prolonged estrogen exposure is uncommon at this age and is diagnosed by sampling."
               }
             },
             {
@@ -3590,24 +3590,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Correlate the primary causes of abnormal uterine bleeding (AUB) across distinct age groups: prepuberty, adolescence, reproductive age, perimenopause, and postmenopause. (Robbins Table 22.2)",
               "batch": 2,
-              "stem": "A 48-year-old woman reports irregular periods for the past year. Her cycles now range from 24 to 60 days, and she has hot flashes. Pelvic examination is normal, and a pregnancy test is negative. She asks why her bleeding has become irregular. Which cause of abnormal uterine bleeding is primary in perimenopause?",
+              "stem": "A 48-year-old woman reports irregular periods for the past year. Her cycles now range from 24 to 60 days, and she has hot flashes. Pelvic examination is normal, and a pregnancy test is negative. She asks why her bleeding has become irregular. Which cause of abnormal uterine bleeding best explains this patient's irregular bleeding?",
               "choices": {
-                "A": "Precocious sex hormone production in childhood",
-                "B": "An immature axis in the years after menarche",
-                "C": "Miscarriage or ectopic pregnancy in fertile years",
-                "D": "Atrophy of the lining long after menopause",
+                "A": "Endometrial polyps causing irregular spotting",
+                "B": "Submucosal fibroids distorting the cavity",
+                "C": "Pregnancy complications such as miscarriage",
+                "D": "Thyroid disease causing ovulatory dysfunction",
                 "E": "Anovulation as ovarian function declines"
               },
               "correct": "E",
-              "explanation": "In perimenopause, falling ovarian function produces irregular cycles without ovulation and unopposed estrogen, which is a primary cause of abnormal uterine bleeding. Precocious sex hormone production in childhood is a prepubertal cause. An immature axis in the years after menarche causes anovulatory bleeding in adolescents. Miscarriage or ectopic pregnancy in fertile years are causes in reproductive-age women. Atrophy of the lining long after menopause is a postmenopausal cause. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
+              "explanation": "In perimenopause, falling ovarian function produces irregular cycles without ovulation and unopposed estrogen, which is a primary cause of abnormal uterine bleeding. Endometrial polyps causing irregular spotting are a structural lesion, and examination here is normal. Submucosal fibroids distorting the cavity are a structural cause, and examination here is normal. Pregnancy complications such as miscarriage are unlikely with a negative pregnancy test. Thyroid disease causing ovulatory dysfunction is not suggested by this presentation of hot flashes at this age. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: around the menopausal transition, irregular bleeding often reflects cycles without ovulation as ovarian function declines.",
-              "crossRef": "📖 SDL 5 Obj 2 — unopposed estrogen and progression toward hyperplasia",
+              "crossRef": "📎 SDL 5 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Precocious sex hormone production in childhood is a prepubertal cause.",
-                "B": "An immature axis in the years after menarche causes anovulatory bleeding in adolescents.",
-                "C": "Miscarriage or ectopic pregnancy in fertile years are causes in reproductive-age women.",
-                "D": "Atrophy of the lining long after menopause is a postmenopausal cause."
+                "A": "Endometrial polyps causing irregular spotting are a structural lesion, and examination here is normal.",
+                "B": "Submucosal fibroids distorting the cavity are a structural cause, and examination here is normal.",
+                "C": "Pregnancy complications such as miscarriage are unlikely with a negative pregnancy test.",
+                "D": "Thyroid disease causing ovulatory dysfunction is not suggested by this presentation of hot flashes at this age."
               }
             },
             {
@@ -3615,24 +3615,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Correlate the primary causes of abnormal uterine bleeding (AUB) across distinct age groups: prepuberty, adolescence, reproductive age, perimenopause, and postmenopause. (Robbins Table 22.2)",
               "batch": 2,
-              "stem": "A 63-year-old woman reports one episode of vaginal bleeding 2 weeks ago. She has been postmenopausal for 11 years and takes no hormones. Pelvic examination shows a small uterus, and transvaginal ultrasound shows an endometrial thickness of 7 mm. She asks what must be ruled out. Which diagnosis must postmenopausal bleeding prompt evaluation to rule out?",
+              "stem": "A 63-year-old woman reports one episode of vaginal bleeding 2 weeks ago. She has been postmenopausal for 11 years and takes no hormones. Pelvic examination shows a small uterus, and transvaginal ultrasound shows an endometrial thickness of 7 mm. She asks what must be ruled out. Which diagnosis must be ruled out in this patient?",
               "choices": {
-                "A": "Early puberty with premature hormone production",
+                "A": "Endometrial atrophy from loss of estrogen",
                 "B": "Malignancy of the uterine lining",
-                "C": "Anovulatory bleeding in the teenage years",
-                "D": "Pregnancy complications during the fertile years",
-                "E": "An immature axis shortly after menarche"
+                "C": "An endometrial polyp protruding into the cavity",
+                "D": "A submucosal fibroid distorting the cavity",
+                "E": "Cervical ectropion with contact bleeding"
               },
               "correct": "B",
-              "explanation": "Postmenopausal bleeding must prompt evaluation to rule out endometrial hyperplasia or carcinoma, even though endometrial atrophy is a common cause. Early puberty with premature hormone production is a prepubertal cause. Anovulatory bleeding in the teenage years occurs in adolescents. Pregnancy complications during the fertile years occur in reproductive-age women. An immature axis shortly after menarche causes bleeding in adolescents. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
+              "explanation": "Postmenopausal bleeding must prompt evaluation to rule out endometrial hyperplasia or carcinoma. Endometrial atrophy from loss of estrogen is a diagnosis of exclusion after malignancy is ruled out. An endometrial polyp protruding into the cavity can cause bleeding at this age, but it is not the diagnosis that must be ruled out first. A submucosal fibroid distorting the cavity can cause bleeding, but it is not the diagnosis that must be ruled out first. Cervical ectropion with contact bleeding is not the diagnosis that must be ruled out first after bleeding at this age. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 4).",
               "boardPrep": "Step 1: endometrial carcinoma usually arises in postmenopausal females and presents with abnormal uterine bleeding (First Aid 2025, p.666). COMLEX: any bleeding after menopause needs evaluation to exclude endometrial cancer.",
-              "crossRef": "📖 SDL 5 Obj 2 — unopposed estrogen and progression toward hyperplasia",
+              "crossRef": "📎 SDL 5 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Early puberty with premature hormone production is a prepubertal cause.",
-                "C": "Anovulatory bleeding in the teenage years occurs in adolescents.",
-                "D": "Pregnancy complications during the fertile years occur in reproductive-age women.",
-                "E": "An immature axis shortly after menarche causes bleeding in adolescents."
+                "A": "Endometrial atrophy from loss of estrogen is a diagnosis of exclusion after malignancy is ruled out.",
+                "C": "An endometrial polyp protruding into the cavity can cause bleeding at this age, but it is not the diagnosis that must be ruled out first.",
+                "D": "A submucosal fibroid distorting the cavity can cause bleeding, but it is not the diagnosis that must be ruled out first.",
+                "E": "Cervical ectropion with contact bleeding is not the diagnosis that must be ruled out first after bleeding at this age."
               }
             },
             {
@@ -3640,7 +3640,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Compare acute and chronic endometritis, including their respective risk factors, infectious causes, underlying etiologies (such as retained products of conception and tuberculosis), and identify key histologic findings (neutrophils vs. plasma cells).",
               "batch": 2,
-              "stem": "A 25-year-old woman develops fever, pelvic pain, and uterine bleeding 6 days after a vaginal delivery. She had a prolonged labor, and placental fragments were later removed from the uterus. Her temperature is 38.6 °C (reference range: 36.5–37.5 °C). Endometrial sampling shows an acute inflammatory infiltrate in the endometrial stroma. Which diagnosis fits this presentation?",
+              "stem": "A 25-year-old woman develops fever, pelvic pain, and uterine bleeding 6 days after a vaginal delivery. She had a prolonged labor. Her temperature is 38.6 °C (reference range: 36.5–37.5 °C). Endometrial sampling shows an inflammatory infiltrate in the endometrial stroma. Which diagnosis fits this presentation?",
               "choices": {
                 "A": "Plasma cell inflammation associated with infertility",
                 "B": "Endometriosis with ectopic implants on the peritoneum",
@@ -3649,14 +3649,14 @@ window.QUIZ_DATA = {
                 "E": "Glandular proliferation from unopposed estrogen"
               },
               "correct": "C",
-              "explanation": "Acute endometritis presents with fever, abnormal uterine bleeding, and pelvic pain after delivery or miscarriage, with neutrophils chiefly in the endometrial stroma. Plasma cell inflammation associated with infertility is chronic endometritis. Endometriosis with ectopic implants on the peritoneum is ectopic endometrial tissue. Endometrial glands embedded within the myometrium are adenomyosis. Glandular proliferation from unopposed estrogen is endometrial hyperplasia. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
-              "boardPrep": "Step 1: endometritis usually occurs after delivery and presents with fever, uterine tenderness, and purulent lochia (First Aid 2025, p.666). COMLEX: postpartum fever, pain, and bleeding with stromal neutrophils indicate acute endometritis.",
-              "crossRef": "📖 SDL 8 Obj 4 — pelvic inflammatory disease as a setting for chronic endometritis",
+              "explanation": "Acute endometritis presents with fever, abnormal uterine bleeding, and pelvic pain after delivery or miscarriage. Plasma cell inflammation associated with infertility does not fit this postpartum presentation. Endometriosis with ectopic implants on the peritoneum is ectopic endometrial tissue. Endometrial glands embedded within the myometrium do not fit this postpartum presentation. Glandular proliferation from unopposed estrogen is endometrial hyperplasia. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: endometritis usually occurs after delivery and presents with fever, uterine tenderness, and purulent lochia (First Aid 2025, p.666). COMLEX: postpartum fever, pain, and bleeding point to acute inflammation of the lining.",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Plasma cell inflammation associated with infertility is chronic endometritis.",
+                "A": "Plasma cell inflammation associated with infertility does not fit this postpartum presentation.",
                 "B": "Endometriosis with ectopic implants on the peritoneum is ectopic endometrial tissue.",
-                "D": "Endometrial glands embedded within the myometrium are adenomyosis.",
+                "D": "Endometrial glands embedded within the myometrium do not fit this postpartum presentation.",
                 "E": "Glandular proliferation from unopposed estrogen is endometrial hyperplasia."
               }
             },
@@ -3667,20 +3667,20 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 30-year-old woman is evaluated for infertility after 2 years of unprotected intercourse. She has intermenstrual spotting, pelvic pain, and vaginal discharge. She uses a copper intrauterine device. Endometrial biopsy shows a mononuclear inflammatory infiltrate in the endometrial stroma. Which diagnosis is most likely?",
               "choices": {
-                "A": "Acute endometritis with a neutrophilic infiltrate",
+                "A": "Acute endometritis with an acute inflammatory infiltrate",
                 "B": "Chronic endometritis with a stromal infiltrate",
                 "C": "Pelvic endometriosis with pigmented macrophages",
                 "D": "Uterine adenomyosis within the myometrium",
                 "E": "An endometrial polyp protruding into the cavity"
               },
               "correct": "B",
-              "explanation": "Chronic endometritis is diagnosed by plasma cells in the endometrial stroma and is associated with infertility, abnormal uterine bleeding, pelvic pain, and intrauterine devices. Acute endometritis with a neutrophilic infiltrate follows delivery or miscarriage. Pelvic endometriosis with pigmented macrophages is ectopic endometrial tissue. Uterine adenomyosis within the myometrium is endometrial tissue in the muscle. An endometrial polyp protruding into the cavity is a focal protrusion of the endometrium. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: plasma cells in the endometrial stroma, with spotting and infertility, indicate chronic endometritis.",
-              "crossRef": "📖 SDL 8 Obj 4 — pelvic inflammatory disease as a setting for chronic endometritis",
+              "explanation": "Chronic endometritis is associated with infertility, abnormal uterine bleeding, pelvic pain, and intrauterine devices. Acute endometritis with an acute inflammatory infiltrate does not fit this infertility evaluation. Pelvic endometriosis with pigmented macrophages does not fit this infertility evaluation. Uterine adenomyosis within the myometrium is endometrial tissue in the muscle. An endometrial polyp protruding into the cavity is a focal protrusion of the endometrium. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: spotting and infertility in an intrauterine device user point to chronic inflammation of the lining.",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Acute endometritis with a neutrophilic infiltrate follows delivery or miscarriage.",
-                "C": "Pelvic endometriosis with pigmented macrophages is ectopic endometrial tissue.",
+                "A": "Acute endometritis with an acute inflammatory infiltrate does not fit this infertility evaluation.",
+                "C": "Pelvic endometriosis with pigmented macrophages does not fit this infertility evaluation.",
                 "D": "Uterine adenomyosis within the myometrium is endometrial tissue in the muscle.",
                 "E": "An endometrial polyp protruding into the cavity is a focal protrusion of the endometrium."
               }
@@ -3690,7 +3690,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Compare acute and chronic endometritis, including their respective risk factors, infectious causes, underlying etiologies (such as retained products of conception and tuberculosis), and identify key histologic findings (neutrophils vs. plasma cells).",
               "batch": 2,
-              "stem": "A 34-year-old woman who emigrated from a region with endemic mycobacterial disease has irregular uterine bleeding and infertility. She has had night sweats and weight loss over 4 months. Chest imaging shows apical scarring. Endometrial biopsy shows granulomatous inflammation with plasma cells. Which organism is associated with this chronic endometrial infection?",
+              "stem": "A 34-year-old woman has irregular uterine bleeding and infertility. She has had night sweats and weight loss over 4 months. Chest imaging shows apical scarring. Endometrial biopsy shows granulomatous inflammation with plasma cells. Which organism is associated with this chronic endometrial infection?",
               "choices": {
                 "A": "Chlamydia trachomatis infection",
                 "B": "Group A streptococcal infection",
@@ -3700,8 +3700,8 @@ window.QUIZ_DATA = {
               },
               "correct": "E",
               "explanation": "Mycobacterium tuberculosis is a cause of chronic endometritis, usually from drainage of tuberculous salpingitis or miliary spread. Chlamydia trachomatis infection causes chronic endometritis but not this granulomatous picture with systemic findings of tuberculosis. Group A streptococcal infection causes acute endometritis. Staphylococcus aureus infection causes acute endometritis. Neisseria gonorrhoeae infection causes pelvic inflammatory disease but is not the granulomatous cause described. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: granulomatous chronic endometritis in a patient from an endemic area suggests tuberculosis.",
-              "crossRef": "📖 SDL 8 Obj 4 — pelvic inflammatory disease as a setting for chronic endometritis",
+              "boardPrep": "COMLEX: granulomatous chronic endometritis with systemic symptoms and apical lung scarring suggests tuberculosis.",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Chlamydia trachomatis infection causes chronic endometritis but not this granulomatous picture with systemic findings of tuberculosis.",
@@ -3717,21 +3717,21 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 28-year-old woman has severe pain with periods and pain during intercourse for 3 years. She has been trying to conceive for 18 months without success. Bimanual examination reveals painful nodules along the uterosacral ligaments and a uterus with restricted motion. Pelvic ultrasound shows a 4 cm ovarian cyst with homogeneous low-level echoes. Which diagnosis best explains these findings?",
               "choices": {
-                "A": "Adenomyosis with a diffusely enlarged boggy uterus",
+                "A": "Adenomyosis of the uterine wall",
                 "B": "Acute endometritis occurring after a recent delivery",
                 "C": "Ectopic endometrium implanted in the pelvis",
-                "D": "Chronic endometritis with plasma cells in the lining",
+                "D": "Chronic endometritis of the uterine lining",
                 "E": "An endometrial polyp that causes intermenstrual spotting"
               },
               "correct": "C",
-              "explanation": "Endometriosis presents with dysmenorrhea, dyspareunia, and infertility, and pelvic examination may show uterosacral nodularity and uterine fixation, with ovarian endometriomas. Adenomyosis with a diffusely enlarged boggy uterus does not produce uterosacral nodules. Acute endometritis occurring after a recent delivery causes fever and stromal neutrophils. Chronic endometritis with plasma cells in the lining is inflammation of the endometrium. An endometrial polyp that causes intermenstrual spotting does not produce uterosacral nodularity. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
+              "explanation": "Endometriosis presents with dysmenorrhea, dyspareunia, and infertility, and pelvic examination may show uterosacral nodularity and uterine fixation, with ovarian endometriomas. Adenomyosis of the uterine wall does not produce uterosacral nodules. Acute endometritis occurring after a recent delivery does not explain uterosacral nodularity. Chronic endometritis of the uterine lining does not explain uterosacral nodularity. An endometrial polyp that causes intermenstrual spotting does not produce uterosacral nodularity. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
               "boardPrep": "Step 1: endometriosis presents with dysmenorrhea, dyspareunia, infertility, and abnormal uterine bleeding, and examination may show an immobile uterus and uterosacral nodularity (First Aid 2025, p.666). COMLEX: painful uterosacral nodules with infertility and painful periods suggest endometriosis.",
-              "crossRef": "📖 SDL 5 Obj 1 — endometriosis distinguished from adenomyosis",
+              "crossRef": "📎 SDL 5 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Adenomyosis with a diffusely enlarged boggy uterus does not produce uterosacral nodules.",
-                "B": "Acute endometritis occurring after a recent delivery causes fever and stromal neutrophils.",
-                "D": "Chronic endometritis with plasma cells in the lining is inflammation of the endometrium.",
+                "A": "Adenomyosis of the uterine wall does not produce uterosacral nodules.",
+                "B": "Acute endometritis occurring after a recent delivery does not explain uterosacral nodularity.",
+                "D": "Chronic endometritis of the uterine lining does not explain uterosacral nodularity.",
                 "E": "An endometrial polyp that causes intermenstrual spotting does not produce uterosacral nodularity."
               }
             },
@@ -3740,7 +3740,7 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Analyze endometriosis regarding: a. Clinical presentation, common locations, infertility associations, and pelvic exam findings including uterosacral nodularity b. Gross and microscopic findings including powder burn lesions, chocolate cysts, and hemosiderin laden macrophages along with potential malignant transformation c. Pathogenesis and theories of formation",
               "batch": 2,
-              "stem": "A 32-year-old woman undergoes laparoscopy for chronic pelvic pain and infertility. She has painful periods and pain with bowel movements during menses. The surgeon sees red-blue to yellow-brown nodules on the pelvic peritoneum and uterosacral ligaments, with adhesions in the pouch of Douglas. Biopsy shows endometrial glands and stroma with pigment-laden macrophages. What are these peritoneal nodules called?",
+              "stem": "A 32-year-old woman undergoes laparoscopy for chronic pelvic pain and infertility. She has painful periods and pain with bowel movements during menses. The surgeon sees red-blue to yellow-brown nodules on the pelvic peritoneum and uterosacral ligaments, with adhesions in the pouch of Douglas. Biopsy shows endometrial glands and stroma. What are these peritoneal nodules called?",
               "choices": {
                 "A": "Ovarian cysts filled with altered dark blood",
                 "B": "Hyperplastic protrusions inside the uterine cavity",
@@ -3749,12 +3749,12 @@ window.QUIZ_DATA = {
                 "E": "Powder-burn lesions of endometriosis"
               },
               "correct": "E",
-              "explanation": "Repeated cyclic bleeding leaves red-blue to yellow-brown powder-burn nodules on or just beneath the serosal surface. Ovarian cysts filled with altered dark blood are endometriomas, a different gross form of the disease. Hyperplastic protrusions inside the uterine cavity are endometrial polyps. Smooth muscle tumors on the outer uterine wall are subserosal fibroids. Pregnancy-related decidual change on the serosa is not an endometriotic nodule. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
+              "explanation": "Repeated cyclic bleeding leaves red-blue to yellow-brown powder-burn nodules on or just beneath the serosal surface. Ovarian cysts filled with altered dark blood are not the name of these peritoneal nodules. Hyperplastic protrusions inside the uterine cavity are endometrial polyps. Smooth muscle tumors on the outer uterine wall are subserosal fibroids. Pregnancy-related decidual change on the serosa is not an endometriotic nodule. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
               "boardPrep": "Step 1: endometriosis of the superficial peritoneum appears as yellow-brown powder burn lesions (First Aid 2025, p.666). COMLEX: the small dark nodules of endometriosis on the peritoneum are called powder burns.",
-              "crossRef": "📖 SDL 5 Obj 1 — endometriosis distinguished from adenomyosis",
+              "crossRef": "📎 SDL 5 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Ovarian cysts filled with altered dark blood are endometriomas, a different gross form of the disease.",
+                "A": "Ovarian cysts filled with altered dark blood are not the name of these peritoneal nodules.",
                 "B": "Hyperplastic protrusions inside the uterine cavity are endometrial polyps.",
                 "C": "Smooth muscle tumors on the outer uterine wall are subserosal fibroids.",
                 "D": "Pregnancy-related decidual change on the serosa is not an endometriotic nodule."
@@ -3765,7 +3765,7 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Analyze endometriosis regarding: a. Clinical presentation, common locations, infertility associations, and pelvic exam findings including uterosacral nodularity b. Gross and microscopic findings including powder burn lesions, chocolate cysts, and hemosiderin laden macrophages along with potential malignant transformation c. Pathogenesis and theories of formation",
               "batch": 2,
-              "stem": "A 36-year-old woman has an ovarian cyst removed for pelvic pain. She has a history of endometriosis diagnosed by laparoscopy 5 years earlier. The cyst is 4 cm and filled with thick, dark-brown altered blood. The cyst wall shows endometrial glands, stroma, and hemosiderin-laden macrophages. What is this ovarian lesion called?",
+              "stem": "A 36-year-old woman has an ovarian cyst removed for pelvic pain. She has a history of endometriosis diagnosed by laparoscopy 5 years earlier. The cyst is 4 cm and filled with thick, dark-brown altered blood. The cyst wall shows endometrial glands and stroma. What is this ovarian lesion called?",
               "choices": {
                 "A": "Powder-burn nodule",
                 "B": "Chocolate cyst",
@@ -3776,7 +3776,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "In the ovaries, repeated hemorrhage forms cystic masses that contain thick, dark-brown altered blood, known as chocolate cysts or endometriomas. A powder-burn nodule is a small serosal lesion, not an ovarian cyst. A corpus luteum cyst contains clear or hemorrhagic fluid after ovulation but lacks endometrial glands and stroma. A follicular cyst is a simple fluid-filled cyst without endometrial tissue. A dermoid cyst contains skin appendages and other germ cell elements. Sources: OB/GYN Exam 1 SDL 4 lecture notes (Obj 6).",
               "boardPrep": "Step 1: ovarian endometriosis forms blood-filled chocolate cysts called endometriomas (First Aid 2025, p.666). COMLEX: an ovary filled with old dark blood and lined by endometrial tissue is an endometrioma.",
-              "crossRef": "📖 SDL 5 Obj 1 — endometriosis distinguished from adenomyosis",
+              "crossRef": "📎 SDL 5 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "A powder-burn nodule is a small serosal lesion, not an ovarian cyst.",
@@ -3805,15 +3805,15 @@ window.QUIZ_DATA = {
                 "E": "On the bowel serosa as a serosal implant"
               },
               "correct": "A",
-              "explanation": "Adenomyosis is endometrial tissue lying within the uterine muscle and still connected to the native lining, reflecting downward growth into the myometrium. On the ovarian surface as an ectopic implant, the tissue is endometriosis. On the pelvic peritoneum as a peritoneal deposit, the tissue is endometriosis. Within the rectovaginal septum as a deep infiltrating implant, the tissue is endometriosis. On the bowel serosa as a serosal implant, the tissue is endometriosis. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: adenomyosis is endometrial tissue in the myometrium, whereas endometriosis is endometrial tissue outside the uterus (First Aid 2025, p.666). COMLEX: adenomyosis grows down into the uterine muscle and stays connected to the lining.",
-              "crossRef": "📎 SDL 4 → Obj 6 — endometriosis locations, exam findings, and gross features",
+              "explanation": "Adenomyosis is endometrial tissue lying within the uterine muscle and still connected to the native lining, reflecting downward growth into the myometrium. On the ovarian surface as an ectopic implant, the tissue is outside the uterus. Tissue on the pelvic peritoneum as a peritoneal deposit is not within the myometrium. Within the rectovaginal septum as a deep infiltrating implant, the tissue is outside the uterus. On the bowel serosa as a serosal implant, the tissue is outside the uterus. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: adenomyosis is endometrial tissue in the myometrium, whereas ectopic endometrial tissue lies outside the uterus (First Aid 2025, p.666). COMLEX: adenomyosis grows down into the uterine muscle and stays connected to the lining.",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "B": "On the ovarian surface as an ectopic implant, the tissue is endometriosis.",
-                "C": "On the pelvic peritoneum as a peritoneal deposit, the tissue is endometriosis.",
-                "D": "Within the rectovaginal septum as a deep infiltrating implant, the tissue is endometriosis.",
-                "E": "On the bowel serosa as a serosal implant, the tissue is endometriosis."
+                "B": "On the ovarian surface as an ectopic implant, the tissue is outside the uterus.",
+                "C": "Tissue on the pelvic peritoneum as a peritoneal deposit is not within the myometrium.",
+                "D": "Within the rectovaginal septum as a deep infiltrating implant, the tissue is outside the uterus.",
+                "E": "On the bowel serosa as a serosal implant, the tissue is outside the uterus."
               }
             },
             {
@@ -3830,13 +3830,13 @@ window.QUIZ_DATA = {
                 "E": "A uterus of normal size with a nodular contour"
               },
               "correct": "B",
-              "explanation": "Adenomyosis produces a tender, symmetrically enlarged, globular, boggy uterus on bimanual examination. Painful nodules along the uterosacral ligaments are characteristic of endometriosis. Restricted motion of the uterus from pelvic adhesions is characteristic of endometriosis. An adnexal mass with thickening and tenderness suggests ovarian endometriosis. A uterus of normal size with a nodular contour suggests leiomyomas rather than adenomyosis. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
+              "explanation": "Adenomyosis produces a tender, symmetrically enlarged, globular, boggy uterus on bimanual examination. Painful nodules along the uterosacral ligaments are not the examination finding of adenomyosis. Restricted motion of the uterus from pelvic adhesions is not the examination finding of adenomyosis. An adnexal mass with thickening and tenderness suggests ovarian endometriosis. A uterus of normal size with a nodular contour suggests leiomyomas rather than adenomyosis. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
               "boardPrep": "Step 1: adenomyosis presents with a diffusely enlarged, globular, soft boggy uterus (First Aid 2025, p.666). COMLEX: a uniformly enlarged, tender, boggy uterus points to adenomyosis.",
-              "crossRef": "📎 SDL 4 → Obj 6 — endometriosis locations, exam findings, and gross features",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Painful nodules along the uterosacral ligaments are characteristic of endometriosis.",
-                "C": "Restricted motion of the uterus from pelvic adhesions is characteristic of endometriosis.",
+                "A": "Painful nodules along the uterosacral ligaments are not the examination finding of adenomyosis.",
+                "C": "Restricted motion of the uterus from pelvic adhesions is not the examination finding of adenomyosis.",
                 "D": "An adnexal mass with thickening and tenderness suggests ovarian endometriosis.",
                 "E": "A uterus of normal size with a nodular contour suggests leiomyomas rather than adenomyosis."
               }
@@ -3855,14 +3855,14 @@ window.QUIZ_DATA = {
                 "E": "A mobile uterus with no cul-de-sac nodularity"
               },
               "correct": "C",
-              "explanation": "Endometriosis typically produces tender nodules behind the uterus, along the uterosacral ligaments and a uterus whose motion is restricted by adhesions. A symmetrically enlarged globular boggy uterus is characteristic of adenomyosis. A diffusely tender uterus without adnexal findings fits adenomyosis better than endometriosis. An enlarged uterus with a smooth outer contour fits adenomyosis rather than endometriosis. A mobile uterus with no cul-de-sac nodularity lacks the fixation and nodularity of endometriosis. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
+              "explanation": "Endometriosis typically produces tender nodules behind the uterus, along the uterosacral ligaments. A symmetrically enlarged globular boggy uterus is not the examination finding of endometriosis. A diffusely tender uterus without adnexal findings fits adenomyosis better than endometriosis. An enlarged uterus with a smooth outer contour is not characteristic of endometriosis. A mobile uterus with no cul-de-sac nodularity lacks the fixation and nodularity of endometriosis. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
               "boardPrep": "Step 1: endometriosis may show an immobile uterus and uterosacral tenderness or nodularity (First Aid 2025, p.666). COMLEX: tender uterosacral nodules and a uterus that does not move freely suggest endometriosis.",
-              "crossRef": "📎 SDL 4 → Obj 6 — endometriosis locations, exam findings, and gross features",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "A symmetrically enlarged globular boggy uterus is characteristic of adenomyosis.",
+                "A": "A symmetrically enlarged globular boggy uterus is not the examination finding of endometriosis.",
                 "B": "A diffusely tender uterus without adnexal findings fits adenomyosis better than endometriosis.",
-                "D": "An enlarged uterus with a smooth outer contour fits adenomyosis rather than endometriosis.",
+                "D": "An enlarged uterus with a smooth outer contour is not characteristic of endometriosis.",
                 "E": "A mobile uterus with no cul-de-sac nodularity lacks the fixation and nodularity of endometriosis."
               }
             },
@@ -3871,7 +3871,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Explain the mechanism of unopposed estrogen and its downstream effects on the endometrium, including altered histology, irregular bleeding patterns, and progression to endometrial hyperplasia.",
               "batch": 1,
-              "stem": "Which hormonal state defines unopposed estrogen?",
+              "stem": "Which hormonal state leaves the endometrium exposed to prolonged estrogen stimulation?",
               "choices": {
                 "A": "Sustained progesterone effect without estrogen",
                 "B": "Balanced estrogen and progesterone after ovulation",
@@ -3882,7 +3882,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Unopposed estrogen is prolonged estrogen action on the endometrium that lacks the counterbalancing, differentiating effect of progesterone. Sustained progesterone effect without estrogen is not the definition of unopposed estrogen. Balanced estrogen and progesterone after ovulation is the normal secretory state. Abrupt withdrawal of both ovarian steroids at menses causes uniform shedding, not unopposed estrogen. Low estrogen and low progesterone after menopause produces an atrophic lining rather than unopposed estrogen. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
               "boardPrep": "Step 1: hyperplasia of the endometrium is usually caused by excess estrogen that progesterone does not oppose (First Aid 2025, p.666). COMLEX: estrogen acting on the lining without progesterone to oppose it drives hyperplasia.",
-              "crossRef": "📎 SDL 4 → Obj 2 — PALM-COEIN causes of abnormal uterine bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Sustained progesterone effect without estrogen is not the definition of unopposed estrogen.",
@@ -3906,8 +3906,8 @@ window.QUIZ_DATA = {
               },
               "correct": "B",
               "explanation": "In obesity, peripheral aromatization of androstenedione to estrone in adipocytes produces endogenous estrogen excess. Adipose tissue converts androstenedione to estrone, not estrone back into androstenedione. Adipose tissue does not store progesterone in a way that lowers its level as the mechanism of unopposed estrogen. Adipose tissue does not block aromatase; it expresses aromatase. Adipose tissue does not increase hepatic clearance of estrogen as the source of estrogen excess. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: adipose tissue converts androstenedione to estrone (First Aid 2025, p.668). COMLEX: extra fat makes extra estrogen, which can stimulate the endometrium without progesterone.",
-              "crossRef": "📎 SDL 4 → Obj 2 — PALM-COEIN causes of abnormal uterine bleeding",
+              "boardPrep": "Step 1: adipose tissue converts androstenedione to estrone (First Aid 2025, p.668). COMLEX: extra fat makes extra estrogen.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Adipose tissue converts androstenedione to estrone, not estrone back into androstenedione.",
@@ -3932,7 +3932,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "When ovulation fails and estrogen is unopposed, separate areas of the thickened lining outgrow their blood supply at different times, break down focally, and shed irregularly. Uniform sloughing of the entire functional layer at once is the normal ovulatory menstrual pattern. Constriction of spiral arteries after synchronized hormone withdrawal produces normal menses, not erratic bleeding. Shedding limited to the basal layer while the functional layer stays is not the mechanism; the basal layer is preserved. Bleeding from rupture of a corpus luteum into the cavity is not the mechanism of anovulatory bleeding. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: without ovulation, patches of the thickened lining break down at different times, so bleeding is irregular and often heavy.",
-              "crossRef": "📎 SDL 4 → Obj 2 — PALM-COEIN causes of abnormal uterine bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Uniform sloughing of the entire functional layer at once is the normal ovulatory menstrual pattern.",
@@ -3955,15 +3955,15 @@ window.QUIZ_DATA = {
                 "E": "Biphasic malignant glands and sarcomatous stroma"
               },
               "correct": "A",
-              "explanation": "Hyperplasia without atypia is recognized chiefly by a gland-to-stroma ratio higher than that of normal proliferative endometrium, while the nuclei remain bland. Crowded glands without intervening stroma and nuclear atypia characterize endometrial carcinoma. Back-to-back glands with rounded vesicular nuclei characterize atypical hyperplasia. Papillary fronds covered by markedly atypical cells are the pattern of serous carcinoma. Biphasic malignant glands and sarcomatous stroma characterize carcinosarcoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
+              "explanation": "Hyperplasia without atypia is recognized chiefly by a gland-to-stroma ratio higher than that of normal proliferative endometrium, while the nuclei remain bland. Crowded glands without intervening stroma and nuclear atypia are not the cardinal feature of hyperplasia without atypia. Back-to-back glands with rounded vesicular nuclei are not the cardinal feature of hyperplasia without atypia. Papillary fronds covered by markedly atypical cells are not the cardinal feature of hyperplasia without atypia. Biphasic malignant glands and sarcomatous stroma are not the cardinal feature of hyperplasia without atypia. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: hyperplasia without atypia has too many glands for the amount of stroma, but the gland cells still look like normal proliferative cells.",
-              "crossRef": "📎 SDL 6 → Obj 3 — hyperplasia progression versus leiomyoma behavior",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "B": "Crowded glands without intervening stroma and nuclear atypia characterize endometrial carcinoma.",
-                "C": "Back-to-back glands with rounded vesicular nuclei characterize atypical hyperplasia.",
-                "D": "Papillary fronds covered by markedly atypical cells are the pattern of serous carcinoma.",
-                "E": "Biphasic malignant glands and sarcomatous stroma characterize carcinosarcoma."
+                "B": "Crowded glands without intervening stroma and nuclear atypia are not the cardinal feature of hyperplasia without atypia.",
+                "C": "Back-to-back glands with rounded vesicular nuclei are not the cardinal feature of hyperplasia without atypia.",
+                "D": "Papillary fronds covered by markedly atypical cells are not the cardinal feature of hyperplasia without atypia.",
+                "E": "Biphasic malignant glands and sarcomatous stroma are not the cardinal feature of hyperplasia without atypia."
               }
             },
             {
@@ -3982,7 +3982,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "In atypical hyperplasia the epithelial cells round up and lose their usual right-angle orientation to the basement membrane, and their nuclei are rounded with open chromatin and conspicuous nucleoli. Nuclei that keep their normal orientation to the basement membrane are a feature of hyperplasia without atypia. Elongated nuclei with dense chromatin and inconspicuous nucleoli resemble normal proliferative epithelium. Nuclei identical to those of normal proliferative endometrium are seen in hyperplasia without atypia. Small hyperchromatic nuclei without visible nucleoli are not the nuclear change of atypical hyperplasia. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the risk of endometrial carcinoma is increased especially with nuclear atypia (First Aid 2025, p.666). COMLEX: atypical hyperplasia is recognized by rounded nuclei with open chromatin and obvious nucleoli.",
-              "crossRef": "📎 SDL 6 → Obj 3 — hyperplasia progression versus leiomyoma behavior",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Nuclei that keep their normal orientation to the basement membrane are a feature of hyperplasia without atypia.",
@@ -4005,12 +4005,12 @@ window.QUIZ_DATA = {
                 "E": "Focal back-to-back glands with intervening stroma"
               },
               "correct": "D",
-              "explanation": "Well-differentiated carcinoma is distinguished from atypical hyperplasia by desmoplastic stroma or confluent glandular or papillary growth patterns. An increased gland-to-stroma ratio with retained stroma is a feature of hyperplasia without atypia. Cystic dilation of glands without nuclear atypia is a feature of hyperplasia without atypia. Nuclear features similar to proliferative endometrium are seen in hyperplasia without atypia. Focal back-to-back glands with intervening stroma can be seen in hyperplasia and do not establish carcinoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: invasion shown by desmoplastic stroma, or glands that merge without stroma, separates carcinoma from atypical hyperplasia.",
-              "crossRef": "📎 SDL 6 → Obj 3 — hyperplasia progression versus leiomyoma behavior",
+              "explanation": "Well-differentiated carcinoma is distinguished from atypical hyperplasia by desmoplastic stroma or confluent glandular or papillary growth patterns. An increased gland-to-stroma ratio with retained stroma does not distinguish carcinoma from atypical hyperplasia. Cystic dilation of glands without nuclear atypia is a feature of hyperplasia without atypia. Nuclear features similar to proliferative endometrium are seen in hyperplasia without atypia. Focal back-to-back glands with intervening stroma can be seen in hyperplasia and do not establish carcinoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: stromal invasion separates well-differentiated carcinoma from atypical hyperplasia.",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "An increased gland-to-stroma ratio with retained stroma is a feature of hyperplasia without atypia.",
+                "A": "An increased gland-to-stroma ratio with retained stroma does not distinguish carcinoma from atypical hyperplasia.",
                 "B": "Cystic dilation of glands without nuclear atypia is a feature of hyperplasia without atypia.",
                 "C": "Nuclear features similar to proliferative endometrium are seen in hyperplasia without atypia.",
                 "E": "Focal back-to-back glands with intervening stroma can be seen in hyperplasia and do not establish carcinoma."
@@ -4032,7 +4032,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Type 1 endometrioid carcinoma is strongly associated with unopposed estrogen exposure, including obesity, early menarche, late menopause, nulliparity, and PCOS. An atrophic endometrium without prior hyperplasia is the setting of type 2 serous carcinoma. Older age near 70 years without estrogen excess fits serous carcinoma, whose average age is about 70 years. Spread that begins while the tumor is still superficial describes serous carcinoma behavior, not a type 1 risk factor. African descent is associated with serous carcinoma rather than type 1 endometrioid carcinoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
               "boardPrep": "Step 1: endometrioid carcinoma is associated with long-term exposure to unopposed estrogen (First Aid 2025, p.666). COMLEX: the estrogen-driven type of endometrial cancer is linked to obesity, anovulation, and unopposed estrogen.",
-              "crossRef": "📎 SDL 4 → Obj 4 — causes of abnormal uterine bleeding by age group",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "An atrophic endometrium without prior hyperplasia is the setting of type 2 serous carcinoma.",
@@ -4048,19 +4048,19 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which tumor suppressor is most commonly inactivated in type 1 endometrioid carcinoma?",
               "choices": {
-                "A": "TP53, mutated early in serous carcinoma",
+                "A": "TP53, a tumor suppressor that guards the genome",
                 "B": "BRCA1, mutated in hereditary breast cancer",
                 "C": "RB1, mutated in retinoblastoma",
                 "D": "APC, mutated in familial adenomatous polyposis",
                 "E": "PTEN, a brake on PI3K/AKT signaling"
               },
               "correct": "E",
-              "explanation": "Type 1 endometrioid carcinoma is driven most commonly by loss-of-function mutations in PTEN, found in 30% to 80% of cases. TP53, mutated early in serous carcinoma, is absent in well-differentiated endometrioid tumors. BRCA1, mutated in hereditary breast cancer, is not the most common driver of endometrioid carcinoma. RB1, mutated in retinoblastoma, is not the driver of endometrioid carcinoma. APC, mutated in familial adenomatous polyposis, is not the driver of endometrioid carcinoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
+              "explanation": "Type 1 endometrioid carcinoma is driven most commonly by loss-of-function mutations in PTEN, found in 30% to 80% of cases. TP53, a tumor suppressor that guards the genome, is not the most commonly inactivated tumor suppressor in type 1 endometrioid carcinoma. BRCA1, mutated in hereditary breast cancer, is not the most common driver of endometrioid carcinoma. RB1, mutated in retinoblastoma, is not the driver of endometrioid carcinoma. APC, mutated in familial adenomatous polyposis, is not the driver of endometrioid carcinoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
               "boardPrep": "Step 1: PTEN is a negative regulator of the PI3K/AKT pathway and is linked to endometrial cancer (First Aid 2025, p.220). COMLEX: the estrogen-driven endometrial cancers commonly lose PTEN.",
-              "crossRef": "📎 SDL 4 → Obj 4 — causes of abnormal uterine bleeding by age group",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "TP53, mutated early in serous carcinoma, is absent in well-differentiated endometrioid tumors.",
+                "A": "TP53, a tumor suppressor that guards the genome, is not the most commonly inactivated tumor suppressor in type 1 endometrioid carcinoma.",
                 "B": "BRCA1, mutated in hereditary breast cancer, is not the most common driver of endometrioid carcinoma.",
                 "C": "RB1, mutated in retinoblastoma, is not the driver of endometrioid carcinoma.",
                 "D": "APC, mutated in familial adenomatous polyposis, is not the driver of endometrioid carcinoma."
@@ -4073,19 +4073,19 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which genetic defect is the hallmark of Lynch syndrome associated with endometrioid carcinoma?",
               "choices": {
-                "A": "Early TP53 mutation with p53 accumulation in serous tumors",
+                "A": "BRCA2 mutation in hereditary breast and ovarian cancer",
                 "B": "HER2 amplification in copy-number-high endometrial tumors",
                 "C": "Mismatch repair failure with microsatellite instability",
                 "D": "POLE ultramutation found in a small subset of tumors",
                 "E": "Germline PTEN mutation causing Cowden syndrome"
               },
               "correct": "C",
-              "explanation": "DNA mismatch repair defects and microsatellite instability are the hallmark of Lynch syndrome, which accounts for 3% to 5% of endometrial cancers. Early TP53 mutation with p53 accumulation in serous tumors is the hallmark of serous carcinoma. HER2 amplification in copy-number-high endometrial tumors is seen predominantly in TP53-mutated tumors. POLE ultramutation found in a small subset of tumors is a separate molecular group, not the Lynch hallmark. Germline PTEN mutation causing Cowden syndrome is distinct from Lynch syndrome. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
+              "explanation": "DNA mismatch repair defects and microsatellite instability are the hallmark of Lynch syndrome, which accounts for 3% to 5% of endometrial cancers. BRCA2 mutation in hereditary breast and ovarian cancer is not the hallmark of Lynch syndrome. HER2 amplification in copy-number-high endometrial tumors is seen predominantly in TP53-mutated tumors. POLE ultramutation found in a small subset of tumors is a separate molecular group, not the Lynch hallmark. Germline PTEN mutation causing Cowden syndrome is distinct from Lynch syndrome. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
               "boardPrep": "Step 1: Lynch syndrome is an autosomal dominant mutation of mismatch repair genes with microsatellite instability and is associated with endometrial cancer (First Aid 2025, p.395). COMLEX: Lynch syndrome raises the risk of endometrial cancer through defective DNA mismatch repair.",
-              "crossRef": "📎 SDL 4 → Obj 4 — causes of abnormal uterine bleeding by age group",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Early TP53 mutation with p53 accumulation in serous tumors is the hallmark of serous carcinoma.",
+                "A": "BRCA2 mutation in hereditary breast and ovarian cancer is not the hallmark of Lynch syndrome.",
                 "B": "HER2 amplification in copy-number-high endometrial tumors is seen predominantly in TP53-mutated tumors.",
                 "D": "POLE ultramutation found in a small subset of tumors is a separate molecular group, not the Lynch hallmark.",
                 "E": "Germline PTEN mutation causing Cowden syndrome is distinct from Lynch syndrome."
@@ -4105,15 +4105,15 @@ window.QUIZ_DATA = {
                 "E": "Cystically dilated glands without nuclear atypia"
               },
               "correct": "B",
-              "explanation": "Endometrioid carcinoma resembles proliferative endometrial glands and shows glands crowded and fused together, with no stroma between them. Papillary fronds covered by markedly atypical cells characterize serous carcinoma. Malignant glands mixed with malignant sarcomatous tissue characterize carcinosarcoma. Glands with an increased gland-to-stroma ratio and retained stroma characterize hyperplasia without atypia. Cystically dilated glands without nuclear atypia characterize hyperplasia without atypia. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
-              "boardPrep": "Step 1: the endometrioid subtype of endometrial carcinoma shows confluent glands without intervening stroma (First Aid 2025, p.666). COMLEX: endometrioid cancer is recognized by glands packed together with no stroma between them.",
-              "crossRef": "📎 SDL 6 → Obj 2 — leiomyoma versus leiomyosarcoma histology",
+              "explanation": "Endometrioid carcinoma resembles proliferative endometrial glands and shows glands packed together with no stroma between them. Papillary fronds covered by markedly atypical cells are not the pattern of endometrioid carcinoma. Malignant glands mixed with malignant sarcomatous tissue are not the pattern of endometrioid carcinoma. Glands with an increased gland-to-stroma ratio and retained stroma are not the pattern of endometrioid carcinoma. Cystically dilated glands without nuclear atypia are not the pattern of endometrioid carcinoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: the endometrioid subtype of endometrial carcinoma shows confluent glands without intervening stroma (First Aid 2025, p.666). COMLEX: endometrioid cancer is recognized by its crowded glandular pattern.",
+              "crossRef": "📎 SDL 5 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Papillary fronds covered by markedly atypical cells characterize serous carcinoma.",
-                "C": "Malignant glands mixed with malignant sarcomatous tissue characterize carcinosarcoma.",
-                "D": "Glands with an increased gland-to-stroma ratio and retained stroma characterize hyperplasia without atypia.",
-                "E": "Cystically dilated glands without nuclear atypia characterize hyperplasia without atypia."
+                "A": "Papillary fronds covered by markedly atypical cells are not the pattern of endometrioid carcinoma.",
+                "C": "Malignant glands mixed with malignant sarcomatous tissue are not the pattern of endometrioid carcinoma.",
+                "D": "Glands with an increased gland-to-stroma ratio and retained stroma are not the pattern of endometrioid carcinoma.",
+                "E": "Cystically dilated glands without nuclear atypia are not the pattern of endometrioid carcinoma."
               }
             },
             {
@@ -4130,13 +4130,13 @@ window.QUIZ_DATA = {
                 "E": "Cystically dilated glands without atypia"
               },
               "correct": "C",
-              "explanation": "Serous carcinoma grows as papillae covered by malignant cells that show marked cytologic atypia, often with psammoma bodies. Crowded confluent glands resembling proliferative endometrium characterize endometrioid carcinoma. Biphasic glands mixed with sarcomatous stroma characterize carcinosarcoma. Well-formed glands with intervening normal stroma are not the pattern of serous carcinoma. Cystically dilated glands without atypia characterize hyperplasia without atypia. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
+              "explanation": "Serous carcinoma grows as papillae covered by malignant cells that show marked cytologic atypia, often with psammoma bodies. Crowded confluent glands resembling proliferative endometrium are not the growth pattern of serous carcinoma. Biphasic glands mixed with sarcomatous stroma are not the growth pattern of serous carcinoma. Well-formed glands with intervening normal stroma are not the pattern of serous carcinoma. Cystically dilated glands without atypia characterize hyperplasia without atypia. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: serous endometrial cancer grows as papillae lined by markedly atypical cells and may contain psammoma bodies.",
-              "crossRef": "📎 SDL 6 → Obj 2 — leiomyoma versus leiomyosarcoma histology",
+              "crossRef": "📎 SDL 5 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Crowded confluent glands resembling proliferative endometrium characterize endometrioid carcinoma.",
-                "B": "Biphasic glands mixed with sarcomatous stroma characterize carcinosarcoma.",
+                "A": "Crowded confluent glands resembling proliferative endometrium are not the growth pattern of serous carcinoma.",
+                "B": "Biphasic glands mixed with sarcomatous stroma are not the growth pattern of serous carcinoma.",
                 "D": "Well-formed glands with intervening normal stroma are not the pattern of serous carcinoma.",
                 "E": "Cystically dilated glands without atypia characterize hyperplasia without atypia."
               }
@@ -4155,13 +4155,13 @@ window.QUIZ_DATA = {
                 "E": "Benign glands surrounded by malignant stroma"
               },
               "correct": "D",
-              "explanation": "Carcinosarcoma has a biphasic architecture, containing both a malignant glandular component and a malignant sarcomatous component. Fused glands with no stroma between them characterize endometrioid carcinoma. Papillary fronds covered by markedly atypical cells are seen in serous carcinoma. Pure sarcomatous growth without an epithelial component is a sarcoma, not carcinosarcoma. Benign glands surrounded by malignant stroma describes adenosarcoma, not the biphasic malignant pattern of carcinosarcoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
+              "explanation": "Carcinosarcoma has a biphasic architecture, containing both a malignant glandular component and a malignant sarcomatous component. Fused glands with no stroma between them are not the architecture of carcinosarcoma. Papillary fronds covered by markedly atypical cells are not the architecture of carcinosarcoma. Pure sarcomatous growth without an epithelial component is a sarcoma, not carcinosarcoma. Benign glands surrounded by malignant stroma describes adenosarcoma, not the biphasic malignant pattern of carcinosarcoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: carcinosarcoma contains both malignant glands and malignant sarcomatous tissue in the same tumor.",
-              "crossRef": "📎 SDL 6 → Obj 2 — leiomyoma versus leiomyosarcoma histology",
+              "crossRef": "📎 SDL 5 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Fused glands with no stroma between them characterize endometrioid carcinoma.",
-                "B": "Papillary fronds covered by markedly atypical cells are seen in serous carcinoma.",
+                "A": "Fused glands with no stroma between them are not the architecture of carcinosarcoma.",
+                "B": "Papillary fronds covered by markedly atypical cells are not the architecture of carcinosarcoma.",
                 "C": "Pure sarcomatous growth without an epithelial component is a sarcoma, not carcinosarcoma.",
                 "E": "Benign glands surrounded by malignant stroma describes adenosarcoma, not the biphasic malignant pattern of carcinosarcoma."
               }
@@ -4171,7 +4171,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Differentiate adenomyosis from endometriosis based on pathophysiology, clinical presentation, and physical exam findings.",
               "batch": 2,
-              "stem": "A 44-year-old woman comes to the office because of excessive menstrual flow with cramping and pelvic pain that worsens in the days before menses. She is multiparous and has had symptoms for 2 years. She has no pain with intercourse or bowel movements and has never had trouble conceiving. Hemoglobin is 10.2 g/dL (reference range: 12.0–16.0 g/dL), and pelvic ultrasound shows a diffusely thickened myometrium. Which feature of her presentation favors adenomyosis over endometriosis?",
+              "stem": "A 44-year-old woman comes to the office because of abnormal periods and pelvic discomfort that worsens in the days before menses. She is multiparous and has had symptoms for 2 years. She has no pain with intercourse or bowel movements and has never had trouble conceiving. Hemoglobin is 10.2 g/dL (reference range: 12.0–16.0 g/dL), and pelvic ultrasound shows a diffusely thickened myometrium. Which clinical feature favors adenomyosis over endometriosis?",
               "choices": {
                 "A": "Infertility as the main presenting complaint of the patient",
                 "B": "Pain with defecation during menstrual periods",
@@ -4180,14 +4180,14 @@ window.QUIZ_DATA = {
                 "E": "Heavy menstrual bleeding with colicky dysmenorrhea"
               },
               "correct": "E",
-              "explanation": "Adenomyosis classically presents with heavy vaginal bleeding or irregular heavy menses, together with colicky dysmenorrhea and premenstrual pelvic pain. Infertility as the main presenting complaint of the patient is characteristic of endometriosis, where it is the presenting complaint in 30% to 40% of patients. Pain with defecation during menstrual periods is a site-specific symptom of endometriosis involving the pouch of Douglas. Pain with urination during menstrual periods is a site-specific symptom of endometriosis involving the bladder wall. Light intermenstrual spotting with pelvic pain is more typical of an endometrial polyp or endometriosis. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: adenomyosis presents with abnormal uterine bleeding and dysmenorrhea (First Aid 2025, p.666). COMLEX: heavy, crampy periods point toward adenomyosis, whereas infertility and pain with intercourse or defecation point toward endometriosis.",
-              "crossRef": "📖 SDL 4 Obj 6 — endometriosis presentation and uterosacral nodularity",
+              "explanation": "Adenomyosis classically presents with heavy vaginal bleeding or irregular heavy menses, together with colicky dysmenorrhea and premenstrual pelvic pain. Infertility as the main presenting complaint of the patient is not the feature that favors adenomyosis. Pain with defecation during menstrual periods is not the feature that favors adenomyosis. Pain with urination during menstrual periods is not the feature that favors adenomyosis. Light intermenstrual spotting with pelvic pain is more typical of an endometrial polyp or endometriosis. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: adenomyosis presents with abnormal uterine bleeding and dysmenorrhea (First Aid 2025, p.666). COMLEX: heavy, crampy periods point toward adenomyosis.",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Infertility as the main presenting complaint of the patient is characteristic of endometriosis, where it is the presenting complaint in 30% to 40% of patients.",
-                "B": "Pain with defecation during menstrual periods is a site-specific symptom of endometriosis involving the pouch of Douglas.",
-                "C": "Pain with urination during menstrual periods is a site-specific symptom of endometriosis involving the bladder wall.",
+                "A": "Infertility as the main presenting complaint of the patient is not the feature that favors adenomyosis.",
+                "B": "Pain with defecation during menstrual periods is not the feature that favors adenomyosis.",
+                "C": "Pain with urination during menstrual periods is not the feature that favors adenomyosis.",
                 "D": "Light intermenstrual spotting with pelvic pain is more typical of an endometrial polyp or endometriosis."
               }
             },
@@ -4205,12 +4205,12 @@ window.QUIZ_DATA = {
                 "E": "Endometrial hyperplasia from unopposed estrogen"
               },
               "correct": "C",
-              "explanation": "Endometriosis presents with dysmenorrhea, infertility, and site-specific pain such as pain with defecation when implants involve the pouch of Douglas, and laparoscopy shows pigmented peritoneal nodules with adhesions. Myometrial adenomyosis with diffuse enlargement causes heavy, crampy periods without peritoneal nodules. Leiomyoma of the myometrium produces discrete smooth muscle masses rather than peritoneal nodules. An endometrial polyp of the cavity causes spotting without peritoneal disease. Endometrial hyperplasia from unopposed estrogen causes irregular bleeding without peritoneal nodules. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: endometriosis presents with dysmenorrhea, dyspareunia, and infertility, and examination may show an immobile uterus and uterosacral nodularity (First Aid 2025, p.666). COMLEX: infertility with painful periods and tender uterosacral nodules suggests endometriosis.",
-              "crossRef": "📖 SDL 4 Obj 6 — endometriosis presentation and uterosacral nodularity",
+              "explanation": "Endometriosis presents with dysmenorrhea, infertility, and site-specific pain such as pain with defecation when implants involve the pouch of Douglas, and laparoscopy shows pigmented peritoneal nodules with adhesions. Myometrial adenomyosis with diffuse enlargement does not produce peritoneal nodules. Leiomyoma of the myometrium produces discrete smooth muscle masses rather than peritoneal nodules. An endometrial polyp of the cavity causes spotting without peritoneal disease. Endometrial hyperplasia from unopposed estrogen causes irregular bleeding without peritoneal nodules. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: endometriosis presents with dysmenorrhea, dyspareunia, and infertility (First Aid 2025, p.666). COMLEX: infertility with painful periods and pain with bowel movements during periods suggests endometriosis.",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Myometrial adenomyosis with diffuse enlargement causes heavy, crampy periods without peritoneal nodules.",
+                "A": "Myometrial adenomyosis with diffuse enlargement does not produce peritoneal nodules.",
                 "B": "Leiomyoma of the myometrium produces discrete smooth muscle masses rather than peritoneal nodules.",
                 "D": "An endometrial polyp of the cavity causes spotting without peritoneal disease.",
                 "E": "Endometrial hyperplasia from unopposed estrogen causes irregular bleeding without peritoneal nodules."
@@ -4230,14 +4230,14 @@ window.QUIZ_DATA = {
                 "E": "The two conditions are the same disease"
               },
               "correct": "B",
-              "explanation": "Adenomyosis and endometriosis can coexist, so findings of both a boggy uterus and cul-de-sac nodules can occur in one patient. The statement that adenomyosis excludes endometriosis is incorrect because the conditions can coexist. The statement that endometriosis is confined to the myometrium is incorrect because endometriosis lies outside the uterine lining. The statement that adenomyosis occurs outside the uterus is incorrect because adenomyosis is within the myometrium. The statement that the two conditions are the same disease is incorrect because they differ in location and examination findings. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: a boggy enlarged uterus and uterosacral nodules can be present together, because adenomyosis and endometriosis can coexist.",
-              "crossRef": "📖 SDL 4 Obj 6 — endometriosis presentation and uterosacral nodularity",
+              "explanation": "Adenomyosis and endometriosis can coexist, so findings of both a boggy uterus and cul-de-sac nodules can occur in one patient. The statement that adenomyosis excludes endometriosis is incorrect because the conditions can coexist. The statement that endometriosis is confined to the myometrium is incorrect because endometriosis lies outside the uterine lining. The statement that adenomyosis occurs outside the uterus is incorrect because adenomyosis lies within the uterine wall. The statement that the two conditions are the same disease is incorrect because they differ in location and examination findings. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: a boggy uterus and cul-de-sac nodules can both be found in one patient.",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "The statement that adenomyosis excludes endometriosis is incorrect because the conditions can coexist.",
                 "C": "The statement that endometriosis is confined to the myometrium is incorrect because endometriosis lies outside the uterine lining.",
-                "D": "The statement that adenomyosis occurs outside the uterus is incorrect because adenomyosis is within the myometrium.",
+                "D": "The statement that adenomyosis occurs outside the uterus is incorrect because adenomyosis lies within the uterine wall.",
                 "E": "The statement that the two conditions are the same disease is incorrect because they differ in location and examination findings."
               }
             },
@@ -4255,9 +4255,9 @@ window.QUIZ_DATA = {
                 "E": "Estrogen deficiency from ovarian failure"
               },
               "correct": "A",
-              "explanation": "Anovulation, as in PCOS, prevents corpus luteum formation and progesterone secretion, leaving the endometrium under unopposed estrogen and causing irregular bleeding. Cyclic progesterone withdrawal each month is the normal ovulatory pattern. Uniform shedding after synchronized hormone withdrawal occurs in ovulatory cycles. Progesterone excess from a persistent corpus luteum is not the mechanism of anovulatory bleeding. Estrogen deficiency from ovarian failure does not produce the thickened, irregularly shedding lining of unopposed estrogen. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: endometrial hyperplasia is associated with chronic anovulation such as PCOS (First Aid 2025, p.666). COMLEX: cycles without ovulation leave estrogen unopposed, so bleeding becomes irregular.",
-              "crossRef": "📖 SDL 4 Obj 2 — hyperplasia and malignancy as structural causes of bleeding",
+              "explanation": "Anovulation, as in PCOS, prevents corpus luteum formation and progesterone secretion, causing irregular bleeding. Cyclic progesterone withdrawal each month is the normal ovulatory pattern. Uniform shedding after synchronized hormone withdrawal occurs in ovulatory cycles. Progesterone excess from a persistent corpus luteum is not the mechanism of anovulatory bleeding. Estrogen deficiency from ovarian failure does not produce the thickened, irregularly shedding lining of unopposed estrogen. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: endometrial hyperplasia is associated with chronic anovulation such as PCOS (First Aid 2025, p.666). COMLEX: cycles without ovulation lead to irregular bleeding.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "B": "Cyclic progesterone withdrawal each month is the normal ovulatory pattern.",
@@ -4271,7 +4271,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Explain the mechanism of unopposed estrogen and its downstream effects on the endometrium, including altered histology, irregular bleeding patterns, and progression to endometrial hyperplasia.",
               "batch": 2,
-              "stem": "A 51-year-old woman has irregular heavy bleeding for 1 year. She is perimenopausal, with cycles ranging from 21 to 60 days. Endometrial biopsy shows straight glands lined by cells with mitotic activity and no secretory vacuoles. Her serum progesterone is low. Which histologic pattern reflects prolonged estrogen stimulation without progesterone?",
+              "stem": "A 51-year-old woman has irregular heavy bleeding for 1 year. She is perimenopausal, with cycles ranging from 21 to 60 days. Endometrial biopsy shows straight glands lined by cells with mitotic activity and no secretory vacuoles. Her serum progesterone is low. Which histologic pattern does this biopsy show?",
               "choices": {
                 "A": "Secretory glands with subnuclear glycogen vacuoles",
                 "B": "Sawtooth glands secreting glycogen-rich uterine fluid",
@@ -4281,8 +4281,8 @@ window.QUIZ_DATA = {
               },
               "correct": "E",
               "explanation": "Without progesterone, the endometrium stays under continuous proliferative stimulation and fails to undergo secretory differentiation. Secretory glands with subnuclear glycogen vacuoles require postovulatory progesterone. Sawtooth glands secreting glycogen-rich uterine fluid are a late secretory finding driven by progesterone. Predecidual stromal change with stromal edema is a late secretory change driven by progesterone. Menstrual breakdown of the functional endometrial layer follows withdrawal of progesterone and estrogen after ovulation. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: a lining that keeps growing without secretory change reflects estrogen acting without progesterone.",
-              "crossRef": "📖 SDL 4 Obj 2 — hyperplasia and malignancy as structural causes of bleeding",
+              "boardPrep": "COMLEX: a lining that keeps growing without secretory change reflects continued proliferative growth.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Secretory glands with subnuclear glycogen vacuoles require postovulatory progesterone.",
@@ -4305,9 +4305,9 @@ window.QUIZ_DATA = {
                 "E": "Menstrual endometrium progressing to secretory change"
               },
               "correct": "D",
-              "explanation": "Ongoing estrogen stimulation without progesterone pushes normal proliferative endometrium toward endometrial hyperplasia, a frequent precursor of endometrioid carcinoma. Secretory endometrium progressing to atrophy is not the sequence of unopposed estrogen. Atrophic endometrium progressing to a polyp is not the described progression. Normal secretory lining progressing to decidua occurs in pregnancy under progesterone. Menstrual endometrium progressing to secretory change is not the sequence driven by unopposed estrogen. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: endometrial hyperplasia is usually caused by excess estrogen unopposed by progesterone and increases the risk of carcinoma (First Aid 2025, p.666). COMLEX: prolonged estrogen without progesterone pushes the lining from proliferation into hyperplasia.",
-              "crossRef": "📖 SDL 4 Obj 2 — hyperplasia and malignancy as structural causes of bleeding",
+              "explanation": "Ongoing estrogen stimulation pushes normal proliferative endometrium toward endometrial hyperplasia. Secretory endometrium progressing to atrophy is not the sequence of unopposed estrogen. Atrophic endometrium progressing to a polyp is not the described progression. Normal secretory lining progressing to decidua occurs in pregnancy under progesterone. Menstrual endometrium progressing to secretory change is not the sequence driven by unopposed estrogen. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: endometrial hyperplasia is usually caused by excess estrogen and increases the risk of carcinoma (First Aid 2025, p.666). COMLEX: prolonged estrogen stimulation pushes the lining from proliferation into hyperplasia.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Secretory endometrium progressing to atrophy is not the sequence of unopposed estrogen.",
@@ -4321,7 +4321,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Identify histological findings of endometrial hyperplasia without atypia, endometrial hyperplasia with atypia/endometrial intraepithelial neoplasia, and endometrial carcinoma.",
               "batch": 2,
-              "stem": "A 49-year-old woman has irregular bleeding for 6 months. She is perimenopausal and has a body mass index of 34 kg/m2. Endometrial biopsy shows glands that vary in size and shape, some cystically dilated, with an increased gland-to-stroma ratio and no nuclear atypia, reported as hyperplasia without atypia. She asks about the chance that this lesion will become cancer. Which statement best describes the malignant potential of this lesion?",
+              "stem": "A 49-year-old woman has irregular bleeding for 6 months. She is perimenopausal and has a body mass index of 34 kg/m2. Endometrial biopsy is reported as hyperplasia without atypia. She asks what this histologic diagnosis means for her risk of cancer. Which statement best describes the malignant potential of this histologic diagnosis?",
               "choices": {
                 "A": "It often progresses to carcinoma",
                 "B": "It rarely progresses to carcinoma",
@@ -4332,7 +4332,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Endometrial hyperplasia without atypia rarely progresses to adenocarcinoma, in approximately 1% to 3% of cases, and may regress if estrogen is withdrawn. It often progresses to carcinoma describes atypical hyperplasia rather than hyperplasia without atypia. It frequently coexists with carcinoma describes atypical hyperplasia, which is often found with carcinoma at hysterectomy. It commonly becomes serous carcinoma is incorrect because serous carcinoma arises sporadically from atrophic endometrium without preceding hyperplasia. It commonly becomes leiomyosarcoma confuses a glandular lesion with a smooth muscle sarcoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: hyperplasia whose glands lack nuclear atypia carries a low risk of later endometrial cancer, unlike the atypical form.",
-              "crossRef": "📖 SDL 6 Obj 3 — risk that hyperplasia progresses to malignancy",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "It often progresses to carcinoma describes atypical hyperplasia rather than hyperplasia without atypia.",
@@ -4355,15 +4355,15 @@ window.QUIZ_DATA = {
                 "E": "Well-differentiated endometrioid carcinoma"
               },
               "correct": "C",
-              "explanation": "Atypical hyperplasia is also called endometrial intraepithelial neoplasia, a clonal outgrowth of crowded glands with nuclear atypia and accumulated genetic alterations. Endometrial intraepithelial carcinoma is the noninvasive form that precedes serous carcinoma. Cystic glandular atrophy of the lining is the regressed state of hyperplasia after estrogen withdrawal. Complex hyperplasia without atypia lacks the nuclear atypia of this lesion. Well-differentiated endometrioid carcinoma is distinguished from atypical hyperplasia by stromal invasion or confluent growth. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
+              "explanation": "Atypical hyperplasia is also called endometrial intraepithelial neoplasia, a clonal outgrowth of crowded glands with nuclear atypia and accumulated genetic alterations. Endometrial intraepithelial carcinoma is a different lesion from the one described here. Cystic glandular atrophy of the lining is the regressed state of hyperplasia after estrogen withdrawal. Complex hyperplasia without atypia lacks the nuclear atypia of this lesion. Well-differentiated endometrioid carcinoma is a malignant glandular tumor, whereas this lesion lacks features of carcinoma. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the risk of endometrial carcinoma rises especially when hyperplasia has nuclear atypia (First Aid 2025, p.666). COMLEX: the atypical form of hyperplasia is also known as endometrial intraepithelial neoplasia.",
-              "crossRef": "📖 SDL 6 Obj 3 — risk that hyperplasia progresses to malignancy",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Endometrial intraepithelial carcinoma is the noninvasive form that precedes serous carcinoma.",
+                "A": "Endometrial intraepithelial carcinoma is a different lesion from the one described here.",
                 "B": "Cystic glandular atrophy of the lining is the regressed state of hyperplasia after estrogen withdrawal.",
                 "D": "Complex hyperplasia without atypia lacks the nuclear atypia of this lesion.",
-                "E": "Well-differentiated endometrioid carcinoma is distinguished from atypical hyperplasia by stromal invasion or confluent growth."
+                "E": "Well-differentiated endometrioid carcinoma is a malignant glandular tumor, whereas this lesion lacks features of carcinoma."
               }
             },
             {
@@ -4371,7 +4371,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Identify histological findings of endometrial hyperplasia without atypia, endometrial hyperplasia with atypia/endometrial intraepithelial neoplasia, and endometrial carcinoma.",
               "batch": 2,
-              "stem": "A 58-year-old woman has postmenopausal bleeding for 2 months. She has been postmenopausal for 6 years. Endometrial biopsy shows crowded glands without intervening stroma, nuclear atypia, and glandular irregularity, with irregular, angulated glandular outlines. Which diagnosis fits this biopsy?",
+              "stem": "A 58-year-old woman has postmenopausal bleeding for 2 months. She has been postmenopausal for 6 years. Endometrial biopsy shows crowded glands without intervening stroma, nuclear atypia, and irregular, angulated glandular outlines, and desmoplastic stroma surrounds the glands. Which diagnosis fits this biopsy?",
               "choices": {
                 "A": "Invasive carcinoma of the uterine lining",
                 "B": "Hyperplasia without cytologic atypia",
@@ -4380,9 +4380,9 @@ window.QUIZ_DATA = {
                 "E": "Atrophic endometrium with scant glands"
               },
               "correct": "A",
-              "explanation": "Endometrial carcinoma shows crowded glands without intervening stroma, nuclear atypia, and glandular irregularity, with irregular glandular outlines, which together indicate invasive carcinoma. Hyperplasia without cytologic atypia lacks nuclear atypia and glandular irregularity. Atypical hyperplasia without stromal invasion lacks the irregular glandular outlines and invasion of carcinoma. Proliferative endometrium with straight glands is a normal preovulatory pattern. Atrophic endometrium with scant glands is a postmenopausal inactive lining. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: endometrioid carcinoma is the most common subtype of endometrial carcinoma and is associated with long-term unopposed estrogen (First Aid 2025, p.666). COMLEX: crowded glands without intervening stroma, nuclear atypia, and irregular glandular outlines indicate endometrial carcinoma.",
-              "crossRef": "📖 SDL 6 Obj 3 — risk that hyperplasia progresses to malignancy",
+              "explanation": "Endometrial carcinoma shows crowded glands with nuclear atypia and desmoplastic stroma, which indicates invasion and supports invasive carcinoma. Hyperplasia without cytologic atypia lacks nuclear atypia and glandular irregularity. Atypical hyperplasia without stromal invasion lacks the irregular glandular outlines and invasion of carcinoma. Proliferative endometrium with straight glands is a normal preovulatory pattern. Atrophic endometrium with scant glands is a postmenopausal inactive lining. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: endometrioid carcinoma is the most common subtype of endometrial carcinoma (First Aid 2025, p.666). COMLEX: desmoplastic stroma around irregular glands supports invasion by endometrial carcinoma.",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "B": "Hyperplasia without cytologic atypia lacks nuclear atypia and glandular irregularity.",
@@ -4407,7 +4407,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Tamoxifen is a selective estrogen receptor modulator that blocks estrogen in the breast but acts as a weak agonist in the uterus, and it raises the risk of endometrial polyps, hyperplasia, and postmenopausal bleeding. An aromatase inhibitor used after menopause lowers estrogen and is not the exposure described. A progestin used for endometrial protection opposes estrogen rather than stimulating the lining. A gonadotropin-releasing hormone agonist suppresses ovarian estrogen production. A combined estrogen and progestin pill includes progestin, which opposes endometrial stimulation. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
               "boardPrep": "Step 1: tamoxifen is a partial agonist at the uterus and increases the risk of endometrial hyperplasia and cancer (First Aid 2025, p.674). COMLEX: tamoxifen blocks estrogen in the breast but weakly stimulates the uterine lining.",
-              "crossRef": "📖 SDL 4 Obj 4 — postmenopausal bleeding and the need to exclude carcinoma",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "An aromatase inhibitor used after menopause lowers estrogen and is not the exposure described.",
@@ -4423,20 +4423,20 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 72-year-old woman has postmenopausal bleeding for 1 month. She is thin, has no history of obesity or unopposed estrogen, and has been postmenopausal for 20 years. Endometrial biopsy shows serous carcinoma arising in atrophic endometrium. Immunohistochemistry shows strong, diffuse nuclear p53 accumulation. Which genetic change is characteristic of this tumor?",
               "choices": {
-                "A": "PTEN loss as the earliest endometrioid change",
-                "B": "Mismatch repair loss as the Lynch hallmark",
+                "A": "PTEN loss as an early molecular change",
+                "B": "Loss of DNA mismatch repair function",
                 "C": "PIK3CA activation limited to hyperplasia",
                 "D": "Early TP53 mutation with p53 overexpression",
                 "E": "KRAS mutation limited to endometrioid tumors"
               },
               "correct": "D",
-              "explanation": "Type 2 serous carcinoma belongs to the TP53-mutated subtype, and TP53 mutations occur early, producing strong diffuse nuclear p53 accumulation. PTEN loss as the earliest endometrioid change is a type 1 feature. Mismatch repair loss as the Lynch hallmark is associated with endometrioid carcinoma. PIK3CA activation limited to hyperplasia is not the characteristic change of serous carcinoma. KRAS mutation limited to endometrioid tumors is a type 1 alteration. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
+              "explanation": "Type 2 serous carcinoma belongs to the TP53-mutated subtype, and TP53 mutations occur early, producing strong diffuse nuclear p53 accumulation. PTEN loss as an early molecular change is a type 1 feature. Loss of DNA mismatch repair function is associated with endometrioid carcinoma. PIK3CA activation limited to hyperplasia is not the characteristic change of serous carcinoma. KRAS mutation limited to endometrioid tumors is a type 1 alteration. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: serous endometrial cancer arises in an atrophic lining and is driven by early TP53 mutation.",
-              "crossRef": "📖 SDL 4 Obj 4 — postmenopausal bleeding and the need to exclude carcinoma",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "PTEN loss as the earliest endometrioid change is a type 1 feature.",
-                "B": "Mismatch repair loss as the Lynch hallmark is associated with endometrioid carcinoma.",
+                "A": "PTEN loss as an early molecular change is a type 1 feature.",
+                "B": "Loss of DNA mismatch repair function is associated with endometrioid carcinoma.",
                 "C": "PIK3CA activation limited to hyperplasia is not the characteristic change of serous carcinoma.",
                 "E": "KRAS mutation limited to endometrioid tumors is a type 1 alteration."
               }
@@ -4457,7 +4457,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Most type 1 endometrioid tumors, about 80% in the United States, are found at Stage I, confined to the uterine corpus, as low-grade lesions. Stage III disease with pelvic nodal spread is not the usual stage at diagnosis for type 1 tumors. Stage IV disease with distant metastasis is not the usual stage at diagnosis. Advanced disease with peritoneal spread is more characteristic of serous carcinoma. Stage II disease with cervical stromal invasion is not the usual stage at diagnosis for type 1 tumors. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: most estrogen-driven endometrioid cancers are found while still confined to the uterus, and survival is favorable.",
-              "crossRef": "📖 SDL 4 Obj 4 — postmenopausal bleeding and the need to exclude carcinoma",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Stage III disease with pelvic nodal spread is not the usual stage at diagnosis for type 1 tumors.",
@@ -4471,24 +4471,24 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Identify the histologic features of endometrial cancer subtypes, including crowded glands in endometrioid carcinoma, papillary structures in serous carcinoma, and biphasic architecture in carcinosarcoma.",
               "batch": 2,
-              "stem": "A 62-year-old woman has postmenopausal bleeding for 6 weeks. She has obesity and a history of PCOS. Hysterectomy shows a fundal mass of endometrial carcinoma. Microscopy shows well-formed glands with foci of benign-appearing squamous epithelium, a feature reported in up to 20% of one subtype. Which histologic subtype does this pattern indicate?",
+              "stem": "A 62-year-old woman has postmenopausal bleeding for 6 weeks. She has obesity and a history of PCOS. Hysterectomy shows a fundal mass of endometrial carcinoma. Microscopy shows well-formed glands with foci of benign-appearing squamous epithelium, a feature reported in up to 20% of one type of endometrial carcinoma. Which diagnosis does this pattern indicate?",
               "choices": {
-                "A": "The papillary high-grade subtype with psammoma bodies",
-                "B": "The biphasic epithelial and sarcomatous subtype",
-                "C": "The clear cell subtype with hobnail cells",
-                "D": "A cervical squamous cell carcinoma",
-                "E": "The estrogen-driven subtype with squamous foci"
+                "A": "Serous carcinoma of the endometrium",
+                "B": "Carcinosarcoma of the uterus",
+                "C": "Clear cell carcinoma of the uterus",
+                "D": "Squamous cell carcinoma of the cervix",
+                "E": "The endometrioid subtype"
               },
               "correct": "E",
-              "explanation": "Endometrioid carcinoma, the estrogen-driven subtype, can contain foci of squamous differentiation in up to 20% of cases. The papillary high-grade subtype with psammoma bodies is serous carcinoma. The biphasic epithelial and sarcomatous subtype is carcinosarcoma. The clear cell subtype with hobnail cells is a different subtype. A cervical squamous cell carcinoma arises from the cervix rather than the endometrial glands. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
-              "boardPrep": "Step 1: endometrioid tumors are the most common endometrial carcinomas and are linked to unopposed estrogen (First Aid 2025, p.666). COMLEX: foci of squamous change within an endometrial glandular cancer are a feature of the endometrioid subtype.",
-              "crossRef": "📖 SDL 6 Obj 2 — leiomyosarcoma distinguished from benign smooth muscle tumors",
+              "explanation": "Endometrioid carcinoma can contain foci of squamous differentiation in up to 20% of cases. Serous carcinoma of the endometrium does not show this pattern of squamous differentiation. Carcinosarcoma of the uterus does not show this pattern of squamous differentiation. Clear cell carcinoma of the uterus is a subtype with hobnail cells and does not show this pattern. Squamous cell carcinoma of the cervix arises from the cervix rather than the endometrial glands. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: endometrioid tumors are the most common endometrial carcinomas (First Aid 2025, p.666). COMLEX: foci of squamous change within an endometrial glandular cancer are a feature of the endometrioid subtype.",
+              "crossRef": "📎 SDL 5 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "The papillary high-grade subtype with psammoma bodies is serous carcinoma.",
-                "B": "The biphasic epithelial and sarcomatous subtype is carcinosarcoma.",
-                "C": "The clear cell subtype with hobnail cells is a different subtype.",
-                "D": "A cervical squamous cell carcinoma arises from the cervix rather than the endometrial glands."
+                "A": "Serous carcinoma of the endometrium does not show this pattern of squamous differentiation.",
+                "B": "Carcinosarcoma of the uterus does not show this pattern of squamous differentiation.",
+                "C": "Clear cell carcinoma of the uterus is a subtype with hobnail cells and does not show this pattern.",
+                "D": "Squamous cell carcinoma of the cervix arises from the cervix rather than the endometrial glands."
               }
             },
             {
@@ -4500,19 +4500,19 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Atypical hyperplasia preceding endometrioid carcinoma",
                 "B": "Hyperplasia without atypia and bland nuclei",
-                "C": "Endometrioid carcinoma with squamous foci",
+                "C": "Endometrioid carcinoma with glandular crowding",
                 "D": "The noninvasive precursor of serous carcinoma",
                 "E": "Benign endometrial polyp of the cavity"
               },
               "correct": "D",
-              "explanation": "This lesion is the noninvasive precursor of serous carcinoma, made up of the same malignant cells lining gland surfaces without invasion, and it carries early TP53 mutation. Atypical hyperplasia preceding endometrioid carcinoma is driven by estrogen and lacks this p53 pattern. Hyperplasia without atypia and bland nuclei lacks marked cytologic atypia. Endometrioid carcinoma with squamous foci is an invasive glandular cancer. Benign endometrial polyp of the cavity is not a malignant precursor. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
+              "explanation": "This lesion is the noninvasive precursor of serous carcinoma, made up of the same malignant cells lining gland surfaces without invasion. Atypical hyperplasia preceding endometrioid carcinoma is driven by estrogen and lacks this p53 pattern. Hyperplasia without atypia and bland nuclei lacks marked cytologic atypia. Endometrioid carcinoma with glandular crowding is not the lesion represented by this pattern. Benign endometrial polyp of the cavity is not a malignant precursor. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: malignant serous-type cells lining gland surfaces without invasion, with diffuse p53 staining, are endometrial intraepithelial carcinoma.",
-              "crossRef": "📖 SDL 6 Obj 2 — leiomyosarcoma distinguished from benign smooth muscle tumors",
+              "crossRef": "📎 SDL 5 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Atypical hyperplasia preceding endometrioid carcinoma is driven by estrogen and lacks this p53 pattern.",
                 "B": "Hyperplasia without atypia and bland nuclei lacks marked cytologic atypia.",
-                "C": "Endometrioid carcinoma with squamous foci is an invasive glandular cancer.",
+                "C": "Endometrioid carcinoma with glandular crowding is not the lesion represented by this pattern.",
                 "E": "Benign endometrial polyp of the cavity is not a malignant precursor."
               }
             },
@@ -4521,7 +4521,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Identify the histologic features of endometrial cancer subtypes, including crowded glands in endometrioid carcinoma, papillary structures in serous carcinoma, and biphasic architecture in carcinosarcoma.",
               "batch": 2,
-              "stem": "A 68-year-old woman has postmenopausal bleeding and a mass protruding through the cervical os. She has been postmenopausal for 15 years. Hysterectomy shows a bulky polypoid carcinosarcoma with malignant glands and malignant spindle cells, including foci resembling cartilage. Pelvic lymph nodes removed at surgery contain metastatic tumor. Which component is typically found in the lymph node metastases of this tumor?",
+              "stem": "A 68-year-old woman has postmenopausal bleeding and a mass protruding through the cervical os. She has been postmenopausal for 15 years. Hysterectomy shows a bulky polypoid carcinosarcoma, including foci resembling cartilage. Pelvic lymph nodes removed at surgery contain metastatic tumor. Which component is typically found in the lymph node metastases of this tumor?",
               "choices": {
                 "A": "The epithelial carcinoma component",
                 "B": "The sarcomatous mesenchymal component",
@@ -4532,7 +4532,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "In carcinosarcoma, deposits in lymph nodes and distant sites are usually made up of the epithelial component. The sarcomatous mesenchymal component is usually absent from metastases. Both epithelial and sarcomatous components in equal amounts does not describe the usual metastatic pattern. Heterologous cartilage-forming elements are part of the primary sarcomatous component rather than the typical metastasis. Benign endometrial stromal cells are not a metastatic malignant component. Sources: OB/GYN Exam 1 SDL 5 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: when carcinosarcoma spreads to lymph nodes or distant sites, the deposits are usually made up of the carcinoma cells.",
-              "crossRef": "📖 SDL 6 Obj 2 — leiomyosarcoma distinguished from benign smooth muscle tumors",
+              "crossRef": "📎 SDL 5 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "The sarcomatous mesenchymal component is usually absent from metastases.",
