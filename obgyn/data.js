@@ -4563,7 +4563,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Multiple fibroids, sometimes numbering 50 or more, produce an enlarged uterus with an irregular or asymmetrical contour on bimanual examination. A diffusely enlarged, globular, tender uterus is the finding of adenomyosis. A fixed uterus with cul-de-sac nodularity suggests endometriosis with adhesions. A small uterus with a smooth, mobile outline is a normal examination finding. A uterus with a single tender adnexal mass points to an ovarian lesion rather than fibroids. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
               "boardPrep": "Step 1: leiomyomas produce an enlarged uterus with a nodular contour on examination (First Aid 2025, p.666). COMLEX: several fibroids make the uterus large and lumpy rather than smoothly enlarged.",
-              "crossRef": "📎 SDL 4 → Obj 2 — leiomyoma location and heavy menstrual bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "A diffusely enlarged, globular, tender uterus is the finding of adenomyosis.",
@@ -4586,15 +4586,15 @@ window.QUIZ_DATA = {
                 "E": "They shrink during pregnancy and remain unchanged after menopause"
               },
               "correct": "D",
-              "explanation": "Because leiomyomas are estrogen-responsive, they enlarge during pregnancy and shrink after menopause. They shrink during pregnancy and enlarge after menopause reverses the estrogen dependence of these tumors. They enlarge during pregnancy and enlarge after menopause ignores the fall in estrogen after menopause. They remain unchanged during pregnancy and after menopause ignores their hormone responsiveness. They shrink during pregnancy and remain unchanged after menopause reverses the effect of high pregnancy estrogen. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
+              "explanation": "Because leiomyomas are estrogen-responsive, they enlarge during pregnancy and shrink after menopause. They shrink during pregnancy and enlarge after menopause: reverses the estrogen dependence of these tumors. They enlarge during pregnancy and enlarge after menopause: ignores the fall in estrogen after menopause. They remain unchanged during pregnancy and after menopause: ignores their hormone responsiveness. They shrink during pregnancy and remain unchanged after menopause: reverses the effect of high pregnancy estrogen. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
               "boardPrep": "Step 1: leiomyomas are estrogen sensitive, and tumor size rises with pregnancy and falls with menopause (First Aid 2025, p.666). COMLEX: fibroids grow when estrogen is high in pregnancy and regress when estrogen falls after menopause.",
-              "crossRef": "📎 SDL 4 → Obj 2 — leiomyoma location and heavy menstrual bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "They shrink during pregnancy and enlarge after menopause reverses the estrogen dependence of these tumors.",
-                "B": "They enlarge during pregnancy and enlarge after menopause ignores the fall in estrogen after menopause.",
-                "C": "They remain unchanged during pregnancy and after menopause ignores their hormone responsiveness.",
-                "E": "They shrink during pregnancy and remain unchanged after menopause reverses the effect of high pregnancy estrogen."
+                "A": "They shrink during pregnancy and enlarge after menopause: reverses the estrogen dependence of these tumors.",
+                "B": "They enlarge during pregnancy and enlarge after menopause: ignores the fall in estrogen after menopause.",
+                "C": "They remain unchanged during pregnancy and after menopause: ignores their hormone responsiveness.",
+                "E": "They shrink during pregnancy and remain unchanged after menopause: reverses the effect of high pregnancy estrogen."
               }
             },
             {
@@ -4613,7 +4613,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "A bulky fibroid can occupy space in the uterus and keep the fetus from settling into a head-down position, causing fetal malpresentation. Placental invasion through a thinned uterine scar follows prior uterine surgery such as cesarean delivery. Cervical shortening from loss of connective tissue is cervical insufficiency. Premature rupture of membranes from ascending infection is an infectious complication. Fetal growth restriction from placental insufficiency is not among the pregnancy complications linked to fibroids. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: a bulky fibroid can take up room in the uterus so the fetus is unable to turn head-down.",
-              "crossRef": "📎 SDL 4 → Obj 2 — leiomyoma location and heavy menstrual bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Placental invasion through a thinned uterine scar follows prior uterine surgery such as cesarean delivery.",
@@ -4638,7 +4638,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Leiomyomas are usually multiple, well-demarcated, round, firm, gray-white nodules whose cut surface shows a whorled pattern of smooth muscle bundles. A single bulky mass with prominent hemorrhage and necrosis is the gross appearance of leiomyosarcoma. A soft, fleshy mass with extensive cystic degeneration is not the typical firm, whorled fibroid. A poorly circumscribed mass infiltrating the surrounding myometrium lacks the sharp borders of a leiomyoma. A yellow, greasy mass containing hair with areas of calcification suggests a mature teratoma rather than a fibroid. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
               "boardPrep": "Step 1: leiomyoma histology shows a whorled pattern of smooth muscle bundles and well-demarcated borders (First Aid 2025, p.666). COMLEX: the benign fibroid is a firm, well-circumscribed, gray-white nodule with a swirled cut surface.",
-              "crossRef": "📎 SDL 5 → Obj 5 — histologic features of endometrial cancer subtypes",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "A single bulky mass with prominent hemorrhage and necrosis is the gross appearance of leiomyosarcoma.",
@@ -4661,14 +4661,14 @@ window.QUIZ_DATA = {
                 "E": "A low mitotic index in a cellular variant"
               },
               "correct": "A",
-              "explanation": "Leiomyosarcoma is composed of pleomorphic cells with dark-staining nuclei, pronounced atypia, areas of tumor necrosis, and a high mitotic count. Uniform spindle cells with oval nuclei and scant mitoses describe the benign leiomyoma. Hyalinized bundles of well-differentiated smooth muscle are a feature of leiomyoma. Long, slender bipolar cytoplasmic processes are seen in the uniform cells of leiomyoma. A low mitotic index in a cellular variant still indicates a benign leiomyoma. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
+              "explanation": "Leiomyosarcoma is composed of pleomorphic cells with dark-staining nuclei, pronounced atypia, areas of tumor necrosis, and a high mitotic count. Uniform spindle cells with oval nuclei and scant mitoses do not distinguish leiomyosarcoma from leiomyoma. Hyalinized bundles of well-differentiated smooth muscle do not distinguish leiomyosarcoma from leiomyoma. Long, slender bipolar cytoplasmic processes do not distinguish leiomyosarcoma from leiomyoma. A low mitotic index in a cellular variant still indicates a benign leiomyoma. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: a smooth muscle tumor with many mitoses, atypical nuclei, and tumor cell necrosis is a leiomyosarcoma.",
-              "crossRef": "📎 SDL 5 → Obj 5 — histologic features of endometrial cancer subtypes",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "B": "Uniform spindle cells with oval nuclei and scant mitoses describe the benign leiomyoma.",
-                "C": "Hyalinized bundles of well-differentiated smooth muscle are a feature of leiomyoma.",
-                "D": "Long, slender bipolar cytoplasmic processes are seen in the uniform cells of leiomyoma.",
+                "B": "Uniform spindle cells with oval nuclei and scant mitoses do not distinguish leiomyosarcoma from leiomyoma.",
+                "C": "Hyalinized bundles of well-differentiated smooth muscle do not distinguish leiomyosarcoma from leiomyoma.",
+                "D": "Long, slender bipolar cytoplasmic processes do not distinguish leiomyosarcoma from leiomyoma.",
                 "E": "A low mitotic index in a cellular variant still indicates a benign leiomyoma."
               }
             },
@@ -4686,13 +4686,13 @@ window.QUIZ_DATA = {
                 "E": "From trophoblastic tissue retained in the uterus after a pregnancy"
               },
               "correct": "D",
-              "explanation": "Leiomyosarcoma develops on its own from myometrial muscle or from stromal precursor cells of the lining, rather than by malignant change in a fibroid. By malignant transformation of a preexisting leiomyoma, the origin would contradict the de novo development of this sarcoma. From atypical glandular hyperplasia of the uterine lining, the tumor would be an endometrioid carcinoma. From ectopic endometrial implants located on the ovarian surface, the tumor would be an endometriosis-associated carcinoma. From trophoblastic tissue retained in the uterus after a pregnancy, the tumor would be gestational trophoblastic disease. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: uterine leiomyosarcoma develops on its own from muscle or stromal precursors rather than from a fibroid.",
-              "crossRef": "📎 SDL 5 → Obj 5 — histologic features of endometrial cancer subtypes",
+              "explanation": "Leiomyosarcoma develops on its own from myometrial muscle or from stromal precursor cells of the lining. Malignant transformation of a preexisting leiomyoma is not the origin of leiomyosarcoma. Atypical glandular hyperplasia of the uterine lining is not the origin of leiomyosarcoma. From ectopic endometrial implants located on the ovarian surface, the tumor would be an endometriosis-associated carcinoma. From trophoblastic tissue retained in the uterus after a pregnancy, the tumor would be gestational trophoblastic disease. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: uterine leiomyosarcoma develops on its own from muscle or stromal precursors.",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "By malignant transformation of a preexisting leiomyoma, the origin would contradict the de novo development of this sarcoma.",
-                "B": "From atypical glandular hyperplasia of the uterine lining, the tumor would be an endometrioid carcinoma.",
+                "A": "Malignant transformation of a preexisting leiomyoma is not the origin of leiomyosarcoma.",
+                "B": "Atypical glandular hyperplasia of the uterine lining is not the origin of leiomyosarcoma.",
                 "C": "From ectopic endometrial implants located on the ovarian surface, the tumor would be an endometriosis-associated carcinoma.",
                 "E": "From trophoblastic tissue retained in the uterus after a pregnancy, the tumor would be gestational trophoblastic disease."
               }
@@ -4704,22 +4704,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "From which tissue does endometrioid endometrial carcinoma originate?",
               "choices": {
-                "A": "The smooth muscle of the myometrium",
-                "B": "The stromal precursor cells of the endometrium",
+                "A": "The smooth muscle cells of the myometrium",
+                "B": "The stromal cells of the endometrial lining",
                 "C": "The glandular epithelium of the endometrium",
-                "D": "The surface epithelium of the ovary",
-                "E": "The squamous epithelium of the cervix"
+                "D": "The surface epithelium of the ovary and tube",
+                "E": "The squamous epithelium of the uterine cervix"
               },
               "correct": "C",
-              "explanation": "Endometrioid carcinoma develops from the glandular epithelium of the lining, and endometrial hyperplasia is its precursor. The smooth muscle of the myometrium gives rise to leiomyoma and leiomyosarcoma. The stromal precursor cells of the endometrium can give rise to leiomyosarcoma. The surface epithelium of the ovary gives rise to epithelial ovarian tumors. The squamous epithelium of the cervix gives rise to cervical squamous cell carcinoma. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: endometrial carcinoma is a malignant tumor of the endometrium that usually arises in postmenopausal females (First Aid 2025, p.666). COMLEX: the endometrioid cancer that follows hyperplasia comes from the glands of the lining.",
-              "crossRef": "📎 SDL 5 → Obj 3 — histology of hyperplasia without atypia, atypical hyperplasia, and carcinoma",
+              "explanation": "Endometrioid carcinoma develops from the glandular epithelium of the lining. The smooth muscle cells of the myometrium are not the tissue of origin of endometrioid carcinoma. The stromal cells of the endometrial lining are not the tissue of origin of endometrioid carcinoma. The surface epithelium of the ovary and tube gives rise to epithelial ovarian tumors. The squamous epithelium of the uterine cervix gives rise to cervical squamous cell carcinoma. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: endometrial carcinoma is a malignant tumor of the endometrium that usually arises in postmenopausal females (First Aid 2025, p.666). COMLEX: endometrioid cancer comes from the glands of the lining.",
+              "crossRef": "📎 SDL 5 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "The smooth muscle of the myometrium gives rise to leiomyoma and leiomyosarcoma.",
-                "B": "The stromal precursor cells of the endometrium can give rise to leiomyosarcoma.",
-                "D": "The surface epithelium of the ovary gives rise to epithelial ovarian tumors.",
-                "E": "The squamous epithelium of the cervix gives rise to cervical squamous cell carcinoma."
+                "A": "The smooth muscle cells of the myometrium are not the tissue of origin of endometrioid carcinoma.",
+                "B": "The stromal cells of the endometrial lining are not the tissue of origin of endometrioid carcinoma.",
+                "D": "The surface epithelium of the ovary and tube gives rise to epithelial ovarian tumors.",
+                "E": "The squamous epithelium of the uterine cervix gives rise to cervical squamous cell carcinoma."
               }
             },
             {
@@ -4736,15 +4736,15 @@ window.QUIZ_DATA = {
                 "E": "It evolves into carcinosarcoma in many postmenopausal women"
               },
               "correct": "A",
-              "explanation": "Uterine leiomyomas are benign mesenchymal tumors that do not typically progress to malignancy, and malignant transformation to leiomyosarcoma is extremely rare. It undergoes sarcomatous change in about one third of untreated cases overstates a risk that is extremely rare. It develops into endometrioid carcinoma through glandular hyperplasia confuses a smooth muscle tumor with a glandular precursor. It gives rise to serous carcinoma of the lining after menopause describes a carcinoma arising from atrophic epithelium. It evolves into carcinosarcoma in many postmenopausal women assigns a glandular and sarcomatous malignancy to a benign fibroid. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: leiomyoma is an estrogen-sensitive benign tumor of the myometrium (First Aid 2025, p.666). COMLEX: a fibroid is a benign muscle tumor and is not regarded as a step toward sarcoma.",
-              "crossRef": "📎 SDL 5 → Obj 3 — histology of hyperplasia without atypia, atypical hyperplasia, and carcinoma",
+              "explanation": "Uterine leiomyomas are benign tumors that do not typically progress to malignancy. Sarcomatous change in about one third of untreated cases overstates a risk that is extremely rare. Development into endometrioid carcinoma through glandular hyperplasia is not how a leiomyoma behaves. Serous carcinoma of the lining after menopause is a carcinoma arising from atrophic epithelium, not from a leiomyoma. Evolution into carcinosarcoma in many postmenopausal women assigns a glandular and sarcomatous malignancy to a benign fibroid. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: leiomyoma is an estrogen-sensitive benign tumor of the myometrium (First Aid 2025, p.666). COMLEX: a fibroid is a benign muscle tumor.",
+              "crossRef": "📎 SDL 5 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "B": "It undergoes sarcomatous change in about one third of untreated cases overstates a risk that is extremely rare.",
-                "C": "It develops into endometrioid carcinoma through glandular hyperplasia confuses a smooth muscle tumor with a glandular precursor.",
-                "D": "It gives rise to serous carcinoma of the lining after menopause describes a carcinoma arising from atrophic epithelium.",
-                "E": "It evolves into carcinosarcoma in many postmenopausal women assigns a glandular and sarcomatous malignancy to a benign fibroid."
+                "B": "Sarcomatous change in about one third of untreated cases overstates a risk that is extremely rare.",
+                "C": "Development into endometrioid carcinoma through glandular hyperplasia is not how a leiomyoma behaves.",
+                "D": "Serous carcinoma of the lining after menopause is a carcinoma arising from atrophic epithelium, not from a leiomyoma.",
+                "E": "Evolution into carcinosarcoma in many postmenopausal women assigns a glandular and sarcomatous malignancy to a benign fibroid."
               }
             },
             {
@@ -4761,13 +4761,13 @@ window.QUIZ_DATA = {
                 "E": "A secretory endometrium in the luteal phase"
               },
               "correct": "B",
-              "explanation": "Atypical hyperplasia, also called endometrioid intraepithelial neoplasia, carries a high malignant potential and shares driver mutations with endometrioid carcinoma. Hyperplasia without atypia of the endometrial glands rarely progresses, in about 1% to 3% of cases. A benign leiomyoma of the myometrium does not typically progress to malignancy. Atrophic endometrium after menopause can give rise to serous carcinoma sporadically, without preceding hyperplasia. A secretory endometrium in the luteal phase is a normal cyclic finding. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: when the crowded glands of hyperplasia also show nuclear atypia, the risk of later endometrioid cancer is high.",
-              "crossRef": "📎 SDL 5 → Obj 3 — histology of hyperplasia without atypia, atypical hyperplasia, and carcinoma",
+              "explanation": "Atypical hyperplasia, also called endometrioid intraepithelial neoplasia, shares driver mutations with endometrioid carcinoma. Hyperplasia without atypia of the endometrial glands rarely progresses, in about 1% to 3% of cases. A benign leiomyoma of the myometrium does not progress to endometrioid carcinoma. Atrophic endometrium after menopause can give rise to serous carcinoma sporadically, without preceding hyperplasia. A secretory endometrium in the luteal phase is a normal cyclic finding. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: endometrial hyperplasia is classified by nuclear atypia.",
+              "crossRef": "📎 SDL 5 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Hyperplasia without atypia of the endometrial glands rarely progresses, in about 1% to 3% of cases.",
-                "C": "A benign leiomyoma of the myometrium does not typically progress to malignancy.",
+                "C": "A benign leiomyoma of the myometrium does not progress to endometrioid carcinoma.",
                 "D": "Atrophic endometrium after menopause can give rise to serous carcinoma sporadically, without preceding hyperplasia.",
                 "E": "A secretory endometrium in the luteal phase is a normal cyclic finding."
               }
@@ -4787,8 +4787,8 @@ window.QUIZ_DATA = {
               },
               "correct": "C",
               "explanation": "Normal endometrial regeneration depends on the deep stratum basale, and aggressive curettage strips away or traumatizes this basalis layer across opposing areas of the cavity. The superficial functionalis layer that is shed at each menses regenerates from the basalis and is not the layer whose loss prevents repair. The serosal layer that covers the outer surface of the uterus is not reached by curettage. The endocervical glands that line the cervical canal are not the regenerative layer of the endometrium. The spiral arterioles that supply the functional layer supply the layer that sheds each cycle. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: intrauterine adhesions are caused by damage to the basal layer of the endometrium, usually after dilation and curettage (First Aid 2025, p.666). COMLEX: scraping away the regenerative basal layer lets the uterine walls stick together.",
-              "crossRef": "📎 SDL 4 → Obj 3 — endometrial histology and the stratum basale across the cycle",
+              "boardPrep": "COMLEX: curettage that damages the regenerative layer of the lining can lead to Asherman syndrome.",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "The superficial functionalis layer that is shed at each menses regenerates from the basalis and is not the layer whose loss prevents repair.",
@@ -4811,9 +4811,9 @@ window.QUIZ_DATA = {
                 "E": "Decidual plaques called placental site nodules"
               },
               "correct": "B",
-              "explanation": "Injury to the basalis sets off local inflammation, and the bared walls on opposite sides of the cavity then join into lasting fibrous adhesive bands called synechiae. Ectopic endometrial implants called endometriomas are ovarian cysts of endometriosis. Smooth muscle nodules called leiomyomas are benign myometrial tumors. Glandular outgrowths called endometrial polyps are focal protrusions of the lining. Decidual plaques called placental site nodules are remnants of placental tissue. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: intrauterine adhesions are fibrous bands or tissue within the endometrial cavity (First Aid 2025, p.666). COMLEX: after basal layer injury, scar bands bridge the cavity and are called synechiae.",
-              "crossRef": "📎 SDL 4 → Obj 3 — endometrial histology and the stratum basale across the cycle",
+              "explanation": "After injury, the bared walls on opposite sides of the cavity join into lasting fibrous adhesive bands called synechiae. Ectopic endometrial implants called endometriomas are ovarian cysts of endometriosis. Smooth muscle nodules called leiomyomas are benign myometrial tumors. Glandular outgrowths called endometrial polyps are focal protrusions of the lining. Decidual plaques called placental site nodules are remnants of placental tissue. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: Asherman syndrome is defined by what forms across the uterine cavity.",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Ectopic endometrial implants called endometriomas are ovarian cysts of endometriosis.",
@@ -4837,8 +4837,8 @@ window.QUIZ_DATA = {
               },
               "correct": "E",
               "explanation": "Loss of functional endometrium and cavity obliteration in Asherman syndrome lead to secondary amenorrhea or hypomenorrhea. Heavy menstrual bleeding with large clots suggests a bleeding disorder or a structural lesion such as a submucosal fibroid. Intermenstrual bleeding with postcoital spotting suggests an endometrial polyp or cervical lesion. Frequent cycles with intervals under 24 days are frequent uterine bleeding. Prolonged menses lasting more than 8 days are prolonged uterine bleeding. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: intrauterine adhesions present with abnormal uterine bleeding, including decreased menses (First Aid 2025, p.666). COMLEX: scarring that wipes out the functional lining leaves periods scant or absent.",
-              "crossRef": "📎 SDL 4 → Obj 3 — endometrial histology and the stratum basale across the cycle",
+              "boardPrep": "COMLEX: scarring that wipes out the functional lining leaves periods scant or absent.",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Heavy menstrual bleeding with large clots suggests a bleeding disorder or a structural lesion such as a submucosal fibroid.",
@@ -4863,7 +4863,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "An inherited bleeding disorder often shows itself in the teenage years as heavy periods that begin with the first menstrual cycle, with large clots, flooding, and iron-deficiency anemia. After menopause, with thin atrophic bleeding, the cause is loss of estrogen rather than an inherited coagulopathy. In the third trimester, with painless bleeding, the concern is placenta previa. After a cesarean delivery, with scar bleeding, the bleeding is surgical rather than a lifelong disorder. In the perimenopausal years, with anovulatory cycles, the bleeding reflects declining ovarian function. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 5).",
               "boardPrep": "Step 1: von Willebrand disease commonly presents with menorrhagia or epistaxis (First Aid 2025, p.433). COMLEX: heavy periods that start with the first menses and cause anemia suggest an inherited clotting problem.",
-              "crossRef": "📎 SDL 4 → Obj 2 — coagulopathy as a cause of abnormal uterine bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "After menopause, with thin atrophic bleeding, the cause is loss of estrogen rather than an inherited coagulopathy.",
@@ -4888,7 +4888,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Von Willebrand factor links platelet glycoprotein Ib/IX to collagen exposed by endothelial injury, so a deficiency of this factor impairs platelet adhesion. Platelet aggregation through fibrinogen bridges depends on glycoprotein IIb/IIIa. Fibrin cross-linking by factor XIII stabilizes the clot after thrombin generation. Vitamin K-dependent carboxylation of clotting factors activates factors II, VII, IX, and X. Conversion of plasminogen to plasmin is fibrinolysis. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 5).",
               "boardPrep": "Step 1: in von Willebrand disease there is a defect in platelet-to-vWF adhesion (First Aid 2025, p.433). COMLEX: without vWF, platelets fail to stick to exposed collagen at the site of vessel injury.",
-              "crossRef": "📎 SDL 4 → Obj 2 — coagulopathy as a cause of abnormal uterine bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "B": "Platelet aggregation through fibrinogen bridges depends on glycoprotein IIb/IIIa.",
@@ -4913,7 +4913,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Patients with inherited bleeding disorders commonly report postpartum hemorrhage and excessive bleeding following surgical or dental procedures. Bleeding limited to a single heavy period does not suggest a lifelong hemostatic defect. Painless hematuria after strenuous exercise is not a typical mucocutaneous or procedural bleeding history. Rectal bleeding from internal hemorrhoids is a local anorectal cause. Epistaxis occurring once during a viral illness is a single local event rather than recurrent mucocutaneous bleeding. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 5).",
               "boardPrep": "Step 1: hemorrhage in hemophilia includes bleeding after trauma or surgery, such as dental procedures (First Aid 2025, p.431). COMLEX: a history of heavy bleeding after tooth extraction or surgery supports an inherited bleeding disorder.",
-              "crossRef": "📎 SDL 4 → Obj 2 — coagulopathy as a cause of abnormal uterine bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Bleeding limited to a single heavy period does not suggest a lifelong hemostatic defect.",
@@ -4936,13 +4936,13 @@ window.QUIZ_DATA = {
                 "E": "Inheritance through mitochondrial DNA"
               },
               "correct": "A",
-              "explanation": "Type 1 and type 2 von Willebrand disease follow dominant inheritance on a non-sex chromosome and affect both males and females. Recessive inheritance on a non-sex chromosome applies to the rare type 3 variant with complete absence of von Willebrand factor. Recessive inheritance on the X chromosome applies to the factor VIII and factor IX deficiencies. Dominant inheritance on the X chromosome does not fit the common forms of von Willebrand disease. Inheritance through mitochondrial DNA is not the pattern of von Willebrand disease. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
-              "boardPrep": "Step 1: most cases of von Willebrand disease are autosomal dominant (First Aid 2025, p.433). COMLEX: the common quantitative and qualitative forms of von Willebrand disease pass from parent to child of either sex.",
-              "crossRef": "📎 SDL 4 → Obj 2 — von Willebrand disease as the most common coagulopathy causing heavy bleeding",
+              "explanation": "Type 1 and type 2 von Willebrand disease follow dominant inheritance on a non-sex chromosome. Recessive inheritance on a non-sex chromosome is not the pattern of type 1 and type 2 von Willebrand disease. Recessive inheritance on the X chromosome is not the pattern of type 1 and type 2 von Willebrand disease. Dominant inheritance on the X chromosome does not fit the common forms of von Willebrand disease. Inheritance through mitochondrial DNA is not the pattern of von Willebrand disease. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: type 1 and type 2 von Willebrand disease share one inheritance pattern.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "B": "Recessive inheritance on a non-sex chromosome applies to the rare type 3 variant with complete absence of von Willebrand factor.",
-                "C": "Recessive inheritance on the X chromosome applies to the factor VIII and factor IX deficiencies.",
+                "B": "Recessive inheritance on a non-sex chromosome is not the pattern of type 1 and type 2 von Willebrand disease.",
+                "C": "Recessive inheritance on the X chromosome is not the pattern of type 1 and type 2 von Willebrand disease.",
                 "D": "Dominant inheritance on the X chromosome does not fit the common forms of von Willebrand disease.",
                 "E": "Inheritance through mitochondrial DNA is not the pattern of von Willebrand disease."
               }
@@ -4961,13 +4961,13 @@ window.QUIZ_DATA = {
                 "E": "Inheritance carried on the Y chromosome"
               },
               "correct": "B",
-              "explanation": "Hemophilia A, factor VIII deficiency, and hemophilia B, factor IX deficiency, both follow recessive inheritance carried on the X chromosome, predominantly expressed in male offspring of female carriers. Dominant inheritance carried on a non-sex chromosome applies to the common types of von Willebrand disease. Recessive inheritance carried on a non-sex chromosome applies to type 3 von Willebrand disease and to hemophilia C. Dominant inheritance carried on the X chromosome is not the pattern of hemophilia A or B. Inheritance carried on the Y chromosome is not the pattern of hemophilia A or B. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
-              "boardPrep": "Step 1: hemophilia A is factor VIII deficiency and hemophilia B is factor IX deficiency, both X-linked recessive (First Aid 2025, p.418). COMLEX: the factor VIII and factor IX deficiencies are carried on the X chromosome.",
-              "crossRef": "📎 SDL 4 → Obj 2 — von Willebrand disease as the most common coagulopathy causing heavy bleeding",
+              "explanation": "Hemophilia A and hemophilia B both follow the same inheritance pattern. Dominant inheritance carried on a non-sex chromosome is not the pattern of hemophilia A or B. Recessive inheritance carried on a non-sex chromosome is not the pattern of hemophilia A or B. Dominant inheritance carried on the X chromosome is not the pattern of hemophilia A or B. Inheritance carried on the Y chromosome is not the pattern of hemophilia A or B. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: hemophilia A and hemophilia B share the same inheritance pattern.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Dominant inheritance carried on a non-sex chromosome applies to the common types of von Willebrand disease.",
-                "C": "Recessive inheritance carried on a non-sex chromosome applies to type 3 von Willebrand disease and to hemophilia C.",
+                "A": "Dominant inheritance carried on a non-sex chromosome is not the pattern of hemophilia A or B.",
+                "C": "Recessive inheritance carried on a non-sex chromosome is not the pattern of hemophilia A or B.",
                 "D": "Dominant inheritance carried on the X chromosome is not the pattern of hemophilia A or B.",
                 "E": "Inheritance carried on the Y chromosome is not the pattern of hemophilia A or B."
               }
@@ -4986,13 +4986,13 @@ window.QUIZ_DATA = {
                 "E": "Inheritance through mitochondrial DNA"
               },
               "correct": "D",
-              "explanation": "Type 3 von Willebrand disease, with complete absence of von Willebrand factor and a marked fall in factor VIII, is a rare variant that follows recessive inheritance on an autosome. Dominant inheritance on an autosome applies to types 1 and 2 of von Willebrand disease. Recessive inheritance on the X chromosome applies to hemophilias A and B, the factor VIII and IX deficiencies. Dominant inheritance on the X chromosome is not how the severe form of von Willebrand disease is passed on. Inheritance through mitochondrial DNA does not account for von Willebrand disease. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: the rare form of von Willebrand disease with no detectable factor is inherited recessively, unlike the common dominant forms.",
-              "crossRef": "📎 SDL 4 → Obj 2 — von Willebrand disease as the most common coagulopathy causing heavy bleeding",
+              "explanation": "Type 3 von Willebrand disease, with complete absence of von Willebrand factor and a marked fall in factor VIII, is a rare variant that follows recessive inheritance on an autosome. Dominant inheritance on an autosome is not the pattern of type 3 von Willebrand disease. Recessive inheritance on the X chromosome is not the pattern of type 3 von Willebrand disease. Dominant inheritance on the X chromosome is not how the severe form of von Willebrand disease is passed on. Inheritance through mitochondrial DNA does not account for von Willebrand disease. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: the rare form of von Willebrand disease with no detectable factor is inherited recessively.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Dominant inheritance on an autosome applies to types 1 and 2 of von Willebrand disease.",
-                "B": "Recessive inheritance on the X chromosome applies to hemophilias A and B, the factor VIII and IX deficiencies.",
+                "A": "Dominant inheritance on an autosome is not the pattern of type 3 von Willebrand disease.",
+                "B": "Recessive inheritance on the X chromosome is not the pattern of type 3 von Willebrand disease.",
                 "C": "Dominant inheritance on the X chromosome is not how the severe form of von Willebrand disease is passed on.",
                 "E": "Inheritance through mitochondrial DNA does not account for von Willebrand disease."
               }
@@ -5002,7 +5002,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Describe the clinical presentation, physical examination findings, and pathological complications of uterine leiomyomas, including abnormal bleeding and pregnancy effects.",
               "batch": 2,
-              "stem": "A 42-year-old woman comes to the office because of frequent urination and a feeling of pelvic heaviness for 5 months. She voids small amounts every hour during the day and wakes twice at night, without dysuria or fever. Her periods are regular and not heavy, and she has had two uncomplicated vaginal deliveries. Bimanual examination shows a uterus enlarged to the size of a 16-week pregnancy with several firm nodules distorting its outline. Urinalysis shows no leukocytes or nitrites. Which mechanism best explains her urinary symptoms?",
+              "stem": "A 42-year-old woman comes to the office because of frequent urination and a feeling of pelvic heaviness for 5 months. She voids small amounts every hour during the day and wakes twice at night, without dysuria or fever. Her periods are regular and not heavy, and she has had two uncomplicated vaginal deliveries. Bimanual examination shows a uterus enlarged to the size of a 16-week pregnancy. Urinalysis shows no leukocytes or nitrites. Which mechanism best explains her urinary symptoms?",
               "choices": {
                 "A": "External pressure on the bladder from the fibroid",
                 "B": "Invasion of the bladder wall by malignant smooth muscle cells",
@@ -5011,12 +5011,12 @@ window.QUIZ_DATA = {
                 "E": "Loss of detrusor innervation from injury to pelvic nerves"
               },
               "correct": "A",
-              "explanation": "Bulk symptoms of leiomyomas include urinary frequency caused by external pressure on the bladder from the fibroid. Invasion of the bladder wall by malignant smooth muscle cells would be unusual and is not suggested by a firm, irregular but benign-appearing uterus. Obstruction of the urethra by a prolapsed endometrial polyp causes intermittent blockage rather than frequency from external compression. Irritation of the bladder mucosa by a chronic bacterial infection is unlikely with a normal urinalysis and no dysuria. Loss of detrusor innervation from injury to pelvic nerves would cause retention rather than frequent small voids. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
+              "explanation": "Bulk symptoms of leiomyomas include urinary frequency caused by external pressure on the bladder from the fibroid. Invasion of the bladder wall by malignant smooth muscle cells would be unusual and is not suggested by a firm, benign-appearing uterus. Obstruction of the urethra by a prolapsed endometrial polyp causes intermittent blockage rather than frequency from external compression. Irritation of the bladder mucosa by a chronic bacterial infection is unlikely with a normal urinalysis and no dysuria. Loss of detrusor innervation from injury to pelvic nerves would cause retention rather than frequent small voids. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
               "boardPrep": "Step 1: leiomyomas may present with pelvic pressure or pain (First Aid 2025, p.666). COMLEX: a large fibroid uterus can press on the bladder and cause frequent urination.",
-              "crossRef": "📖 SDL 4 Obj 2 — submucosal leiomyomas and heavy menstrual bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "B": "Invasion of the bladder wall by malignant smooth muscle cells would be unusual and is not suggested by a firm, irregular but benign-appearing uterus.",
+                "B": "Invasion of the bladder wall by malignant smooth muscle cells would be unusual and is not suggested by a firm, benign-appearing uterus.",
                 "C": "Obstruction of the urethra by a prolapsed endometrial polyp causes intermittent blockage rather than frequency from external compression.",
                 "D": "Irritation of the bladder mucosa by a chronic bacterial infection is unlikely with a normal urinalysis and no dysuria.",
                 "E": "Loss of detrusor innervation from injury to pelvic nerves would cause retention rather than frequent small voids."
@@ -5036,9 +5036,9 @@ window.QUIZ_DATA = {
                 "E": "Perforation of a colonic diverticulum"
               },
               "correct": "C",
-              "explanation": "Acute, sudden pain from leiomyomas can result from infarction of a large or pedunculated tumor, which is more likely when fibroids enlarge during pregnancy. Torsion of a normal ovary around its ligament causes adnexal pain but does not involve a known fibroid mass. Rupture of a tubal ectopic pregnancy does not occur with an ongoing intrauterine pregnancy at 22 weeks. Placental separation from the uterine wall causes bleeding and contractions, which are absent. Perforation of a colonic diverticulum would produce fever and peritoneal signs. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
+              "explanation": "Acute, sudden pain from leiomyomas can result from infarction of a large or pedunculated tumor, which can occur during pregnancy. Torsion of a normal ovary around its ligament causes adnexal pain but does not involve a known fibroid mass. Rupture of a tubal ectopic pregnancy does not occur with an ongoing intrauterine pregnancy at 22 weeks. Placental separation from the uterine wall causes bleeding and contractions, which are absent. Perforation of a colonic diverticulum would produce fever and peritoneal signs. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: sudden severe pain over a fibroid, especially in pregnancy, can be caused by the tumor outgrowing its blood supply and infarcting.",
-              "crossRef": "📖 SDL 4 Obj 2 — submucosal leiomyomas and heavy menstrual bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Torsion of a normal ovary around its ligament causes adnexal pain but does not involve a known fibroid mass.",
@@ -5063,7 +5063,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "During and after labor, leiomyomas can cause uterine inertia, in which the uterine muscle fails to contract strongly enough, and this leads to postpartum hemorrhage. Retained placental tissue trapped behind a prolapsed cervical polyp is not suggested, since the placenta was delivered. Laceration of the cervix sustained during a rapid second stage of labor would cause bleeding that persists despite a firm uterus. Consumptive coagulopathy triggered by amniotic fluid embolism would cause bleeding with respiratory and cardiovascular collapse. Uterine inversion caused by excessive traction on the cord would present with a mass in the vagina and shock. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: fibroids can keep the uterine muscle from contracting well after delivery, leading to postpartum hemorrhage.",
-              "crossRef": "📖 SDL 4 Obj 2 — submucosal leiomyomas and heavy menstrual bleeding",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Retained placental tissue trapped behind a prolapsed cervical polyp is not suggested, since the placenta was delivered.",
@@ -5077,22 +5077,22 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify and differentiate leiomyomas and leiomyosarcomas based on their gross and microscopic features, origin, and clinical behavior.",
               "batch": 2,
-              "stem": "A 46-year-old woman undergoes hysterectomy for an enlarged uterus with heavy periods. She has no weight loss and no postmenopausal bleeding. The specimen contains several discrete, firm, gray-white nodules, the largest 6 cm, with a whorled cut surface. Microscopy of the nodules shows bundles of uniform spindle cells with oval nuclei and long bipolar cytoplasmic processes. Mitoses are rare. Which diagnosis best fits these findings?",
+              "stem": "A 46-year-old woman undergoes hysterectomy for an enlarged uterus with heavy periods. She has no weight loss and no postmenopausal bleeding. The specimen contains several discrete nodules, the largest 6 cm. Microscopy of the nodules shows bundles of uniform spindle cells with oval nuclei and long bipolar cytoplasmic processes. Mitoses are rare. Which diagnosis best fits these findings?",
               "choices": {
-                "A": "Leiomyoma with well-differentiated smooth muscle",
+                "A": "A benign fibroid of the uterine wall",
                 "B": "Leiomyosarcoma with marked atypia and necrosis",
                 "C": "Endometrial stromal sarcoma with infiltrative growth",
                 "D": "Carcinosarcoma with malignant glands and stroma",
                 "E": "Adenomyosis with endometrial glands in the muscle"
               },
               "correct": "A",
-              "explanation": "Leiomyomas are discrete, firm, gray-white masses with a whorled cut surface, composed of bundles of well-differentiated, uniform spindle-shaped smooth muscle cells with scarce mitotic figures. Leiomyosarcoma with marked atypia and necrosis is excluded by the uniform cells and rare mitoses. Endometrial stromal sarcoma with infiltrative growth lacks the circumscribed, whorled smooth muscle pattern. Carcinosarcoma with malignant glands and stroma contains malignant epithelial elements. Adenomyosis with endometrial glands in the muscle is not a discrete smooth muscle nodule. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: firm whorled nodules made of uniform spindle cells with few mitoses are benign fibroids.",
-              "crossRef": "📖 SDL 5 Obj 5 — carcinosarcoma histology compared with smooth muscle tumors",
+              "explanation": "Leiomyomas are composed of bundles of well-differentiated, uniform spindle-shaped smooth muscle cells with scarce mitotic figures. Leiomyosarcoma is excluded by the uniform cells and rare mitoses. Endometrial stromal sarcoma with infiltrative growth does not form bundles of uniform spindle-shaped smooth muscle cells. Carcinosarcoma with malignant glands and stroma contains malignant epithelial elements. Adenomyosis with endometrial glands in the muscle is not a discrete smooth muscle nodule. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: uniform spindle cells with few mitoses fit a benign smooth muscle tumor.",
+              "crossRef": "📎 SDL 5 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "B": "Leiomyosarcoma with marked atypia and necrosis is excluded by the uniform cells and rare mitoses.",
-                "C": "Endometrial stromal sarcoma with infiltrative growth lacks the circumscribed, whorled smooth muscle pattern.",
+                "B": "Leiomyosarcoma is excluded by the uniform cells and rare mitoses.",
+                "C": "Endometrial stromal sarcoma with infiltrative growth does not form bundles of uniform spindle-shaped smooth muscle cells.",
                 "D": "Carcinosarcoma with malignant glands and stroma contains malignant epithelial elements.",
                 "E": "Adenomyosis with endometrial glands in the muscle is not a discrete smooth muscle nodule."
               }
@@ -5102,7 +5102,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify and differentiate leiomyomas and leiomyosarcomas based on their gross and microscopic features, origin, and clinical behavior.",
               "batch": 2,
-              "stem": "A 58-year-old woman comes to the office because of pelvic pressure and a rapidly enlarging abdominal mass for 4 months. She has been postmenopausal for 7 years and has occasional vaginal spotting. Pelvic examination shows a uterus enlarged to the size of an 18-week pregnancy. At hysterectomy, a single bulky mass distends the uterus, with large areas of hemorrhage and necrosis. Microscopy shows irregular cells with hyperchromatic nuclei and many mitoses. Which clinical behavior is most characteristic of this tumor?",
+              "stem": "A 58-year-old woman comes to the office because of pelvic pressure and a rapidly enlarging abdominal mass for 4 months. She has been postmenopausal for 7 years and has occasional vaginal spotting. Pelvic examination shows a uterus enlarged to the size of an 18-week pregnancy. At hysterectomy, a single bulky mass distends the uterus, with large areas of hemorrhage and necrosis. Which clinical behavior is most characteristic of this tumor?",
               "choices": {
                 "A": "Regression after menopause as estrogen falls",
                 "B": "Frequent recurrence and hematogenous metastasis",
@@ -5111,12 +5111,12 @@ window.QUIZ_DATA = {
                 "E": "Resolution after surgical removal without recurrence"
               },
               "correct": "B",
-              "explanation": "Leiomyosarcoma is aggressive, frequently recurs after surgery, and in more than 50% of cases metastasizes hematogenously to the lungs, bone, or brain or disseminates in the abdominal cavity. Regression after menopause as estrogen falls is behavior of the estrogen-responsive leiomyoma. Indolent growth with rare spread beyond the uterus does not fit this aggressive sarcoma. Spread mainly through lymphatic channels to pelvic nodes is not the typical route, which is hematogenous. Resolution after surgical removal without recurrence is unlikely because the tumor frequently recurs. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
+              "explanation": "Leiomyosarcoma is aggressive, frequently recurs after surgery, and in more than 50% of cases metastasizes hematogenously to the lungs, bone, or brain or disseminates in the abdominal cavity. Regression after menopause as estrogen falls is not the behavior of this tumor. Indolent growth with rare spread beyond the uterus does not fit this aggressive sarcoma. Spread mainly through lymphatic channels to pelvic nodes is not the typical route, which is hematogenous. Resolution after surgical removal without recurrence is unlikely because the tumor frequently recurs. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: uterine leiomyosarcoma often comes back after surgery and spreads through the blood to the lungs, bone, or brain.",
-              "crossRef": "📖 SDL 5 Obj 5 — carcinosarcoma histology compared with smooth muscle tumors",
+              "crossRef": "📎 SDL 6 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Regression after menopause as estrogen falls is behavior of the estrogen-responsive leiomyoma.",
+                "A": "Regression after menopause as estrogen falls is not the behavior of this tumor.",
                 "C": "Indolent growth with rare spread beyond the uterus does not fit this aggressive sarcoma.",
                 "D": "Spread mainly through lymphatic channels to pelvic nodes is not the typical route, which is hematogenous.",
                 "E": "Resolution after surgical removal without recurrence is unlikely because the tumor frequently recurs."
@@ -5127,24 +5127,74 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify and differentiate leiomyomas and leiomyosarcomas based on their gross and microscopic features, origin, and clinical behavior.",
               "batch": 2,
-              "stem": "A 62-year-old woman is evaluated for postmenopausal bleeding and pelvic pain for 3 months. She has no history of fibroids. Ultrasound shows a single 9-cm uterine mass with heterogeneous echogenicity. Hysterectomy reveals a bulky, soft mass with hemorrhage and necrosis, and microscopy shows marked nuclear atypia and numerous mitoses. Cytogenetic study of the tumor is planned. Which genetic finding is expected in this tumor?",
+              "stem": "A 62-year-old woman is evaluated for postmenopausal bleeding and pelvic pain for 3 months. She has no history of fibroids. Ultrasound shows a single 9-cm uterine mass with heterogeneous echogenicity. Hysterectomy reveals a bulky, soft mass with hemorrhage and necrosis. Cytogenetic study of the tumor is planned. Which genetic finding is expected in this tumor?",
               "choices": {
                 "A": "Simple rearrangements involving the 12q14 or 6p regions",
                 "B": "A normal karyotype without chromosomal rearrangement",
                 "C": "Complex karyotypes with TP53 and RB alterations",
-                "D": "MED12 mutations as the main genetic alteration",
+                "D": "Mutations of a single mediator-complex gene as the main change",
                 "E": "Germline BRCA1 mutation with loss of homologous recombination"
               },
               "correct": "C",
-              "explanation": "Leiomyosarcoma exhibits complex, highly variable karyotypes with alterations of TP53 and RB, and often PTEN. Simple rearrangements involving the 12q14 or 6p regions are found in about 40% of leiomyomas. A normal karyotype without chromosomal rearrangement is seen in most leiomyomas but not in this malignant tumor. MED12 mutations as the main genetic alteration are typical of leiomyomas, although a subset of leiomyosarcomas also has MED12 mutations alongside complex changes. Germline BRCA1 mutation with loss of homologous recombination is associated with ovarian and breast carcinoma. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
+              "explanation": "Leiomyosarcoma exhibits complex, highly variable karyotypes with alterations of TP53 and RB, and often PTEN. Simple rearrangements involving the 12q14 or 6p regions are found in about 40% of leiomyomas. A normal karyotype without chromosomal rearrangement is seen in most leiomyomas but not in this malignant tumor. Mutations of a single mediator-complex gene as the main change are not the expected finding in this malignant tumor. Germline BRCA1 mutation with loss of homologous recombination is associated with ovarian and breast carcinoma. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the malignant smooth muscle tumor of the uterus carries complex chromosomal changes involving tumor suppressor genes such as TP53 and RB.",
-              "crossRef": "📖 SDL 5 Obj 5 — carcinosarcoma histology compared with smooth muscle tumors",
+              "crossRef": "📎 SDL 5 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Simple rearrangements involving the 12q14 or 6p regions are found in about 40% of leiomyomas.",
                 "B": "A normal karyotype without chromosomal rearrangement is seen in most leiomyomas but not in this malignant tumor.",
-                "D": "MED12 mutations as the main genetic alteration are typical of leiomyomas, although a subset of leiomyosarcomas also has MED12 mutations alongside complex changes.",
+                "D": "Mutations of a single mediator-complex gene as the main change are not the expected finding in this malignant tumor.",
                 "E": "Germline BRCA1 mutation with loss of homologous recombination is associated with ovarian and breast carcinoma."
+              }
+            },
+            {
+              "id": "sdl06_q26",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Identify and differentiate leiomyomas and leiomyosarcomas based on their gross and microscopic features, origin, and clinical behavior.",
+              "batch": 2,
+              "stem": "A 47-year-old woman has a hysterectomy for symptomatic fibroids that caused heavy bleeding and anemia. Pathology shows multiple leiomyomas, and the endometrium is normal. Her hematocrit is 30% (reference range: 36–46%). She asks what genetic finding is typical of these benign leiomyomas. Which genetic finding is typical of leiomyomas?",
+              "choices": {
+                "A": "Highly variable karyotypes with many chromosomal losses",
+                "B": "BRCA1 mutations with loss of homologous recombination",
+                "C": "Microsatellite instability from mismatch repair loss",
+                "D": "KRAS mutations shared with endometrioid carcinoma",
+                "E": "MED12 mutations in about 70% of tumors"
+              },
+              "correct": "E",
+              "explanation": "Most leiomyomas have normal karyotypes, about 40% have simple chromosomal rearrangements, and about 70% harbor MED12 mutations. Highly variable karyotypes with many chromosomal losses are not the typical finding in leiomyomas. BRCA1 mutations with loss of homologous recombination are associated with ovarian and breast carcinoma. Microsatellite instability from mismatch repair loss is not a listed genetic finding of leiomyomas. KRAS mutations shared with endometrioid carcinoma are not a listed genetic finding of leiomyomas. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: most leiomyomas have normal karyotypes, and many carry MED12 mutations.",
+              "crossRef": "📎 SDL 5 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Highly variable karyotypes with many chromosomal losses are not the typical finding in leiomyomas.",
+                "B": "BRCA1 mutations with loss of homologous recombination are associated with ovarian and breast carcinoma.",
+                "C": "Microsatellite instability from mismatch repair loss is not a listed genetic finding of leiomyomas.",
+                "D": "KRAS mutations shared with endometrioid carcinoma are not a listed genetic finding of leiomyomas."
+              }
+            },
+            {
+              "id": "sdl06_q27",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Identify and differentiate leiomyomas and leiomyosarcomas based on their gross and microscopic features, origin, and clinical behavior.",
+              "batch": 2,
+              "stem": "A 57-year-old woman undergoes hysterectomy for a uterine sarcoma found after postmenopausal bleeding. The tumor is a single bulky mass with hemorrhage and necrosis, diagnosed as leiomyosarcoma. She asks about the age range in which this sarcoma is most often diagnosed. Which age range matches the peak incidence of this tumor?",
+              "choices": {
+                "A": "Between 40 and 60 years of age",
+                "B": "Between 15 and 25 years of age",
+                "C": "Between 25 and 35 years of age",
+                "D": "Between 70 and 80 years of age",
+                "E": "Between 80 and 90 years of age"
+              },
+              "correct": "A",
+              "explanation": "Leiomyosarcoma occurs before and after menopause, with a peak incidence between 40 and 60 years of age. Between 15 and 25 years of age is younger than the peak incidence of leiomyosarcoma. Between 25 and 35 years of age is younger than the peak incidence of leiomyosarcoma. Between 70 and 80 years of age is older than the peak incidence of leiomyosarcoma. Between 80 and 90 years of age is older than the peak incidence of leiomyosarcoma. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: leiomyosarcoma is most often diagnosed between 40 and 60 years of age.",
+              "crossRef": "📎 SDL 5 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Between 15 and 25 years of age is younger than the peak incidence of leiomyosarcoma.",
+                "C": "Between 25 and 35 years of age is younger than the peak incidence of leiomyosarcoma.",
+                "D": "Between 70 and 80 years of age is older than the peak incidence of leiomyosarcoma.",
+                "E": "Between 80 and 90 years of age is older than the peak incidence of leiomyosarcoma."
               }
             },
             {
@@ -5161,65 +5211,15 @@ window.QUIZ_DATA = {
                 "E": "It represents spread from an ovarian carcinoma"
               },
               "correct": "B",
-              "explanation": "Atypical hyperplasia is a direct precursor of endometrioid carcinoma, and the two share acquired driver mutations, including PTEN and KRAS. It is a benign lesion with little chance of carcinoma contradicts the shared mutations and high progression risk. It arises by malignant change within a leiomyoma confuses a glandular lesion with a smooth muscle tumor. It is the precursor lesion of serous carcinoma is incorrect because serous carcinoma arises sporadically through TP53 mutations without preceding hyperplasia. It represents spread from an ovarian carcinoma is not supported by the biopsy findings. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: atypical hyperplasia and endometrioid cancer share mutations such as PTEN, showing that the hyperplasia is a true precursor.",
-              "crossRef": "📖 SDL 5 Obj 2 — unopposed estrogen, hyperplasia, and progression to carcinoma",
+              "explanation": "Atypical hyperplasia and endometrioid carcinoma share acquired driver mutations, including PTEN and KRAS. Her lesion shares mutations with endometrioid carcinoma, so it is not a benign lesion with little chance of carcinoma. Malignant change within a leiomyoma does not explain her glandular lesion. Her lesion is not the precursor of serous carcinoma, which arises sporadically through TP53 mutations without preceding hyperplasia. Spread from an ovarian carcinoma is not supported by the biopsy findings. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: atypical hyperplasia with a PTEN mutation is a lesion to take seriously.",
+              "crossRef": "📎 SDL 5 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "It is a benign lesion with little chance of carcinoma contradicts the shared mutations and high progression risk.",
-                "C": "It arises by malignant change within a leiomyoma confuses a glandular lesion with a smooth muscle tumor.",
-                "D": "It is the precursor lesion of serous carcinoma is incorrect because serous carcinoma arises sporadically through TP53 mutations without preceding hyperplasia.",
-                "E": "It represents spread from an ovarian carcinoma is not supported by the biopsy findings."
-              }
-            },
-            {
-              "id": "sdl06_q26",
-              "objective": 3,
-              "objectiveLabel": "Objective 3 — Recognize that endometrial hyperplasia carries a risk of progressing to malignancy while leiomyomas do not typically progress to leiomyosarcoma, and identify difference in origin of these cancers.",
-              "batch": 2,
-              "stem": "A 49-year-old woman has a hysterectomy for symptomatic fibroids that caused heavy bleeding and anemia. Pathology shows multiple leiomyomas with uniform spindle cells and rare mitoses, and the endometrium is normal. Her hematocrit is 31% (reference range: 36–46%). She asks how the tissue of origin of fibroids compares with that of endometrioid endometrial carcinoma. Which statement best describes this difference in origin?",
-              "choices": {
-                "A": "Leiomyomas arise from endometrial glands, whereas endometrioid carcinoma arises from myometrial smooth muscle",
-                "B": "Leiomyomas and endometrioid carcinoma both arise from endometrial glandular epithelium",
-                "C": "Leiomyomas and endometrioid carcinoma both arise from myometrial smooth muscle",
-                "D": "Leiomyomas arise from endometrial stromal cells, whereas endometrioid carcinoma arises from cervical squamous epithelium",
-                "E": "Leiomyomas arise from mesenchymal smooth muscle, whereas endometrioid carcinoma arises from endometrial glands"
-              },
-              "correct": "E",
-              "explanation": "Leiomyomas are benign mesenchymal smooth muscle tumors of the myometrium, whereas endometrioid endometrial carcinoma originates from endometrial glandular epithelium. Leiomyomas arise from endometrial glands, whereas endometrioid carcinoma arises from myometrial smooth muscle reverses the two origins. Leiomyomas and endometrioid carcinoma both arise from endometrial glandular epithelium misstates the smooth muscle origin of leiomyomas. Leiomyomas and endometrioid carcinoma both arise from myometrial smooth muscle misstates the glandular origin of endometrioid carcinoma. Leiomyomas arise from endometrial stromal cells, whereas endometrioid carcinoma arises from cervical squamous epithelium misstates both origins. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: fibroids are tumors of the smooth muscle of the uterine wall, while endometrioid cancer comes from the glands of the lining.",
-              "crossRef": "📖 SDL 5 Obj 2 — unopposed estrogen, hyperplasia, and progression to carcinoma",
-              "isHighYield": true,
-              "whyNot": {
-                "A": "Leiomyomas arise from endometrial glands, whereas endometrioid carcinoma arises from myometrial smooth muscle reverses the two origins.",
-                "B": "Leiomyomas and endometrioid carcinoma both arise from endometrial glandular epithelium misstates the smooth muscle origin of leiomyomas.",
-                "C": "Leiomyomas and endometrioid carcinoma both arise from myometrial smooth muscle misstates the glandular origin of endometrioid carcinoma.",
-                "D": "Leiomyomas arise from endometrial stromal cells, whereas endometrioid carcinoma arises from cervical squamous epithelium misstates both origins."
-              }
-            },
-            {
-              "id": "sdl06_q27",
-              "objective": 3,
-              "objectiveLabel": "Objective 3 — Recognize that endometrial hyperplasia carries a risk of progressing to malignancy while leiomyomas do not typically progress to leiomyosarcoma, and identify difference in origin of these cancers.",
-              "batch": 2,
-              "stem": "A 66-year-old woman undergoes hysterectomy for a uterine sarcoma found after postmenopausal bleeding. The tumor is a single bulky mass with hemorrhage and necrosis, and microscopy shows atypical spindle cells with many mitoses, consistent with leiomyosarcoma. She asks how this sarcoma differs in tissue of origin from endometrioid carcinoma of the lining. Which statement best describes how the origin of this sarcoma differs from that of endometrioid carcinoma?",
-              "choices": {
-                "A": "The sarcoma arises from myometrial mesenchyme, whereas endometrioid carcinoma arises from endometrial glandular epithelium",
-                "B": "The sarcoma arises from endometrial glandular epithelium, whereas endometrioid carcinoma arises from myometrial mesenchyme",
-                "C": "The sarcoma and endometrioid carcinoma both arise from the glandular epithelium of the endometrium",
-                "D": "The sarcoma and endometrioid carcinoma both arise from the smooth muscle of the myometrium",
-                "E": "The sarcoma arises from cervical squamous epithelium, whereas endometrioid carcinoma arises from ovarian surface epithelium"
-              },
-              "correct": "A",
-              "explanation": "Leiomyosarcoma arises from myometrial smooth muscle or endometrial stromal precursor cells, a mesenchymal origin, whereas endometrioid carcinoma originates from endometrial glandular epithelium. The sarcoma arises from endometrial glandular epithelium, whereas endometrioid carcinoma arises from myometrial mesenchyme reverses the two origins. The sarcoma and endometrioid carcinoma both arise from the glands of the lining misstates the mesenchymal origin of the sarcoma. The sarcoma and endometrioid carcinoma both arise from the smooth muscle of the myometrium misstates the glandular origin of endometrioid carcinoma. The sarcoma arises from cervical squamous epithelium, whereas endometrioid carcinoma arises from ovarian surface epithelium misstates both origins. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: leiomyosarcoma comes from mesenchymal tissue of the uterine wall, while endometrioid carcinoma comes from the glands of the lining.",
-              "crossRef": "📖 SDL 5 Obj 2 — unopposed estrogen, hyperplasia, and progression to carcinoma",
-              "isHighYield": true,
-              "whyNot": {
-                "B": "The sarcoma arises from endometrial glandular epithelium, whereas endometrioid carcinoma arises from myometrial mesenchyme reverses the two origins.",
-                "C": "The sarcoma and endometrioid carcinoma both arise from the smooth muscle of the myometrium misstates the glandular origin of endometrioid carcinoma.",
-                "D": "The sarcoma and endometrioid carcinoma both arise from the glands of the lining misstates the mesenchymal origin of the sarcoma.",
-                "E": "The sarcoma arises from cervical squamous epithelium, whereas endometrioid carcinoma arises from ovarian surface epithelium misstates both origins."
+                "A": "Her lesion shares mutations with endometrioid carcinoma, so it is not a benign lesion with little chance of carcinoma.",
+                "C": "Malignant change within a leiomyoma does not explain her glandular lesion.",
+                "D": "Her lesion is not the precursor of serous carcinoma, which arises sporadically through TP53 mutations without preceding hyperplasia.",
+                "E": "Spread from an ovarian carcinoma is not supported by the biopsy findings."
               }
             },
             {
@@ -5227,24 +5227,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the pathogenesis of Asherman syndrome, including how curettage damages the endometrial basalis, forms intrauterine adhesions (synechiae), and causes adverse clinical outcomes.",
               "batch": 2,
-              "stem": "A 31-year-old woman comes to the office because she has had no periods for 8 months. She had a dilation and curettage 3 weeks after a vaginal delivery because of retained placental tissue and heavy bleeding. Before that procedure her cycles were regular. She wishes to conceive again. On examination the uterus is normal in size, and a urine pregnancy test is negative. Serum FSH is 6 mIU/mL (reference range: 3–10 mIU/mL). Which mechanism best explains her amenorrhea?",
+              "stem": "A 33-year-old woman comes to the office because she has had no periods for 6 months. She had a dilation and curettage for retained placental tissue after a vaginal delivery, and her cycles were regular before that procedure. She asks when curettage is most likely to be followed by this scarring. During which period is curettage most likely to lead to this condition?",
               "choices": {
-                "A": "Ovarian failure with loss of estrogen",
-                "B": "Hyperprolactinemia suppressing GnRH release",
-                "C": "Outflow obstruction from an imperforate hymen",
-                "D": "Endometrial atrophy from progestin exposure",
-                "E": "Intrauterine adhesions after basalis injury"
+                "A": "The first trimester of an uncomplicated pregnancy",
+                "B": "The years immediately before menopause",
+                "C": "The first year after menarche",
+                "D": "The late postpartum period, after 6 months",
+                "E": "The immediate postpartum period, weeks 2 to 4"
               },
               "correct": "E",
-              "explanation": "Overaggressive curettage, particularly in the postpartum period, can strip the basalis and lead to intrauterine adhesions of Asherman syndrome, which cause secondary amenorrhea. Ovarian failure with loss of estrogen is unlikely with a normal FSH. Hyperprolactinemia suppressing GnRH release is not suggested by the history of curettage. Outflow obstruction from an imperforate hymen presents at menarche rather than after delivery. Endometrial atrophy from progestin exposure is not supported by her history. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
-              "boardPrep": "COMLEX: curettage soon after delivery can destroy the basal layer and leave scar tissue that stops menstrual bleeding.",
-              "crossRef": "📖 SDL 4 Obj 3 — the stratum basale that survives menstrual shedding",
+              "explanation": "Curettage most commonly leads to this scarring when it is performed in the immediate postpartum period, especially during postpartum weeks 2 to 4. The first trimester of an uncomplicated pregnancy is not a time when curettage is performed for retained placental tissue. The years immediately before menopause are not the period of highest risk. The first year after menarche is not the period of highest risk. The late postpartum period, after 6 months, is later than the period of highest risk. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: curettage in the weeks just after delivery carries the highest risk of this scarring.",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "A": "Ovarian failure with loss of estrogen is unlikely with a normal FSH.",
-                "B": "Hyperprolactinemia suppressing GnRH release is not suggested by the history of curettage.",
-                "C": "Outflow obstruction from an imperforate hymen presents at menarche rather than after delivery.",
-                "D": "Endometrial atrophy from progestin exposure is not supported by her history."
+                "A": "The first trimester of an uncomplicated pregnancy is not a time when curettage is performed for retained placental tissue.",
+                "B": "The years immediately before menopause are not the period of highest risk.",
+                "C": "The first year after menarche is not the period of highest risk.",
+                "D": "The late postpartum period, after 6 months, is later than the period of highest risk."
               }
             },
             {
@@ -5252,7 +5252,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the pathogenesis of Asherman syndrome, including how curettage damages the endometrial basalis, forms intrauterine adhesions (synechiae), and causes adverse clinical outcomes.",
               "batch": 2,
-              "stem": "A 34-year-old woman comes to the office because of severe cramping pelvic pain with each expected period for 6 months, although she passes almost no blood. She had a curettage for a missed abortion 1 year ago, and her periods became scant afterward. She and her partner have been unable to conceive for 10 months. Pelvic examination is normal, and a pregnancy test is negative. Which mechanism best explains her cyclic pain?",
+              "stem": "A 34-year-old woman comes to the office because of severe cramping pelvic pain with each expected period for 6 months, although she passes almost no blood. She had a curettage for a missed abortion 1 year ago. She and her partner have been unable to conceive for 10 months. Pelvic examination is normal, and a pregnancy test is negative. Which mechanism best explains her cyclic pain?",
               "choices": {
                 "A": "Prostaglandin release from anovulatory cycles without ovulation",
                 "B": "Endometrial glands invading the myometrium and causing bleeding",
@@ -5261,9 +5261,9 @@ window.QUIZ_DATA = {
                 "E": "Cervical stenosis from a congenital müllerian anomaly"
               },
               "correct": "C",
-              "explanation": "In Asherman syndrome, cyclic pelvic pain or severe dysmenorrhea occurs when functioning lining still grows each cycle behind adhesions in the cervix or lower cavity that block menstrual outflow. Prostaglandin release from anovulatory cycles without ovulation does not explain scant bleeding after curettage. Endometrial glands invading the myometrium and causing bleeding describes adenomyosis, which causes heavy, painful periods. Ectopic endometrial implants bleeding on the pelvic peritoneum describes endometriosis, which is not linked to prior curettage. Cervical stenosis from a congenital müllerian anomaly would have been present since menarche. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
+              "explanation": "Cyclic pelvic pain or severe dysmenorrhea occurs when functioning lining still grows each cycle behind adhesions in the cervix or lower cavity that block menstrual outflow. Prostaglandin release from anovulatory cycles without ovulation does not explain scant bleeding after curettage. Endometrial glands invading the myometrium and causing bleeding describes adenomyosis, which causes heavy, painful periods. Ectopic endometrial implants bleeding on the pelvic peritoneum describes endometriosis, which is not linked to prior curettage. Cervical stenosis from a congenital müllerian anomaly would have been present since menarche. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: when scar tissue blocks the lower cavity, menstrual blood builds up behind it and causes cyclic pain with little visible flow.",
-              "crossRef": "📖 SDL 4 Obj 3 — the stratum basale that survives menstrual shedding",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Prostaglandin release from anovulatory cycles without ovulation does not explain scant bleeding after curettage.",
@@ -5277,7 +5277,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the pathogenesis of Asherman syndrome, including how curettage damages the endometrial basalis, forms intrauterine adhesions (synechiae), and causes adverse clinical outcomes.",
               "batch": 2,
-              "stem": "A 29-year-old woman is evaluated for infertility after 18 months of trying to conceive. She had two first-trimester miscarriages, each followed by dilation and curettage, and her periods have since been light. Hysterosalpingography shows irregular filling defects within the uterine cavity, and sonohysterography confirms bands crossing the cavity. Serum TSH and prolactin are normal. Which treatment is used to restore the uterine cavity in this condition?",
+              "stem": "A 29-year-old woman is evaluated for infertility after 18 months of trying to conceive. She had two first-trimester miscarriages, each followed by dilation and curettage. Hysterosalpingography shows irregular filling defects within the uterine cavity, and sonohysterography confirms bands crossing the cavity. Serum TSH and prolactin are normal. Which treatment is used to restore the uterine cavity in this condition?",
               "choices": {
                 "A": "Continuous gonadotropin-releasing hormone agonist therapy",
                 "B": "Hysterectomy with removal of the scarred uterus",
@@ -5286,9 +5286,9 @@ window.QUIZ_DATA = {
                 "E": "Endometrial ablation of the remaining lining"
               },
               "correct": "D",
-              "explanation": "Asherman syndrome is treated by dividing the intrauterine adhesions through a hysteroscope, often followed by placement of an intrauterine device and conjugated estrogens to help the lining regrow. Continuous gonadotropin-releasing hormone agonist therapy shrinks fibroids but does not divide adhesions. Hysterectomy with removal of the scarred uterus would end fertility. Uterine artery embolization of the feeding vessels treats fibroids and can itself damage the endometrium. Endometrial ablation of the remaining lining would destroy the endometrium needed for pregnancy. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
+              "explanation": "This condition is treated by dividing the intrauterine adhesions through a hysteroscope, often followed by placement of an intrauterine device and conjugated estrogens to help the lining regrow. Continuous gonadotropin-releasing hormone agonist therapy shrinks fibroids but does not divide adhesions. Hysterectomy with removal of the scarred uterus would end fertility. Uterine artery embolization of the feeding vessels treats fibroids and can itself damage the endometrium. Endometrial ablation of the remaining lining would destroy the endometrium needed for pregnancy. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: intrauterine scar bands are divided hysteroscopically, often followed by an intrauterine device and estrogen to help the lining regrow.",
-              "crossRef": "📖 SDL 4 Obj 3 — the stratum basale that survives menstrual shedding",
+              "crossRef": "📎 SDL 4 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Continuous gonadotropin-releasing hormone agonist therapy shrinks fibroids but does not divide adhesions.",
@@ -5302,7 +5302,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Identify the clinical presentation, underlying mechanisms, and risk factors for inherited bleeding disorders associated with abnormal uterine bleeding (such as heavy menstrual bleeding at menarche, postpartum hemorrhage, and surgical or dental bleeding).",
               "batch": 2,
-              "stem": "A 14-year-old girl is brought to the office because of heavy periods since menarche 1 year ago. She soaks through a pad every hour on the heaviest days and passes clots the size of coins. She has frequent nosebleeds and bruises easily. Her mother and older sister also have heavy periods, and her mother had heavy bleeding after childbirth. Hemoglobin is 9.4 g/dL (reference range: 12.0–16.0 g/dL), and platelet count is 240,000/mm3 (reference range: 150,000–400,000/mm3). Which risk factor in her history most strongly suggests an inherited bleeding disorder?",
+              "stem": "A 14-year-old girl is brought to the office because of heavy periods for the past year. She soaks through a pad every hour on the heaviest days and passes clots the size of coins. She has frequent nosebleeds and bruises easily. She takes ibuprofen for cramps and eats a diet low in iron-rich foods. Hemoglobin is 9.4 g/dL (reference range: 12.0–16.0 g/dL), and platelet count is 240,000/mm3 (reference range: 150,000–400,000/mm3). Which risk factor in her history most strongly suggests an inherited bleeding disorder?",
               "choices": {
                 "A": "Onset of bleeding after the start of sexual activity",
                 "B": "Affected relatives with similar bleeding problems",
@@ -5313,7 +5313,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Having affected relatives with similar bleeding problems, such as heavy menses or postpartum hemorrhage in a mother or sister, is a major risk indicator for an inherited bleeding disorder. Onset of bleeding after the start of sexual activity would suggest infection or a cervical lesion rather than an inherited disorder. Use of nonsteroidal anti-inflammatory drugs for cramps can affect platelet function but is not a family risk factor. A diet low in iron-rich foods since early childhood can worsen anemia but does not cause heavy bleeding. Recent initiation of combined oral contraceptive pills tends to reduce menstrual bleeding. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: heavy periods plus a mother or sister with heavy menses or postpartum hemorrhage points to an inherited bleeding disorder.",
-              "crossRef": "📖 SDL 4 Obj 4 — adolescent abnormal uterine bleeding and coagulation disorders",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Onset of bleeding after the start of sexual activity would suggest infection or a cervical lesion rather than an inherited disorder.",
@@ -5327,7 +5327,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Identify the clinical presentation, underlying mechanisms, and risk factors for inherited bleeding disorders associated with abnormal uterine bleeding (such as heavy menstrual bleeding at menarche, postpartum hemorrhage, and surgical or dental bleeding).",
               "batch": 2,
-              "stem": "A 16-year-old girl is referred for evaluation of heavy menstrual bleeding and iron-deficiency anemia. She has had heavy periods since menarche and recurrent nosebleeds. Her mother has a history of postpartum hemorrhage. Laboratory studies show a platelet count of 260,000/mm3 (reference range: 150,000–400,000/mm3), PT of 12 seconds (reference range: 11–13.5 seconds), and PTT of 41 seconds (reference range: 25–35 seconds). Ristocetin cofactor activity is low. Which mechanism explains her prolonged PTT?",
+              "stem": "A 16-year-old girl is referred for evaluation of heavy menstrual bleeding and iron-deficiency anemia. She has recurrent nosebleeds. Her mother has a history of postpartum hemorrhage. Laboratory studies show a platelet count of 260,000/mm3 (reference range: 150,000–400,000/mm3), PT of 12 seconds (reference range: 11–13.5 seconds), and PTT of 41 seconds (reference range: 25–35 seconds). Ristocetin cofactor activity is low. Which mechanism explains her prolonged PTT?",
               "choices": {
                 "A": "Deficiency of factor VII in the extrinsic pathway",
                 "B": "Deficiency of vitamin K impairing several clotting factors",
@@ -5338,7 +5338,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Von Willebrand factor carries and protects factor VIII in the circulation, so deficiency of von Willebrand factor shortens the survival of factor VIII and can prolong the PTT while the PT remains normal. Deficiency of factor VII in the extrinsic pathway prolongs the PT rather than the PTT. Deficiency of vitamin K impairing several clotting factors prolongs the PT first. Antibodies against platelet glycoprotein IIb/IIIa cause thrombocytopenia, and her platelet count is normal. Excess fibrinolysis from low plasminogen activator inhibitor does not prolong the PTT. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 5).",
               "boardPrep": "Step 1: vWF carries and protects factor VIII (First Aid 2025, p.417). COMLEX: when vWF is low, factor VIII is cleared faster, which can lengthen the PTT.",
-              "crossRef": "📖 SDL 4 Obj 4 — adolescent abnormal uterine bleeding and coagulation disorders",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Deficiency of factor VII in the extrinsic pathway prolongs the PT rather than the PTT.",
@@ -5352,7 +5352,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Identify the clinical presentation, underlying mechanisms, and risk factors for inherited bleeding disorders associated with abnormal uterine bleeding (such as heavy menstrual bleeding at menarche, postpartum hemorrhage, and surgical or dental bleeding).",
               "batch": 2,
-              "stem": "A 19-year-old woman with known type 1 von Willebrand disease is scheduled for wisdom tooth extraction. She has had heavy periods since adolescence and bled for several days after a tonsillectomy at age 8. Her hematologist plans a medication before the procedure to raise her von Willebrand factor level. Her platelet count is 230,000/mm3 (reference range: 150,000–450,000/mm3). Which mechanism of action explains the benefit of this medication?",
+              "stem": "A 19-year-old woman with known type 1 von Willebrand disease is scheduled for wisdom tooth extraction. She had a prolonged recovery after a tonsillectomy at age 8. Her hematologist plans a medication before the procedure to raise her von Willebrand factor level. Her platelet count is 230,000/mm3 (reference range: 150,000–450,000/mm3). Which mechanism of action explains the benefit of this medication?",
               "choices": {
                 "A": "Increased hepatic synthesis of vitamin K-dependent clotting factors",
                 "B": "Inhibition of fibrinolysis by blocking the formation of plasmin",
@@ -5363,7 +5363,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Desmopressin causes release of stored adhesive protein from endothelial storage granules, the Weibel-Palade bodies, and is used for acute or perioperative bleeding in von Willebrand disease. Increased hepatic synthesis of vitamin K-dependent clotting factors is not the action of desmopressin. Inhibition of fibrinolysis by blocking the formation of plasmin is the action of antifibrinolytic drugs such as tranexamic acid. Stimulation of new platelet production by bone marrow megakaryocytes is the action of thrombopoietin receptor agonists. Replacement of factor IX through a plasma-derived clotting concentrate treats hemophilia B. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 5).",
               "boardPrep": "Step 1: desmopressin releases vWF stored in the endothelium (First Aid 2025, p.433). COMLEX: desmopressin raises vWF by releasing it from storage granules in endothelial cells.",
-              "crossRef": "📖 SDL 4 Obj 4 — adolescent abnormal uterine bleeding and coagulation disorders",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Increased hepatic synthesis of vitamin K-dependent clotting factors is not the action of desmopressin.",
@@ -5386,13 +5386,13 @@ window.QUIZ_DATA = {
                 "E": "X-linked dominant inheritance affecting mainly females"
               },
               "correct": "A",
-              "explanation": "Type 1 von Willebrand disease follows dominant inheritance affecting males and females, so it can be transmitted by an affected father. X-linked inheritance expressed mainly in males applies to hemophilia A and B, which a father does not pass to his sons. Recessive inheritance requiring two mutant alleles applies to type 3 von Willebrand disease. Mitochondrial inheritance transmitted by the mother is not passed on by an affected father. X-linked dominant inheritance affecting mainly females does not fit an affected father and son. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: because type 1 von Willebrand disease is dominantly inherited, affected fathers can pass it to sons and daughters.",
-              "crossRef": "📖 SDL 4 Obj 2 — coagulopathy among the PALM-COEIN causes of bleeding",
+              "explanation": "Type 1 von Willebrand disease can be transmitted by an affected father. X-linked inheritance expressed mainly in males is not passed from a father to his sons. Recessive inheritance requiring two mutant alleles does not explain an affected father and son. Mitochondrial inheritance transmitted by the mother is not passed on by an affected father. X-linked dominant inheritance affecting mainly females does not fit an affected father and son. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: an affected father with type 1 von Willebrand disease can have affected sons.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "B": "X-linked inheritance expressed mainly in males applies to hemophilia A and B, which a father does not pass to his sons.",
-                "C": "Recessive inheritance requiring two mutant alleles applies to type 3 von Willebrand disease.",
+                "B": "X-linked inheritance expressed mainly in males is not passed from a father to his sons.",
+                "C": "Recessive inheritance requiring two mutant alleles does not explain an affected father and son.",
                 "D": "Mitochondrial inheritance transmitted by the mother is not passed on by an affected father.",
                 "E": "X-linked dominant inheritance affecting mainly females does not fit an affected father and son."
               }
@@ -5402,22 +5402,22 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Recognize the inheritance patterns associated with von Willebrand disease (vWD) and hemophilia A (factor VIII deficiency) and B (factor IX deficiency), noting that Type 1 and Type 2 vWD are autosomal dominant, and Hemophilia A and B are X-linked recessive.",
               "batch": 2,
-              "stem": "A 22-year-old woman is evaluated for heavy menstrual bleeding since menarche and bleeding after a wisdom tooth extraction. Coagulation studies show a prolonged PTT with normal PT and platelet count, and factor VIII activity is reduced. Her maternal uncle has hemophilia A, and her mother has no bleeding symptoms. Which inheritance pattern best explains the bleeding disorder in her family?",
+              "stem": "A 22-year-old woman is evaluated for heavy menstrual bleeding and easy bruising. Coagulation studies show a prolonged PTT with normal PT and platelet count, and factor VIII activity is reduced. Her maternal uncle has hemophilia A, and her mother has no bleeding symptoms. Which inheritance pattern best explains the bleeding disorder in her family?",
               "choices": {
-                "A": "Dominant inheritance transmitted by affected fathers to their children",
+                "A": "Autosomal dominant inheritance passed from an affected father to his children",
                 "B": "Recessive inheritance expressed in both sexes with equal frequency",
                 "C": "X-linked dominant inheritance that is lethal in affected males",
                 "D": "Y-linked inheritance transmitted from an affected father to his son",
                 "E": "X-linked inheritance carried by mothers who are often asymptomatic"
               },
               "correct": "E",
-              "explanation": "Hemophilia A follows X-linked inheritance carried by mothers who are often asymptomatic and is predominantly expressed in male offspring of female carriers, which explains an affected maternal uncle and a mother without bleeding symptoms. Dominant inheritance transmitted by affected fathers to their children applies to type 1 and type 2 von Willebrand disease. Recessive inheritance expressed in both sexes with equal frequency applies to type 3 von Willebrand disease. X-linked dominant inheritance that is lethal in affected males is not the pattern of hemophilia A. Y-linked inheritance transmitted from an affected father to his son is not the pattern of hemophilia A. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: hemophilia A is carried on the X chromosome, so carrier mothers can have affected sons and affected brothers.",
-              "crossRef": "📖 SDL 4 Obj 2 — coagulopathy among the PALM-COEIN causes of bleeding",
+              "explanation": "Hemophilia A follows inheritance carried by mothers who are often asymptomatic, which explains an affected maternal uncle and a mother without bleeding symptoms. Autosomal dominant inheritance passed from an affected father to his children does not fit an affected maternal uncle. Recessive inheritance expressed in both sexes with equal frequency does not fit this family pattern. X-linked dominant inheritance that is lethal in affected males is not the pattern of hemophilia A. Y-linked inheritance transmitted from an affected father to his son is not the pattern of hemophilia A. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: hemophilia A can be carried by mothers who have affected sons and affected brothers.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Dominant inheritance transmitted by affected fathers to their children applies to type 1 and type 2 von Willebrand disease.",
-                "B": "Recessive inheritance expressed in both sexes with equal frequency applies to type 3 von Willebrand disease.",
+                "A": "Autosomal dominant inheritance passed from an affected father to his children does not fit an affected maternal uncle.",
+                "B": "Recessive inheritance expressed in both sexes with equal frequency does not fit this family pattern.",
                 "C": "X-linked dominant inheritance that is lethal in affected males is not the pattern of hemophilia A.",
                 "D": "Y-linked inheritance transmitted from an affected father to his son is not the pattern of hemophilia A."
               }
@@ -5436,14 +5436,14 @@ window.QUIZ_DATA = {
                 "E": "Recessive inheritance of a factor VII deficiency"
               },
               "correct": "D",
-              "explanation": "Hemophilia B, also called Christmas disease, is X-linked inheritance of a factor IX deficiency. Dominant inheritance of a von Willebrand factor deficiency describes type 1 and type 2 von Willebrand disease. Autosomal dominant inheritance of a factor IX deficiency does not match hemophilia B, which is passed on the X chromosome. X-linked inheritance of a factor VIII deficiency describes hemophilia A. Recessive inheritance of a factor VII deficiency is a rare extrinsic pathway disorder. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
-              "boardPrep": "Step 1: hemophilia B is deficiency of factor IX and is X-linked recessive (First Aid 2025, p.431). COMLEX: Christmas disease is a factor IX deficiency passed on the X chromosome.",
-              "crossRef": "📖 SDL 4 Obj 2 — coagulopathy among the PALM-COEIN causes of bleeding",
+              "explanation": "Hemophilia B, also called Christmas disease, is a factor IX deficiency. Dominant inheritance of a von Willebrand factor deficiency does not describe her brother’s disorder. Autosomal dominant inheritance of a factor IX deficiency does not match hemophilia B. A factor VIII deficiency describes hemophilia A. Recessive inheritance of a factor VII deficiency is a rare extrinsic pathway disorder. Sources: OB/GYN Exam 1 SDL 6 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: hemophilia B is deficiency of factor IX (First Aid 2025, p.431). COMLEX: Christmas disease is a factor IX deficiency passed within families.",
+              "crossRef": "📎 SDL 4 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Dominant inheritance of a von Willebrand factor deficiency describes type 1 and type 2 von Willebrand disease.",
-                "B": "Autosomal dominant inheritance of a factor IX deficiency does not match hemophilia B, which is passed on the X chromosome.",
-                "C": "X-linked inheritance of a factor VIII deficiency describes hemophilia A.",
+                "A": "Dominant inheritance of a von Willebrand factor deficiency does not describe her brother’s disorder.",
+                "B": "Autosomal dominant inheritance of a factor IX deficiency does not match hemophilia B.",
+                "C": "A factor VIII deficiency describes hemophilia A.",
                 "E": "Recessive inheritance of a factor VII deficiency is a rare extrinsic pathway disorder."
               }
             }
@@ -5469,7 +5469,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Puberty starts when arcuate nucleus neurons of the hypothalamus resume releasing GnRH in pulses. Decline of adrenal androgen production by the adrenal cortex is the opposite of adrenarche, which increases adrenal androgens. Onset of continuous, nonpulsatile GnRH release from the hypothalamus would suppress rather than stimulate gonadotropin secretion. Rise of pineal melatonin secretion that stimulates gonadotrophs is incorrect because melatonin may inhibit GnRH release during childhood and declines before puberty. Increase in negative feedback sensitivity of the hypothalamus to estrogen keeps the axis quiescent during childhood. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
               "boardPrep": "Step 1: pulsatile GnRH leads to puberty and fertility (First Aid 2025, p.332). COMLEX: puberty begins when the hypothalamus starts releasing GnRH in pulses again.",
-              "crossRef": "📎 SDL 2 → Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Decline of adrenal androgen production by the adrenal cortex is the opposite of adrenarche, which increases adrenal androgens.",
@@ -5492,12 +5492,12 @@ window.QUIZ_DATA = {
                 "E": "Both are at adult levels, with LH equal to FSH"
               },
               "correct": "D",
-              "explanation": "Through childhood the gonadotropins stay low, and FSH is relatively higher than LH. Both are low, with LH relatively higher than FSH describes the pattern after puberty and through the reproductive years. Both are high, with FSH relatively higher than LH does not fit the low childhood levels. Both are high, with LH relatively higher than FSH does not fit the low childhood levels. Both are at adult levels, with LH equal to FSH does not fit the low childhood levels. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
+              "explanation": "Through childhood the gonadotropins stay low, and FSH is relatively higher than LH. Both are low, with LH relatively higher than FSH does not fit the childhood pattern, in which FSH is the higher of the two. Both are high, with FSH relatively higher than LH does not fit the low childhood levels. Both are high, with LH relatively higher than FSH does not fit the low childhood levels. Both are at adult levels, with LH equal to FSH does not fit the low childhood levels. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: before puberty the gonadotropins are low, and FSH is the higher of the two.",
-              "crossRef": "📎 SDL 2 → Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Both are low, with LH relatively higher than FSH describes the pattern after puberty and through the reproductive years.",
+                "A": "Both are low, with LH relatively higher than FSH does not fit the childhood pattern, in which FSH is the higher of the two.",
                 "B": "Both are high, with FSH relatively higher than LH does not fit the low childhood levels.",
                 "C": "Both are high, with LH relatively higher than FSH does not fit the low childhood levels.",
                 "E": "Both are at adult levels, with LH equal to FSH does not fit the low childhood levels."
@@ -5519,7 +5519,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "An early sign of pubertal onset is the appearance of large LH pulses at night during rapid eye movement sleep. Large daytime FSH pulses during wakefulness are not the early marker of puberty. Sustained elevation of prolactin throughout the night is not a marker of pubertal onset. Loss of nocturnal growth hormone secretion is incorrect because growth hormone secretion increases during the pubertal growth spurt. Steady rise of melatonin during sleep is not a marker of puberty, and melatonin may inhibit GnRH release during childhood. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: early in puberty, LH is released in large pulses at night during sleep.",
-              "crossRef": "📎 SDL 2 → Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Large daytime FSH pulses during wakefulness are not the early marker of puberty.",
@@ -5542,12 +5542,12 @@ window.QUIZ_DATA = {
                 "E": "It leaves pituitary gonadotroph secretion unchanged"
               },
               "correct": "A",
-              "explanation": "GnRH analogs given in a pulsatile fashion act as agonists and stimulate pulsatile release of FSH and LH, mimicking physiologic GnRH. It suppresses FSH and LH after receptor down-regulation describes continuous, nonpulsatile administration. It raises prolactin and lowers FSH and LH is not the effect of pulsatile GnRH analogs. It blocks GnRH receptors and lowers sex steroids describes a GnRH antagonist rather than a pulsatile agonist. It leaves pituitary gonadotroph secretion unchanged is incorrect because gonadotrophs respond to GnRH. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
+              "explanation": "GnRH analogs given in a pulsatile fashion act as agonists and stimulate pulsatile release of FSH and LH, mimicking physiologic GnRH. It suppresses FSH and LH after receptor down-regulation is not the effect of pulsatile administration. It raises prolactin and lowers FSH and LH is not the effect of pulsatile GnRH analogs. It blocks GnRH receptors and lowers sex steroids describes a GnRH antagonist rather than a pulsatile agonist. It leaves pituitary gonadotroph secretion unchanged is incorrect because gonadotrophs respond to GnRH. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
               "boardPrep": "Step 1: GnRH analogs act as agonists when used in a pulsatile fashion (First Aid 2025, p.674). COMLEX: GnRH given in pulses keeps the pituitary releasing FSH and LH.",
-              "crossRef": "📎 SDL 2 → Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "It suppresses FSH and LH after receptor down-regulation describes continuous, nonpulsatile administration.",
+                "B": "It suppresses FSH and LH after receptor down-regulation is not the effect of pulsatile administration.",
                 "C": "It raises prolactin and lowers FSH and LH is not the effect of pulsatile GnRH analogs.",
                 "D": "It blocks GnRH receptors and lowers sex steroids describes a GnRH antagonist rather than a pulsatile agonist.",
                 "E": "It leaves pituitary gonadotroph secretion unchanged is incorrect because gonadotrophs respond to GnRH."
@@ -5567,13 +5567,13 @@ window.QUIZ_DATA = {
                 "E": "No change in gonadotropin or sex steroid levels"
               },
               "correct": "D",
-              "explanation": "Continuous GnRH agonist exposure produces an initial flare during the first 7 to 10 days, an acute agonist effect that transiently increases LH, FSH, and gonadal sex steroid concentrations. An immediate and sustained fall in gonadotropins and steroids does not occur at the start, because suppression follows the initial flare. A transient rise in prolactin with falling LH is not the flare response. A permanent loss of pituitary gonadotroph cells is incorrect because the suppression is reversible. No change in gonadotropin or sex steroid levels ignores the initial agonist effect. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
+              "explanation": "Continuous GnRH agonist exposure produces an initial flare during the first 7 to 10 days, an acute agonist effect that transiently increases LH, FSH, and gonadal sex steroid concentrations. An immediate and sustained fall in gonadotropins and steroids does not occur at the start. A transient rise in prolactin with falling gonadotropins is not the flare response. A permanent loss of pituitary gonadotroph cells is incorrect because the suppression is reversible. No change in gonadotropin or sex steroid levels ignores the initial agonist effect. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
               "boardPrep": "Step 1: continuous GnRH analogs first transiently act as agonists, producing a flare (First Aid 2025, p.674). COMLEX: the first week or so of continuous GnRH agonist treatment briefly raises gonadotropins and sex steroids.",
-              "crossRef": "📎 SDL 2 → Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "An immediate and sustained fall in gonadotropins and steroids does not occur at the start, because suppression follows the initial flare.",
-                "B": "A transient rise in prolactin with falling LH is not the flare response.",
+                "A": "An immediate and sustained fall in gonadotropins and steroids does not occur at the start.",
+                "B": "A transient rise in prolactin with falling gonadotropins is not the flare response.",
                 "C": "A permanent loss of pituitary gonadotroph cells is incorrect because the suppression is reversible.",
                 "E": "No change in gonadotropin or sex steroid levels ignores the initial agonist effect."
               }
@@ -5592,13 +5592,13 @@ window.QUIZ_DATA = {
                 "E": "Surgical removal of the pituitary gonadotrophs"
               },
               "correct": "C",
-              "explanation": "GnRH-dependent central precocious puberty is treated with a continuous GnRH agonist as standard therapy. Pulsatile GnRH analog therapy given daily would stimulate rather than suppress gonadotropin secretion. Glucocorticoid replacement to suppress ACTH treats congenital adrenal hyperplasia, a peripheral cause. Aromatase inhibitor therapy to block estrogen synthesis is not the standard treatment for central precocious puberty. Surgical removal of the pituitary gonadotrophs is not a treatment for central precocious puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
+              "explanation": "GnRH-dependent central precocious puberty is treated with a continuous GnRH agonist as standard therapy. Pulsatile GnRH analog therapy given daily is not the standard treatment for central precocious puberty. Glucocorticoid replacement to suppress ACTH is not the standard treatment for central precocious puberty. Aromatase inhibitor therapy to block estrogen synthesis is not the standard treatment for central precocious puberty. Surgical removal of the pituitary gonadotrophs is not a treatment for central precocious puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
               "boardPrep": "Step 1: GnRH analogs are used for precocious puberty (First Aid 2025, p.674). COMLEX: central precocious puberty is treated with a long-acting GnRH agonist given continuously.",
-              "crossRef": "📎 SDL 2 → Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Pulsatile GnRH analog therapy given daily would stimulate rather than suppress gonadotropin secretion.",
-                "B": "Glucocorticoid replacement to suppress ACTH treats congenital adrenal hyperplasia, a peripheral cause.",
+                "A": "Pulsatile GnRH analog therapy given daily is not the standard treatment for central precocious puberty.",
+                "B": "Glucocorticoid replacement to suppress ACTH is not the standard treatment for central precocious puberty.",
                 "D": "Aromatase inhibitor therapy to block estrogen synthesis is not the standard treatment for central precocious puberty.",
                 "E": "Surgical removal of the pituitary gonadotrophs is not a treatment for central precocious puberty."
               }
@@ -5611,20 +5611,20 @@ window.QUIZ_DATA = {
               "stem": "Which is usually the first observable clinical sign of puberty in girls?",
               "choices": {
                 "A": "Menarche as the initial visible milestone",
-                "B": "Pubic hair growth driven by adrenal androgens",
-                "C": "Axillary hair growth driven by adrenal androgens",
+                "B": "Pubic hair growth",
+                "C": "Axillary hair growth",
                 "D": "Thelarche with early breast budding",
                 "E": "Peak height velocity driven by growth hormone"
               },
               "correct": "D",
-              "explanation": "Thelarche, or breast budding, is usually the first observable clinical sign of puberty in girls and is driven by ovarian estradiol. Menarche as the initial visible milestone is incorrect because the first menstrual period occurs later, about two years after breast budding begins. Pubic hair growth driven by adrenal androgens typically follows thelarche. Axillary hair growth driven by adrenal androgens is part of pubarche, which typically follows thelarche. Peak height velocity driven by growth hormone occurs after breast development begins. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
+              "explanation": "Thelarche, or breast budding, is usually the first observable clinical sign of puberty in girls. Menarche as the initial visible milestone is incorrect because the first menstrual period occurs later. Pubic hair growth is not usually the first sign. Axillary hair growth is not usually the first sign. Peak height velocity driven by growth hormone occurs after breast development begins. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the earliest detectable secondary sexual characteristic in females is breast bud development (First Aid 2025, p.654). COMLEX: breast buds are usually the first visible sign that puberty has started in girls.",
-              "crossRef": "📎 SDL 2 → Obj 6 — estrogen effects on target organs",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Menarche as the initial visible milestone is incorrect because the first menstrual period occurs later, about two years after breast budding begins.",
-                "B": "Pubic hair growth driven by adrenal androgens typically follows thelarche.",
-                "C": "Axillary hair growth driven by adrenal androgens is part of pubarche, which typically follows thelarche.",
+                "A": "Menarche as the initial visible milestone is incorrect because the first menstrual period occurs later.",
+                "B": "Pubic hair growth is not usually the first sign.",
+                "C": "Axillary hair growth is not usually the first sign.",
                 "E": "Peak height velocity driven by growth hormone occurs after breast development begins."
               }
             },
@@ -5642,12 +5642,12 @@ window.QUIZ_DATA = {
                 "E": "Ovarian progesterone produced by the corpus luteum after ovulation"
               },
               "correct": "B",
-              "explanation": "In girls, the adrenal androgens DHEA and androstenedione supply most of the androgen and directly produce pubic and axillary hair. Ovarian estradiol produced by the ovarian granulosa cells drives breast development rather than pubic and axillary hair. Pituitary prolactin produced by anterior pituitary lactotrophs supports lactation rather than pubarche. Thyroid hormones produced by the follicular cells of the thyroid support growth and metabolism rather than pubarche. Ovarian progesterone produced by the corpus luteum after ovulation is a postovulatory hormone. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
+              "explanation": "In girls, the adrenal androgens DHEA and androstenedione supply most of the androgen and directly produce pubic and axillary hair. Ovarian estradiol produced by the ovarian granulosa cells does not directly produce pubic and axillary hair. Pituitary prolactin produced by anterior pituitary lactotrophs supports lactation rather than pubarche. Thyroid hormones produced by the follicular cells of the thyroid support growth and metabolism rather than pubarche. Ovarian progesterone produced by the corpus luteum after ovulation is a postovulatory hormone. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: pubic and axillary hair in girls comes mainly from adrenal androgens.",
-              "crossRef": "📎 SDL 2 → Obj 6 — estrogen effects on target organs",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Ovarian estradiol produced by the ovarian granulosa cells drives breast development rather than pubic and axillary hair.",
+                "A": "Ovarian estradiol produced by the ovarian granulosa cells does not directly produce pubic and axillary hair.",
                 "C": "Pituitary prolactin produced by anterior pituitary lactotrophs supports lactation rather than pubarche.",
                 "D": "Thyroid hormones produced by the follicular cells of the thyroid support growth and metabolism rather than pubarche.",
                 "E": "Ovarian progesterone produced by the corpus luteum after ovulation is a postovulatory hormone."
@@ -5669,7 +5669,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "In Tanner stage 4, the areola and nipple project forward as a secondary mound sitting above the breast. Elevation of the papilla with a flat chest is Tanner stage 1. Breast and papilla elevated as a small mound is Tanner stage 2. Breast and areola enlarged without contour separation occurs at an earlier stage. Areola recessed to the breast contour with projecting papilla is Tanner stage 5. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
               "boardPrep": "Step 1: Tanner stage IV breast development shows a raised areola forming a mound on mound (First Aid 2025, p.654). COMLEX: a separate mound formed by the areola on top of the breast is stage 4.",
-              "crossRef": "📎 SDL 2 → Obj 6 — estrogen effects on target organs",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Elevation of the papilla with a flat chest is Tanner stage 1.",
@@ -5694,7 +5694,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Idiopathic early activation of the hypothalamic-pituitary-gonadal axis is the most common cause of central precocious puberty. Hypothalamic hamartoma of the tuber cinereum is a CNS cause but is less common than idiopathic activation. McCune-Albright syndrome with autonomous ovaries is a peripheral, GnRH-independent cause. Congenital adrenal hyperplasia from enzyme deficiency is a peripheral cause. Exogenous estrogen exposure from topical creams is a peripheral cause. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
               "boardPrep": "Step 1: central precocious puberty is most commonly idiopathic, from early activation of the hypothalamic-pituitary-gonadal axis (First Aid 2025, p.654). COMLEX: most central precocious puberty has no identifiable lesion.",
-              "crossRef": "📎 SDL 4 → Obj 4 — precocious puberty as a cause of bleeding before puberty",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Hypothalamic hamartoma of the tuber cinereum is a CNS cause but is less common than idiopathic activation.",
@@ -5717,15 +5717,15 @@ window.QUIZ_DATA = {
                 "E": "A pubertal LH surge after GnRH stimulation testing"
               },
               "correct": "A",
-              "explanation": "Peripheral precocious puberty shows elevated estradiol or androgens with suppressed, prepubertal gonadotropins, because sex steroid production is independent of GnRH, FSH, and LH. Elevated sex steroids with pubertal gonadotropin levels indicates central precocious puberty. Low sex steroids with elevated pituitary gonadotropins suggests primary gonadal failure. Low sex steroids with prepubertal pituitary gonadotropins is a prepubertal pattern without precocious development. A pubertal LH surge after GnRH stimulation testing indicates central precocious puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
+              "explanation": "Peripheral precocious puberty shows elevated estradiol or androgens with suppressed, prepubertal gonadotropins. Elevated sex steroids with pubertal gonadotropin levels shows a different pattern. Low sex steroids with elevated pituitary gonadotropins suggests primary gonadal failure. Low sex steroids with prepubertal pituitary gonadotropins is a prepubertal pattern without precocious development. A pubertal LH surge after GnRH stimulation testing is not the pattern of peripheral precocious puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
               "boardPrep": "Step 1: peripheral precocious puberty is GnRH independent and driven by sex hormone production or exogenous sex steroids (First Aid 2025, p.654). COMLEX: high sex steroids with low gonadotropins point to a peripheral source.",
-              "crossRef": "📎 SDL 4 → Obj 4 — precocious puberty as a cause of bleeding before puberty",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Elevated sex steroids with pubertal gonadotropin levels indicates central precocious puberty.",
+                "B": "Elevated sex steroids with pubertal gonadotropin levels shows a different pattern.",
                 "C": "Low sex steroids with elevated pituitary gonadotropins suggests primary gonadal failure.",
                 "D": "Low sex steroids with prepubertal pituitary gonadotropins is a prepubertal pattern without precocious development.",
-                "E": "A pubertal LH surge after GnRH stimulation testing indicates central precocious puberty."
+                "E": "A pubertal LH surge after GnRH stimulation testing is not the pattern of peripheral precocious puberty."
               }
             },
             {
@@ -5742,9 +5742,9 @@ window.QUIZ_DATA = {
                 "E": "Exogenous estrogen absorbed from topical hormone creams"
               },
               "correct": "B",
-              "explanation": "McCune-Albright syndrome is caused by a constitutively active Gs-alpha mutation that leads to autonomous ovarian estrogen secretion, a GnRH-independent cause of precocious puberty. Premature activation of hypothalamic GnRH-secreting neurons causes central precocious puberty. Excess adrenal androgen production from 21-hydroxylase deficiency causes virilizing peripheral precocity. Estrogen secretion by a granulosa-theca cell ovarian tumor is a peripheral cause but not the mechanism of McCune-Albright syndrome. Exogenous estrogen absorbed from topical hormone creams is a peripheral cause from outside exposure. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
+              "explanation": "McCune-Albright syndrome is caused by a constitutively active Gs-alpha mutation that leads to estrogen secretion from the ovary without gonadotropin stimulation, a GnRH-independent cause of precocious puberty. Premature activation of hypothalamic GnRH-secreting neurons causes central precocious puberty. Excess adrenal androgen production from 21-hydroxylase deficiency causes virilizing peripheral precocity. Estrogen secretion by a granulosa-theca cell ovarian tumor is a peripheral cause but not the mechanism of McCune-Albright syndrome. Exogenous estrogen absorbed from topical hormone creams is a peripheral cause from outside exposure. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
               "boardPrep": "Step 1: McCune-Albright syndrome is due to a Gs-protein activating mutation and can cause precocious puberty (First Aid 2025, p.55). COMLEX: in McCune-Albright syndrome the ovary makes estrogen on its own, without gonadotropin drive.",
-              "crossRef": "📎 SDL 4 → Obj 4 — precocious puberty as a cause of bleeding before puberty",
+              "crossRef": "📎 SDL 4 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Premature activation of hypothalamic GnRH-secreting neurons causes central precocious puberty.",
@@ -5758,7 +5758,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Compare the treatment of central versus peripheral precocious puberty (mechanisms, indications, and goals of GnRH agonists and cause-directed therapies).",
               "batch": 1,
-              "stem": "How does continuous GnRH agonist therapy suppress puberty in central precocious puberty?",
+              "stem": "How does continuous GnRH agonist therapy suppress puberty?",
               "choices": {
                 "A": "It blocks ovarian aromatase and lowers estradiol production",
                 "B": "It stimulates GnRH release in pulses and raises LH and FSH",
@@ -5767,14 +5767,14 @@ window.QUIZ_DATA = {
                 "E": "It desensitizes pituitary GnRH receptors and lowers LH and FSH"
               },
               "correct": "E",
-              "explanation": "Steady stimulation of pituitary GnRH receptors by a GnRH agonist leads to receptor down-regulation and desensitization, which suppresses LH and FSH and stops gonadal estrogen and testosterone production. It blocks ovarian aromatase and lowers estradiol production is not the mechanism of GnRH agonists. It stimulates GnRH release in pulses and raises LH and FSH describes pulsatile administration. It suppresses adrenal ACTH and lowers adrenal androgens is the effect of glucocorticoid replacement in congenital adrenal hyperplasia. It antagonizes estrogen receptors in breast and uterine tissue is not the mechanism of GnRH agonists. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
+              "explanation": "Steady stimulation of pituitary GnRH receptors by a GnRH agonist leads to receptor down-regulation and desensitization, which suppresses LH and FSH and stops gonadal estrogen and testosterone production. It blocks ovarian aromatase and lowers estradiol production is not the mechanism of GnRH agonists. It stimulates GnRH release in pulses and raises LH and FSH is not how continuous therapy acts. It suppresses adrenal ACTH and lowers adrenal androgens is not the mechanism of continuous GnRH agonist therapy. It antagonizes estrogen receptors in breast and uterine tissue is not the mechanism of GnRH agonists. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
               "boardPrep": "Step 1: continuous GnRH analogs subsequently downregulate the pituitary GnRH receptor, lowering FSH and LH (First Aid 2025, p.674). COMLEX: steady GnRH agonist exposure makes the pituitary stop responding, so gonadotropins and sex steroids fall.",
-              "crossRef": "📎 SDL 4 → Obj 2 — GnRH agonist therapy for estrogen-sensitive conditions",
+              "crossRef": "📎 SDL 14 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "It blocks ovarian aromatase and lowers estradiol production is not the mechanism of GnRH agonists.",
-                "B": "It stimulates GnRH release in pulses and raises LH and FSH describes pulsatile administration.",
-                "C": "It suppresses adrenal ACTH and lowers adrenal androgens is the effect of glucocorticoid replacement in congenital adrenal hyperplasia.",
+                "B": "It stimulates GnRH release in pulses and raises LH and FSH is not how continuous therapy acts.",
+                "C": "It suppresses adrenal ACTH and lowers adrenal androgens is not the mechanism of continuous GnRH agonist therapy.",
                 "D": "It antagonizes estrogen receptors in breast and uterine tissue is not the mechanism of GnRH agonists."
               }
             },
@@ -5792,12 +5792,12 @@ window.QUIZ_DATA = {
                 "E": "It replaces deficient growth hormone and advances skeletal age"
               },
               "correct": "A",
-              "explanation": "In congenital adrenal hyperplasia from 21-hydroxylase deficiency, glucocorticoid replacement restores cortisol, and the resulting negative feedback lowers pituitary ACTH, which reduces adrenal androgen production. It desensitizes pituitary GnRH receptors and lowers LH release is the action of continuous GnRH agonists, which are ineffective in peripheral precocious puberty. It blocks androgen receptors in peripheral target tissues of the body is the action of antiandrogens. It stimulates ovarian aromatase activity and raises estradiol is not the effect of glucocorticoids. It replaces deficient growth hormone and advances skeletal age is not the mechanism of glucocorticoid replacement. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
+              "explanation": "In congenital adrenal hyperplasia from 21-hydroxylase deficiency, glucocorticoid replacement restores cortisol, and the resulting negative feedback lowers pituitary ACTH, which reduces adrenal androgen production. It desensitizes pituitary GnRH receptors and lowers LH release is not the action of glucocorticoid replacement. It blocks androgen receptors in peripheral target tissues of the body is the action of antiandrogens. It stimulates ovarian aromatase activity and raises estradiol is not the effect of glucocorticoids. It replaces deficient growth hormone and advances skeletal age is not the mechanism of glucocorticoid replacement. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: in congenital adrenal hyperplasia, replacing cortisol lowers ACTH, which turns down adrenal androgen production.",
-              "crossRef": "📎 SDL 4 → Obj 2 — GnRH agonist therapy for estrogen-sensitive conditions",
+              "crossRef": "📎 SDL 9 → Obj 5",
               "isHighYield": false,
               "whyNot": {
-                "B": "It desensitizes pituitary GnRH receptors and lowers LH release is the action of continuous GnRH agonists, which are ineffective in peripheral precocious puberty.",
+                "B": "It desensitizes pituitary GnRH receptors and lowers LH release is not the action of glucocorticoid replacement.",
                 "C": "It blocks androgen receptors in peripheral target tissues of the body is the action of antiandrogens.",
                 "D": "It stimulates ovarian aromatase activity and raises estradiol is not the effect of glucocorticoids.",
                 "E": "It replaces deficient growth hormone and advances skeletal age is not the mechanism of glucocorticoid replacement."
@@ -5817,14 +5817,14 @@ window.QUIZ_DATA = {
                 "E": "Pulsatile GnRH analog therapy to induce ovulation"
               },
               "correct": "C",
-              "explanation": "Peripheral precocious puberty caused by an ovarian or adrenal neoplasm is treated by surgical removal of the hormone-secreting mass. Continuous GnRH agonist therapy with depot leuprolide does not work as primary therapy because the tumor makes estrogen independently of pituitary gonadotropins. Glucocorticoid replacement to suppress pituitary ACTH treats congenital adrenal hyperplasia. Observation until central puberty begins does not address ongoing sex steroid exposure and premature epiphyseal fusion. Pulsatile GnRH analog therapy to induce ovulation would not remove the hormone source. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
+              "explanation": "Peripheral precocious puberty caused by an ovarian or adrenal neoplasm is treated by surgical removal of the hormone-secreting mass. Continuous GnRH agonist therapy with depot leuprolide does not remove the hormone-secreting mass. Glucocorticoid replacement to suppress pituitary ACTH does not remove an ovarian neoplasm. Observation until central puberty begins does not remove the source of the estrogen. Pulsatile GnRH analog therapy to induce ovulation would not remove the hormone source. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: an estrogen-secreting ovarian tumor causing early puberty is treated by removing the tumor.",
-              "crossRef": "📎 SDL 4 → Obj 2 — GnRH agonist therapy for estrogen-sensitive conditions",
+              "crossRef": "📎 SDL 14 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "A": "Continuous GnRH agonist therapy with depot leuprolide does not work as primary therapy because the tumor makes estrogen independently of pituitary gonadotropins.",
-                "B": "Glucocorticoid replacement to suppress pituitary ACTH treats congenital adrenal hyperplasia.",
-                "D": "Observation until central puberty begins does not address ongoing sex steroid exposure and premature epiphyseal fusion.",
+                "A": "Continuous GnRH agonist therapy with depot leuprolide does not remove the hormone-secreting mass.",
+                "B": "Glucocorticoid replacement to suppress pituitary ACTH does not remove an ovarian neoplasm.",
+                "D": "Observation until central puberty begins does not remove the source of the estrogen.",
                 "E": "Pulsatile GnRH analog therapy to induce ovulation would not remove the hormone source."
               }
             },
@@ -5844,7 +5844,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Evaluation for delayed puberty is warranted if an adolescent girl has no breast development by age 13 years. No breast development by age 10 years is within the normal range for thelarche. No menarche by age 12 years is near the mean age of menarche and is not delayed. No pubic hair growth by age 9 years is within the normal range for pubarche. No pubertal growth spurt by age 9 years is within the normal range for growth acceleration. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
               "boardPrep": "Step 1: delayed puberty is the absence of secondary sexual characteristics by age 13 years in females (First Aid 2025, p.654). COMLEX: a girl with no breast buds by 13 needs evaluation for delayed puberty.",
-              "crossRef": "📎 SDL 11 → Obj 1 — primary amenorrhea and delayed puberty evaluation",
+              "crossRef": "📎 SDL 11 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "No breast development by age 10 years is within the normal range for thelarche.",
@@ -5862,20 +5862,20 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Gonadal dysgenesis from Turner syndrome",
                 "B": "Constitutional delay with a familial pattern",
-                "C": "Kallmann syndrome with anosmia",
+                "C": "Kallmann syndrome",
                 "D": "Functional hypothalamic suppression from exercise",
                 "E": "Craniopharyngioma of the pituitary stalk"
               },
               "correct": "A",
-              "explanation": "Gonadal dysgenesis from Turner syndrome, 45,XO, is the most common cause of hypergonadotropic delayed puberty, with streak gonads devoid of follicles. Constitutional delay with a familial pattern is the most common cause of hypogonadotropic delayed puberty. Kallmann syndrome with anosmia is a hypogonadotropic cause. Functional hypothalamic suppression from exercise is a hypogonadotropic cause. Craniopharyngioma of the pituitary stalk is a hypogonadotropic cause. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
+              "explanation": "Gonadal dysgenesis from Turner syndrome, 45,XO, is the most common cause of hypergonadotropic delayed puberty, with streak gonads devoid of follicles. Constitutional delay with a familial pattern is not the most common cause of hypergonadotropic delayed puberty. Kallmann syndrome is not the most common cause of hypergonadotropic delayed puberty. Functional hypothalamic suppression from exercise is not the most common cause of hypergonadotropic delayed puberty. Craniopharyngioma of the pituitary stalk is not the most common cause of hypergonadotropic delayed puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
               "boardPrep": "Step 1: hypergonadotropic delayed puberty is caused by Turner syndrome, Klinefelter syndrome, or gonadal injury (First Aid 2025, p.654). COMLEX: high gonadotropins with delayed puberty most often reflect streak ovaries from Turner syndrome.",
-              "crossRef": "📎 SDL 11 → Obj 1 — primary amenorrhea and delayed puberty evaluation",
+              "crossRef": "📎 SDL 11 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "B": "Constitutional delay with a familial pattern is the most common cause of hypogonadotropic delayed puberty.",
-                "C": "Kallmann syndrome with anosmia is a hypogonadotropic cause.",
-                "D": "Functional hypothalamic suppression from exercise is a hypogonadotropic cause.",
-                "E": "Craniopharyngioma of the pituitary stalk is a hypogonadotropic cause."
+                "B": "Constitutional delay with a familial pattern is not the most common cause of hypergonadotropic delayed puberty.",
+                "C": "Kallmann syndrome is not the most common cause of hypergonadotropic delayed puberty.",
+                "D": "Functional hypothalamic suppression from exercise is not the most common cause of hypergonadotropic delayed puberty.",
+                "E": "Craniopharyngioma of the pituitary stalk is not the most common cause of hypergonadotropic delayed puberty."
               }
             },
             {
@@ -5892,15 +5892,15 @@ window.QUIZ_DATA = {
                 "E": "Craniopharyngioma with suprasellar extension and calcification"
               },
               "correct": "C",
-              "explanation": "In Kallmann syndrome, GnRH-secreting neurons fail to migrate to the arcuate nucleus and the olfactory tracts are hypoplastic, so breast development is absent and smell is reduced or lost. Turner syndrome with streak gonads and short stature causes hypergonadotropic delayed puberty without loss of smell. Constitutional delay with a familial pattern of late maturation is associated with intact olfaction. Anorexia nervosa with functional hypothalamic suppression does not impair smell. Craniopharyngioma with suprasellar extension and calcification can cause delayed puberty but does not cause anosmia as a defining feature. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
+              "explanation": "In Kallmann syndrome, GnRH-secreting neurons fail to migrate to the arcuate nucleus and the olfactory tracts are hypoplastic, so breast development is absent and smell is reduced or lost. Turner syndrome with streak gonads and short stature does not cause loss of smell. Constitutional delay with a familial pattern of late maturation is not associated with anosmia or hyposmia. Anorexia nervosa with functional hypothalamic suppression does not impair smell. Craniopharyngioma with suprasellar extension and calcification does not cause anosmia as a defining feature. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
               "boardPrep": "Step 1: Kallmann syndrome is hypogonadotropic hypogonadism with defective neuron migration, failure of olfactory bulbs to develop, and anosmia or hyposmia (First Aid 2025, p.656). COMLEX: delayed puberty plus inability to smell suggests Kallmann syndrome.",
-              "crossRef": "📎 SDL 11 → Obj 1 — primary amenorrhea and delayed puberty evaluation",
+              "crossRef": "📎 SDL 11 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Turner syndrome with streak gonads and short stature causes hypergonadotropic delayed puberty without loss of smell.",
-                "B": "Constitutional delay with a familial pattern of late maturation is associated with intact olfaction.",
+                "A": "Turner syndrome with streak gonads and short stature does not cause loss of smell.",
+                "B": "Constitutional delay with a familial pattern of late maturation is not associated with anosmia or hyposmia.",
                 "D": "Anorexia nervosa with functional hypothalamic suppression does not impair smell.",
-                "E": "Craniopharyngioma with suprasellar extension and calcification can cause delayed puberty but does not cause anosmia as a defining feature."
+                "E": "Craniopharyngioma with suprasellar extension and calcification does not cause anosmia as a defining feature."
               }
             },
             {
@@ -5917,12 +5917,12 @@ window.QUIZ_DATA = {
                 "E": "LH and FSH both undetectable until ovulation begins"
               },
               "correct": "C",
-              "explanation": "Once puberty begins and through the reproductive years, the balance reverses and LH becomes more abundant than FSH. FSH remaining the dominant gonadotropin is the pattern of childhood and senescence. Both gonadotropins remaining at childhood levels is incorrect because gonadotropins rise at puberty. FSH and LH both falling below childhood levels is incorrect because gonadotropins rise at puberty. LH and FSH both undetectable until ovulation begins is incorrect because gonadotropins are secreted before ovulatory cycles begin. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
+              "explanation": "Once puberty begins and through the reproductive years, the balance reverses and LH becomes more abundant than FSH. FSH remaining the dominant gonadotropin is not the pattern expected at this stage. Both gonadotropins remaining at childhood levels is incorrect because gonadotropins rise at puberty. FSH and LH both falling below childhood levels is incorrect because gonadotropins rise at puberty. LH and FSH both undetectable until ovulation begins is incorrect because gonadotropins are secreted before ovulatory cycles begin. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: after puberty, LH becomes the dominant gonadotropin, reversing the childhood pattern.",
-              "crossRef": "📖 SDL 2 Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "FSH remaining the dominant gonadotropin is the pattern of childhood and senescence.",
+                "A": "FSH remaining the dominant gonadotropin is not the pattern expected at this stage.",
                 "B": "Both gonadotropins remaining at childhood levels is incorrect because gonadotropins rise at puberty.",
                 "D": "FSH and LH both falling below childhood levels is incorrect because gonadotropins rise at puberty.",
                 "E": "LH and FSH both undetectable until ovulation begins is incorrect because gonadotropins are secreted before ovulatory cycles begin."
@@ -5942,12 +5942,12 @@ window.QUIZ_DATA = {
                 "E": "Ovarian progesterone"
               },
               "correct": "D",
-              "explanation": "In females, gonadotropins stimulate ovarian 17-beta-estradiol synthesis, which drives breast development. Adrenal dehydroepiandrosterone is responsible for pubic and axillary hair. Pituitary growth hormone drives the pubertal growth spurt but not breast development. Pituitary prolactin supports breast development during pregnancy and lactation rather than thelarche. Ovarian progesterone is produced after ovulation and is not the driver of thelarche. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
+              "explanation": "In females, gonadotropins stimulate ovarian 17-beta-estradiol synthesis, which drives breast development. Adrenal dehydroepiandrosterone is not the main driver of breast development. Pituitary growth hormone drives the pubertal growth spurt but not breast development. Pituitary prolactin supports breast development during pregnancy and lactation rather than thelarche. Ovarian progesterone is produced after ovulation and is not the driver of thelarche. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: breast budding at puberty is driven by estradiol from the ovary.",
-              "crossRef": "📖 SDL 2 Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Adrenal dehydroepiandrosterone is responsible for pubic and axillary hair.",
+                "A": "Adrenal dehydroepiandrosterone is not the main driver of breast development.",
                 "B": "Pituitary growth hormone drives the pubertal growth spurt but not breast development.",
                 "C": "Pituitary prolactin supports breast development during pregnancy and lactation rather than thelarche.",
                 "E": "Ovarian progesterone is produced after ovulation and is not the driver of thelarche."
@@ -5958,7 +5958,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Describe the physiological changes in GnRH, FSH, LH, testosterone, and estradiol during puberty, including the transition to pulsatile GnRH secretion and its role in driving HPO axis activation.",
               "batch": 2,
-              "stem": "A 13-year-old girl comes to the office because her periods have been irregular since menarche 8 months ago. Her cycles range from 24 to 50 days, and she has had no bleeding for 6 weeks. She had breast budding at age 11. Examination shows Tanner stage 4 breasts. Her mother asks when her cycles will become regular and ovulatory. Which statement best describes maturation of the HPO axis after puberty onset?",
+              "stem": "A 13-year-old girl comes to the office because her periods have been irregular since menarche 8 months ago. Her cycles range from 24 to 50 days, and she has had no bleeding for 6 weeks. She had breast budding at age 11. Examination shows Tanner stage 4 breasts. Her mother asks how long after the start of puberty the reproductive axis matures enough for regular ovulatory cycles. Which statement best describes maturation of the HPO axis after puberty onset?",
               "choices": {
                 "A": "Ovulatory cycles begin immediately with the first menstrual period",
                 "B": "Ovulatory cycles with a midcycle LH surge take several months to a year",
@@ -5969,7 +5969,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "After puberty starts, the reproductive axis usually needs several months to a year to mature enough to produce a midcycle LH surge and ovulation. Ovulatory cycles begin immediately with the first menstrual period is incorrect because early cycles are often anovulatory. Ovulatory cycles begin about 5 years after the first menstrual period overstates the time needed for axis maturation. Ovulatory cycles begin before breast development starts in most girls is incorrect because ovulation follows, rather than precedes, thelarche. Ovulatory cycles begin when adrenal androgen production reaches its peak confuses adrenarche with HPO axis maturation. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: early menstrual cycles after menarche are often irregular because the axis needs months to a year to produce ovulatory LH surges.",
-              "crossRef": "📖 SDL 2 Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Ovulatory cycles begin immediately with the first menstrual period is incorrect because early cycles are often anovulatory.",
@@ -5983,7 +5983,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Differentiate the effects of pulsatile versus continuous (long-acting) GnRH analog administration on gonadotropin secretion and pubertal development, and explain how GnRH agonists are used to treat central precocious puberty.",
               "batch": 2,
-              "stem": "A 7-year-old girl is referred to pediatric endocrinology for breast development and vaginal bleeding that began 6 months ago. She is taller than her peers, and bone age is advanced by 2 years. Evaluation confirmed central precocious puberty, and brain MRI is normal. She starts monthly depot leuprolide. Her parents ask what will happen to her hormone levels over the first weeks of treatment. Which pattern is expected with continuous GnRH agonist therapy?",
+              "stem": "A 7-year-old girl is referred to pediatric endocrinology for breast development and vaginal bleeding that began 6 months ago. She is taller than her peers, and bone age is advanced by 2 years. She starts treatment with a long-acting GnRH agonist given continuously. Her parents ask what will happen to her hormone levels over the first weeks of treatment. Which pattern is expected with continuous GnRH agonist therapy?",
               "choices": {
                 "A": "An immediate and sustained rise in gonadotropins and sex steroids",
                 "B": "An immediate fall in gonadotropins followed by a later rise",
@@ -5992,12 +5992,12 @@ window.QUIZ_DATA = {
                 "E": "A brief rise in gonadotropins and sex steroids followed by suppression"
               },
               "correct": "E",
-              "explanation": "Continuous GnRH agonist therapy produces a biphasic response, with a brief flare in the first 7 to 10 days and then pituitary desensitization that suppresses FSH, LH, and sex steroids. An immediate and sustained rise in gonadotropins and sex steroids describes pulsatile administration. An immediate fall in gonadotropins followed by a later rise reverses the biphasic sequence. No change in gonadotropins followed by a gradual rise in steroids ignores both the flare and the later suppression. A rise in gonadotropins with a fall in sex steroids throughout therapy does not match the parallel changes in gonadotropins and steroids. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: continuous GnRH analogs first act as agonists and then downregulate pituitary GnRH receptors (First Aid 2025, p.674). COMLEX: depot GnRH agonist treatment briefly raises hormones before suppressing them.",
-              "crossRef": "📖 SDL 2 Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "explanation": "Continuous GnRH agonist therapy produces a biphasic response, with an early rise followed by a later fall in gonadotropins and sex steroids. An immediate and sustained rise in gonadotropins and sex steroids is not the pattern of continuous therapy. An immediate fall in gonadotropins followed by a later rise reverses the biphasic sequence. No change in gonadotropins followed by a gradual rise in steroids ignores both the flare and the later suppression. A rise in gonadotropins with a fall in sex steroids throughout therapy does not match the parallel changes in gonadotropins and steroids. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: continuous GnRH analogs first act as agonists (First Aid 2025, p.674). COMLEX: depot GnRH agonist treatment briefly raises hormones before suppressing them.",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "An immediate and sustained rise in gonadotropins and sex steroids describes pulsatile administration.",
+                "A": "An immediate and sustained rise in gonadotropins and sex steroids is not the pattern of continuous therapy.",
                 "B": "An immediate fall in gonadotropins followed by a later rise reverses the biphasic sequence.",
                 "C": "No change in gonadotropins followed by a gradual rise in steroids ignores both the flare and the later suppression.",
                 "D": "A rise in gonadotropins with a fall in sex steroids throughout therapy does not match the parallel changes in gonadotropins and steroids."
@@ -6008,7 +6008,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Differentiate the effects of pulsatile versus continuous (long-acting) GnRH analog administration on gonadotropin secretion and pubertal development, and explain how GnRH agonists are used to treat central precocious puberty.",
               "batch": 2,
-              "stem": "A 7-year-old boy is brought to the clinic because his voice has deepened and his testes and penis have enlarged over the past 6 months. He has grown rapidly and is at the 95th percentile for height. Bone age is advanced by 2.5 years. Examination shows bilaterally enlarged testes, pubic hair, and no testicular mass. Before starting continuous GnRH agonist therapy, his endocrinologist plans confirmatory testing. Which test result confirms central precocious puberty before treatment?",
+              "stem": "A 7-year-old boy is brought to the clinic because his voice has deepened and his testes and penis have enlarged over the past 6 months. He has grown rapidly and is at the 95th percentile for height. Bone age is advanced by 2.5 years. Examination shows bilaterally enlarged testes, pubic hair, and no testicular mass. His endocrinologist plans confirmatory testing. Which test result confirms central precocious puberty before treatment?",
               "choices": {
                 "A": "A pubertal gonadotropin response to GnRH stimulation",
                 "B": "A prepubertal gonadotropin response to GnRH stimulation",
@@ -6017,12 +6017,12 @@ window.QUIZ_DATA = {
                 "E": "A karyotype showing 45,XO monosomy"
               },
               "correct": "A",
-              "explanation": "Central precocious puberty is confirmed before treatment by showing a pubertal gonadotropin response to stimulation with GnRH or a GnRH analog. A prepubertal gonadotropin response to GnRH stimulation suggests peripheral rather than central precocious puberty. An elevated 17-hydroxyprogesterone level after ACTH stimulation indicates 21-hydroxylase deficiency, a peripheral cause. A suppressed estradiol level with elevated gonadotropins suggests gonadal failure rather than precocious puberty. A karyotype showing 45,XO monosomy indicates Turner syndrome, a cause of delayed puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: central precocious puberty is confirmed when GnRH stimulation produces a pubertal rise in LH.",
-              "crossRef": "📖 SDL 2 Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "explanation": "This diagnosis is confirmed before treatment by showing a pubertal gonadotropin response to stimulation with GnRH or a GnRH analog. A prepubertal gonadotropin response to GnRH stimulation does not confirm central precocious puberty. An elevated 17-hydroxyprogesterone level after ACTH stimulation indicates 21-hydroxylase deficiency, a peripheral cause. A suppressed estradiol level with elevated gonadotropins suggests gonadal failure rather than precocious puberty. A karyotype showing 45,XO monosomy indicates Turner syndrome, a cause of delayed puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: this diagnosis is confirmed before treatment.",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "A prepubertal gonadotropin response to GnRH stimulation suggests peripheral rather than central precocious puberty.",
+                "B": "A prepubertal gonadotropin response to GnRH stimulation does not confirm central precocious puberty.",
                 "C": "An elevated 17-hydroxyprogesterone level after ACTH stimulation indicates 21-hydroxylase deficiency, a peripheral cause.",
                 "D": "A suppressed estradiol level with elevated gonadotropins suggests gonadal failure rather than precocious puberty.",
                 "E": "A karyotype showing 45,XO monosomy indicates Turner syndrome, a cause of delayed puberty."
@@ -6033,7 +6033,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Differentiate the effects of pulsatile versus continuous (long-acting) GnRH analog administration on gonadotropin secretion and pubertal development, and explain how GnRH agonists are used to treat central precocious puberty.",
               "batch": 2,
-              "stem": "A 9-year-old female has been treated with a yearly histrelin implant for central precocious puberty for 2 years. Her breast development has regressed, and her growth velocity has slowed. Brain MRI at diagnosis was normal. Her parents ask how long treatment should continue. Until what age is GnRH agonist therapy typically continued in girls?",
+              "stem": "A 9-year-old female has been receiving continuous GnRH agonist therapy for 2 years. Her breast development has regressed, and her growth velocity has slowed. Brain MRI at diagnosis was normal. Her parents ask how long treatment should continue. Until what age is her current treatment typically continued in girls?",
               "choices": {
                 "A": "Until about age 8 years",
                 "B": "Until about age 11 years",
@@ -6044,7 +6044,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "GnRH agonist therapy for central precocious puberty is typically continued until peer-appropriate pubertal age, about age 11 in females, to optimize adult height. Until about age 8 years would stop treatment while she is still younger than the usual age of puberty. Until about age 14 years would continue suppression past the peer-appropriate pubertal age. Until about age 16 years would continue suppression well past the peer-appropriate pubertal age. Until about age 18 years would continue suppression into adulthood. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: treatment of central precocious puberty in girls is usually continued until about age 11, when peers begin puberty.",
-              "crossRef": "📖 SDL 2 Obj 4 — GnRH, FSH, and LH in regulating the HPO axis",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Until about age 8 years would stop treatment while she is still younger than the usual age of puberty.",
@@ -6058,7 +6058,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe the normal female pubertal sequence (growth acceleration, thelarche, pubarche, maximum growth rate, menarche), the role of adrenarche, and apply Tanner staging to clinical findings.",
               "batch": 2,
-              "stem": "A 12-year-old female attends a preparticipation sports physical before joining a soccer team. She had breast budding at age 10 and developed pubic hair at age 11. She has not yet had a menstrual period. Examination shows breasts and pubic hair at the third stage of development. Her mother had menarche at age 12. About how long after thelarche does menarche typically occur?",
+              "stem": "A 12-year-old female attends a preparticipation sports physical before joining a soccer team. She had breast budding at age 10 and developed pubic hair at age 11. She has not yet had a menstrual period. Examination shows breasts and pubic hair at Tanner stage 3. Her mother had menarche at age 12. About how long after thelarche does menarche typically occur?",
               "choices": {
                 "A": "Roughly two years after breast budding",
                 "B": "Roughly six months after breast budding",
@@ -6069,7 +6069,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "The first menstrual period usually comes about 2 years after breast budding, and regular ovulatory cycles follow later. Roughly six months after breast budding is shorter than the usual interval. Roughly four years after breast budding is longer than the usual interval. Roughly six years after breast budding is longer than the usual interval. Before breast budding in most girls is incorrect because menarche follows breast development. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the first menstrual period usually comes about 2 years after breast buds appear.",
-              "crossRef": "📖 SDL 2 Obj 6 — estrogen effects on target organs, including breast development",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Roughly six months after breast budding is shorter than the usual interval.",
@@ -6092,14 +6092,14 @@ window.QUIZ_DATA = {
                 "E": "The third stage of breast development"
               },
               "correct": "E",
-              "explanation": "In the third Tanner stage, the breast and areola enlarge further while their outlines remain continuous. The first stage of breast development is elevation of the papilla with a flat chest. The second stage of breast development is elevation of the breast and papilla as a small mound. The fourth stage of breast development is projection of the areola and papilla as a secondary mound. The fifth stage of breast development is the mature breast with the areola recessed to the breast contour. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
+              "explanation": "In the third Tanner stage, the breast and areola enlarge further while their outlines remain continuous. The first stage of breast development is elevation of the papilla with a flat chest. The second stage of breast development is elevation of the breast and papilla as a small mound. The fourth stage of breast development is not the stage shown by this examination. The fifth stage of breast development is the mature breast with the areola recessed to the breast contour. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
               "boardPrep": "Step 1: Tanner stage III shows breast enlargement (First Aid 2025, p.654). COMLEX: a breast and areola that enlarge together as one contour are stage 3.",
-              "crossRef": "📖 SDL 2 Obj 6 — estrogen effects on target organs, including breast development",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "The first stage of breast development is elevation of the papilla with a flat chest.",
                 "B": "The second stage of breast development is elevation of the breast and papilla as a small mound.",
-                "C": "The fourth stage of breast development is projection of the areola and papilla as a secondary mound.",
+                "C": "The fourth stage of breast development is not the stage shown by this examination.",
                 "D": "The fifth stage of breast development is the mature breast with the areola recessed to the breast contour."
               }
             },
@@ -6118,8 +6118,8 @@ window.QUIZ_DATA = {
               },
               "correct": "C",
               "explanation": "Adrenarche is independent of the hypothalamic-pituitary-gonadal axis, reflecting increased adrenal androgen production around age 10 to 11 years. Adrenarche is driven by pulsatile GnRH from the arcuate nucleus is incorrect because adrenal androgen production does not depend on GnRH. Adrenarche is driven by pituitary LH acting on ovarian theca cells describes gonadal androgen production rather than adrenarche. Adrenarche is driven by pituitary FSH acting on ovarian granulosa cells describes ovarian estrogen production. Adrenarche requires the midcycle LH surge is incorrect because adrenarche precedes ovulatory cycles. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: adrenal androgen production that causes pubic hair develops independently of the reproductive axis.",
-              "crossRef": "📖 SDL 2 Obj 6 — estrogen effects on target organs, including breast development",
+              "boardPrep": "COMLEX: adrenarche develops independently of the reproductive axis.",
+              "crossRef": "📎 SDL 2 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Adrenarche is driven by pulsatile GnRH from the arcuate nucleus is incorrect because adrenal androgen production does not depend on GnRH.",
@@ -6142,14 +6142,14 @@ window.QUIZ_DATA = {
                 "E": "Primary hypothyroidism with delayed skeletal bone age"
               },
               "correct": "B",
-              "explanation": "Central precocious puberty is premature activation of the hypothalamic-pituitary-gonadal axis and shows a pubertal LH response to GnRH stimulation with progressive development in the normal sequence. Peripheral precocious puberty from autonomous ovarian estrogen secretion shows suppressed, prepubertal gonadotropins. Isolated premature thelarche without further progression does not include pubic hair, accelerated growth, and advanced bone age. Constitutional delay with a familial pattern of late growth is a cause of delayed rather than early puberty. Primary hypothyroidism with delayed skeletal bone age can cause peripheral precocity but is associated with delayed rather than advanced bone age. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: central precocious puberty is GnRH dependent and may be caused by CNS tumors (First Aid 2025, p.654). COMLEX: early puberty with a pubertal LH response to GnRH is central precocious puberty.",
-              "crossRef": "📖 SDL 11 Obj 1 — disorders of the hypothalamic-pituitary-ovarian axis",
+              "explanation": "Central precocious puberty is premature activation of the hypothalamic-pituitary-gonadal axis and shows progressive development in the normal sequence. Peripheral precocious puberty from autonomous ovarian estrogen secretion does not fit pubertal-range basal gonadotropins. Isolated premature thelarche without further progression does not include pubic hair, accelerated growth, and advanced bone age. Constitutional delay with a familial pattern of late growth does not explain early breast development. Primary hypothyroidism with delayed skeletal bone age can cause peripheral precocity but is associated with delayed rather than advanced bone age. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: central precocious puberty is GnRH dependent and may be caused by CNS tumors (First Aid 2025, p.654). COMLEX: early puberty with pubertal-range gonadotropins fits a centrally driven process.",
+              "crossRef": "📎 SDL 11 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Peripheral precocious puberty from autonomous ovarian estrogen secretion shows suppressed, prepubertal gonadotropins.",
+                "A": "Peripheral precocious puberty from autonomous ovarian estrogen secretion does not fit pubertal-range basal gonadotropins.",
                 "C": "Isolated premature thelarche without further progression does not include pubic hair, accelerated growth, and advanced bone age.",
-                "D": "Constitutional delay with a familial pattern of late growth is a cause of delayed rather than early puberty.",
+                "D": "Constitutional delay with a familial pattern of late growth does not explain early breast development.",
                 "E": "Primary hypothyroidism with delayed skeletal bone age can cause peripheral precocity but is associated with delayed rather than advanced bone age."
               }
             },
@@ -6158,7 +6158,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Differentiate GnRH-dependent (central) from GnRH-independent (peripheral) precocious puberty by cause, clinical features, hormonal findings, and physiologic consequences.",
               "batch": 2,
-              "stem": "A 4-year-old girl is brought to the emergency department because of vaginal bleeding and breast development for 2 months. She has several large café-au-lait spots with irregular borders and has had two fractures after minor falls. Examination shows breasts at the third stage of development. Serum estradiol is elevated, and LH and FSH are in the prepubertal range. Which diagnosis best fits this presentation?",
+              "stem": "A 4-year-old girl is brought to the emergency department because of vaginal bleeding and breast development for 2 months. She has several large café-au-lait spots with irregular borders and has had two fractures after minor falls. Examination shows breasts at Tanner stage 3. Serum estradiol is elevated, and LH and FSH are in the prepubertal range. Which diagnosis best fits this presentation?",
               "choices": {
                 "A": "Central precocious puberty from a hypothalamic hamartoma",
                 "B": "Congenital adrenal hyperplasia with virilization and pubic hair",
@@ -6167,15 +6167,15 @@ window.QUIZ_DATA = {
                 "E": "McCune-Albright syndrome with autonomous ovarian estrogen"
               },
               "correct": "E",
-              "explanation": "McCune-Albright syndrome causes peripheral precocious puberty through autonomous ovarian estrogen secretion and presents with café-au-lait spots, polyostotic fibrous dysplasia with fractures, and premature menarche, with elevated estradiol and prepubertal gonadotropins. Central precocious puberty from a hypothalamic hamartoma would show pubertal gonadotropins and lacks café-au-lait spots and fibrous dysplasia. Congenital adrenal hyperplasia with virilization and pubic hair causes pubic hair and virilization rather than estrogen-driven breast development and bleeding. Exogenous estrogen exposure from a topical hormone cream can cause breast development but not café-au-lait spots or fractures. Isolated premature adrenarche from adrenal androgen production causes pubic hair without breast development or vaginal bleeding. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
+              "explanation": "McCune-Albright syndrome presents with café-au-lait spots, polyostotic fibrous dysplasia with fractures, and premature menarche. Central precocious puberty from a hypothalamic hamartoma would show pubertal gonadotropins and lacks café-au-lait spots and fibrous dysplasia. Congenital adrenal hyperplasia with virilization and pubic hair causes pubic hair and virilization rather than estrogen-driven breast development and bleeding. Exogenous estrogen exposure from a topical hormone cream can cause breast development but not café-au-lait spots or fractures. Isolated premature adrenarche from adrenal androgen production does not explain the café-au-lait spots, fractures, and breast development. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
               "boardPrep": "Step 1: McCune-Albright syndrome presents with café-au-lait spots, polyostotic fibrous dysplasia, and endocrinopathy such as precocious puberty (First Aid 2025, p.55). COMLEX: early vaginal bleeding with irregular café-au-lait spots and fractures suggests McCune-Albright syndrome.",
-              "crossRef": "📖 SDL 11 Obj 1 — disorders of the hypothalamic-pituitary-ovarian axis",
+              "crossRef": "📎 SDL 11 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Central precocious puberty from a hypothalamic hamartoma would show pubertal gonadotropins and lacks café-au-lait spots and fibrous dysplasia.",
                 "B": "Congenital adrenal hyperplasia with virilization and pubic hair causes pubic hair and virilization rather than estrogen-driven breast development and bleeding.",
                 "C": "Exogenous estrogen exposure from a topical hormone cream can cause breast development but not café-au-lait spots or fractures.",
-                "D": "Isolated premature adrenarche from adrenal androgen production causes pubic hair without breast development or vaginal bleeding."
+                "D": "Isolated premature adrenarche from adrenal androgen production does not explain the café-au-lait spots, fractures, and breast development."
               }
             },
             {
@@ -6183,7 +6183,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Differentiate GnRH-dependent (central) from GnRH-independent (peripheral) precocious puberty by cause, clinical features, hormonal findings, and physiologic consequences.",
               "batch": 2,
-              "stem": "An 8-year-old girl is seen in the endocrine clinic for breast development that began at age 5. She was initially taller than her peers, but her growth has slowed, and she is now shorter than average. She was treated for central precocious puberty but stopped therapy early. Bone age is advanced, and radiographs show nearly fused epiphyses. Which physiologic consequence of early sex steroid exposure explains her short stature?",
+              "stem": "An 8-year-old girl is seen in the endocrine clinic for breast development that began at age 5. She was initially taller than her peers, but her growth has slowed, and she is now shorter than average. She was treated for central precocious puberty but stopped therapy early. Bone age is advanced. Which physiologic consequence of early sex steroid exposure explains her short stature?",
               "choices": {
                 "A": "Growth hormone deficiency from pituitary damage",
                 "B": "Delayed skeletal maturation with open epiphyses",
@@ -6192,9 +6192,9 @@ window.QUIZ_DATA = {
                 "E": "Chronic malnutrition impairing linear growth"
               },
               "correct": "C",
-              "explanation": "High sex steroid levels speed linear growth at first but lead to early fusion of the epiphyseal plates, which limits adult height. Growth hormone deficiency from pituitary damage would slow growth from the start rather than follow early accelerated growth. Delayed skeletal maturation with open epiphyses is seen in delayed puberty rather than precocious puberty. Reduced thyroid hormone production causes delayed bone age. Chronic malnutrition impairing linear growth is not suggested by her history of early accelerated growth. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: precocious puberty increases sex hormone exposure, causing premature closure of epiphyseal plates and short stature (First Aid 2025, p.654). COMLEX: early estrogen speeds growth at first but closes the growth plates early, limiting adult height.",
-              "crossRef": "📖 SDL 11 Obj 1 — disorders of the hypothalamic-pituitary-ovarian axis",
+              "explanation": "High sex steroid levels speed linear growth at first but lead to early closure of the growth plates. Growth hormone deficiency from pituitary damage would slow growth from the start rather than follow early accelerated growth. Delayed skeletal maturation with open epiphyses is seen in delayed puberty rather than precocious puberty. Reduced thyroid hormone production causes delayed bone age. Chronic malnutrition impairing linear growth is not suggested by her history of early accelerated growth. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: precocious puberty increases sex hormone exposure, causing premature closure of epiphyseal plates and short stature (First Aid 2025, p.654). COMLEX: early estrogen speeds growth at first but closes the growth plates early.",
+              "crossRef": "📎 SDL 11 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Growth hormone deficiency from pituitary damage would slow growth from the start rather than follow early accelerated growth.",
@@ -6219,7 +6219,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "In peripheral precocious puberty, GnRH agonists fail as primary therapy because sex steroid output is independent of pituitary gonadotropins. GnRH agonists stimulate ovarian estrogen production directly is incorrect because continuous agonists suppress gonadotropin-dependent estrogen production. GnRH agonists are degraded before reaching the pituitary gland is incorrect because depot formulations reach the pituitary. The tumor secretes GnRH that overrides the agonist effect is incorrect because ovarian tumors secrete sex steroids rather than GnRH. GnRH agonists act on adrenal tissue and spare the ovary is incorrect because GnRH agonists act on pituitary gonadotrophs. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: when the ovary or adrenal makes sex steroids on its own, turning off pituitary gonadotropins does not stop the hormone production.",
-              "crossRef": "📖 SDL 4 Obj 2 — GnRH agonists used to suppress gonadal steroids",
+              "crossRef": "📎 SDL 14 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "B": "GnRH agonists stimulate ovarian estrogen production directly is incorrect because continuous agonists suppress gonadotropin-dependent estrogen production.",
@@ -6233,7 +6233,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Compare the treatment of central versus peripheral precocious puberty (mechanisms, indications, and goals of GnRH agonists and cause-directed therapies).",
               "batch": 2,
-              "stem": "A 2-year-old girl is brought for evaluation of breast budding and darkening of the nipples and areolae over the past 2 months. She has no pubic hair and no vaginal bleeding. Her grandmother keeps estrogen vaginal cream in the home, and the girl has been seen applying it. Serum estradiol is elevated, and LH and FSH are prepubertal. Which management is appropriate for this cause of peripheral precocious puberty?",
+              "stem": "A 2-year-old girl is brought for evaluation of breast budding and darkening of the nipples and areolae over the past 2 months. She has no pubic hair and no vaginal bleeding. Her grandmother keeps estrogen vaginal cream in the home, and the girl has been seen applying it. Serum estradiol is elevated, and LH and FSH are prepubertal. Which management is appropriate for this cause of her early breast development?",
               "choices": {
                 "A": "Starting continuous depot GnRH agonist therapy with leuprolide",
                 "B": "Starting glucocorticoid replacement therapy to suppress pituitary ACTH",
@@ -6242,13 +6242,13 @@ window.QUIZ_DATA = {
                 "E": "Observing without changing any household hormone exposures"
               },
               "correct": "D",
-              "explanation": "Peripheral precocious puberty from exogenous exposure is managed by identifying and stopping the offending source, such as topical hormone creams. Starting continuous depot GnRH agonist therapy with leuprolide is ineffective because the estrogen comes from outside the body. Starting glucocorticoid replacement therapy to suppress pituitary ACTH treats congenital adrenal hyperplasia. Surgically exploring the ovaries for an occult estrogen-secreting tumor is not indicated when exposure explains the findings. Observing without changing any household hormone exposures allows continued estrogen exposure. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
+              "explanation": "Peripheral precocious puberty from exogenous exposure is managed by identifying and stopping the offending source, such as topical hormone creams. Starting continuous depot GnRH agonist therapy with leuprolide is ineffective because the estrogen comes from outside the body. Starting glucocorticoid replacement therapy to suppress pituitary ACTH does not address an outside hormone source. Surgically exploring the ovaries for an occult estrogen-secreting tumor is not indicated when exposure explains the findings. Observing without changing any household hormone exposures allows continued estrogen exposure. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: early breast development from a hormone cream is managed by removing the source of the hormone.",
-              "crossRef": "📖 SDL 4 Obj 2 — GnRH agonists used to suppress gonadal steroids",
+              "crossRef": "📎 SDL 14 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Starting continuous depot GnRH agonist therapy with leuprolide is ineffective because the estrogen comes from outside the body.",
-                "B": "Starting glucocorticoid replacement therapy to suppress pituitary ACTH treats congenital adrenal hyperplasia.",
+                "B": "Starting glucocorticoid replacement therapy to suppress pituitary ACTH does not address an outside hormone source.",
                 "C": "Surgically exploring the ovaries for an occult estrogen-secreting tumor is not indicated when exposure explains the findings.",
                 "E": "Observing without changing any household hormone exposures allows continued estrogen exposure."
               }
@@ -6258,18 +6258,18 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Compare the treatment of central versus peripheral precocious puberty (mechanisms, indications, and goals of GnRH agonists and cause-directed therapies).",
               "batch": 2,
-              "stem": "A 6-year-old female diagnosed with central precocious puberty begins monthly depot leuprolide. She has breast development, advanced bone age, and a predicted stature below her target range. Her parents ask what the treatment is meant to achieve. A 5-year-old girl with congenital adrenal hyperplasia begins glucocorticoid replacement for the same overall reasons. Which goal is shared by treatment of central and peripheral precocious puberty?",
+              "stem": "A 6-year-old female diagnosed with central precocious puberty begins treatment. She has breast development, advanced bone age, and a predicted stature below her target range. Her parents ask what the treatment is meant to achieve. Likewise, a 5-year-old girl with congenital adrenal hyperplasia begins glucocorticoid replacement, and her treatment has the same overall aim. Which goal is shared by treatment of central and peripheral precocious puberty?",
               "choices": {
                 "A": "Inducing ovulation and fertility during the childhood years",
                 "B": "Accelerating epiphyseal fusion to limit further linear growth",
-                "C": "Maximizing adult height by halting early epiphyseal fusion",
+                "C": "Maximizing adult height by stopping early growth-plate fusion",
                 "D": "Increasing sex steroid levels to promote further linear growth",
                 "E": "Delaying the onset of puberty until after age 16 years"
               },
               "correct": "C",
-              "explanation": "Both treatment strategies aim to arrest premature sexual maturation until a normal pubertal age and to maximize adult height by halting early epiphyseal fusion. Inducing ovulation and fertility during the childhood years is not a goal of treatment. Accelerating epiphyseal fusion to limit further linear growth is the opposite of the treatment goal. Increasing sex steroid levels to promote further linear growth would worsen premature epiphyseal fusion. Delaying the onset of puberty until after age 16 years goes beyond the goal of reaching a normal pubertal age. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: treatment of early puberty aims to protect adult height by preventing the growth plates from closing too soon.",
-              "crossRef": "📖 SDL 4 Obj 2 — GnRH agonists used to suppress gonadal steroids",
+              "explanation": "Both treatment strategies aim to arrest premature sexual maturation until a normal pubertal age and to maximize adult height by stopping early growth-plate fusion. Inducing ovulation and fertility during the childhood years is not a goal of treatment. Accelerating epiphyseal fusion to limit further linear growth is the opposite of the treatment goal. Increasing sex steroid levels to promote further linear growth would worsen premature epiphyseal fusion. Delaying the onset of puberty until after age 16 years goes beyond the goal of reaching a normal pubertal age. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: treatment of early puberty aims to protect adult height.",
+              "crossRef": "📎 SDL 14 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Inducing ovulation and fertility during the childhood years is not a goal of treatment.",
@@ -6292,15 +6292,15 @@ window.QUIZ_DATA = {
                 "E": "Functional hypothalamic suppression from anorexia"
               },
               "correct": "B",
-              "explanation": "A benign familial variant of late maturation, constitutional delay, is favored by relatives who matured late, short stature with an appropriately delayed bone age, intact smell, and no eating disorder or excessive exercise. Kallmann syndrome with GnRH neuron migration failure is associated with anosmia or hyposmia. Turner syndrome with streak gonads causes hypergonadotropic delayed puberty and short stature without delayed bone age from familial late maturation. Craniopharyngioma of the sellar region would be visible on brain MRI. Functional hypothalamic suppression from anorexia is not supported because she eats normally. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
+              "explanation": "A benign familial variant of late maturation, constitutional delay, is favored by relatives who matured late, short stature with an appropriately delayed bone age, intact smell, and no eating disorder or excessive exercise. Kallmann syndrome does not fit a girl with a normal sense of smell. Turner syndrome with streak gonads does not fit low gonadotropins and a family history of late maturation. Craniopharyngioma of the sellar region would be visible on brain MRI. Functional hypothalamic suppression from anorexia is not supported because she eats normally and does not exercise excessively. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
               "boardPrep": "Step 1: constitutional delay of growth and puberty, or late blooming, is a cause of hypogonadotropic delayed puberty (First Aid 2025, p.654). COMLEX: a short girl with delayed bone age, normal smell, and relatives who matured late most likely has constitutional delay.",
-              "crossRef": "📖 SDL 11 Obj 1 — primary amenorrhea and causes of delayed puberty",
+              "crossRef": "📎 SDL 11 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Kallmann syndrome with GnRH neuron migration failure is associated with anosmia or hyposmia.",
-                "C": "Turner syndrome with streak gonads causes hypergonadotropic delayed puberty and short stature without delayed bone age from familial late maturation.",
+                "A": "Kallmann syndrome does not fit a girl with a normal sense of smell.",
+                "C": "Turner syndrome with streak gonads does not fit low gonadotropins and a family history of late maturation.",
                 "D": "Craniopharyngioma of the sellar region would be visible on brain MRI.",
-                "E": "Functional hypothalamic suppression from anorexia is not supported because she eats normally."
+                "E": "Functional hypothalamic suppression from anorexia is not supported because she eats normally and does not exercise excessively."
               }
             },
             {
@@ -6317,15 +6317,15 @@ window.QUIZ_DATA = {
                 "E": "Pituitary destruction by a calcified craniopharyngioma mass"
               },
               "correct": "A",
-              "explanation": "Extreme exercise, such as long-distance running, and low energy availability suppress pulsatile GnRH, causing functional GnRH suppression and hypogonadotropic hypogonadism, and normal gonadotropins and puberty resume when the energy deficit is corrected. Primary ovarian failure with loss of ovarian follicles causes hypergonadotropic hypogonadism. Failure of GnRH neurons to migrate to the hypothalamus describes Kallmann syndrome, which is associated with impaired smell. Gonadal dysgenesis with streak ovaries and high FSH causes hypergonadotropic hypogonadism. Pituitary destruction by a calcified craniopharyngioma mass is excluded by a normal brain MRI. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
+              "explanation": "Extreme exercise, such as long-distance running, and low energy availability suppress pulsatile GnRH, causing functional GnRH suppression and hypogonadotropic hypogonadism, and normal gonadotropins and puberty resume when the energy deficit is corrected. Primary ovarian failure with loss of ovarian follicles causes hypergonadotropic hypogonadism. Failure of GnRH neurons to migrate to the hypothalamus does not fit a girl with heavy training. Gonadal dysgenesis with streak ovaries and high FSH causes hypergonadotropic hypogonadism. Pituitary destruction by a mass is excluded by a normal brain MRI and does not fit her training history. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: heavy training with low body weight can hold back GnRH pulses and delay puberty, and puberty resumes when energy balance is restored.",
-              "crossRef": "📖 SDL 11 Obj 1 — primary amenorrhea and causes of delayed puberty",
+              "crossRef": "📎 SDL 11 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "Primary ovarian failure with loss of ovarian follicles causes hypergonadotropic hypogonadism.",
-                "C": "Failure of GnRH neurons to migrate to the hypothalamus describes Kallmann syndrome, which is associated with impaired smell.",
+                "C": "Failure of GnRH neurons to migrate to the hypothalamus does not fit a girl with heavy training.",
                 "D": "Gonadal dysgenesis with streak ovaries and high FSH causes hypergonadotropic hypogonadism.",
-                "E": "Pituitary destruction by a calcified craniopharyngioma mass is excluded by a normal brain MRI."
+                "E": "Pituitary destruction by a mass is excluded by a normal brain MRI and does not fit her training history."
               }
             },
             {
@@ -6344,7 +6344,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "The tumor most often linked to delayed puberty is craniopharyngioma, which develops from Rathke pouch epithelium near the pituitary stalk, extends into the suprasellar region, and is calcified in about 70% of cases. Hypothalamic hamartoma of the tuber cinereum region is associated with central precocious puberty rather than delayed puberty. Prolactin-secreting pituitary microadenoma of the sella can suppress GnRH but is not the most common tumor associated with delayed puberty. Optic glioma involving the optic chiasm and nerves is not the most common tumor associated with delayed puberty. Germinoma arising in the pineal region of the brain is not the most common tumor associated with delayed puberty. Sources: OB/GYN Exam 1 SDL 7 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: a calcified suprasellar mass with headaches, visual loss, and delayed puberty suggests craniopharyngioma.",
-              "crossRef": "📖 SDL 11 Obj 1 — primary amenorrhea and causes of delayed puberty",
+              "crossRef": "📎 SDL 11 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Hypothalamic hamartoma of the tuber cinereum region is associated with central precocious puberty rather than delayed puberty.",
@@ -6375,7 +6375,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Genital herpes is caused most often by herpes simplex virus type 2, which produces multiple small, painful vesicles that progress to shallow ulcers with tender regional lymphadenopathy. Treponema pallidum causes syphilis, which typically produces a single painless, indurated chancre with painless, rubbery regional nodes. Haemophilus ducreyi causes chancroid, which produces multiple painful, nonindurated ulcers with irregular borders and a shaggy exudate. Chlamydia trachomatis serovars L1 to L3 cause lymphogranuloma venereum, in which a small, painless ulcer is followed weeks later by prominent buboes. Klebsiella granulomatis causes granuloma inguinale, which produces a painless, beefy-red ulcer without prominent lymphadenopathy. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
               "boardPrep": "Step 1: herpes genitalis causes painful vesicles and ulcers with bilateral tender inguinal lymphadenopathy, usually from HSV-2 (First Aid 2025, p.179). COMLEX: painful grouped vesicles that become shallow ulcers point to genital herpes.",
-              "crossRef": "📎 SDL 8 → Obj 5 — antiviral and antibiotic choices for genital infections",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Treponema pallidum causes syphilis, which typically produces a single painless, indurated chancre with painless, rubbery regional nodes.",
@@ -6398,15 +6398,15 @@ window.QUIZ_DATA = {
                 "E": "Donovan bodies inside macrophages on a Giemsa-stained smear"
               },
               "correct": "C",
-              "explanation": "The syphilitic chancre shows proliferative endarteritis that narrows small vessels, surrounded by a dense infiltrate rich in plasma cells. Multinucleated squamous cells with ground-glass intranuclear inclusions are the cytopathic effect of herpes simplex virus. Superficial neutrophilic debris over granulation tissue with necrosis describes the histology of a chancroid ulcer. Stellate abscesses within involved regional lymph nodes are characteristic of lymphogranuloma venereum. Donovan bodies inside macrophages on a Giemsa-stained smear are the diagnostic finding of granuloma inguinale. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
+              "explanation": "The syphilitic chancre shows proliferative endarteritis that narrows small vessels, surrounded by a dense infiltrate rich in plasma cells. Multinucleated squamous cells with ground-glass intranuclear inclusions are not the microscopic finding of this ulcer. Superficial neutrophilic debris over granulation tissue with necrosis describes the histology of a chancroid ulcer. Stellate abscesses within involved regional lymph nodes are characteristic of lymphogranuloma venereum. Donovan bodies inside macrophages on a Giemsa-stained smear are not the microscopic finding of this ulcer. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
               "boardPrep": "Step 1: primary syphilis presents as a painless chancre with regional lymphadenopathy caused by Treponema pallidum (First Aid 2025, p.179). COMLEX: a painless indurated chancre shows endarteritis surrounded by plasma cells.",
-              "crossRef": "📎 SDL 8 → Obj 5 — antiviral and antibiotic choices for genital infections",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Multinucleated squamous cells with ground-glass intranuclear inclusions are the cytopathic effect of herpes simplex virus.",
+                "A": "Multinucleated squamous cells with ground-glass intranuclear inclusions are not the microscopic finding of this ulcer.",
                 "B": "Superficial neutrophilic debris over granulation tissue with necrosis describes the histology of a chancroid ulcer.",
                 "D": "Stellate abscesses within involved regional lymph nodes are characteristic of lymphogranuloma venereum.",
-                "E": "Donovan bodies inside macrophages on a Giemsa-stained smear are the diagnostic finding of granuloma inguinale."
+                "E": "Donovan bodies inside macrophages on a Giemsa-stained smear are not the microscopic finding of this ulcer."
               }
             },
             {
@@ -6423,12 +6423,12 @@ window.QUIZ_DATA = {
                 "E": "Fluconazole by mouth"
               },
               "correct": "D",
-              "explanation": "Multiple very painful, nonindurated ulcers with ragged borders and a shaggy exudate, with a tender unilateral bubo, indicate chancroid, and azithromycin by mouth is the drug of choice. Doxycycline by mouth treats a chlamydial ulcer disease in which a small painless ulcer precedes buboes by weeks. Intramuscular benzathine penicillin G treats the single painless, indurated chancre of syphilis. Valacyclovir by mouth treats genital herpes, which produces painful grouped vesicles that become shallow ulcers. Fluconazole by mouth treats vulvovaginal candidiasis, which causes itchy, curdlike discharge rather than genital ulcers. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
+              "explanation": "Multiple very painful, nonindurated ulcers with ragged borders and a shaggy exudate, with a tender unilateral bubo, indicate chancroid, and azithromycin by mouth is the drug of choice. Doxycycline by mouth is not the treatment of choice for this presentation. Intramuscular benzathine penicillin G treats the single painless, indurated chancre of syphilis. Valacyclovir by mouth treats genital herpes, which produces painful grouped vesicles that become shallow ulcers. Fluconazole by mouth treats vulvovaginal candidiasis, which causes itchy, curdlike discharge rather than genital ulcers. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
               "boardPrep": "Step 1: chancroid is a painful genital ulcer with exudate and inguinal adenopathy caused by Haemophilus ducreyi (First Aid 2025, p.179). COMLEX: painful ragged ulcers with a draining bubo are treated with azithromycin.",
-              "crossRef": "📎 SDL 8 → Obj 5 — antiviral and antibiotic choices for genital infections",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Doxycycline by mouth treats a chlamydial ulcer disease in which a small painless ulcer precedes buboes by weeks.",
+                "A": "Doxycycline by mouth is not the treatment of choice for this presentation.",
                 "B": "Intramuscular benzathine penicillin G treats the single painless, indurated chancre of syphilis.",
                 "C": "Valacyclovir by mouth treats genital herpes, which produces painful grouped vesicles that become shallow ulcers.",
                 "E": "Fluconazole by mouth treats vulvovaginal candidiasis, which causes itchy, curdlike discharge rather than genital ulcers."
@@ -6448,15 +6448,15 @@ window.QUIZ_DATA = {
                 "E": "It is a yeast that forms pseudohyphae"
               },
               "correct": "C",
-              "explanation": "Chlamydia trachomatis, a common cause of mucopurulent cervicitis, is an obligate intracellular organism, so Gram-stained smears of the discharge show no organisms. It is a flagellated protozoan describes Trichomonas vaginalis, which is seen as motile organisms on a saline wet mount. It is a Gram-negative diplococcus describes the gonococcus, which is visible inside neutrophils on Gram stain. It lacks a cell wall and has no Gram reaction describes mycoplasmas, which are not the classic cause of mucopurulent cervicitis with a negative Gram stain in this setting. It is a yeast that forms pseudohyphae describes Candida, which causes vulvovaginal itching and curdlike discharge. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 2).",
+              "explanation": "Chlamydia trachomatis, a common cause of mucopurulent cervicitis, is an obligate intracellular organism, so Gram-stained smears of the discharge show no organisms. Being a flagellated protozoan describes Trichomonas vaginalis, which is seen as motile organisms on a saline wet mount. Being a Gram-negative diplococcus describes the gonococcus, which is visible inside neutrophils on Gram stain. Lacking a cell wall and having no Gram reaction describes mycoplasmas, which are not the classic cause of mucopurulent cervicitis with a negative Gram stain in this setting. Being a yeast that forms pseudohyphae describes Candida, which causes vulvovaginal itching and curdlike discharge. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 2).",
               "boardPrep": "Step 1: Chlamydia trachomatis serovars D through K cause cervicitis and urethritis (First Aid 2025, p.179). COMLEX: chlamydia is an obligate intracellular organism, so Gram stain of the discharge shows no organisms.",
-              "crossRef": "📎 SDL 8 → Obj 3 — protozoan vaginitis and its treatment",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "It is a flagellated protozoan describes Trichomonas vaginalis, which is seen as motile organisms on a saline wet mount.",
-                "B": "It is a Gram-negative diplococcus describes the gonococcus, which is visible inside neutrophils on Gram stain.",
-                "D": "It lacks a cell wall and has no Gram reaction describes mycoplasmas, which are not the classic cause of mucopurulent cervicitis with a negative Gram stain in this setting.",
-                "E": "It is a yeast that forms pseudohyphae describes Candida, which causes vulvovaginal itching and curdlike discharge."
+                "A": "Being a flagellated protozoan describes Trichomonas vaginalis, which is seen as motile organisms on a saline wet mount.",
+                "B": "Being a Gram-negative diplococcus describes the gonococcus, which is visible inside neutrophils on Gram stain.",
+                "D": "Lacking a cell wall and having no Gram reaction describes mycoplasmas, which are not the classic cause of mucopurulent cervicitis with a negative Gram stain in this setting.",
+                "E": "Being a yeast that forms pseudohyphae describes Candida, which causes vulvovaginal itching and curdlike discharge."
               }
             },
             {
@@ -6475,7 +6475,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Gonococcal urethritis is caused by Neisseria gonorrhoeae, which appears on Gram stain as intracellular Gram-negative diplococci. Chlamydia trachomatis causes nongonococcal urethritis and is not visible on Gram-stained smears. Trichomonas vaginalis is a flagellated protozoan that causes urethritis in men but is not a Gram-negative diplococcus. Mycoplasma is a cause of nongonococcal urethritis and lacks a cell wall, so it is not seen as Gram-negative diplococci. Gardnerella vaginalis is associated with bacterial vaginosis rather than purulent male urethritis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 2).",
               "boardPrep": "Step 1: gonorrhea causes urethritis with creamy purulent discharge (First Aid 2025, p.179). COMLEX: Gram-negative diplococci inside neutrophils in urethral discharge indicate gonorrhea.",
-              "crossRef": "📎 SDL 8 → Obj 3 — protozoan vaginitis and its treatment",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Chlamydia trachomatis causes nongonococcal urethritis and is not visible on Gram-stained smears.",
@@ -6500,7 +6500,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Mycoplasma genitalium is a major cause of nongonococcal urethritis, second to Chlamydia trachomatis. The gonococcus causes gonococcal urethritis, which is excluded from the definition of nongonococcal urethritis. Trichomonas vaginalis can cause urethritis in men but is not listed as the second most common cause of nongonococcal urethritis. Ureaplasma urealyticum is part of the vaginal flora associated with bacterial vaginosis and is not named as the second leading cause of nongonococcal urethritis. Haemophilus ducreyi causes painful genital ulcers of chancroid rather than urethritis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: after chlamydia, Mycoplasma genitalium is the leading cause of nongonococcal urethritis.",
-              "crossRef": "📎 SDL 8 → Obj 3 — protozoan vaginitis and its treatment",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "The gonococcus causes gonococcal urethritis, which is excluded from the definition of nongonococcal urethritis.",
@@ -6523,13 +6523,13 @@ window.QUIZ_DATA = {
                 "E": "Gram-negative diplococci inside neutrophils"
               },
               "correct": "D",
-              "explanation": "Bacterial vaginosis produces thin, gray, fishy discharge with pH above 4.5, and saline wet mount shows clue cells with an absence of neutrophils. Motile flagellated organisms with many neutrophils are the saline wet mount finding of trichomonas vaginitis. Budding yeast and pseudohyphae are seen on KOH prep in candidiasis, which keeps a normal acidic pH. Multinucleated epithelial cells with viral inclusions are a finding of herpes simplex infection rather than vaginitis. Gram-negative diplococci inside neutrophils indicate gonorrhea, not bacterial vaginosis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
+              "explanation": "Bacterial vaginosis produces thin, gray, fishy discharge with pH above 4.5, and saline wet mount shows clue cells with an absence of neutrophils. Motile flagellated organisms with many neutrophils are not the finding expected in this patient. Budding yeast and pseudohyphae are not the saline wet mount finding expected here. Multinucleated epithelial cells with viral inclusions are a finding of herpes simplex infection rather than vaginitis. Gram-negative diplococci inside neutrophils indicate gonorrhea, not bacterial vaginosis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
               "boardPrep": "Step 1: bacterial vaginosis shows clue cells and pH above 4.5 with thin discharge and a fishy odor (First Aid 2025, p.178). COMLEX: clue cells on saline wet mount with a raised vaginal pH indicate bacterial vaginosis.",
-              "crossRef": "📎 SDL 8 → Obj 2 — microbiology of the flagellated protozoan causing vaginitis",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Motile flagellated organisms with many neutrophils are the saline wet mount finding of trichomonas vaginitis.",
-                "B": "Budding yeast and pseudohyphae are seen on KOH prep in candidiasis, which keeps a normal acidic pH.",
+                "A": "Motile flagellated organisms with many neutrophils are not the finding expected in this patient.",
+                "B": "Budding yeast and pseudohyphae are not the saline wet mount finding expected here.",
                 "C": "Multinucleated epithelial cells with viral inclusions are a finding of herpes simplex infection rather than vaginitis.",
                 "E": "Gram-negative diplococci inside neutrophils indicate gonorrhea, not bacterial vaginosis."
               }
@@ -6548,13 +6548,13 @@ window.QUIZ_DATA = {
                 "E": "Potassium hydroxide prep showing pseudohyphae"
               },
               "correct": "E",
-              "explanation": "Vaginal candidiasis produces thick, white, curdlike discharge with itching and a normal pH, and a 10% potassium hydroxide prep dissolves host epithelial debris to reveal budding yeast and pseudohyphae. Saline wet mount showing motile trichomonads is used for trichomonas infection, which raises vaginal pH and causes frothy discharge. Saline wet mount showing clue cells is used for bacterial vaginosis, which also raises vaginal pH. Gram stain showing intracellular diplococci is used to identify gonorrhea. Silver stain showing spirochetes in tissue is used to visualize Treponema pallidum in syphilitic lesions. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
+              "explanation": "Vaginal candidiasis produces thick, white, curdlike discharge with itching and a normal pH, and a 10% potassium hydroxide prep dissolves host epithelial debris to reveal budding yeast and pseudohyphae. Saline wet mount showing motile trichomonads is not the preparation that best shows the causative organism here. Saline wet mount showing clue cells is not the preparation that best shows the causative organism here. Gram stain showing intracellular diplococci is used to identify gonorrhea. Silver stain showing spirochetes in tissue is used to visualize Treponema pallidum in syphilitic lesions. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
               "boardPrep": "Step 1: Candida vulvovaginitis causes thick, white, cottage cheese discharge with normal vaginal pH and pseudohyphae (First Aid 2025, p.178). COMLEX: KOH prep is the better way to see yeast and pseudohyphae in candidiasis.",
-              "crossRef": "📎 SDL 8 → Obj 2 — microbiology of the flagellated protozoan causing vaginitis",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Saline wet mount showing motile trichomonads is used for trichomonas infection, which raises vaginal pH and causes frothy discharge.",
-                "B": "Saline wet mount showing clue cells is used for bacterial vaginosis, which also raises vaginal pH.",
+                "A": "Saline wet mount showing motile trichomonads is not the preparation that best shows the causative organism here.",
+                "B": "Saline wet mount showing clue cells is not the preparation that best shows the causative organism here.",
                 "C": "Gram stain showing intracellular diplococci is used to identify gonorrhea.",
                 "D": "Silver stain showing spirochetes in tissue is used to visualize Treponema pallidum in syphilitic lesions."
               }
@@ -6573,9 +6573,9 @@ window.QUIZ_DATA = {
                 "E": "Herpes simplex cervicitis"
               },
               "correct": "A",
-              "explanation": "Trichomoniasis is caused by the sexually transmitted flagellated protozoan Trichomonas vaginalis, raises vaginal pH above 4.5, and shows motile trichomonads on saline wet mount. Vaginal candidiasis is not considered a sexually transmitted infection and keeps vaginal pH below 4.5. Bacterial vaginosis raises vaginal pH above 4.5 but shows clue cells rather than motile organisms and is a dysbiosis rather than a classic sexually transmitted infection. Atrophic vaginitis follows estrogen loss and does not show motile protozoa. Herpes simplex cervicitis causes vesicles and ulcers rather than motile organisms on wet mount. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: trichomonas vaginitis shows motile pear-shaped trichomonads and pH above 4.5, and sexual partners are treated (First Aid 2025, p.178). COMLEX: motile flagellates on saline mount with a high vaginal pH indicate trichomoniasis.",
-              "crossRef": "📎 SDL 8 → Obj 2 — microbiology of the flagellated protozoan causing vaginitis",
+              "explanation": "Trichomoniasis is caused by the sexually transmitted flagellated protozoan Trichomonas vaginalis, raises vaginal pH above 4.5, and shows motile organisms on saline wet mount. Vaginal candidiasis is not considered a sexually transmitted infection and keeps vaginal pH below 4.5. Bacterial vaginosis raises vaginal pH above 4.5 but shows clue cells rather than motile organisms and is a dysbiosis rather than a classic sexually transmitted infection. Atrophic vaginitis follows estrogen loss and does not show motile protozoa. Herpes simplex cervicitis causes vesicles and ulcers rather than motile organisms on wet mount. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: trichomonas vaginitis has pH above 4.5, and sexual partners are treated (First Aid 2025, p.178). COMLEX: a high vaginal pH with motile organisms on saline mount fits this condition.",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "B": "Vaginal candidiasis is not considered a sexually transmitted infection and keeps vaginal pH below 4.5.",
@@ -6600,7 +6600,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "The endocervical canal normally acts as a protective barrier that keeps the uterus, fallopian tubes, and ovaries sterile. The vaginal introitus is the external opening of the vagina and is not the barrier that protects the upper tract. The fimbriated end of the tube opens toward the ovary and is a route by which tubal infection can spread to the peritoneum. The ovarian surface epithelium covers the ovary and does not guard the ascent of cervical organisms. The pouch of Douglas is a peritoneal recess where infection can collect, not a barrier to ascent. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 4).",
               "boardPrep": "Step 1: pelvic inflammatory disease is an ascending infection of the female genital tract (First Aid 2025, p.181). COMLEX: the cervical canal is the barrier that normally keeps the upper genital tract sterile.",
-              "crossRef": "📎 SDL 8 → Obj 2 — chlamydia and gonorrhea ascending to the upper tract",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "The vaginal introitus is the external opening of the vagina and is not the barrier that protects the upper tract.",
@@ -6625,7 +6625,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Fitz-Hugh-Curtis syndrome is perihepatitis from ascending chlamydia or gonorrhea, and the adhesions between the liver capsule and the peritoneum are called violin-string adhesions. Fibrous bands of adhesions causing bowel obstruction can follow pelvic adhesions but are not the liver-capsule finding of perihepatitis. Fimbrial fusion forming a hydrosalpinx is a chronic tubal sequela of salpingitis, not a perihepatic adhesion. Pseudobuboes of granuloma inguinale are subcutaneous granulomas in the groin, not adhesions on the liver. Draining sinus tracts of lymphogranuloma venereum form when buboes rupture, not on the liver capsule. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 4).",
               "boardPrep": "Step 1: Fitz-Hugh-Curtis syndrome is perihepatitis with violin-string adhesions of peritoneum to liver (First Aid 2025, p.181). COMLEX: right upper quadrant pain after pelvic infection with liver-capsule adhesions is perihepatitis.",
-              "crossRef": "📎 SDL 8 → Obj 2 — chlamydia and gonorrhea ascending to the upper tract",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Fibrous bands of adhesions causing bowel obstruction can follow pelvic adhesions but are not the liver-capsule finding of perihepatitis.",
@@ -6650,7 +6650,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Healed salpingitis with fusion of the tubal folds can lead to ectopic pregnancy from implantation in a scarred tube, as well as tubal factor infertility and chronic pelvic pain. Cervical dysplasia from HPV is caused by persistent high-risk HPV infection, not by tubal scarring. Tubo-ovarian abscess from ascending infection is an acute complication of salpingitis rather than the chronic sequela of healed tubal scarring. Ovarian torsion is twisting of the ovary on its ligament and is not a sequela of tubal scarring. Vulvar lichen sclerosus is a chronic inflammatory skin disorder of the vulva, unrelated to tubal scarring. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 4).",
               "boardPrep": "Step 1: salpingitis is a risk factor for infertility, ectopic pregnancy, chronic pelvic pain, and adhesions (First Aid 2025, p.181). COMLEX: scarred fallopian tubes after pelvic infection are a major cause of tubal infertility.",
-              "crossRef": "📎 SDL 8 → Obj 2 — chlamydia and gonorrhea ascending to the upper tract",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Cervical dysplasia from HPV is caused by persistent high-risk HPV infection, not by tubal scarring.",
@@ -6675,7 +6675,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Doxycycline is a tetracycline that binds the 30S ribosomal subunit and prevents attachment of aminoacyl-tRNA, which inhibits bacterial protein synthesis. Binding the 50S ribosomal subunit and blocking translocation is the mechanism of macrolides such as azithromycin. Inhibiting peptidoglycan cross-linking in the bacterial cell wall is the mechanism of beta-lactam drugs such as ceftriaxone. Forming free radicals that damage bacterial DNA is the mechanism of metronidazole. Inhibiting fungal cytochrome P450-dependent ergosterol synthesis is the mechanism of azole antifungals such as fluconazole. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 5).",
               "boardPrep": "Step 1: tetracyclines bind to 30S and prevent attachment of aminoacyl-tRNA (First Aid 2025, p.188). COMLEX: doxycycline blocks protein synthesis at the 30S subunit.",
-              "crossRef": "📎 SDL 8 → Obj 1 — treatment choices for genital ulcer disease",
+              "crossRef": "📎 SDL 8 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "Binding the 50S ribosomal subunit and blocking translocation is the mechanism of macrolides such as azithromycin.",
@@ -6700,7 +6700,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Azithromycin is a macrolide and can prolong the QT interval, which carries a risk of torsades de pointes. Photosensitivity and esophageal ulceration are adverse effects of doxycycline. Disulfiram-like reaction with alcohol is an adverse effect of metronidazole. Crystalline nephropathy is an adverse effect of acyclovir, especially with rapid intravenous infusion without adequate hydration. Local vaginal burning is an adverse effect of topical clotrimazole. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 5).",
               "boardPrep": "Step 1: macrolides can cause arrhythmia from a prolonged QT interval (First Aid 2025, p.189). COMLEX: azithromycin can prolong the QT interval.",
-              "crossRef": "📎 SDL 8 → Obj 1 — treatment choices for genital ulcer disease",
+              "crossRef": "📎 SDL 8 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "B": "Photosensitivity and esophageal ulceration are adverse effects of doxycycline.",
@@ -6725,7 +6725,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Metronidazole is a nitroimidazole antibiotic and antiprotozoal that forms free radicals that damage DNA. Tetracycline is the class of doxycycline, which binds the 30S ribosomal subunit. Macrolide is the class of azithromycin, which binds the 50S ribosomal subunit. Cephalosporin is the class of ceftriaxone and the cephamycins, which inhibit cell wall synthesis. Azole antifungal is the class of fluconazole and clotrimazole, which inhibit ergosterol synthesis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 5).",
               "boardPrep": "Step 1: metronidazole forms toxic free radical metabolites that damage DNA and treats Trichomonas and Gardnerella (First Aid 2025, p.191). COMLEX: metronidazole is a nitroimidazole used for anaerobes and protozoa.",
-              "crossRef": "📎 SDL 8 → Obj 1 — treatment choices for genital ulcer disease",
+              "crossRef": "📎 SDL 8 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "Tetracycline is the class of doxycycline, which binds the 30S ribosomal subunit.",
@@ -6748,12 +6748,12 @@ window.QUIZ_DATA = {
                 "E": "Observation without antimicrobial treatment"
               },
               "correct": "B",
-              "explanation": "A small painless ulcer that resolves, followed weeks later by bilateral tender fluctuant buboes that drain through sinus tracts, is the pattern of lymphogranuloma venereum, and doxycycline by mouth for 21 days is the drug of choice. Azithromycin as one oral dose treats chancroid, in which multiple painful ulcers are present at the same time as a tender unilateral bubo. Intramuscular benzathine penicillin G treats a single painless indurated chancre with painless rubbery nodes, not delayed draining buboes. Acyclovir by mouth treats genital herpes, which causes painful grouped vesicles that ulcerate, with tender lymph nodes. Observation without antimicrobial treatment is inappropriate because untreated buboes can rupture and lead to fibrosis and rectal strictures. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
+              "explanation": "A small painless ulcer that resolves, followed weeks later by bilateral tender fluctuant buboes that drain through sinus tracts, is the pattern of lymphogranuloma venereum, and doxycycline by mouth for 21 days is the drug of choice. Azithromycin as one oral dose is not the treatment indicated for this diagnosis. Intramuscular benzathine penicillin G treats a single painless indurated chancre with painless rubbery nodes, not delayed draining buboes. Acyclovir by mouth treats genital herpes, which causes painful grouped vesicles that ulcerate, with tender lymph nodes. Observation without antimicrobial treatment is inappropriate because untreated buboes can rupture and lead to fibrosis and rectal strictures. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
               "boardPrep": "Step 1: lymphogranuloma venereum causes painless genital ulcers and painful buboes from Chlamydia trachomatis L1 to L3 (First Aid 2025, p.179). COMLEX: a healed painless sore followed by draining buboes is treated with doxycycline.",
-              "crossRef": "📖 SDL 8 Obj 5 — pregnancy safety and mechanisms of the drugs used for genital infections",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Azithromycin as one oral dose treats chancroid, in which multiple painful ulcers are present at the same time as a tender unilateral bubo.",
+                "A": "Azithromycin as one oral dose is not the treatment indicated for this diagnosis.",
                 "C": "Intramuscular benzathine penicillin G treats a single painless indurated chancre with painless rubbery nodes, not delayed draining buboes.",
                 "D": "Acyclovir by mouth treats genital herpes, which causes painful grouped vesicles that ulcerate, with tender lymph nodes.",
                 "E": "Observation without antimicrobial treatment is inappropriate because untreated buboes can rupture and lead to fibrosis and rectal strictures."
@@ -6773,13 +6773,13 @@ window.QUIZ_DATA = {
                 "E": "Gram-negative coccobacilli in chains on Gram stain"
               },
               "correct": "C",
-              "explanation": "Granuloma inguinale produces a painless, beefy-red ulcer that bleeds readily, spares the lymph nodes, and is diagnosed by Donovan bodies, which are minute encapsulated coccobacilli inside macrophages. Spirochetes highlighted by a silver stain are the tissue finding of a syphilitic chancre, which is indurated and associated with rubbery nodes. Multinucleated cells with ground-glass nuclei are the cytopathic effect of herpes simplex virus in painful vesicular lesions. Stellate necrosis in a regional lymph node is the nodal finding of lymphogranuloma venereum, which features prominent buboes. Gram-negative coccobacilli in chains on Gram stain are not a reliable finding in donovanosis, because culture and Gram stain are difficult and diagnosis relies on smear or biopsy. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
+              "explanation": "Granuloma inguinale produces a painless, beefy-red ulcer that bleeds readily, spares the lymph nodes, and is diagnosed by Donovan bodies, which are minute encapsulated coccobacilli inside macrophages. Spirochetes highlighted by a silver stain are the tissue finding of a syphilitic chancre, which is indurated and associated with rubbery nodes. Multinucleated cells with ground-glass nuclei are not the finding that confirms this diagnosis. Stellate necrosis in a regional lymph node is the nodal finding of lymphogranuloma venereum, which features prominent buboes. Gram-negative coccobacilli in chains on Gram stain are not a reliable finding in donovanosis, because culture and Gram stain are difficult and diagnosis relies on smear or biopsy. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
               "boardPrep": "Step 1: granuloma inguinale is a painless beefy red ulcer that bleeds readily, with cytoplasmic Donovan bodies on microscopy (First Aid 2025, p.179). COMLEX: Donovan bodies inside macrophages identify donovanosis.",
-              "crossRef": "📖 SDL 8 Obj 5 — pregnancy safety and mechanisms of the drugs used for genital infections",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Spirochetes highlighted by a silver stain are the tissue finding of a syphilitic chancre, which is indurated and associated with rubbery nodes.",
-                "B": "Multinucleated cells with ground-glass nuclei are the cytopathic effect of herpes simplex virus in painful vesicular lesions.",
+                "B": "Multinucleated cells with ground-glass nuclei are not the finding that confirms this diagnosis.",
                 "D": "Stellate necrosis in a regional lymph node is the nodal finding of lymphogranuloma venereum, which features prominent buboes.",
                 "E": "Gram-negative coccobacilli in chains on Gram stain are not a reliable finding in donovanosis, because culture and Gram stain are difficult and diagnosis relies on smear or biopsy."
               }
@@ -6792,21 +6792,21 @@ window.QUIZ_DATA = {
               "stem": "A 28-year-old man comes to the office because of recurrent painful genital blisters for 2 days. He has had similar episodes twice in the past year, each lasting about a week. He reports tingling at the site before the blisters appear. Temperature is 37.1°C. Examination shows grouped vesicles and shallow ulcers on the penile shaft, with tender inguinal lymph nodes. A smear from the base of an ulcer is examined. Which finding supports the suspected diagnosis?",
               "choices": {
                 "A": "Multinucleated squamous cells with ground-glass nuclei",
-                "B": "Plasma cell-rich endarteritis of small vessels in a chancre",
+                "B": "Plasma cell-rich endarteritis of small vessels",
                 "C": "Neutrophilic debris over necrotic granulation tissue",
                 "D": "Stellate abscesses with granulomatous inflammation in nodes",
                 "E": "Encapsulated organisms within macrophages on a smear"
               },
               "correct": "A",
-              "explanation": "Recurrent painful grouped vesicles that become shallow ulcers, with tender nodes, indicate genital herpes, and smears from active lesions show multinucleated squamous cells with ground-glass intranuclear inclusions. Plasma cell-rich endarteritis of small vessels is the histology of a syphilitic chancre, a single painless ulcer. Neutrophilic debris over necrotic granulation tissue describes chancroid, with very painful ragged ulcers. Stellate abscesses with granulomatous inflammation occur in lymph nodes involved by lymphogranuloma venereum. Encapsulated organisms within macrophages are Donovan bodies of granuloma inguinale, a painless beefy-red ulcer. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
+              "explanation": "Recurrent painful grouped vesicles that become shallow ulcers, with tender nodes, indicate genital herpes, and smears from active lesions show multinucleated squamous cells with ground-glass intranuclear inclusions. Plasma cell-rich endarteritis of small vessels is not the finding that supports the suspected diagnosis. Neutrophilic debris over necrotic granulation tissue describes chancroid, with very painful ragged ulcers. Stellate abscesses with granulomatous inflammation occur in lymph nodes involved by lymphogranuloma venereum. Encapsulated organisms within macrophages are not the finding that supports the suspected diagnosis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: recurrent painful grouped genital vesicles with multinucleated cells on smear indicate herpes simplex.",
-              "crossRef": "📖 SDL 8 Obj 5 — pregnancy safety and mechanisms of the drugs used for genital infections",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "B": "Plasma cell-rich endarteritis of small vessels is the histology of a syphilitic chancre, a single painless ulcer.",
+                "B": "Plasma cell-rich endarteritis of small vessels is not the finding that supports the suspected diagnosis.",
                 "C": "Neutrophilic debris over necrotic granulation tissue describes chancroid, with very painful ragged ulcers.",
                 "D": "Stellate abscesses with granulomatous inflammation occur in lymph nodes involved by lymphogranuloma venereum.",
-                "E": "Encapsulated organisms within macrophages are Donovan bodies of granuloma inguinale, a painless beefy-red ulcer."
+                "E": "Encapsulated organisms within macrophages are not the finding that supports the suspected diagnosis."
               }
             },
             {
@@ -6825,7 +6825,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Azithromycin as a single dose is the treatment of choice for chlamydial infection during pregnancy. Doxycycline twice daily for 7 days is preferred outside pregnancy but is avoided in pregnancy because tetracyclines deposit in fetal teeth and bone. Oral fluconazole as a single dose treats candidiasis and is avoided in pregnancy. Topical clotrimazole for 7 days treats vulvovaginal candidiasis, not chlamydia. Intramuscular benzathine penicillin G treats syphilis, not chlamydial cervicitis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: chlamydia in pregnancy is treated with azithromycin rather than doxycycline.",
-              "crossRef": "📖 SDL 8 Obj 4 — untreated cervicitis ascending to pelvic inflammatory disease",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Doxycycline twice daily for 7 days is preferred outside pregnancy but is avoided in pregnancy because tetracyclines deposit in fetal teeth and bone.",
@@ -6850,7 +6850,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Disseminated gonococcal infection causes septic arthritis with hemorrhagic papules and pustules, and the gonococcus appears as Gram-negative diplococci within neutrophils. No organisms visible despite many neutrophils suggests nongonococcal urethritis from chlamydia or mycoplasma, which do not typically cause this disseminated pustular arthritis pattern. Motile flagellated protozoa on wet mount identify Trichomonas vaginalis. Budding yeast with pseudohyphae identify Candida. Gram-positive cocci in clusters suggest staphylococci, which are not the organism linked to this presentation after urethritis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 2).",
               "boardPrep": "Step 1: gonorrhea can cause arthritis and a creamy purulent discharge (First Aid 2025, p.179). COMLEX: septic arthritis with pustules after urethritis suggests disseminated gonococcal infection.",
-              "crossRef": "📖 SDL 8 Obj 4 — untreated cervicitis ascending to pelvic inflammatory disease",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "No organisms visible despite many neutrophils suggests nongonococcal urethritis from chlamydia or mycoplasma, which do not typically cause this disseminated pustular arthritis pattern.",
@@ -6864,7 +6864,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify the microbiology and clinical presentations and treatments of of chlamydia, gonorrhea, trichomoniasis, and Mycoplasma genitalium.",
               "batch": 2,
-              "stem": "A 30-year-old woman comes to the clinic because of a malodorous vaginal discharge, vulvar discomfort, and pain with intercourse for 5 days. Her partner has mild urethral irritation. She has no fever. Examination shows fiery-red vaginal mucosa and punctate hemorrhages on the cervix. Saline wet mount shows motile flagellated organisms and many neutrophils, and vaginal pH is 5.4 (reference range: 4.0–4.5). Which management step is required in addition to treating the patient?",
+              "stem": "A 30-year-old woman comes to the clinic because of a malodorous vaginal discharge, vulvar discomfort, and pain with intercourse for 5 days. Her partner has mild urethral irritation. She has no fever. Examination shows fiery-red vaginal mucosa and punctate hemorrhages on the cervix. Saline wet mount shows the causative organism, and vaginal pH is 5.4 (reference range: 4.0–4.5). Which management step is required in addition to treating the patient?",
               "choices": {
                 "A": "Treatment of the sexual partner",
                 "B": "Topical antifungal therapy for the patient",
@@ -6875,7 +6875,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Infection with this flagellated protozoan is sexually transmitted, and oral metronidazole or tinidazole is given to both the patient and the sexual partner. Topical antifungal therapy for the patient treats candidiasis, which has curdlike discharge and a normal pH. Partner treatment withheld because the organism is normal flora is incorrect because Trichomonas vaginalis is transmitted by sexual contact. Oral fluconazole for the partner does not treat a protozoan infection. Empiric benzathine penicillin for both partners treats syphilis, not this protozoan infection. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 2).",
               "boardPrep": "Step 1: metronidazole treats trichomonas vaginitis, and the sexual partner needs treatment too (First Aid 2025, p.178). COMLEX: this flagellated protozoan is sexually transmitted, so the partner is treated as well.",
-              "crossRef": "📖 SDL 8 Obj 4 — untreated cervicitis ascending to pelvic inflammatory disease",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Topical antifungal therapy for the patient treats candidiasis, which has curdlike discharge and a normal pH.",
@@ -6900,7 +6900,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Bacterial vaginosis is a dysbiosis caused by loss of lactobacilli with overgrowth of anaerobes and Gardnerella vaginalis, producing thin, gray, foul-smelling discharge and a vaginal pH above 4.5. Overgrowth of Candida species after antibiotic use causes candidiasis, with itching and thick, curdlike discharge at a normal pH. Sexually transmitted infection by a flagellated protozoan causes trichomonas vaginitis, with frothy yellow-green discharge and inflamed mucosa. Ascending infection by Neisseria gonorrhoeae causes cervicitis and pelvic inflammatory disease rather than this discharge. Estrogen loss with thinning of the vaginal epithelium causes atrophic vaginitis after menopause. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
               "boardPrep": "Step 1: bacterial vaginosis is a shift away from lactobacilli toward anaerobic overgrowth, with thin discharge and pH above 4.5 (First Aid 2025, p.178). COMLEX: loss of the normal lactobacilli lets anaerobes overgrow and produce bacterial vaginosis.",
-              "crossRef": "📖 SDL 8 Obj 5 — metronidazole and azole antifungals used for vaginitis",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Overgrowth of Candida species after antibiotic use causes candidiasis, with itching and thick, curdlike discharge at a normal pH.",
@@ -6923,13 +6923,13 @@ window.QUIZ_DATA = {
                 "E": "Intramuscular ceftriaxone as a single dose"
               },
               "correct": "D",
-              "explanation": "Recent antibiotic use, marked itching, curdlike discharge, and a normal vaginal pH indicate vulvovaginal candidiasis, which is treated with oral fluconazole or a topical azole cream such as miconazole, butoconazole, or clotrimazole. Oral metronidazole or oral tinidazole treats bacterial vaginosis, which causes thin, fishy discharge with pH above 4.5. Oral metronidazole with treatment of the partner is used for trichomonas vaginitis, which causes frothy discharge with motile organisms and pH above 4.5. Oral doxycycline for 7 days treats chlamydial cervicitis rather than vulvovaginal itching. Intramuscular ceftriaxone as a single dose treats gonorrhea, which is not suggested by this discharge and normal pH. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
+              "explanation": "Recent antibiotic use, marked itching, curdlike discharge, and a normal vaginal pH indicate vulvovaginal candidiasis, which is treated with oral fluconazole or a topical azole cream such as miconazole, butoconazole, or clotrimazole. Oral metronidazole or oral tinidazole treats bacterial vaginosis, which causes thin, fishy discharge with pH above 4.5. Oral metronidazole with treatment of the partner is not the treatment for this presentation. Oral doxycycline for 7 days treats chlamydial cervicitis rather than vulvovaginal itching. Intramuscular ceftriaxone as a single dose treats gonorrhea, which is not suggested by this discharge and normal pH. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
               "boardPrep": "Step 1: candidal vulvovaginitis produces thick, white, curdlike discharge at a normal pH and responds to an azole (First Aid 2025, p.178). COMLEX: itching with curdlike discharge after antibiotics and a normal vaginal pH is treated with fluconazole or a topical azole.",
-              "crossRef": "📖 SDL 8 Obj 5 — metronidazole and azole antifungals used for vaginitis",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Oral metronidazole or oral tinidazole treats bacterial vaginosis, which causes thin, fishy discharge with pH above 4.5.",
-                "B": "Oral metronidazole with treatment of the partner is used for trichomonas vaginitis, which causes frothy discharge with motile organisms and pH above 4.5.",
+                "B": "Oral metronidazole with treatment of the partner is not the treatment for this presentation.",
                 "C": "Oral doxycycline for 7 days treats chlamydial cervicitis rather than vulvovaginal itching.",
                 "E": "Intramuscular ceftriaxone as a single dose treats gonorrhea, which is not suggested by this discharge and normal pH."
               }
@@ -6948,12 +6948,12 @@ window.QUIZ_DATA = {
                 "E": "Multinucleated giant cells on a smear of the cervix"
               },
               "correct": "C",
-              "explanation": "Infection by the flagellated protozoan produces thin, frothy, yellow-green discharge, inflamed mucosa, a strawberry cervix, and an elevated vaginal pH, and saline wet mount shows motile flagellated trichomonads with numerous neutrophils. Clue cells with sparse neutrophils indicate bacterial vaginosis, which lacks marked inflammation. Budding yeast obscured by epithelial cells describes the saline mount of candidiasis, which has a normal pH and curdlike discharge. Normal squamous cells with lactobacilli describe a normal wet mount. Multinucleated giant cells suggest herpes simplex infection rather than this protozoan vaginitis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
+              "explanation": "Infection by the flagellated protozoan produces thin, frothy, yellow-green discharge, inflamed mucosa, a strawberry cervix, and an elevated vaginal pH, and saline wet mount shows motile flagellated trichomonads with numerous neutrophils. Clue cells with sparse neutrophils are not the finding expected in this patient. Budding yeast obscured by epithelial cells describes the saline mount of candidiasis, which has a normal pH and curdlike discharge. Normal squamous cells with lactobacilli describe a normal wet mount. Multinucleated giant cells suggest herpes simplex infection rather than this protozoan vaginitis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 3).",
               "boardPrep": "Step 1: trichomonas vaginitis causes a strawberry cervix and frothy yellow-green discharge, with motile organisms on wet prep (First Aid 2025, p.178). COMLEX: frothy discharge, strawberry cervix, and motile flagellates indicate a protozoan vaginitis.",
-              "crossRef": "📖 SDL 8 Obj 5 — metronidazole and azole antifungals used for vaginitis",
+              "crossRef": "📎 SDL 8 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Clue cells with sparse neutrophils indicate bacterial vaginosis, which lacks marked inflammation.",
+                "A": "Clue cells with sparse neutrophils are not the finding expected in this patient.",
                 "B": "Budding yeast obscured by epithelial cells describes the saline mount of candidiasis, which has a normal pH and curdlike discharge.",
                 "D": "Normal squamous cells with lactobacilli describe a normal wet mount.",
                 "E": "Multinucleated giant cells suggest herpes simplex infection rather than this protozoan vaginitis."
@@ -6975,7 +6975,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "When a cervical sexually transmitted infection compromises the endocervical barrier, pathogens and vaginal anaerobes ascend along mucosal surfaces into the endometrium and fallopian tubes, producing pelvic inflammatory disease. Hematogenous spread from a distant skin infection to the ovaries is not the usual route of sexually transmitted pelvic inflammatory disease. Lymphatic spread from the vulva directly into the peritoneal cavity is not the mucosal ascent described for cervical infection. Primary cervical infection that stays confined to the cervix would not produce uterine and adnexal tenderness. Ascending infection limited to the vaginal epithelium does not reach the tubes and would not cause adnexal tenderness. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 4).",
               "boardPrep": "Step 1: pelvic inflammatory disease is an ascending infection that may include salpingitis and endometritis (First Aid 2025, p.181). COMLEX: cervical gonorrhea or chlamydia can climb into the uterus and tubes.",
-              "crossRef": "📖 SDL 8 Obj 2 — gonorrhea and chlamydia as causes of cervicitis",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Hematogenous spread from a distant skin infection to the ovaries is not the usual route of sexually transmitted pelvic inflammatory disease.",
@@ -6991,22 +6991,22 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 20-year-old woman comes to the clinic because of pelvic pain and fever for 2 days. She is not pregnant. Temperature is 38.2°C. Examination shows uterine tenderness and cervical motion tenderness, and she is able to tolerate oral intake. She has no adnexal mass. Which outpatient regimen is appropriate empiric therapy?",
               "choices": {
-                "A": "Oral fluconazole as a single dose for vulvovaginal candidiasis",
-                "B": "Ceftriaxone plus doxycycline and metronidazole for 14 days",
-                "C": "Topical clotrimazole applied to the vagina for 7 days",
-                "D": "Oral acyclovir taken by mouth twice daily for 7 days",
-                "E": "Intramuscular benzathine penicillin G given as a single dose"
+                "A": "Oral fluconazole as a single dose, which is used for vulvovaginal candidiasis",
+                "B": "Single-dose ceftriaxone plus doxycycline and metronidazole for 14 days",
+                "C": "Topical clotrimazole cream used for 7 days for vulvovaginal candidiasis",
+                "D": "Acyclovir taken by mouth twice daily for 7 days for genital herpes",
+                "E": "Intramuscular benzathine penicillin G given as a single dose for syphilis"
               },
               "correct": "B",
-              "explanation": "Outpatient treatment of mild pelvic inflammatory disease uses ceftriaxone plus doxycycline and metronidazole for 14 days; the lecture notes say metronidazole is sometimes added, while current CDC guidelines include metronidazole routinely for anaerobic coverage. Oral fluconazole as a single dose treats candidiasis, not pelvic inflammatory disease. Topical clotrimazole for 7 days treats vulvovaginal candidiasis. Oral acyclovir for 7 days treats genital herpes. Benzathine penicillin G as a single dose treats syphilis. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 4).",
-              "boardPrep": "COMLEX: mild pelvic inflammatory disease treated as an outpatient receives ceftriaxone plus doxycycline and metronidazole for 14 days.",
-              "crossRef": "📖 SDL 8 Obj 2 — gonorrhea and chlamydia as causes of cervicitis",
+              "explanation": "Outpatient treatment of mild pelvic inflammatory disease uses a single dose of ceftriaxone plus doxycycline and metronidazole for 14 days; the lecture notes say metronidazole is sometimes added, while current CDC guidelines include metronidazole routinely for anaerobic coverage. Oral fluconazole as a single dose, which is used for vulvovaginal candidiasis, treats candidiasis, not pelvic inflammatory disease. Topical clotrimazole cream used for 7 days for vulvovaginal candidiasis treats candidiasis, not pelvic inflammatory disease. Acyclovir taken by mouth twice daily for 7 days for genital herpes treats genital herpes, not pelvic inflammatory disease. Intramuscular benzathine penicillin G given as a single dose for syphilis treats syphilis, not pelvic inflammatory disease. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: mild pelvic inflammatory disease treated as an outpatient receives single-dose ceftriaxone plus doxycycline and metronidazole for 14 days.",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Oral fluconazole as a single dose treats candidiasis, not pelvic inflammatory disease.",
-                "C": "Topical clotrimazole for 7 days treats vulvovaginal candidiasis.",
-                "D": "Oral acyclovir for 7 days treats genital herpes.",
-                "E": "Benzathine penicillin G as a single dose treats syphilis."
+                "A": "Oral fluconazole as a single dose, which is used for vulvovaginal candidiasis, treats candidiasis, not pelvic inflammatory disease.",
+                "C": "Topical clotrimazole cream used for 7 days for vulvovaginal candidiasis treats candidiasis, not pelvic inflammatory disease.",
+                "D": "Acyclovir taken by mouth twice daily for 7 days for genital herpes treats genital herpes, not pelvic inflammatory disease.",
+                "E": "Intramuscular benzathine penicillin G given as a single dose for syphilis treats syphilis, not pelvic inflammatory disease."
               }
             },
             {
@@ -7025,7 +7025,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Healing after salpingitis produces fibrosis of the tubal folds, and fimbrial fusion can distend the tube with fluid as a hydrosalpinx, causing infertility. Persistent corpus luteum cyst of the ovary does not block the fallopian tubes. Congenital absence of the uterus would present with primary amenorrhea, not regular cycles. Cervical mucus thickening from progestin can impair sperm passage but does not produce blocked, dilated tubes. Endometrial atrophy after menopause is unrelated in a woman with regular cycles. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: prior pelvic infection can scar the tubes, causing hydrosalpinx and infertility.",
-              "crossRef": "📖 SDL 8 Obj 2 — gonorrhea and chlamydia as causes of cervicitis",
+              "crossRef": "📎 SDL 8 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "B": "Persistent corpus luteum cyst of the ovary does not block the fallopian tubes.",
@@ -7039,7 +7039,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Describe the drug class, mechanism of action, pregnancy safety and any major side effects of doxycycline, azithromycin, ceftriaxone, cefoxitin, metronidazole, fluconazole, clotrimazole, acyclovir, valacyclovir, famciclovir, using supplemental document.",
               "batch": 2,
-              "stem": "A 37-year-old woman at 24 weeks of gestation comes for prenatal care because of vulvar itching and thick white discharge for 5 days. She has no fever. Examination shows vulvar erythema and curdlike discharge, and KOH prep shows pseudohyphae. Vaginal pH is 4.3 (reference range: 4.0–4.5). Which antifungal choice is preferred for this patient?",
+              "stem": "A 37-year-old woman at 24 weeks of gestation comes for prenatal care because of vulvar itching and thick white discharge for 5 days. She has no fever. Examination shows vulvar erythema and curdlike discharge. Vaginal pH is 4.3 (reference range: 4.0–4.5). Which antifungal choice is preferred for this patient?",
               "choices": {
                 "A": "Oral fluconazole as a single dose",
                 "B": "Oral metronidazole as a single dose",
@@ -7050,7 +7050,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Topical vaginal clotrimazole is preferred for vulvovaginal candidiasis in pregnancy, because oral fluconazole should be avoided in pregnancy. Oral fluconazole as a single dose is used for candidiasis in nonpregnant patients but is avoided during pregnancy. Oral metronidazole treats bacterial vaginosis or trichomonas infection rather than vulvovaginal candidiasis. Oral doxycycline for 7 days treats chlamydia and is avoided in pregnancy. Oral acyclovir for 7 days treats herpes simplex infection. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 5).",
               "boardPrep": "Step 1: azoles inhibit fungal ergosterol synthesis, and clotrimazole is used for topical fungal infections (First Aid 2025, p.195). COMLEX: in pregnancy, vaginal candidiasis is treated with topical clotrimazole rather than oral fluconazole.",
-              "crossRef": "📖 SDL 8 Obj 4 — inpatient regimens for pelvic inflammatory disease",
+              "crossRef": "📎 SDL 8 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Oral fluconazole as a single dose is used for candidiasis in nonpregnant patients but is avoided during pregnancy.",
@@ -7075,7 +7075,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Acyclovir, valacyclovir, and famciclovir are guanosine analogs that are phosphorylated by viral thymidine kinase in infected cells and then converted to triphosphates that inhibit viral DNA polymerase. Cleavage by bacterial beta-lactamase inactivates beta-lactam antibiotics rather than activating antivirals. Viral kinase phosphorylation of a cytomegalovirus drug describes ganciclovir, which is activated by a CMV kinase rather than by the thymidine kinase of herpes simplex virus. Conversion by hepatic alcohol dehydrogenase is not the activation pathway of these guanosine analogs. Uptake that requires bacterial nitroreductase is not the mechanism that activates acyclovir. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 5).",
               "boardPrep": "Step 1: acyclovir, famciclovir, and valacyclovir are monophosphorylated by HSV or VZV thymidine kinase (First Aid 2025, p.196). COMLEX: herpes antivirals are activated by viral thymidine kinase, so uninfected cells spare the drug.",
-              "crossRef": "📖 SDL 8 Obj 4 — inpatient regimens for pelvic inflammatory disease",
+              "crossRef": "📎 SDL 8 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "Cleavage by bacterial beta-lactamase inactivates beta-lactam antibiotics rather than activating antivirals.",
@@ -7098,14 +7098,14 @@ window.QUIZ_DATA = {
                 "E": "Azithromycin"
               },
               "correct": "B",
-              "explanation": "Cefoxitin is a second-generation cephamycin with anaerobic activity that includes Bacteroides fragilis. Ceftriaxone is a third-generation cephalosporin used for gonorrhea and is not the cephamycin noted for Bacteroides activity. Doxycycline is a tetracycline that inhibits the 30S ribosome, not a cephalosporin. Metronidazole is a nitroimidazole with anaerobic activity, but it is not a cephalosporin. Azithromycin is a macrolide, not a cephalosporin. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 5).",
+              "explanation": "Cefoxitin is a second-generation cephamycin with anaerobic activity that includes Bacteroides fragilis. Ceftriaxone is a third-generation cephalosporin used for gonorrhea and is not the cephamycin noted for Bacteroides activity. Doxycycline is a tetracycline that inhibits the 30S ribosome, not a cephalosporin. Metronidazole has anaerobic activity, but it is not a cephalosporin. Azithromycin is a macrolide, not a cephalosporin. Sources: OB/GYN Exam 1 SDL 8 lecture notes (Obj 5).",
               "boardPrep": "Step 1: cefoxitin is a second-generation cephalosporin, and ceftriaxone is a third-generation cephalosporin (First Aid 2025, p.185). COMLEX: cefoxitin is the cephamycin used when anaerobic coverage is needed in pelvic infection.",
-              "crossRef": "📖 SDL 8 Obj 4 — inpatient regimens for pelvic inflammatory disease",
+              "crossRef": "📎 SDL 8 → Obj 4",
               "isHighYield": false,
               "whyNot": {
                 "A": "Ceftriaxone is a third-generation cephalosporin used for gonorrhea and is not the cephamycin noted for Bacteroides activity.",
                 "C": "Doxycycline is a tetracycline that inhibits the 30S ribosome, not a cephalosporin.",
-                "D": "Metronidazole is a nitroimidazole with anaerobic activity, but it is not a cephalosporin.",
+                "D": "Metronidazole has anaerobic activity, but it is not a cephalosporin.",
                 "E": "Azithromycin is a macrolide, not a cephalosporin."
               }
             }
@@ -7129,14 +7129,14 @@ window.QUIZ_DATA = {
                 "E": "SOX9, acting independently of genes on the Y chromosome"
               },
               "correct": "B",
-              "explanation": "SRY on the Y chromosome encodes the testis-determining factor that acts as the master regulator of testicular development, and acts with the autosomal transcription factor SOX9. WNT4, acting together with the nuclear receptor DAX1 to form an ovary, directs ovarian differentiation in the absence of SRY. AMH, secreted by fetal Leydig cells to form testis cords misstates the source, because Sertoli cells secrete AMH. DAX1, acting as the master regulator of ovarian differentiation is incorrect because WNT4 is the master ovary-determining gene and DAX1 inhibits SOX9. SOX9, acting independently of genes on the Y chromosome is unable to initiate testis development, which depends on SRY. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: SRY works with the autosomal factor SOX9 to start the pathway that turns the indifferent gonad into a testis (First Aid 2025, p.639). COMLEX: SRY and SOX9 together set off Sertoli cell differentiation in the XY gonad.",
-              "crossRef": "📎 SDL 10 → Obj 1 — hormones required for male and female genital development",
+              "explanation": "SRY on the Y chromosome encodes the testis-determining factor that acts as the master regulator of testicular development, and acts with the autosomal transcription factor SOX9. WNT4, acting together with the nuclear receptor DAX1 to form an ovary, does not initiate testis differentiation. AMH, secreted by fetal Leydig cells to form testis cords misstates the source, because Sertoli cells secrete AMH. DAX1, acting as the master regulator of ovarian differentiation is incorrect because DAX1 inhibits SOX9 rather than initiating testis development. SOX9, acting independently of genes on the Y chromosome is unable to initiate testis development, which depends on SRY. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: SRY works with the autosomal factor SOX9 to start the pathway that turns the indifferent gonad into a testis (Langman Ch16 p.24). COMLEX: SRY and SOX9 together set off Sertoli cell differentiation in the XY gonad.",
+              "crossRef": "📎 SDL 10 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "WNT4, acting together with the nuclear receptor DAX1 to form an ovary, directs ovarian differentiation in the absence of SRY.",
+                "A": "WNT4, acting together with the nuclear receptor DAX1 to form an ovary, does not initiate testis differentiation.",
                 "C": "AMH, secreted by fetal Leydig cells to form testis cords misstates the source, because Sertoli cells secrete AMH.",
-                "D": "DAX1, acting as the master regulator of ovarian differentiation is incorrect because WNT4 is the master ovary-determining gene and DAX1 inhibits SOX9.",
+                "D": "DAX1, acting as the master regulator of ovarian differentiation is incorrect because DAX1 inhibits SOX9 rather than initiating testis development.",
                 "E": "SOX9, acting independently of genes on the Y chromosome is unable to initiate testis development, which depends on SRY."
               }
             },
@@ -7154,13 +7154,13 @@ window.QUIZ_DATA = {
                 "E": "Inhibin secreted by fetal Sertoli cells"
               },
               "correct": "D",
-              "explanation": "Antimüllerian hormone from Sertoli cells causes regression of the paramesonephric, or müllerian, ducts. Testosterone secreted by fetal Leydig cells stabilizes the mesonephric, or wolffian, ducts rather than causing müllerian regression. Dihydrotestosterone formed in genital skin masculinizes the external genitalia. Estrogen from maternal and placental sources supports development of the female ducts and external genitalia. Inhibin secreted by fetal Sertoli cells regulates FSH and does not cause duct regression. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
+              "explanation": "Antimüllerian hormone from Sertoli cells causes regression of the paramesonephric, or müllerian, ducts. Testosterone secreted by fetal Leydig cells does not cause müllerian regression. Dihydrotestosterone formed in genital skin does not cause müllerian regression. Estrogen from maternal and placental sources supports development of the female ducts and external genitalia. Inhibin secreted by fetal Sertoli cells regulates FSH and does not cause duct regression. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
               "boardPrep": "Step 1: Sertoli cells secrete Müllerian-inhibiting substance, which suppresses the paramesonephric ducts (First Aid 2025, p.639). COMLEX: Sertoli cells make the hormone that makes the müllerian ducts regress.",
-              "crossRef": "📎 SDL 10 → Obj 1 — hormones required for male and female genital development",
+              "crossRef": "📎 SDL 10 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Testosterone secreted by fetal Leydig cells stabilizes the mesonephric, or wolffian, ducts rather than causing müllerian regression.",
-                "B": "Dihydrotestosterone formed in genital skin masculinizes the external genitalia.",
+                "A": "Testosterone secreted by fetal Leydig cells does not cause müllerian regression.",
+                "B": "Dihydrotestosterone formed in genital skin does not cause müllerian regression.",
                 "C": "Estrogen from maternal and placental sources supports development of the female ducts and external genitalia.",
                 "E": "Inhibin secreted by fetal Sertoli cells regulates FSH and does not cause duct regression."
               }
@@ -7179,13 +7179,13 @@ window.QUIZ_DATA = {
                 "E": "Progesterone produced by the corpus luteum acting on the folds"
               },
               "correct": "C",
-              "explanation": "Dihydrotestosterone produced from testosterone by 5-alpha-reductase binds the androgen receptor and masculinizes the external genitalia, including the penis, scrotum, and prostate. Testosterone acting directly on genital skin without conversion supports the internal male ducts, but external masculinization requires conversion to dihydrotestosterone. Antimüllerian hormone acting on the external genital folds is incorrect because this hormone causes regression of the müllerian ducts. Estrogen from maternal and placental sources acting on the folds supports female external genital development. Progesterone produced by the corpus luteum acting on the folds supports pregnancy and does not masculinize the external genitalia. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
+              "explanation": "Dihydrotestosterone produced from testosterone by 5-alpha-reductase binds the androgen receptor and masculinizes the external genitalia, including the penis, scrotum, and prostate. Testosterone acting directly on genital skin without conversion does not masculinize the external genitalia. Antimüllerian hormone acting on the external genital folds is incorrect. Estrogen from maternal and placental sources acting on the folds supports female external genital development. Progesterone produced by the corpus luteum acting on the folds supports pregnancy and does not masculinize the external genitalia. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
               "boardPrep": "Step 1: testosterone is converted by 5-alpha-reductase to DHT, which drives development of the penis, scrotum, and prostate (First Aid 2025, p.640). COMLEX: external male genitalia need DHT, not testosterone alone.",
-              "crossRef": "📎 SDL 10 → Obj 1 — hormones required for male and female genital development",
+              "crossRef": "📎 SDL 10 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Testosterone acting directly on genital skin without conversion supports the internal male ducts, but external masculinization requires conversion to dihydrotestosterone.",
-                "B": "Antimüllerian hormone acting on the external genital folds is incorrect because this hormone causes regression of the müllerian ducts.",
+                "A": "Testosterone acting directly on genital skin without conversion does not masculinize the external genitalia.",
+                "B": "Antimüllerian hormone acting on the external genital folds is incorrect.",
                 "D": "Estrogen from maternal and placental sources acting on the folds supports female external genital development.",
                 "E": "Progesterone produced by the corpus luteum acting on the folds supports pregnancy and does not masculinize the external genitalia."
               }
@@ -7204,14 +7204,14 @@ window.QUIZ_DATA = {
                 "E": "At the start of the ninth week"
               },
               "correct": "D",
-              "explanation": "Primordial germ cells migrate along the dorsal mesentery of the hindgut during the fourth week and arrive at the primitive gonads at the start of the fifth week. At the start of the third week, the cells are still in the yolk sac wall near the allantois. At the start of the fourth week, migration along the hindgut mesentery is beginning, and the cells have not yet reached the gonads. At the start of the seventh week, the gonads are beginning to differentiate, after the germ cells have already arrived. At the start of the ninth week, gonadal differentiation is well underway. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
+              "explanation": "Primordial germ cells migrate along the dorsal mesentery of the hindgut during the fourth week and arrive at the primitive gonads at the start of the fifth week. At the start of the third week, the cells are still in the yolk sac wall near the allantois. At the start of the fourth week, migration along the hindgut mesentery is beginning, and the cells have not yet reached the gonads. At the start of the seventh week, the germ cells have already arrived. At the start of the ninth week, gonadal differentiation is well underway. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: primordial germ cells reach the primitive gonads early in the fifth week, before they invade the ridges in the sixth week.",
-              "crossRef": "📎 SDL 1 → Obj 1 — primordial germ cells migrating to the developing gonads",
+              "crossRef": "📎 SDL 1 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "At the start of the third week, the cells are still in the yolk sac wall near the allantois.",
                 "B": "At the start of the fourth week, migration along the hindgut mesentery is beginning, and the cells have not yet reached the gonads.",
-                "C": "At the start of the seventh week, the gonads are beginning to differentiate, after the germ cells have already arrived.",
+                "C": "At the start of the seventh week, the germ cells have already arrived.",
                 "E": "At the start of the ninth week, gonadal differentiation is well underway."
               }
             },
@@ -7229,15 +7229,15 @@ window.QUIZ_DATA = {
                 "E": "Degeneration without a dense fibrous capsule"
               },
               "correct": "E",
-              "explanation": "In the developing ovary, the medullary sex cords undergo degeneration without a dense fibrous capsule, while cortical cords arise from the surface epithelium. Persistence as cords that form the rete testis describes the male pathway. Enclosure by a dense fibrous capsule of the gonad describes the testis, where a fibrous layer separates cords from the surface. Breakup toward the hilum into a tubular network describes testis cords forming the rete. Continued connection to the surface epithelium describes the indifferent gonad before the seventh week. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
+              "explanation": "In the developing ovary, the medullary sex cords undergo degeneration without a dense fibrous capsule, while cortical cords arise from the surface epithelium. Persistence as cords that form the rete testis describes the male pathway. Enclosure by a dense fibrous capsule of the gonad describes the testis, where a fibrous layer separates cords from the surface. Breakup toward the hilum into a tubular network describes testis cords forming the rete. Continued connection to the surface epithelium does not describe the medullary cords of the ovary. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: in the ovary, the medullary cords regress and no thick fibrous capsule develops.",
-              "crossRef": "📎 SDL 1 → Obj 1 — primordial germ cells migrating to the developing gonads",
+              "crossRef": "📎 SDL 1 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "Persistence as cords that form the rete testis describes the male pathway.",
                 "B": "Enclosure by a dense fibrous capsule of the gonad describes the testis, where a fibrous layer separates cords from the surface.",
                 "C": "Breakup toward the hilum into a tubular network describes testis cords forming the rete.",
-                "D": "Continued connection to the surface epithelium describes the indifferent gonad before the seventh week."
+                "D": "Continued connection to the surface epithelium does not describe the medullary cords of the ovary."
               }
             },
             {
@@ -7254,13 +7254,13 @@ window.QUIZ_DATA = {
                 "E": "The twentieth week of development"
               },
               "correct": "B",
-              "explanation": "Male and female gonads remain morphologically indistinguishable until the seventh week, while primitive sex cords are still connected to the surface epithelium. The third week of development is when primordial germ cells are in the yolk sac wall, before the gonads differentiate. The fifth week of development is when germ cells arrive at the primitive gonads, which are still indifferent. The twelfth week of development is after gonadal differentiation has occurred. The twentieth week of development is well after the gonads have differentiated. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
+              "explanation": "Male and female gonads remain morphologically indistinguishable until the seventh week, while primitive sex cords are still connected to the surface epithelium. The third week of development is when primordial germ cells are in the yolk sac wall, before the gonads differentiate. The fifth week of development is earlier than the end of the indifferent stage. The twelfth week of development is after gonadal differentiation has occurred. The twentieth week of development is well after the gonads have differentiated. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the gonads look the same in both sexes until the seventh week.",
-              "crossRef": "📎 SDL 1 → Obj 1 — primordial germ cells migrating to the developing gonads",
+              "crossRef": "📎 SDL 1 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "The third week of development is when primordial germ cells are in the yolk sac wall, before the gonads differentiate.",
-                "C": "The fifth week of development is when germ cells arrive at the primitive gonads, which are still indifferent.",
+                "C": "The fifth week of development is earlier than the end of the indifferent stage.",
                 "D": "The twelfth week of development is after gonadal differentiation has occurred.",
                 "E": "The twentieth week of development is well after the gonads have differentiated."
               }
@@ -7279,14 +7279,14 @@ window.QUIZ_DATA = {
                 "E": "Paraurethral glands"
               },
               "correct": "C",
-              "explanation": "The genital tubercle develops into the clitoris and its glans in the female and into the penis in the male. Labia majora and labia minora develop from the labioscrotal swellings and the urogenital folds. Greater vestibular glands develop from the urogenital sinus. Lower portion of the vagina develops from the urogenital sinus. Paraurethral glands develop from the urogenital sinus and are not derivatives of the genital tubercle. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
+              "explanation": "The genital tubercle develops into the clitoris and its glans in the female and into the penis in the male. Labia majora and labia minora are not derivatives of the genital tubercle. Greater vestibular glands are not derivatives of the genital tubercle. Lower portion of the vagina is not a derivative of the genital tubercle. Paraurethral glands develop from the urogenital sinus and are not derivatives of the genital tubercle. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the genital tubercle corresponds to the glans clitoris in the female and the glans of the penis in males (First Aid 2025, p.641). COMLEX: the genital tubercle becomes the clitoris or the penis.",
-              "crossRef": "📎 SDL 10 → Obj 2 — embryonic origins of the female internal genital tract",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "A": "Labia majora and labia minora develop from the labioscrotal swellings and the urogenital folds.",
-                "B": "Greater vestibular glands develop from the urogenital sinus.",
-                "D": "Lower portion of the vagina develops from the urogenital sinus.",
+                "A": "Labia majora and labia minora are not derivatives of the genital tubercle.",
+                "B": "Greater vestibular glands are not derivatives of the genital tubercle.",
+                "D": "Lower portion of the vagina is not a derivative of the genital tubercle.",
                 "E": "Paraurethral glands develop from the urogenital sinus and are not derivatives of the genital tubercle."
               }
             },
@@ -7297,22 +7297,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "The labioscrotal swellings fuse in the male to form which structure?",
               "choices": {
-                "A": "Scrotal sac formed by fusion",
-                "B": "Penile urethra and ventral raphe",
-                "C": "Glans penis and corpora cavernosa",
-                "D": "Prostate and bulbourethral glands",
-                "E": "Seminal vesicles and ejaculatory duct"
+                "A": "Scrotal sac",
+                "B": "Penile urethra",
+                "C": "Glans penis",
+                "D": "Prostate",
+                "E": "Seminal vesicles"
               },
               "correct": "A",
-              "explanation": "The labioscrotal swellings fuse in the male to form the scrotal sac formed by fusion and remain unfused in the female as the labia majora. Penile urethra and ventral raphe form by fusion of the urogenital folds and is not a labioscrotal derivative. Glans penis and corpora cavernosa develop from the genital tubercle and is not a labioscrotal derivative. Prostate and bulbourethral glands develop from the urogenital sinus and is not a labioscrotal derivative. Seminal vesicles and ejaculatory duct develop from the mesonephric ducts and are not labioscrotal derivatives. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
+              "explanation": "The labioscrotal swellings fuse in the male to form the scrotum and remain unfused in the female as the labia majora. Penile urethra is not a labioscrotal derivative. Glans penis develops from the genital tubercle and is not a labioscrotal derivative. Prostate develops from the urogenital sinus and is not a labioscrotal derivative. Seminal vesicles develop from the mesonephric ducts and are not labioscrotal derivatives. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the labioscrotal swelling corresponds to the scrotum in the male and the labia majora in the female (First Aid 2025, p.641). COMLEX: fused labioscrotal swellings form the scrotum.",
-              "crossRef": "📎 SDL 10 → Obj 2 — embryonic origins of the female internal genital tract",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "B": "Penile urethra and ventral raphe form by fusion of the urogenital folds and is not a labioscrotal derivative.",
-                "C": "Glans penis and corpora cavernosa develop from the genital tubercle and is not a labioscrotal derivative.",
-                "D": "Prostate and bulbourethral glands develop from the urogenital sinus and is not a labioscrotal derivative.",
-                "E": "Seminal vesicles and ejaculatory duct develop from the mesonephric ducts and are not labioscrotal derivatives."
+                "B": "Penile urethra is not a labioscrotal derivative.",
+                "C": "Glans penis develops from the genital tubercle and is not a labioscrotal derivative.",
+                "D": "Prostate develops from the urogenital sinus and is not a labioscrotal derivative.",
+                "E": "Seminal vesicles develop from the mesonephric ducts and are not labioscrotal derivatives."
               }
             },
             {
@@ -7329,13 +7329,13 @@ window.QUIZ_DATA = {
                 "E": "Paraurethral glands of the urethra"
               },
               "correct": "B",
-              "explanation": "The urogenital folds remain unfused in the female and form the inner labia of the vulva; in the male they fuse to form the ventral raphe and most of the penile urethra. Labia majora of the vulva develop from the labioscrotal swellings. Clitoral glans of the vulva develops from the genital tubercle and is not a fold derivative. Vestibular bulbs of the vestibule develop from the genital tubercle region. Paraurethral glands of the urethra develop from the urogenital sinus and are not fold derivatives. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
+              "explanation": "The urogenital folds remain unfused in the female and form the inner labia of the vulva. Labia majora of the vulva develop from the labioscrotal swellings. Clitoral glans of the vulva is not a fold derivative. Vestibular bulbs of the vestibule develop from the genital tubercle region. Paraurethral glands of the urethra develop from the urogenital sinus and are not fold derivatives. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the urogenital folds correspond to the labia minora in the female and the ventral shaft of the penis in the male (First Aid 2025, p.641). COMLEX: unfused urogenital folds become the labia minora.",
-              "crossRef": "📎 SDL 10 → Obj 2 — embryonic origins of the female internal genital tract",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
                 "A": "Labia majora of the vulva develop from the labioscrotal swellings.",
-                "C": "Clitoral glans of the vulva develops from the genital tubercle and is not a fold derivative.",
+                "C": "Clitoral glans of the vulva is not a fold derivative.",
                 "D": "Vestibular bulbs of the vestibule develop from the genital tubercle region.",
                 "E": "Paraurethral glands of the urethra develop from the urogenital sinus and are not fold derivatives."
               }
@@ -7348,20 +7348,20 @@ window.QUIZ_DATA = {
               "stem": "A 46,XY individual has testes, no uterus, female external genitalia, and breast development at puberty with scant pubic hair. Which defect explains this pattern?",
               "choices": {
                 "A": "Failure to convert testosterone into dihydrotestosterone",
-                "B": "Absent SRY function with streak gonads and a uterus",
-                "C": "Absent antimüllerian hormone with a retained uterus",
+                "B": "Absent SRY function",
+                "C": "Absent antimüllerian hormone with retained müllerian structures",
                 "D": "Monosomy of the X chromosome with streak gonads",
                 "E": "Defective androgen receptors in the target tissues"
               },
               "correct": "E",
-              "explanation": "Complete androgen insensitivity is caused by defective androgen receptors in the target tissues of a 46,XY individual with testes, so müllerian ducts regress but wolffian ducts and male external genitalia do not develop. Failure to convert testosterone into dihydrotestosterone is 5-alpha-reductase deficiency, in which wolffian ducts develop and virilization occurs at puberty. Absent SRY function with streak gonads and a uterus describes Swyer syndrome. Absent antimüllerian hormone with a retained uterus describes persistent müllerian duct syndrome in a phenotypic male. Monosomy of the X chromosome with streak gonads describes Turner syndrome. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
+              "explanation": "Complete androgen insensitivity is caused by defective androgen receptors in the target tissues of a 46,XY individual with testes, so müllerian ducts regress but wolffian ducts and male external genitalia do not develop. Failure to convert testosterone into dihydrotestosterone is a different enzyme defect and does not explain this pattern. Absent SRY function does not fit an individual with testes. Absent antimüllerian hormone with retained müllerian structures does not explain female external genitalia. Monosomy of the X chromosome with streak gonads describes Turner syndrome. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
               "boardPrep": "Step 1: androgen insensitivity is a defect in the androgen receptor, with female external genitalia, breast development, scant pubic hair, and no uterus (First Aid 2025, p.656). COMLEX: testes make AMH, so there is no uterus, but the tissues do not respond to androgens.",
-              "crossRef": "📎 SDL 2 → Obj 1 — genetic, gonadal, and phenotypic sex",
+              "crossRef": "📎 SDL 2 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Failure to convert testosterone into dihydrotestosterone is 5-alpha-reductase deficiency, in which wolffian ducts develop and virilization occurs at puberty.",
-                "B": "Absent SRY function with streak gonads and a uterus describes Swyer syndrome.",
-                "C": "Absent antimüllerian hormone with a retained uterus describes persistent müllerian duct syndrome in a phenotypic male.",
+                "A": "Failure to convert testosterone into dihydrotestosterone is a different enzyme defect and does not explain this pattern.",
+                "B": "Absent SRY function does not fit an individual with testes.",
+                "C": "Absent antimüllerian hormone with retained müllerian structures does not explain female external genitalia.",
                 "D": "Monosomy of the X chromosome with streak gonads describes Turner syndrome."
               }
             },
@@ -7380,8 +7380,8 @@ window.QUIZ_DATA = {
               },
               "correct": "C",
               "explanation": "5-alpha-reductase, which converts testosterone to DHT, is deficient, so wolffian ducts develop but the external genitalia are undervirilized until puberty, when testosterone causes virilization. Aromatase, which converts androgens into estrogens, is not the deficient enzyme, and aromatase deficiency virilizes a female fetus. 21-hydroxylase, which is needed for cortisol synthesis, causes virilization of a 46,XX fetus when deficient. 17-alpha-hydroxylase, which is needed for sex steroids, causes undervirilization with hypertension when deficient. 11-beta-hydroxylase, which is needed for cortisol synthesis, causes virilization with hypertension when deficient. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: 5-alpha-reductase deficiency causes male internal genitalia and atypical external genitalia until puberty (First Aid 2025, p.656). COMLEX: without DHT the external genitalia are undervirilized, but the internal male ducts are present.",
-              "crossRef": "📎 SDL 2 → Obj 1 — genetic, gonadal, and phenotypic sex",
+              "boardPrep": "Step 1: 5-alpha-reductase deficiency causes male internal genitalia and atypical external genitalia until puberty (First Aid 2025, p.656). COMLEX: the internal male ducts are present.",
+              "crossRef": "📎 SDL 2 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Aromatase, which converts androgens into estrogens, is not the deficient enzyme, and aromatase deficiency virilizes a female fetus.",
@@ -7400,18 +7400,18 @@ window.QUIZ_DATA = {
                 "A": "Loss of SRY function and failed testis formation",
                 "B": "Androgen receptor defect with retained testes",
                 "C": "Impaired conversion of testosterone to DHT",
-                "D": "Absent antimüllerian hormone in a phenotypic male",
+                "D": "Absent antimüllerian hormone with retained müllerian structures",
                 "E": "Excess fetal adrenal androgen exposure"
               },
               "correct": "A",
-              "explanation": "Swyer syndrome is 46,XY complete gonadal dysgenesis, caused by loss of SRY function and failed testis formation, so there is no AMH or testosterone and a uterus develops while the gonads are streaks. Androgen receptor defect with retained testes describes androgen insensitivity, in which the uterus is absent. Impaired conversion of testosterone to DHT produces male internal ducts and virilization at puberty. Absent antimüllerian hormone in a phenotypic male produces a phenotypic male with a retained uterus. Excess fetal adrenal androgen exposure virilizes the external genitalia. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
+              "explanation": "Swyer syndrome is 46,XY complete gonadal dysgenesis, caused by loss of SRY function and failed testis formation, so there is no AMH or testosterone and a uterus develops while the gonads are streaks. Androgen receptor defect with retained testes describes androgen insensitivity, in which the uterus is absent. Impaired conversion of testosterone to DHT does not explain streak gonads and a uterus. Absent antimüllerian hormone with retained müllerian structures does not explain streak gonads. Excess fetal adrenal androgen exposure virilizes the external genitalia. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: in Swyer syndrome the 46,XY gonads are streaks, so no AMH is made and a uterus is present.",
-              "crossRef": "📎 SDL 2 → Obj 1 — genetic, gonadal, and phenotypic sex",
+              "crossRef": "📎 SDL 2 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "Androgen receptor defect with retained testes describes androgen insensitivity, in which the uterus is absent.",
-                "C": "Impaired conversion of testosterone to DHT produces male internal ducts and virilization at puberty.",
-                "D": "Absent antimüllerian hormone in a phenotypic male produces a phenotypic male with a retained uterus.",
+                "C": "Impaired conversion of testosterone to DHT does not explain streak gonads and a uterus.",
+                "D": "Absent antimüllerian hormone with retained müllerian structures does not explain streak gonads.",
                 "E": "Excess fetal adrenal androgen exposure virilizes the external genitalia."
               }
             },
@@ -7431,7 +7431,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Deficiency of 21-hydroxylase, found in about 90% of cases, is the most common cause of congenital adrenal hyperplasia and impairs cortisol and aldosterone synthesis. Deficiency of 11-beta-hydroxylase is a less common cause and is not the most common cause. Deficiency of 17-alpha-hydroxylase is an uncommon cause and impairs sex steroid synthesis. Deficiency of 3-beta-hydroxysteroid dehydrogenase is an uncommon cause. Deficiency of aromatase in peripheral tissues is not a cause of congenital adrenal hyperplasia. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
               "boardPrep": "Step 1: congenital adrenal hyperplasia is most often caused by 21-hydroxylase deficiency (First Aid 2025, p.339). COMLEX: most congenital adrenal hyperplasia is 21-hydroxylase deficiency.",
-              "crossRef": "📎 SDL 9 → Obj 6 — congenital adrenal hyperplasia as a cause of ambiguous genitalia",
+              "crossRef": "📎 SDL 9 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Deficiency of 11-beta-hydroxylase is a less common cause and is not the most common cause.",
@@ -7456,7 +7456,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Low cortisol removes feedback inhibition of pituitary ACTH, so ACTH rises, the adrenal cortex undergoes hyperplasia, and accumulated precursors are shunted toward androgen synthesis. High cortisol stimulates release of pituitary ACTH reverses the feedback, because cortisol inhibits ACTH. Low aldosterone directly stimulates adrenal androgen enzymes is incorrect because the drive is ACTH from low cortisol. High placental estrogen stimulates the fetal adrenal cortex is not the mechanism of congenital adrenal hyperplasia. Low ACTH allows precursor steroids to accumulate unused is incorrect because ACTH is high. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
               "boardPrep": "Step 1: congenital adrenal enzyme deficiencies cause bilateral adrenal enlargement from ACTH stimulation (First Aid 2025, p.339). COMLEX: low cortisol lifts the brake on ACTH, and the stimulated adrenal makes extra androgens.",
-              "crossRef": "📎 SDL 9 → Obj 6 — congenital adrenal hyperplasia as a cause of ambiguous genitalia",
+              "crossRef": "📎 SDL 9 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "High cortisol stimulates release of pituitary ACTH reverses the feedback, because cortisol inhibits ACTH.",
@@ -7481,7 +7481,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "The alternative, or backdoor, pathway produces DHT made without testicular testosterone, using accumulated 17-hydroxyprogesterone. Estradiol made by placental aromatization of DHEA does not masculinize the external genitalia. Testosterone made by fetal Leydig cells in the testes is part of the classical testicular pathway, which the alternative pathway bypasses. Androstenedione that remains unconverted in the adrenal is incorrect because the pathway proceeds to dihydrotestosterone. Cortisol that acts as an androgen on genital tissue is incorrect because cortisol is deficient and does not virilize. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: the backdoor adrenal pathway can make DHT directly and virilize a female fetus.",
-              "crossRef": "📎 SDL 9 → Obj 6 — congenital adrenal hyperplasia as a cause of ambiguous genitalia",
+              "crossRef": "📎 SDL 9 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Estradiol made by placental aromatization of DHEA does not masculinize the external genitalia.",
@@ -7506,7 +7506,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Adrenal enzyme deficiency with virilization, congenital adrenal hyperplasia, is the most common cause of ambiguous genitalia and accounts for about 60% of disorders of sex development. Gonadal dysgenesis from Turner syndrome causes delayed puberty rather than ambiguous genitalia. Seminiferous tubule dysgenesis in Klinefelter syndrome causes infertility in a phenotypic male. Absent uterus from Müllerian agenesis has normal female external genitalia. Hypogonadotropic hypogonadism in Kallmann syndrome causes hypogonadotropic hypogonadism and delayed puberty. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 6).",
               "boardPrep": "Step 1: 46,XX disorder of sex development is most commonly due to congenital adrenal hyperplasia (First Aid 2025, p.655). COMLEX: ambiguous genitalia in a newborn is most often congenital adrenal hyperplasia.",
-              "crossRef": "📎 SDL 9 → Obj 4 — disorders of sex development and their mechanisms",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Gonadal dysgenesis from Turner syndrome causes delayed puberty rather than ambiguous genitalia.",
@@ -7531,7 +7531,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Life-threatening salt wasting from severe enzyme deficiency can occur, with vomiting, dehydration, hyponatremia, and hypotension, so congenital adrenal hyperplasia must be considered in a newborn with ambiguous genitalia. Progressive airway obstruction can develop in the first week is not a feature of congenital adrenal hyperplasia. A neonatal hypercalcemic crisis can occur within days is not a feature. Irreversible closure of the ductus arteriosus can occur is unrelated. Isolated conjugated hyperbilirubinemia can become severe is not the urgent risk. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 6).",
               "boardPrep": "Step 1: 21-hydroxylase deficiency can present in infancy with salt wasting (First Aid 2025, p.339). COMLEX: a virilized newborn can develop a salt-wasting crisis, so congenital adrenal hyperplasia must be excluded.",
-              "crossRef": "📎 SDL 9 → Obj 4 — disorders of sex development and their mechanisms",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Progressive airway obstruction can develop in the first week is not a feature of congenital adrenal hyperplasia.",
@@ -7554,9 +7554,9 @@ window.QUIZ_DATA = {
                 "E": "Turner syndrome with streak gonads"
               },
               "correct": "B",
-              "explanation": "The former diagnosis of true hermaphroditism refers to the ovotesticular form of disordered sex development, and it is recognized by the presence of both ovarian and testicular tissue, often as an ovotestis. Complete androgen insensitivity syndrome has testes and no ovarian tissue. Swyer syndrome with gonadal dysgenesis has streak gonads without functional ovarian or testicular tissue. Persistent müllerian duct syndrome has testes and retained müllerian structures. Turner syndrome with streak gonads has fibrotic gonads. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 6).",
-              "boardPrep": "Step 1: the ovotesticular form of disordered sex development has both ovarian and testicular tissue and atypical genitalia (First Aid 2025, p.655). COMLEX: an ovotestis means both ovarian and testicular tissue are present.",
-              "crossRef": "📎 SDL 9 → Obj 4 — disorders of sex development and their mechanisms",
+              "explanation": "The former diagnosis of true hermaphroditism refers to the ovotesticular form of disordered sex development, often with an ovotestis. Complete androgen insensitivity syndrome has testes and no ovarian tissue. Swyer syndrome with gonadal dysgenesis has streak gonads without functional ovarian or testicular tissue. Persistent müllerian duct syndrome has testes and retained müllerian structures. Turner syndrome with streak gonads has fibrotic gonads. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: an ovotestis means both ovarian and testicular tissue are present.",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Complete androgen insensitivity syndrome has testes and no ovarian tissue.",
@@ -7579,13 +7579,13 @@ window.QUIZ_DATA = {
                 "E": "Progesterone produced by the placenta during early gestation"
               },
               "correct": "C",
-              "explanation": "Testosterone acting through androgen receptors without conversion to DHT promotes differentiation of the mesonephric ducts into the male internal ducts. Dihydrotestosterone produced locally in genital skin by 5-alpha-reductase masculinizes the external genitalia rather than the mesonephric ducts. Antimüllerian hormone secreted by Sertoli cells of the fetal testes causes regression of the paramesonephric ducts. Estradiol produced by the fetal ovary during early gestation is not the driver of male duct development, and this fetus has testes. Progesterone produced by the placenta during early gestation supports pregnancy and does not differentiate the mesonephric ducts. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: androgens from the fetal testes support the mesonephric ducts, and testosterone acts on those ducts without first becoming DHT (First Aid 2025, p.639). COMLEX: wolffian duct stabilization is a direct testosterone effect, unlike external masculinization, which needs DHT.",
-              "crossRef": "📖 SDL 10 Obj 1 — hormones required and hormones that must be absent for genital development",
+              "explanation": "Testosterone acting through androgen receptors without conversion to DHT promotes differentiation of the mesonephric ducts into the male internal ducts. Dihydrotestosterone produced locally in genital skin by 5-alpha-reductase does not act directly on the mesonephric ducts. Antimüllerian hormone secreted by Sertoli cells of the fetal testes does not act directly on the mesonephric ducts. Estradiol produced by the fetal ovary during early gestation is not the driver of male duct development, and this fetus has testes. Progesterone produced by the placenta during early gestation supports pregnancy and does not differentiate the mesonephric ducts. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: androgens from the fetal testes support the mesonephric ducts, and testosterone acts on those ducts without first becoming DHT (Langman Ch16 p.24). COMLEX: wolffian duct stabilization is a direct testosterone effect.",
+              "crossRef": "📎 SDL 10 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Dihydrotestosterone produced locally in genital skin by 5-alpha-reductase masculinizes the external genitalia rather than the mesonephric ducts.",
-                "B": "Antimüllerian hormone secreted by Sertoli cells of the fetal testes causes regression of the paramesonephric ducts.",
+                "A": "Dihydrotestosterone produced locally in genital skin by 5-alpha-reductase does not act directly on the mesonephric ducts.",
+                "B": "Antimüllerian hormone secreted by Sertoli cells of the fetal testes does not act directly on the mesonephric ducts.",
                 "D": "Estradiol produced by the fetal ovary during early gestation is not the driver of male duct development, and this fetus has testes.",
                 "E": "Progesterone produced by the placenta during early gestation supports pregnancy and does not differentiate the mesonephric ducts."
               }
@@ -7604,12 +7604,12 @@ window.QUIZ_DATA = {
                 "E": "Expression of SOX9 as the master regulator of ovarian tissue"
               },
               "correct": "A",
-              "explanation": "Absence of SRY, so WNT4 directs ovarian differentiation, permits the ovarian pathway; without AMH or testosterone, the mesonephric ducts regress and the paramesonephric ducts develop. Presence of SRY, which activates WNT4 in the developing ovary is incorrect because SRY initiates testis development. Secretion of antimüllerian hormone by fetal ovarian follicles does not occur in the fetal ovary. Production of dihydrotestosterone by the fetal adrenal cortex would masculinize rather than support female duct development. Expression of SOX9 as the master regulator of ovarian tissue is incorrect because SOX9 supports testis development. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
+              "explanation": "Absence of SRY, so WNT4 directs ovarian differentiation, permits the ovarian pathway; without AMH or testosterone, the mesonephric ducts regress and the paramesonephric ducts develop. Presence of SRY, which activates WNT4 in the developing ovary is incorrect. Secretion of antimüllerian hormone by fetal ovarian follicles does not occur in the fetal ovary. Production of dihydrotestosterone by the fetal adrenal cortex would masculinize rather than support female duct development. Expression of SOX9 as the master regulator of ovarian tissue is incorrect because SOX9 supports testis development. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
               "boardPrep": "Step 1: without androgens and Müllerian-inhibiting substance, the paramesonephric ducts develop and the mesonephric ducts degenerate (First Aid 2025, p.639). COMLEX: without SRY, the gonad becomes an ovary and the female ducts develop.",
-              "crossRef": "📖 SDL 10 Obj 1 — hormones required and hormones that must be absent for genital development",
+              "crossRef": "📎 SDL 10 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "B": "Presence of SRY, which activates WNT4 in the developing ovary is incorrect because SRY initiates testis development.",
+                "B": "Presence of SRY, which activates WNT4 in the developing ovary is incorrect.",
                 "C": "Secretion of antimüllerian hormone by fetal ovarian follicles does not occur in the fetal ovary.",
                 "D": "Production of dihydrotestosterone by the fetal adrenal cortex would masculinize rather than support female duct development.",
                 "E": "Expression of SOX9 as the master regulator of ovarian tissue is incorrect because SOX9 supports testis development."
@@ -7629,14 +7629,14 @@ window.QUIZ_DATA = {
                 "E": "WNT4-dependent differentiation of the indifferent gonad into ovaries"
               },
               "correct": "B",
-              "explanation": "Hypospadias reflects incomplete dihydrotestosterone-dependent fusion of the urogenital folds, while the internal male ducts, which depend on testosterone and AMH, are normal. Testosterone-dependent stabilization of the mesonephric ducts is intact because the epididymis and vas deferens are present. Antimüllerian hormone-dependent regression of the müllerian ducts is intact because there is no uterus. SRY-dependent differentiation of the indifferent gonad into testes is intact in an infant with male internal ducts. WNT4-dependent differentiation of the indifferent gonad into ovaries does not apply to a male fetus. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
+              "explanation": "Hypospadias reflects incomplete dihydrotestosterone-dependent fusion of the urogenital folds, while the internal male ducts, which depend on testosterone and AMH, are normal. Testosterone-dependent stabilization of the mesonephric ducts is not the impaired step in this infant. Antimüllerian hormone-dependent regression of the müllerian ducts is not the impaired step in this infant. SRY-dependent differentiation of the indifferent gonad into testes is not the impaired step in this infant. WNT4-dependent differentiation of the indifferent gonad into ovaries does not apply to a male fetus. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 1).",
               "boardPrep": "Step 1: hypospadias is an abnormal opening of the penile urethra on the ventral surface from failure of the urethral folds to fuse (First Aid 2025, p.641). COMLEX: a ventral urethral opening means the urethral folds did not fuse completely.",
-              "crossRef": "📖 SDL 10 Obj 1 — hormones required and hormones that must be absent for genital development",
+              "crossRef": "📎 SDL 10 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Testosterone-dependent stabilization of the mesonephric ducts is intact because the epididymis and vas deferens are present.",
-                "C": "Antimüllerian hormone-dependent regression of the müllerian ducts is intact because there is no uterus.",
-                "D": "SRY-dependent differentiation of the indifferent gonad into testes is intact in an infant with male internal ducts.",
+                "A": "Testosterone-dependent stabilization of the mesonephric ducts is not the impaired step in this infant.",
+                "C": "Antimüllerian hormone-dependent regression of the müllerian ducts is not the impaired step in this infant.",
+                "D": "SRY-dependent differentiation of the indifferent gonad into testes is not the impaired step in this infant.",
                 "E": "WNT4-dependent differentiation of the indifferent gonad into ovaries does not apply to a male fetus."
               }
             },
@@ -7656,7 +7656,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "In the developing testis, the tunica albuginea of the developing testis is the dense fibrous layer that separates the medullary testis cords from the surface epithelium. Cortical cords of the developing ovary form later from surface epithelium in the female gonad. Surface epithelium destined to become follicular cells contributes to ovarian follicles rather than forming the fibrous capsule. Epithelium lining the mesonephric duct lines the male duct system and is not the gonadal capsule. Layer of flattened follicular cells around an oocyte describes an oocyte enclosed by follicular cells in the ovary. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: a thick tunica albuginea separates the testis cords from the surface of the developing testis.",
-              "crossRef": "📖 SDL 1 Obj 1 — primordial germ cell migration and its role in gonadal development",
+              "crossRef": "📎 SDL 1 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "B": "Cortical cords of the developing ovary form later from surface epithelium in the female gonad.",
@@ -7670,7 +7670,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Describe gonad development and germ cell migration, including the migration of primordial germ cells and differentiation of the indifferent gonad into ovaries and testes.",
               "batch": 2,
-              "stem": "A 31-year-old woman undergoes chorionic villus sampling, and the fetal karyotype is 46,XX. A teaching model of the fetal ovary shows degeneration of the medullary cords and no fibrous capsule beneath the surface. The surface epithelium proliferates into cords that surround germ cells. Some germ cells have entered meiosis and are surrounded by a single layer of flat supporting cells. Which structure develops at this stage?",
+              "stem": "A 31-year-old woman undergoes chorionic villus sampling, and the fetal karyotype is 46,XX. A teaching model shows the fetal ovary. The surface epithelium proliferates into cords that surround germ cells. Some germ cells have entered meiosis and are surrounded by a single layer of flat supporting cells. Which structure develops at this stage?",
               "choices": {
                 "A": "Medullary testis cord",
                 "B": "Rete testis at the hilum",
@@ -7679,14 +7679,14 @@ window.QUIZ_DATA = {
                 "E": "Seminiferous tubule precursor"
               },
               "correct": "C",
-              "explanation": "In the ovary, cortical cords surround oogonia, and a primary oocyte enclosed by flattened follicular cells forms a primordial ovarian follicle. Medullary testis cord is a cord of the developing testis. Rete testis at the hilum forms from testis cords. Tunica albuginea capsule is the fibrous capsule and does not form in the ovary. Seminiferous tubule precursor develops from testis cords. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
+              "explanation": "In the ovary, cortical cords surround oogonia, and a primary oocyte enclosed by flattened follicular cells forms a primordial ovarian follicle. Medullary testis cord is a cord of the developing testis. Rete testis at the hilum forms from testis cords. Tunica albuginea capsule does not form in the ovary. Seminiferous tubule precursor develops from testis cords. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: in the ovary, an oocyte wrapped by flattened follicular cells is a primordial follicle.",
-              "crossRef": "📖 SDL 1 Obj 1 — primordial germ cell migration and its role in gonadal development",
+              "crossRef": "📎 SDL 1 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "Medullary testis cord is a cord of the developing testis.",
                 "B": "Rete testis at the hilum forms from testis cords.",
-                "D": "Tunica albuginea capsule is the fibrous capsule and does not form in the ovary.",
+                "D": "Tunica albuginea capsule does not form in the ovary.",
                 "E": "Seminiferous tubule precursor develops from testis cords."
               }
             },
@@ -7706,7 +7706,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Throughout migration, primordial germ cells increase in number by mitotic division of the migrating germ cells. Meiosis I, which begins later in fetal oogonia, does not account for the increase during migration. Meiosis II, which is completed after fertilization, is not the division used during migration. Endoreduplication of DNA without cell division would increase DNA content without increasing cell number. Fusion of neighboring germ cells into syncytia would decrease rather than increase cell number. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: migrating primordial germ cells multiply by mitosis.",
-              "crossRef": "📖 SDL 1 Obj 1 — primordial germ cell migration and its role in gonadal development",
+              "crossRef": "📎 SDL 1 → Obj 1",
               "isHighYield": false,
               "whyNot": {
                 "A": "Meiosis I, which begins later in fetal oogonia, does not account for the increase during migration.",
@@ -7729,15 +7729,15 @@ window.QUIZ_DATA = {
                 "E": "Ovaries and ovarian ligaments from the gonadal ridges"
               },
               "correct": "D",
-              "explanation": "The urogenital sinus gives rise to the lower vagina and greater vestibular glands, as well as the bladder, urethra, and paraurethral glands. Uterus and uterine tubes from the müllerian ducts arise from the paramesonephric ducts. Upper vagina and cervix from the müllerian ducts arise from the paramesonephric ducts. Labia majora and clitoris from external swellings arise from the labioscrotal swellings and genital tubercle. Ovaries and ovarian ligaments from the gonadal ridges arise from the gonadal ridges and gubernaculum. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
+              "explanation": "The urogenital sinus gives rise to the lower vagina and greater vestibular glands, as well as the bladder, urethra, and paraurethral glands. Uterus and uterine tubes from the müllerian ducts arise from the paramesonephric ducts. Upper vagina and cervix from the müllerian ducts arise from the paramesonephric ducts. Labia majora and clitoris from external swellings are not urogenital sinus derivatives. Ovaries and ovarian ligaments from the gonadal ridges are not urogenital sinus derivatives. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the distal vagina develops from the urogenital sinus, and the proximal vagina from the paramesonephric duct (First Aid 2025, p.639). COMLEX: the lower vagina and Bartholin glands come from the urogenital sinus.",
-              "crossRef": "📖 SDL 10 Obj 2 — paramesonephric duct and urogenital sinus contributions to the female tract",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Uterus and uterine tubes from the müllerian ducts arise from the paramesonephric ducts.",
                 "B": "Upper vagina and cervix from the müllerian ducts arise from the paramesonephric ducts.",
-                "C": "Labia majora and clitoris from external swellings arise from the labioscrotal swellings and genital tubercle.",
-                "E": "Ovaries and ovarian ligaments from the gonadal ridges arise from the gonadal ridges and gubernaculum."
+                "C": "Labia majora and clitoris from external swellings are not urogenital sinus derivatives.",
+                "E": "Ovaries and ovarian ligaments from the gonadal ridges are not urogenital sinus derivatives."
               }
             },
             {
@@ -7754,15 +7754,15 @@ window.QUIZ_DATA = {
                 "E": "Labia majora and the labia minora of the vulva"
               },
               "correct": "C",
-              "explanation": "The gubernaculum gives rise to the ovarian ligament and the round ligament of the uterus in the female, and the gubernaculum testis in the male. Suspensory ligament of the ovary and the broad ligament are peritoneal folds and are not gubernacular derivatives. Uterosacral ligament and the cardinal ligament of the uterus are pelvic supports and are not gubernacular derivatives. Mesonephric duct remnant and the paramesonephric duct are the embryonic ducts, not gubernacular derivatives. Labia majora and the labia minora of the vulva develop from the labioscrotal swellings and urogenital folds. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
+              "explanation": "The gubernaculum gives rise to the ovarian ligament and the round ligament of the uterus in the female, and the gubernaculum testis in the male. Suspensory ligament of the ovary and the broad ligament are peritoneal folds and are not gubernacular derivatives. Uterosacral ligament and the cardinal ligament of the uterus are pelvic supports and are not gubernacular derivatives. Mesonephric duct remnant and the paramesonephric duct are the embryonic ducts, not gubernacular derivatives. Labia majora and the labia minora of the vulva are not gubernacular derivatives. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the gubernaculum becomes the ovarian ligament and the round ligament of the uterus.",
-              "crossRef": "📖 SDL 10 Obj 2 — paramesonephric duct and urogenital sinus contributions to the female tract",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Suspensory ligament of the ovary and the broad ligament are peritoneal folds and are not gubernacular derivatives.",
                 "B": "Uterosacral ligament and the cardinal ligament of the uterus are pelvic supports and are not gubernacular derivatives.",
                 "D": "Mesonephric duct remnant and the paramesonephric duct are the embryonic ducts, not gubernacular derivatives.",
-                "E": "Labia majora and the labia minora of the vulva develop from the labioscrotal swellings and urogenital folds."
+                "E": "Labia majora and the labia minora of the vulva are not gubernacular derivatives."
               }
             },
             {
@@ -7779,15 +7779,15 @@ window.QUIZ_DATA = {
                 "E": "Round ligament of the uterus"
               },
               "correct": "B",
-              "explanation": "The mesonephric duct degenerates in the female, and its remnant is the Gartner duct remnant, which can form a lateral vaginal cyst. Appendix testis remnant is the male remnant of the paramesonephric duct. Uterine tube develops from the müllerian duct. Greater vestibular gland develops from the urogenital sinus. Round ligament of the uterus develops from the gubernaculum and is not a mesonephric remnant. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
+              "explanation": "The mesonephric duct degenerates in the female, and its remnant is the Gartner duct remnant, which can form a lateral vaginal cyst. Appendix testis remnant is the male remnant of the paramesonephric duct. Uterine tube develops from the müllerian duct. Greater vestibular gland develops from the urogenital sinus. Round ligament of the uterus is not a mesonephric remnant. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 3).",
               "boardPrep": "Step 1: the female remnant of the mesonephric duct is the Gartner duct (First Aid 2025, p.639). COMLEX: a Gartner duct cyst is a leftover of the wolffian duct.",
-              "crossRef": "📖 SDL 10 Obj 2 — paramesonephric duct and urogenital sinus contributions to the female tract",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Appendix testis remnant is the male remnant of the paramesonephric duct.",
                 "C": "Uterine tube develops from the müllerian duct.",
                 "D": "Greater vestibular gland develops from the urogenital sinus.",
-                "E": "Round ligament of the uterus develops from the gubernaculum and is not a mesonephric remnant."
+                "E": "Round ligament of the uterus is not a mesonephric remnant."
               }
             },
             {
@@ -7806,7 +7806,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Turner syndrome is most often 45,X monosomy of the X chromosome, with streak gonads, hypergonadotropic hypogonadism, short stature, and webbed neck. 46,XY with complete gonadal dysgenesis describes Swyer syndrome, which does not produce this short stature and webbed neck pattern. 46,XX with normal ovarian development does not explain streak gonads with these somatic features. 47,XXY with seminiferous tubule dysgenesis is Klinefelter syndrome, a phenotypic male. 47,XYY with normal male development is a phenotypic male who is often tall. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
               "boardPrep": "Step 1: Turner syndrome is 45,XO, with short stature, streak ovary, webbed neck, and widely spaced nipples (First Aid 2025, p.655). COMLEX: streak gonads, short stature, and a webbed neck point to 45,X.",
-              "crossRef": "📖 SDL 2 Obj 1 — genetic, gonadal, and phenotypic sex",
+              "crossRef": "📎 SDL 2 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "46,XY with complete gonadal dysgenesis describes Swyer syndrome, which does not produce this short stature and webbed neck pattern.",
@@ -7829,14 +7829,14 @@ window.QUIZ_DATA = {
                 "E": "21-hydroxylase deficiency in the adrenal cortex"
               },
               "correct": "B",
-              "explanation": "Persistent müllerian duct syndrome is caused by antimüllerian hormone deficiency, so a 46,XY phenotypic male retains a uterus and uterine tubes while testosterone-dependent structures develop normally. Androgen receptor deficiency in target tissues prevents wolffian duct development and produces female or ambiguous external genitalia. 5-alpha-reductase deficiency in genital skin undervirilizes the external genitalia. SRY deletion with failure of testis formation leads to streak gonads with a uterus in a female phenotype. 21-hydroxylase deficiency in the adrenal cortex virilizes a 46,XX fetus. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
+              "explanation": "Persistent müllerian duct syndrome is caused by antimüllerian hormone deficiency, so a 46,XY phenotypic male retains a uterus and uterine tubes while testosterone-dependent structures develop normally. Androgen receptor deficiency in target tissues does not explain a retained uterus in a boy with otherwise male external genitalia. 5-alpha-reductase deficiency in genital skin undervirilizes the external genitalia. SRY deletion with failure of testis formation does not explain a boy with testes and a retained uterus. 21-hydroxylase deficiency in the adrenal cortex virilizes a 46,XX fetus. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
               "boardPrep": "Step 1: in an XY individual, absence of Sertoli cells or Müllerian-inhibiting substance leads to both male and female internal genitalia with male external genitalia (First Aid 2025, p.640). COMLEX: a boy with a uterus has persistent müllerian ducts from missing AMH.",
-              "crossRef": "📖 SDL 2 Obj 1 — genetic, gonadal, and phenotypic sex",
+              "crossRef": "📎 SDL 2 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Androgen receptor deficiency in target tissues prevents wolffian duct development and produces female or ambiguous external genitalia.",
+                "A": "Androgen receptor deficiency in target tissues does not explain a retained uterus in a boy with otherwise male external genitalia.",
                 "C": "5-alpha-reductase deficiency in genital skin undervirilizes the external genitalia.",
-                "D": "SRY deletion with failure of testis formation leads to streak gonads with a uterus in a female phenotype.",
+                "D": "SRY deletion with failure of testis formation does not explain a boy with testes and a retained uterus.",
                 "E": "21-hydroxylase deficiency in the adrenal cortex virilizes a 46,XX fetus."
               }
             },
@@ -7854,14 +7854,14 @@ window.QUIZ_DATA = {
                 "E": "Ovotesticular disorder of sex development"
               },
               "correct": "E",
-              "explanation": "Ovotesticular disorder of sex development is diagnosed when gonadal tissue contains both ovarian follicles and seminiferous tubules, often in a 46,XX infant with ambiguous genitalia. Congenital adrenal hyperplasia with virilized external genitalia virilizes a 46,XX infant but the gonads are ovaries. Complete androgen insensitivity syndrome with female external genitalia occurs in 46,XY infants with testes and female external genitalia. Turner syndrome with streak gonads and short stature has a 45,X karyotype and female external genitalia. Swyer syndrome with streak gonads and a uterus occurs in 46,XY individuals. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
+              "explanation": "Ovotesticular disorder of sex development is diagnosed when gonadal tissue contains both ovarian follicles and seminiferous tubules, often in a 46,XX infant with ambiguous genitalia. Congenital adrenal hyperplasia with virilized external genitalia virilizes a 46,XX infant but the gonads are ovaries. Complete androgen insensitivity syndrome with female external genitalia occurs in 46,XY infants with testes and female external genitalia. Turner syndrome with streak gonads and short stature has streak gonads and female external genitalia. Swyer syndrome with streak gonads and a uterus occurs in 46,XY individuals. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 4).",
               "boardPrep": "Step 1: this disorder is more often 46,XX and shows both ovarian and testicular tissue with atypical genitalia (First Aid 2025, p.655). COMLEX: follicles and seminiferous tubules in the same gonad indicate this disorder.",
-              "crossRef": "📖 SDL 2 Obj 1 — genetic, gonadal, and phenotypic sex",
+              "crossRef": "📎 SDL 2 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Congenital adrenal hyperplasia with virilized external genitalia virilizes a 46,XX infant but the gonads are ovaries.",
                 "B": "Complete androgen insensitivity syndrome with female external genitalia occurs in 46,XY infants with testes and female external genitalia.",
-                "C": "Turner syndrome with streak gonads and short stature has a 45,X karyotype and female external genitalia.",
+                "C": "Turner syndrome with streak gonads and short stature has streak gonads and female external genitalia.",
                 "D": "Swyer syndrome with streak gonads and a uterus occurs in 46,XY individuals."
               }
             },
@@ -7881,7 +7881,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "In a 46,XX fetus with congenital adrenal hyperplasia, internal female organs develop normally in the absence of testes and AMH, while adrenal androgens virilize the external genitalia. Testes formed and secreted AMH, but the uterus persisted is incorrect because a 46,XX fetus has ovaries. Wolffian ducts were stabilized by fetal testicular testosterone is incorrect because there are no testes. Internal female organs are absent because of müllerian agenesis is incorrect because the uterus is present. Streak gonads replaced the ovaries during fetal life in gonadal dysgenesis describes gonadal dysgenesis, not congenital adrenal hyperplasia. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
               "boardPrep": "Step 1: 21-hydroxylase deficiency causes virilization in genetic females (First Aid 2025, p.339). COMLEX: in virilizing adrenal hyperplasia the internal female organs are present, and the external genitalia are masculinized.",
-              "crossRef": "📖 SDL 9 Obj 6 — congenital adrenal hyperplasia and ambiguous genitalia",
+              "crossRef": "📎 SDL 9 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Testes formed and secreted AMH, but the uterus persisted is incorrect because a 46,XX fetus has ovaries.",
@@ -7904,9 +7904,9 @@ window.QUIZ_DATA = {
                 "E": "Gestational weeks 28 to 32"
               },
               "correct": "D",
-              "explanation": "The critical window when the external genitalia differentiate, and when the alternative adrenal pathway can produce dihydrotestosterone, is gestational weeks 7 to 12. Gestational weeks 1 to 3 is before the genital structures form. Gestational weeks 3 to 5 is before external genital differentiation. Gestational weeks 16 to 20 is after the main period of external genital differentiation. Gestational weeks 28 to 32 is in the third trimester, after differentiation. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
+              "explanation": "The critical window when the external genitalia differentiate is gestational weeks 7 to 12. Gestational weeks 1 to 3 is before the genital structures form. Gestational weeks 3 to 5 is before external genital differentiation. Gestational weeks 16 to 20 is after the main period of external genital differentiation. Gestational weeks 28 to 32 is in the third trimester, after differentiation. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: fetal external genitalia differentiate between about weeks 7 and 12, the window for virilization in congenital adrenal hyperplasia.",
-              "crossRef": "📖 SDL 9 Obj 6 — congenital adrenal hyperplasia and ambiguous genitalia",
+              "crossRef": "📎 SDL 9 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Gestational weeks 1 to 3 is before the genital structures form.",
@@ -7924,19 +7924,19 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Virilization of female external genitalia because the infant is genetically female",
                 "B": "Normal male external genitalia because dihydrotestosterone is produced in excess",
-                "C": "Absent uterus with female external genitalia from androgen receptor failure",
+                "C": "Absent uterus with female external genitalia",
                 "D": "Ovotesticular tissue formed from retained cortical cords of the gonad",
                 "E": "Undermasculinization because the backdoor pathway fails to replace androgens"
               },
               "correct": "E",
-              "explanation": "In a 46,XY fetus with P450 oxidoreductase deficiency, undermasculinization occurs because the backdoor pathway fails to replace androgens. Virilization of female external genitalia because the infant is genetically female does not apply to a 46,XY infant. Normal male external genitalia because dihydrotestosterone is produced in excess is incorrect because androgen synthesis is reduced. Absent uterus with female external genitalia from androgen receptor failure describes androgen insensitivity, not this enzyme defect. Ovotesticular tissue formed from retained cortical cords of the gonad is not the result of this enzyme deficiency. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
+              "explanation": "In a 46,XY fetus with P450 oxidoreductase deficiency, undermasculinization occurs because the backdoor pathway fails to replace androgens. Virilization of female external genitalia because the infant is genetically female does not apply to a 46,XY infant. Normal male external genitalia because dihydrotestosterone is produced in excess is incorrect because androgen synthesis is reduced. Absent uterus with female external genitalia does not apply to this infant. Ovotesticular tissue formed from retained cortical cords of the gonad is not the result of this enzyme deficiency. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: oxidoreductase deficiency can leave a 46,XY infant undermasculinized.",
-              "crossRef": "📖 SDL 9 Obj 6 — congenital adrenal hyperplasia and ambiguous genitalia",
+              "crossRef": "📎 SDL 9 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Virilization of female external genitalia because the infant is genetically female does not apply to a 46,XY infant.",
                 "B": "Normal male external genitalia because dihydrotestosterone is produced in excess is incorrect because androgen synthesis is reduced.",
-                "C": "Absent uterus with female external genitalia from androgen receptor failure describes androgen insensitivity, not this enzyme defect.",
+                "C": "Absent uterus with female external genitalia does not apply to this infant.",
                 "D": "Ovotesticular tissue formed from retained cortical cords of the gonad is not the result of this enzyme deficiency."
               }
             },
@@ -7945,7 +7945,7 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Describe ambiguous genitalia and its common causes including ovotesticular DSD (former name: true hermaphroditism), congenital adrenal hyperplasia (CAH).",
               "batch": 2,
-              "stem": "An 8-day-old infant has a small phallus, hypospadias, and partially fused labioscrotal folds. The karyotype is 46,XY, and testes are palpable in the inguinal canals. There is no uterus on ultrasound. Androgen receptor function is reduced but not absent. Serum electrolytes are normal. Which diagnosis best fits?",
+              "stem": "An 8-day-old infant has a small phallus, hypospadias, and partially fused labioscrotal folds. The karyotype is 46,XY, and testes are palpable in the inguinal canals. There is no uterus on ultrasound. Serum electrolytes are normal. Which diagnosis best fits?",
               "choices": {
                 "A": "Congenital adrenal hyperplasia with virilization",
                 "B": "Complete androgen insensitivity syndrome",
@@ -7956,7 +7956,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Partial androgen insensitivity syndrome produces ambiguous genitalia, such as a small phallus with hypospadias, and undescended testes in a 46,XY infant whose androgen receptors respond poorly. Congenital adrenal hyperplasia with virilization is excluded by the 46,XY karyotype and testes. Complete androgen insensitivity syndrome produces female rather than ambiguous external genitalia. Turner syndrome with streak gonads does not have testes. Persistent müllerian duct syndrome produces a phenotypic male with retained müllerian structures. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 6).",
               "boardPrep": "Step 1: 46,XY disorder of sex development is most commonly due to androgen insensitivity syndrome (First Aid 2025, p.655). COMLEX: partial androgen receptor function in a 46,XY infant can produce ambiguous genitalia.",
-              "crossRef": "📖 SDL 9 Obj 4 — mechanisms of disorders of sex development",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Congenital adrenal hyperplasia with virilization is excluded by the 46,XY karyotype and testes.",
@@ -7981,7 +7981,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Ambiguous genitalia occur when there is discordance among genetic, gonadal, ductal, and phenotypic sex, or when the external genitalia have features of both sexes. Isolated failure of testicular descent, with normal external genitalia is cryptorchidism, not ambiguous genitalia. Absence of the uterus, with normal female external genitalia describes müllerian agenesis. Delayed puberty from low gonadotropin secretion in adolescence is not a newborn genital finding. Premature fusion of the cranial sutures in early infancy is craniosynostosis and is unrelated. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 6).",
               "boardPrep": "Step 1: disorders of sex development are a discrepancy between phenotypic sex and gonadal sex (First Aid 2025, p.655). COMLEX: ambiguous genitalia means the external genitalia do not match the expected sex pattern.",
-              "crossRef": "📖 SDL 9 Obj 4 — mechanisms of disorders of sex development",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Isolated failure of testicular descent, with normal external genitalia is cryptorchidism, not ambiguous genitalia.",
@@ -8006,7 +8006,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Partial androgen insensitivity, 5-alpha-reductase deficiency, and defects of androgen synthesis are undermasculinized 46,XY disorders of sex development. Virilized 46,XX disorders of sex development from adrenal androgens include congenital adrenal hyperplasia, in which the karyotype is 46,XX. Ovotesticular disorders with both ovarian and testicular tissue have both gonadal tissues. Sex chromosome disorders with streak gonads and short stature include Turner syndrome. Isolated müllerian duct anomalies with normal external genitalia affect uterine formation without producing ambiguous external genitalia. Sources: OB/GYN Exam 1 SDL 9 lecture notes (Obj 6).",
               "boardPrep": "Step 1: 46,XY disorder of sex development means testes are present but the external genitalia are feminized or atypical (First Aid 2025, p.655). COMLEX: a 46,XY infant with ambiguous genitalia has an undermasculinization disorder.",
-              "crossRef": "📖 SDL 9 Obj 4 — mechanisms of disorders of sex development",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Virilized 46,XX disorders of sex development from adrenal androgens include congenital adrenal hyperplasia, in which the karyotype is 46,XX.",
@@ -8035,14 +8035,14 @@ window.QUIZ_DATA = {
                 "E": "Progesterone produced by the corpus luteum of pregnancy"
               },
               "correct": "D",
-              "explanation": "Müllerian-inhibiting substance released by Sertoli cells is required for regression of the paramesonephric ducts, leaving the appendix testis as a vestige. Testosterone released by Leydig cells of the testis stimulates the mesonephric ducts to form the male internal ducts. Dihydrotestosterone formed in the genital target tissues masculinizes the external genitalia and the prostate. Estrogen produced by the placenta and the mother supports female duct development and does not cause duct regression. Progesterone produced by the corpus luteum of pregnancy maintains the endometrium and does not control duct regression. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
+              "explanation": "Müllerian-inhibiting substance released by Sertoli cells is required for regression of the paramesonephric ducts, leaving the appendix testis as a vestige. Testosterone released by Leydig cells of the testis does not cause regression of the paramesonephric ducts. Dihydrotestosterone formed in the genital target tissues does not cause regression of the paramesonephric ducts. Estrogen produced by the placenta and the mother does not cause duct regression. Progesterone produced by the corpus luteum of pregnancy maintains the endometrium and does not control duct regression. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
               "boardPrep": "Step 1: in the male fetus, Sertoli cells of the testis release the factor that makes the müllerian ducts regress, leaving the appendix testis (First Aid 2025, p.639). COMLEX: without this Sertoli product, a male fetus would keep the uterus and tubes.",
-              "crossRef": "📎 SDL 9 → Obj 1 — normal sexual differentiation and the roles of AMH, testosterone, DHT, and estrogen",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Testosterone released by Leydig cells of the testis stimulates the mesonephric ducts to form the male internal ducts.",
-                "B": "Dihydrotestosterone formed in the genital target tissues masculinizes the external genitalia and the prostate.",
-                "C": "Estrogen produced by the placenta and the mother supports female duct development and does not cause duct regression.",
+                "A": "Testosterone released by Leydig cells of the testis does not cause regression of the paramesonephric ducts.",
+                "B": "Dihydrotestosterone formed in the genital target tissues does not cause regression of the paramesonephric ducts.",
+                "C": "Estrogen produced by the placenta and the mother does not cause duct regression.",
                 "E": "Progesterone produced by the corpus luteum of pregnancy maintains the endometrium and does not control duct regression."
               }
             },
@@ -8060,12 +8060,12 @@ window.QUIZ_DATA = {
                 "E": "Antimüllerian hormone together with testosterone"
               },
               "correct": "E",
-              "explanation": "Antimüllerian hormone together with testosterone must be absent, because the fetal ovary secretes neither, so the paramesonephric ducts persist and the unstimulated mesonephric ducts regress. Estrogen together with progesterone from the placenta supports pregnancy and female duct growth rather than being absent. Dihydrotestosterone together with placental estrogen is not the pair whose absence permits female duct development. Prolactin together with human chorionic gonadotropin does not control duct persistence or regression. Inhibin together with follicle-stimulating hormone regulates later ovarian function and does not determine duct fate. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: without androgens and Müllerian-inhibiting substance, the paramesonephric duct develops and the mesonephric duct degenerates (First Aid 2025, p.639). COMLEX: the female ducts persist when AMH and testosterone are missing.",
-              "crossRef": "📎 SDL 9 → Obj 1 — normal sexual differentiation and the roles of AMH, testosterone, DHT, and estrogen",
+              "explanation": "Antimüllerian hormone together with testosterone must be absent, because the fetal ovary secretes neither. Estrogen together with progesterone from the placenta is not the pair whose absence permits female duct development. Dihydrotestosterone together with placental estrogen is not the pair whose absence permits female duct development. Prolactin together with human chorionic gonadotropin does not control duct persistence or regression. Inhibin together with follicle-stimulating hormone regulates later ovarian function and does not determine duct fate. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: the fetal ovary secretes neither AMH nor testosterone.",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Estrogen together with progesterone from the placenta supports pregnancy and female duct growth rather than being absent.",
+                "A": "Estrogen together with progesterone from the placenta is not the pair whose absence permits female duct development.",
                 "B": "Dihydrotestosterone together with placental estrogen is not the pair whose absence permits female duct development.",
                 "C": "Prolactin together with human chorionic gonadotropin does not control duct persistence or regression.",
                 "D": "Inhibin together with follicle-stimulating hormone regulates later ovarian function and does not determine duct fate."
@@ -8085,14 +8085,14 @@ window.QUIZ_DATA = {
                 "E": "Cortisol from the fetal adrenal cortex"
               },
               "correct": "C",
-              "explanation": "Estrogen from maternal and placental sources acts when testosterone is absent and stimulates the paramesonephric ducts to form the uterine tubes, uterus, cervix, and upper vagina. Testosterone from fetal Leydig cells is absent in the female fetus and would stabilize the mesonephric ducts. Antimüllerian hormone from fetal Sertoli cells is absent in the female fetus and would cause the paramesonephric ducts to regress. Dihydrotestosterone from genital skin masculinizes male external genitalia. Cortisol from the fetal adrenal cortex supports fetal maturation and does not direct müllerian duct development. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
+              "explanation": "Estrogen from maternal and placental sources acts when testosterone is absent and stimulates the paramesonephric ducts to form the uterine tubes, uterus, cervix, and upper vagina. Testosterone from fetal Leydig cells is absent in the female fetus and does not stimulate the paramesonephric ducts. Antimüllerian hormone from fetal Sertoli cells is absent in the female fetus and does not stimulate the paramesonephric ducts. Dihydrotestosterone from genital skin does not stimulate the paramesonephric ducts. Cortisol from the fetal adrenal cortex supports fetal maturation and does not direct müllerian duct development. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: estrogens from the mother and placenta help the müllerian ducts form the uterus, tubes, and upper vagina.",
-              "crossRef": "📎 SDL 9 → Obj 1 — normal sexual differentiation and the roles of AMH, testosterone, DHT, and estrogen",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Testosterone from fetal Leydig cells is absent in the female fetus and would stabilize the mesonephric ducts.",
-                "B": "Antimüllerian hormone from fetal Sertoli cells is absent in the female fetus and would cause the paramesonephric ducts to regress.",
-                "D": "Dihydrotestosterone from genital skin masculinizes male external genitalia.",
+                "A": "Testosterone from fetal Leydig cells is absent in the female fetus and does not stimulate the paramesonephric ducts.",
+                "B": "Antimüllerian hormone from fetal Sertoli cells is absent in the female fetus and does not stimulate the paramesonephric ducts.",
+                "D": "Dihydrotestosterone from genital skin does not stimulate the paramesonephric ducts.",
                 "E": "Cortisol from the fetal adrenal cortex supports fetal maturation and does not direct müllerian duct development."
               }
             },
@@ -8104,21 +8104,21 @@ window.QUIZ_DATA = {
               "stem": "The cranial portions of the paramesonephric ducts that remain separate develop into which structures?",
               "choices": {
                 "A": "Fallopian tubes opening into the peritoneum",
-                "B": "The uterus and cervix formed from the fused ducts",
+                "B": "The uterus and cervix",
                 "C": "The upper vagina and the vaginal fornices",
                 "D": "The lower vagina formed from the sinovaginal bulbs",
-                "E": "The vestibule of the external genitalia"
+                "E": "The vestibule of the vulva"
               },
               "correct": "A",
-              "explanation": "The cranial portions of the paramesonephric ducts that remain separate open into the peritoneal cavity and develop into the fallopian tubes opening into the peritoneum. The uterus and cervix formed from the fused ducts arise from the fused caudal portion. The upper vagina and the vaginal fornices also arise from the fused caudal portion. The lower vagina formed from the sinovaginal bulbs comes from the urogenital sinus. The vestibule of the external genitalia is also derived from the urogenital sinus. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
+              "explanation": "The cranial portions of the paramesonephric ducts that remain separate open into the peritoneal cavity and develop into the fallopian tubes opening into the peritoneum. The uterus and cervix are not formed from the cranial portions. The upper vagina and the vaginal fornices are not formed from the cranial portions. The lower vagina formed from the sinovaginal bulbs is not formed from the cranial portions. The vestibule of the vulva is not formed from the cranial portions. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
               "boardPrep": "Step 1: the paramesonephric duct develops into the fallopian tubes, uterus, and proximal vagina (First Aid 2025, p.639). COMLEX: the open cranial ends of the müllerian ducts become the uterine tubes.",
-              "crossRef": "📎 SDL 9 → Obj 3 — indifferent stage structures and genital homologues",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "B": "The uterus and cervix formed from the fused ducts arise from the fused caudal portion.",
-                "C": "The upper vagina and the vaginal fornices also arise from the fused caudal portion.",
-                "D": "The lower vagina formed from the sinovaginal bulbs comes from the urogenital sinus.",
-                "E": "The vestibule of the external genitalia is also derived from the urogenital sinus."
+                "B": "The uterus and cervix are not formed from the cranial portions.",
+                "C": "The upper vagina and the vaginal fornices are not formed from the cranial portions.",
+                "D": "The lower vagina formed from the sinovaginal bulbs is not formed from the cranial portions.",
+                "E": "The vestibule of the vulva is not formed from the cranial portions."
               }
             },
             {
@@ -8135,13 +8135,13 @@ window.QUIZ_DATA = {
                 "E": "Labia minora with the clitoris"
               },
               "correct": "D",
-              "explanation": "The fused caudal portion of the paramesonephric ducts gives rise to the uterus with the cervix and upper vagina, including the fornices. Fallopian tubes with the fimbriated ends develop from the cranial portions that remain separate. Lower vagina with the vestibule develops from the urogenital sinus. Ovaries with the suspensory ligaments develop from the gonadal ridges and supporting tissue, not the ducts. Labia minora with the clitoris develop from the urogenital folds and the genital tubercle. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
+              "explanation": "The fused caudal portion of the paramesonephric ducts gives rise to the uterus with the cervix and upper vagina, including the fornices. Fallopian tubes with the fimbriated ends do not arise from the fused caudal portion. Lower vagina with the vestibule does not arise from the fused caudal portion. Ovaries with the suspensory ligaments develop from the gonadal ridges and supporting tissue, not the ducts. Labia minora with the clitoris develop from the urogenital folds and the genital tubercle. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: the fused müllerian ducts form the uterus, cervix, and upper vagina.",
-              "crossRef": "📎 SDL 9 → Obj 3 — indifferent stage structures and genital homologues",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "A": "Fallopian tubes with the fimbriated ends develop from the cranial portions that remain separate.",
-                "B": "Lower vagina with the vestibule develops from the urogenital sinus.",
+                "A": "Fallopian tubes with the fimbriated ends do not arise from the fused caudal portion.",
+                "B": "Lower vagina with the vestibule does not arise from the fused caudal portion.",
                 "C": "Ovaries with the suspensory ligaments develop from the gonadal ridges and supporting tissue, not the ducts.",
                 "E": "Labia minora with the clitoris develop from the urogenital folds and the genital tubercle."
               }
@@ -8151,7 +8151,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify the distinct embryological origins that form the female internal genital tract, including the paramesonephric duct contribution to the fallopian tubes, uterus, cervix, and upper vagina, and the urogenital sinus contribution to the lower vagina.",
               "batch": 1,
-              "stem": "Which embryonic structure gives rise to the sinovaginal bulbs that form the lower portion of the vagina?",
+              "stem": "Which embryonic structure gives rise to the lower portion of the vagina?",
               "choices": {
                 "A": "Cranial paramesonephric ducts that stay separate",
                 "B": "Pelvic part of the urogenital sinus",
@@ -8160,14 +8160,14 @@ window.QUIZ_DATA = {
                 "E": "Genital tubercle of the external genitalia"
               },
               "correct": "B",
-              "explanation": "The pelvic part of the urogenital sinus is the source of the sinovaginal bulbs that form the lower portion of the vagina and the vestibule. Cranial paramesonephric ducts that stay separate form the fallopian tubes. Caudal paramesonephric ducts after midline fusion form the uterus, cervix, and upper vagina. Mesonephric ducts of the female fetus regress, leaving remnants such as the epoophoron. Genital tubercle of the external genitalia forms the clitoris. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: the lower vagina is a urogenital sinus derivative (First Aid 2025, p.639). COMLEX: the lower vagina comes from the urogenital sinus through the sinovaginal bulbs.",
-              "crossRef": "📎 SDL 9 → Obj 3 — indifferent stage structures and genital homologues",
+              "explanation": "The pelvic part of the urogenital sinus is the source of the lower portion of the vagina. Cranial paramesonephric ducts that stay separate do not give rise to the lower portion of the vagina. Caudal paramesonephric ducts after midline fusion do not give rise to the lower portion of the vagina. Mesonephric ducts of the female fetus regress and do not give rise to the lower portion of the vagina. Genital tubercle of the external genitalia forms the clitoris. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: the lower vagina is a urogenital sinus derivative (First Aid 2025, p.639). COMLEX: the lower vagina comes from the urogenital sinus.",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "A": "Cranial paramesonephric ducts that stay separate form the fallopian tubes.",
-                "C": "Caudal paramesonephric ducts after midline fusion form the uterus, cervix, and upper vagina.",
-                "D": "Mesonephric ducts of the female fetus regress, leaving remnants such as the epoophoron.",
+                "A": "Cranial paramesonephric ducts that stay separate do not give rise to the lower portion of the vagina.",
+                "C": "Caudal paramesonephric ducts after midline fusion do not give rise to the lower portion of the vagina.",
+                "D": "Mesonephric ducts of the female fetus regress and do not give rise to the lower portion of the vagina.",
                 "E": "Genital tubercle of the external genitalia forms the clitoris."
               }
             },
@@ -8185,14 +8185,14 @@ window.QUIZ_DATA = {
                 "E": "Descent of the ovaries into the pelvis"
               },
               "correct": "A",
-              "explanation": "After fusion, an internal midline septum separates the two duct lumina, and resorption of the midline uterine septum by 9 weeks unites them into a single uterine cavity. Fusion of the sinovaginal bulbs in the midline concerns the vaginal canal, and failed fusion there produces a longitudinal vaginal septum. Canalization of the solid vaginal plate hollows out the vagina rather than the uterus. Perforation of the hymenal membrane opens the vaginal lumen to the vestibule. Descent of the ovaries into the pelvis does not shape the uterine cavity. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: a septate uterus keeps a septum that was not resorbed (First Aid 2025, p.640). COMLEX: the septum between the fused ducts is resorbed to make one uterine cavity.",
-              "crossRef": "📎 SDL 10 → Obj 2 — embryological origins of the female internal genital tract",
+              "explanation": "After fusion, an internal midline septum separates the two duct lumina, and resorption of the midline uterine septum unites them into a single uterine cavity. Fusion of the sinovaginal bulbs in the midline concerns the vaginal canal, and does not form the uterine cavity. Canalization of the solid vaginal plate hollows out the vagina rather than the uterus. Perforation of the hymenal membrane does not form the uterine cavity. Descent of the ovaries into the pelvis does not shape the uterine cavity. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: the septum between the fused ducts is resorbed to make one uterine cavity.",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "B": "Fusion of the sinovaginal bulbs in the midline concerns the vaginal canal, and failed fusion there produces a longitudinal vaginal septum.",
+                "B": "Fusion of the sinovaginal bulbs in the midline concerns the vaginal canal, and does not form the uterine cavity.",
                 "C": "Canalization of the solid vaginal plate hollows out the vagina rather than the uterus.",
-                "D": "Perforation of the hymenal membrane opens the vaginal lumen to the vestibule.",
+                "D": "Perforation of the hymenal membrane does not form the uterine cavity.",
                 "E": "Descent of the ovaries into the pelvis does not shape the uterine cavity."
               }
             },
@@ -8201,7 +8201,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe the formation of the uterus and vagina during embryonic development (Figures 16.29 and 16.30): a. Explain how the uterus forms a single cavity through the resorption of its internal septum. b. Explain how the upper and lower parts of the vagina develop from the paramesonephric ducts and sinovaginal bulbs and hollow out into a canal.",
               "batch": 1,
-              "stem": "Which structures grow out from the urogenital sinus and proliferate to form the solid vaginal plate?",
+              "stem": "Which structures proliferate to form the solid vaginal plate?",
               "choices": {
                 "A": "The sinus tubercle of the sinus wall",
                 "B": "The two sinovaginal bulbs",
@@ -8210,15 +8210,15 @@ window.QUIZ_DATA = {
                 "E": "The hymenal membrane at the vestibule"
               },
               "correct": "B",
-              "explanation": "Shortly after the caudal tip of the fused paramesonephric ducts contacts the urogenital sinus, the two sinovaginal bulbs arise from the pelvic sinus and proliferate to form the solid vaginal plate. The sinus tubercle of the sinus wall is the small swelling induced where the duct tip contacts the sinus, and it does not form the plate. The fused paramesonephric duct tips induce the sinus tubercle and contribute to the upper vagina, not the solid plate of sinus origin. The mesonephric duct remnants regress in the female. The hymenal membrane at the vestibule is the thin plate that later separates the canalized vagina from the sinus. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: the sinovaginal bulbs grow from the urogenital sinus and form the solid vaginal plate.",
-              "crossRef": "📎 SDL 10 → Obj 2 — embryological origins of the female internal genital tract",
+              "explanation": "The two sinovaginal bulbs proliferate to form the solid vaginal plate. The sinus tubercle of the sinus wall is the small swelling induced where the duct tip contacts the sinus, and it does not form the plate. The fused paramesonephric duct tips induce the sinus tubercle and contribute to the upper vagina, not the solid plate of sinus origin. The mesonephric duct remnants regress in the female. The hymenal membrane at the vestibule does not form the solid vaginal plate. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: the sinovaginal bulbs form the solid vaginal plate.",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "The sinus tubercle of the sinus wall is the small swelling induced where the duct tip contacts the sinus, and it does not form the plate.",
                 "C": "The fused paramesonephric duct tips induce the sinus tubercle and contribute to the upper vagina, not the solid plate of sinus origin.",
                 "D": "The mesonephric duct remnants regress in the female.",
-                "E": "The hymenal membrane at the vestibule is the thin plate that later separates the canalized vagina from the sinus."
+                "E": "The hymenal membrane at the vestibule does not form the solid vaginal plate."
               }
             },
             {
@@ -8235,15 +8235,15 @@ window.QUIZ_DATA = {
                 "E": "During the fifth month of gestation"
               },
               "correct": "E",
-              "explanation": "The solid vaginal outgrowth is completely canalized during the fifth month of gestation, forming the vaginal lumen. During the ninth gestational week the internal uterine septum has been resorbed, but the vaginal plate is still solid. During the twelfth gestational week the vaginal plate has not yet finished canalization. During the seventh month of gestation canalization has already been completed. At delivery at term the vagina has long been canalized, and the hymen usually opens around the perinatal period. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
+              "explanation": "The solid vaginal outgrowth is completely canalized during the fifth month of gestation, forming the vaginal lumen. During the ninth gestational week the vaginal plate is still solid. During the twelfth gestational week the vaginal plate has not yet finished canalization. During the seventh month of gestation canalization has already been completed. At delivery at term the vagina has long been canalized. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the solid vaginal plate hollows out into a canal by the fifth month.",
-              "crossRef": "📎 SDL 10 → Obj 2 — embryological origins of the female internal genital tract",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "During the ninth gestational week the internal uterine septum has been resorbed, but the vaginal plate is still solid.",
+                "A": "During the ninth gestational week the vaginal plate is still solid.",
                 "B": "During the twelfth gestational week the vaginal plate has not yet finished canalization.",
                 "C": "During the seventh month of gestation canalization has already been completed.",
-                "D": "At delivery at term the vagina has long been canalized, and the hymen usually opens around the perinatal period."
+                "D": "At delivery at term the vagina has long been canalized."
               }
             },
             {
@@ -8257,18 +8257,18 @@ window.QUIZ_DATA = {
                 "B": "Failure of müllerian duct fusion along the midline",
                 "C": "Failure of the internal uterine septum to resorb after fusion",
                 "D": "Failure of the vaginal plate to canalize into a lumen",
-                "E": "Failure of the sinovaginal bulbs to develop from the sinus"
+                "E": "Failure of the vaginal plate to form from the sinus"
               },
               "correct": "B",
-              "explanation": "Uterine didelphys results from failure of müllerian duct fusion along the midline, producing two separate uterine bodies and two cervices, often with a double vagina. Failure of one paramesonephric duct to develop on one side produces a unicornuate uterus. Failure of the internal uterine septum to resorb after fusion produces a septate uterus with an externally unified uterus. Failure of the vaginal plate to canalize into a lumen leaves a transverse vaginal septum. When the sinovaginal bulbs do not develop from the sinus, vaginal atresia results. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
+              "explanation": "Uterine didelphys results from failure of müllerian duct fusion along the midline, producing two separate uterine bodies and two cervices, often with a double vagina. Failure of one paramesonephric duct to develop on one side does not produce this anomaly. Failure of the internal uterine septum to resorb after fusion does not produce this anomaly. Failure of the vaginal plate to canalize into a lumen does not produce this anomaly. Failure of the vaginal plate to form from the sinus does not produce this anomaly. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
               "boardPrep": "Step 1: uterus didelphys is complete failure of fusion, with a double uterus, cervix, and vagina (First Aid 2025, p.640). COMLEX: two uterine bodies and two cervices mean the müllerian ducts did not fuse.",
-              "crossRef": "📎 SDL 10 → Obj 5 — clinical and obstetric complications of müllerian anomalies",
+              "crossRef": "📎 SDL 10 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Failure of one paramesonephric duct to develop on one side produces a unicornuate uterus.",
-                "C": "Failure of the internal uterine septum to resorb after fusion produces a septate uterus with an externally unified uterus.",
-                "D": "Failure of the vaginal plate to canalize into a lumen leaves a transverse vaginal septum.",
-                "E": "When the sinovaginal bulbs do not develop from the sinus, vaginal atresia results."
+                "A": "Failure of one paramesonephric duct to develop on one side does not produce this anomaly.",
+                "C": "Failure of the internal uterine septum to resorb after fusion does not produce this anomaly.",
+                "D": "Failure of the vaginal plate to canalize into a lumen does not produce this anomaly.",
+                "E": "Failure of the vaginal plate to form from the sinus does not produce this anomaly."
               }
             },
             {
@@ -8276,24 +8276,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Correlate abnormalities in reproductive tract development, fusion or canalization with congenital uterine and vaginal anomalies, including Müllerian agenesis, unicornuate uterus, uterine didelphys, bicornuate uterus, septate uterus, arcuate uterus, longitudinal and transverse vaginal septrums, cervical atresia, and vaginal atresia.",
               "batch": 1,
-              "stem": "A septate uterus, which is externally unified but divided internally by a longitudinal septum, results from which developmental failure?",
+              "stem": "Imaging shows a uterus with a smooth outer fundal contour and a longitudinal septum dividing the cavity, with one cervix. This septate uterus results from which developmental failure?",
               "choices": {
-                "A": "Partial failure of fusion of the cranial ducts with a cleft fundus",
+                "A": "Partial failure of fusion of the cranial ducts",
                 "B": "Failure of fusion of the ducts along their length with two cervices",
                 "C": "Persistent midline partition after the ducts join",
                 "D": "Partial atresia of one duct leaving a single uterine horn",
                 "E": "Failure of the paramesonephric ducts to form a uterus"
               },
               "correct": "C",
-              "explanation": "A septate uterus results from a persistent midline partition after the ducts join, so the uterus is externally unified but divided internally. Partial failure of fusion of the cranial ducts with a cleft fundus produces a bicornuate uterus with two horns. Failure of fusion of the ducts along their length with two cervices produces uterine didelphys. Partial atresia of one duct leaving a single uterine horn produces a unicornuate uterus. Failure of the paramesonephric ducts to form a uterus leads to müllerian agenesis. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: septate uterus is incomplete resorption of the septum and is treated with septoplasty (First Aid 2025, p.640). COMLEX: a septum left inside an otherwise unified uterus comes from failed septal resorption.",
-              "crossRef": "📎 SDL 10 → Obj 5 — clinical and obstetric complications of müllerian anomalies",
+              "explanation": "A septate uterus results from a persistent midline partition after the ducts join, so the uterus is externally unified but divided internally. Partial failure of fusion of the cranial ducts does not produce a septate uterus. Failure of fusion of the ducts along their length with two cervices does not produce a septate uterus. Partial atresia of one duct leaving a single uterine horn does not produce a septate uterus. Failure of the paramesonephric ducts to form a uterus does not produce a septate uterus. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: a septate uterus has a smooth outer fundal contour and one cervix.",
+              "crossRef": "📎 SDL 10 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Partial failure of fusion of the cranial ducts with a cleft fundus produces a bicornuate uterus with two horns.",
-                "B": "Failure of fusion of the ducts along their length with two cervices produces uterine didelphys.",
-                "D": "Partial atresia of one duct leaving a single uterine horn produces a unicornuate uterus.",
-                "E": "Failure of the paramesonephric ducts to form a uterus leads to müllerian agenesis."
+                "A": "Partial failure of fusion of the cranial ducts does not produce a septate uterus.",
+                "B": "Failure of fusion of the ducts along their length with two cervices does not produce a septate uterus.",
+                "D": "Partial atresia of one duct leaving a single uterine horn does not produce a septate uterus.",
+                "E": "Failure of the paramesonephric ducts to form a uterus does not produce a septate uterus."
               }
             },
             {
@@ -8307,18 +8307,18 @@ window.QUIZ_DATA = {
                 "B": "Partial failure of fusion of the cranial ducts",
                 "C": "Failure of canalization of the vaginal plate",
                 "D": "Atresia of one paramesonephric duct",
-                "E": "Failure of the sinovaginal bulbs to fuse"
+                "E": "Failure of the urogenital sinus to form the vaginal plate"
               },
               "correct": "D",
-              "explanation": "A unicornuate uterus results from atresia of one paramesonephric duct, leaving a single uterine horn on the developed side. Partial failure of resorption of the uterine septum produces an arcuate uterus with a slight fundal indentation, which the lecture notes classify as a resorption defect. Partial failure of fusion of the cranial ducts produces a bicornuate uterus. Failure of canalization of the vaginal plate causes a transverse vaginal septum. Failure of the sinovaginal bulbs to fuse causes a longitudinal septum in the vagina. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
+              "explanation": "A unicornuate uterus results from atresia of one paramesonephric duct, leaving a single uterine horn on the developed side. Partial failure of resorption of the uterine septum produces an arcuate uterus with a slight fundal indentation, which the lecture notes classify as a resorption defect. Partial failure of fusion of the cranial ducts does not produce a unicornuate uterus. Failure of canalization of the vaginal plate does not produce a unicornuate uterus. Failure of the urogenital sinus to form the vaginal plate does not produce a unicornuate uterus. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: a uterus with one horn forms when one müllerian duct develops incompletely.",
-              "crossRef": "📎 SDL 10 → Obj 5 — clinical and obstetric complications of müllerian anomalies",
+              "crossRef": "📎 SDL 10 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Partial failure of resorption of the uterine septum produces an arcuate uterus with a slight fundal indentation, which the lecture notes classify as a resorption defect.",
-                "B": "Partial failure of fusion of the cranial ducts produces a bicornuate uterus.",
-                "C": "Failure of canalization of the vaginal plate causes a transverse vaginal septum.",
-                "E": "Failure of the sinovaginal bulbs to fuse causes a longitudinal septum in the vagina."
+                "B": "Partial failure of fusion of the cranial ducts does not produce a unicornuate uterus.",
+                "C": "Failure of canalization of the vaginal plate does not produce a unicornuate uterus.",
+                "E": "Failure of the urogenital sinus to form the vaginal plate does not produce a unicornuate uterus."
               }
             },
             {
@@ -8335,13 +8335,13 @@ window.QUIZ_DATA = {
                 "E": "Longitudinal vaginal septum with a double vagina"
               },
               "correct": "A",
-              "explanation": "Müllerian agenesis with functioning ovaries is the leading cause of primary amenorrhea among females who have normal breast development, because the ovaries function normally while the uterus is absent. Septate uterus with a persistent septum allows menstruation and is linked to pregnancy loss. Bicornuate uterus with two uterine horns allows menstruation and is linked to pregnancy loss and preterm delivery. Arcuate uterus with a fundal indentation is a mild defect that does not prevent menstruation. Longitudinal vaginal septum with a double vagina does not obstruct menstrual flow in the usual case. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
-              "boardPrep": "Step 1: Müllerian agenesis causes primary amenorrhea with an absent uterus, normal external genitalia, and normal secondary sexual characteristics (First Aid 2025, p.639). COMLEX: a girl with breasts who has not menstruated and has no uterus has müllerian agenesis.",
-              "crossRef": "📎 SDL 10 → Obj 4 — developmental mechanisms of uterine and vaginal anomalies",
+              "explanation": "Müllerian agenesis with functioning ovaries is the leading cause of primary amenorrhea among females who have normal breast development, because the ovaries function normally while the uterus is absent. Septate uterus with a persistent septum allows menstruation. Bicornuate uterus with two uterine horns allows menstruation. Arcuate uterus with a fundal indentation is a mild defect that does not prevent menstruation. Longitudinal vaginal septum with a double vagina does not obstruct menstrual flow in the usual case. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: Müllerian agenesis causes primary amenorrhea with an absent uterus, normal external genitalia, and normal secondary sexual characteristics (First Aid 2025, p.639). COMLEX: a girl with breasts who has not menstruated and has no uterus most commonly has müllerian agenesis.",
+              "crossRef": "📎 SDL 10 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Septate uterus with a persistent septum allows menstruation and is linked to pregnancy loss.",
-                "C": "Bicornuate uterus with two uterine horns allows menstruation and is linked to pregnancy loss and preterm delivery.",
+                "B": "Septate uterus with a persistent septum allows menstruation.",
+                "C": "Bicornuate uterus with two uterine horns allows menstruation.",
                 "D": "Arcuate uterus with a fundal indentation is a mild defect that does not prevent menstruation.",
                 "E": "Longitudinal vaginal septum with a double vagina does not obstruct menstrual flow in the usual case."
               }
@@ -8351,24 +8351,24 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Correlate Müllerian agenesis, septate uterus, bicornuate uterus, uterine didelphys, unicornuate uterus, and transverse vaginal septum with their key clinical and obstetric complications—including primary amenorrhea, recurrent pregnancy loss, preterm delivery, and associated renal malformations. (See supplemental document).",
               "batch": 1,
-              "stem": "Which uterine anomaly classically causes recurrent pregnancy loss because the persistent septum restricts the space available for the pregnancy?",
+              "stem": "Which uterine anomaly classically causes recurrent pregnancy loss?",
               "choices": {
-                "A": "Arcuate uterus with a shallow fundal notch at the midline",
-                "B": "Transverse vaginal septum blocking menstrual outflow from the uterus",
-                "C": "Cervical atresia with an obliterated canal below the uterus",
-                "D": "Vaginal atresia with a missing lower vagina and a small pouch",
-                "E": "Septate uterus from failed septal resorption"
+                "A": "Arcuate uterus",
+                "B": "Transverse vaginal septum",
+                "C": "Cervical atresia",
+                "D": "Vaginal atresia",
+                "E": "Septate uterus"
               },
               "correct": "E",
-              "explanation": "A septate uterus from failed septal resorption is the classic cause of recurrent pregnancy loss, since the persistent longitudinal septum restricts the intrauterine space. Arcuate uterus with a shallow fundal notch at the midline is the mildest defect and is not the classic cause of recurrent loss. Transverse vaginal septum blocking menstrual outflow from the uterus presents with obstructed menstruation rather than pregnancy loss. Cervical atresia with an obliterated canal below the uterus separates the uterine cavity from the vagina and obstructs outflow. Vaginal atresia with a missing lower vagina and a small pouch obstructs the vaginal canal. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
+              "explanation": "A septate uterus is the classic cause of recurrent pregnancy loss, since the persistent longitudinal septum restricts the intrauterine space. Arcuate uterus is the mildest defect and is not the classic cause of recurrent loss. Transverse vaginal septum is not the classic cause of recurrent pregnancy loss. Cervical atresia separates the uterine cavity from the vagina and obstructs outflow. Vaginal atresia obstructs the vaginal canal. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
               "boardPrep": "Step 1: uterine anomalies increase infertility and the risk of spontaneous abortion and prematurity (First Aid 2025, p.640). COMLEX: a persistent uterine septum limits space for a pregnancy and is linked to repeated miscarriage.",
-              "crossRef": "📎 SDL 10 → Obj 4 — developmental mechanisms of uterine and vaginal anomalies",
+              "crossRef": "📎 SDL 10 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Arcuate uterus with a shallow fundal notch at the midline is the mildest defect and is not the classic cause of recurrent loss.",
-                "B": "Transverse vaginal septum blocking menstrual outflow from the uterus presents with obstructed menstruation rather than pregnancy loss.",
-                "C": "Cervical atresia with an obliterated canal below the uterus separates the uterine cavity from the vagina and obstructs outflow.",
-                "D": "Vaginal atresia with a missing lower vagina and a small pouch obstructs the vaginal canal."
+                "A": "Arcuate uterus is the mildest defect and is not the classic cause of recurrent loss.",
+                "B": "Transverse vaginal septum is not the classic cause of recurrent pregnancy loss.",
+                "C": "Cervical atresia separates the uterine cavity from the vagina and obstructs outflow.",
+                "D": "Vaginal atresia obstructs the vaginal canal."
               }
             },
             {
@@ -8387,7 +8387,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "A transverse vaginal septum from failed canalization blocks menstrual outflow, so blood backs up and causes primary amenorrhea with cyclic pelvic pain, hematocolpos, and hematometra. Septate uterus with a divided cavity and one cervix does not block outflow from the uterus to the vagina. Bicornuate uterus with two horns joining at one cervix does not obstruct menstrual flow. Unicornuate uterus with one horn and a normal cervix does not obstruct menstrual flow. Arcuate uterus with a fundal indentation at the midline does not obstruct menstrual flow. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: a transverse vaginal septum traps menstrual blood, causing cyclic pain and primary amenorrhea.",
-              "crossRef": "📎 SDL 10 → Obj 4 — developmental mechanisms of uterine and vaginal anomalies",
+              "crossRef": "📎 SDL 10 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Septate uterus with a divided cavity and one cervix does not block outflow from the uterus to the vagina.",
@@ -8410,14 +8410,14 @@ window.QUIZ_DATA = {
                 "E": "Testosterone produced by the Leydig cells"
               },
               "correct": "E",
-              "explanation": "Testosterone produced by the Leydig cells acts directly on the mesonephric ducts and stimulates them to differentiate into the male internal ducts. Müllerian-inhibiting substance from Sertoli cells causes regression of the paramesonephric ducts rather than growth of the mesonephric ducts. Dihydrotestosterone formed in genital skin masculinizes the penis, scrotum, and prostate. Estrogen supplied by the mother and placenta supports female duct development. Progesterone from the corpus luteum maintains the endometrium. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
+              "explanation": "Testosterone produced by the Leydig cells is directly responsible for differentiation of the mesonephric ducts. Müllerian-inhibiting substance from Sertoli cells does not act directly on the mesonephric ducts. Dihydrotestosterone formed in genital skin does not act directly on the mesonephric ducts. Estrogen supplied by the mother and placenta does not act directly on the mesonephric ducts. Progesterone from the corpus luteum maintains the endometrium. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
               "boardPrep": "Step 1: androgens made by the interstitial cells of the fetal testis keep the wolffian ducts and let them form the epididymis, vas deferens, and seminal vesicles (First Aid 2025, p.639). COMLEX: in a male fetus, the Leydig cell androgen, not DHT, maintains the internal male ducts.",
-              "crossRef": "📖 SDL 9 Obj 1 — roles of AMH, testosterone, DHT, and estrogen in sexual differentiation",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Müllerian-inhibiting substance from Sertoli cells causes regression of the paramesonephric ducts rather than growth of the mesonephric ducts.",
-                "B": "Dihydrotestosterone formed in genital skin masculinizes the penis, scrotum, and prostate.",
-                "C": "Estrogen supplied by the mother and placenta supports female duct development.",
+                "A": "Müllerian-inhibiting substance from Sertoli cells does not act directly on the mesonephric ducts.",
+                "B": "Dihydrotestosterone formed in genital skin does not act directly on the mesonephric ducts.",
+                "C": "Estrogen supplied by the mother and placenta does not act directly on the mesonephric ducts.",
                 "D": "Progesterone from the corpus luteum maintains the endometrium."
               }
             },
@@ -8426,24 +8426,24 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Describe the specific hormones required and those that must be absent, including Anti-Müllerian Hormone (AMH/MIS), testosterone, and estrogen, for normal male and female pelvic organ development (Fig 16.25).",
               "batch": 2,
-              "stem": "A 30-year-old woman at 12 weeks of gestation has a female fetus confirmed by cell-free DNA testing. The fetal ovaries have formed, and neither antimüllerian hormone nor testosterone is being produced. The paramesonephric ducts are persisting and fusing, and the mesonephric ducts are regressing. The external genitalia are differentiating along female lines and will grow to normal size before birth. Which hormonal influence stimulates growth of the clitoris, labia, and lower vagina to normal size?",
+              "stem": "A 36-year-old woman at 15 weeks of gestation has a female fetus confirmed by cell-free DNA testing. The fetal ovaries have formed, and the mesonephric ducts are regressing as the paramesonephric ducts persist and fuse. A teaching session reviews the small nonfunctional remnants that the regressing ducts can leave behind. Which set of remnants can remain after the mesonephric ducts regress in a female fetus?",
               "choices": {
-                "A": "Testosterone secreted by the fetal ovaries",
-                "B": "Antimüllerian hormone from ovarian follicles",
-                "C": "Estrogen from the mother and the placenta",
-                "D": "Dihydrotestosterone produced in genital skin",
-                "E": "Prolactin from the fetal anterior pituitary"
+                "A": "The appendix testis, a vestige beside the upper pole of the gonad",
+                "B": "The broad ligament, a fold formed from transverse peritoneum",
+                "C": "The epoophoron, paroophoron, and Gartner duct cysts",
+                "D": "The hymen",
+                "E": "The sinus tubercle, a swelling on the posterior sinus wall"
               },
               "correct": "C",
-              "explanation": "Even though early female external genital patterning does not strictly depend on gonadal hormones, estrogen from the mother and the placenta stimulates growth of the clitoris, the labia majora and minora, and the lower vagina to normal size. Testosterone secreted by the fetal ovaries does not occur, because the fetal ovary secretes neither testosterone nor antimüllerian hormone. Antimüllerian hormone from ovarian follicles does not occur and would suppress the paramesonephric ducts. Dihydrotestosterone produced in genital skin masculinizes external genitalia rather than promoting female growth. Prolactin from the fetal anterior pituitary supports later breast development and does not drive growth of the external genitalia. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: maternal and placental estrogens enlarge the clitoris, labia, and lower vagina to normal size in the female fetus.",
-              "crossRef": "📖 SDL 9 Obj 1 — roles of AMH, testosterone, DHT, and estrogen in sexual differentiation",
+              "explanation": "Because testosterone is absent in the female fetus, the mesonephric ducts are not stimulated and regress, leaving only nonfunctional remnants such as the epoophoron, paroophoron, and Gartner duct cysts. The appendix testis, a vestige beside the upper pole of the gonad, is the vestige left when the paramesonephric ducts regress in a male fetus. The broad ligament, a fold formed from transverse peritoneum, is not a remnant of the mesonephric ducts. The hymen is not a remnant of the mesonephric ducts. The sinus tubercle, a swelling on the posterior sinus wall, is the swelling induced where the fused duct tip contacts the sinus. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: in a female fetus the mesonephric ducts regress and leave only small remnants such as the epoophoron and Gartner duct cysts.",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Testosterone secreted by the fetal ovaries does not occur, because the fetal ovary secretes neither testosterone nor antimüllerian hormone.",
-                "B": "Antimüllerian hormone from ovarian follicles does not occur and would suppress the paramesonephric ducts.",
-                "D": "Dihydrotestosterone produced in genital skin masculinizes external genitalia rather than promoting female growth.",
-                "E": "Prolactin from the fetal anterior pituitary supports later breast development and does not drive growth of the external genitalia."
+                "A": "The appendix testis, a vestige beside the upper pole of the gonad, is the vestige left when the paramesonephric ducts regress in a male fetus.",
+                "B": "The broad ligament, a fold formed from transverse peritoneum, is not a remnant of the mesonephric ducts.",
+                "D": "The hymen is not a remnant of the mesonephric ducts.",
+                "E": "The sinus tubercle, a swelling on the posterior sinus wall, is the swelling induced where the fused duct tip contacts the sinus."
               }
             },
             {
@@ -8451,7 +8451,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Describe the specific hormones required and those that must be absent, including Anti-Müllerian Hormone (AMH/MIS), testosterone, and estrogen, for normal male and female pelvic organ development (Fig 16.25).",
               "batch": 2,
-              "stem": "A 24-year-old woman at 14 weeks of gestation is carrying a male fetus. The fetal testes are producing testosterone, and the mesonephric ducts have begun to form the epididymis. The external genitalia are enlarging and fusing along the midline. A clinician explains that a more potent androgen is formed from testosterone inside the genital tissues. Which structure depends on that conversion for its masculinization?",
+              "stem": "A 24-year-old woman at 14 weeks of gestation is carrying a male fetus. The external genitalia are enlarging and fusing along the midline. A clinician explains that a more potent androgen is formed from testosterone inside the genital tissues. Which structure depends on that conversion for its masculinization?",
               "choices": {
                 "A": "Epididymis, vas deferens, and seminal vesicles",
                 "B": "Paramesonephric ducts undergoing regression",
@@ -8460,13 +8460,13 @@ window.QUIZ_DATA = {
                 "E": "Uterine tubes arising from ductal segments"
               },
               "correct": "D",
-              "explanation": "Dihydrotestosterone is formed from testosterone in target tissues and is required for the penis, scrotum, and prostate gland. Epididymis, vas deferens, and seminal vesicles respond to testosterone itself rather than to dihydrotestosterone. Paramesonephric ducts undergoing regression do so under the influence of antimüllerian hormone. Ovaries arising from the gonadal ridges do not form in a fetus with testes. Uterine tubes arising from ductal segments are female structures that do not develop in this male fetus. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
+              "explanation": "Dihydrotestosterone is formed from testosterone in target tissues and is required for the penis, scrotum, and prostate gland. Epididymis, vas deferens, and seminal vesicles do not depend on that conversion for their development. Paramesonephric ducts undergoing regression are ducts that regress rather than a structure that is masculinized. Ovaries arising from the gonadal ridges do not form in a fetus with testes. Uterine tubes arising from ductal segments are female structures that do not develop in this male fetus. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 1).",
               "boardPrep": "Step 1: testosterone is converted by 5α-reductase to DHT, which develops the penis, scrotum, and prostate (First Aid 2025, p.640). COMLEX: the external male genitalia depend on DHT.",
-              "crossRef": "📖 SDL 9 Obj 1 — roles of AMH, testosterone, DHT, and estrogen in sexual differentiation",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "Epididymis, vas deferens, and seminal vesicles respond to testosterone itself rather than to dihydrotestosterone.",
-                "B": "Paramesonephric ducts undergoing regression do so under the influence of antimüllerian hormone.",
+                "A": "Epididymis, vas deferens, and seminal vesicles do not depend on that conversion for their development.",
+                "B": "Paramesonephric ducts undergoing regression are ducts that regress rather than a structure that is masculinized.",
                 "C": "Ovaries arising from the gonadal ridges do not form in a fetus with testes.",
                 "E": "Uterine tubes arising from ductal segments are female structures that do not develop in this male fetus."
               }
@@ -8476,24 +8476,24 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify the distinct embryological origins that form the female internal genital tract, including the paramesonephric duct contribution to the fallopian tubes, uterus, cervix, and upper vagina, and the urogenital sinus contribution to the lower vagina.",
               "batch": 2,
-              "stem": "A 33-year-old woman undergoes a pelvic MRI for pelvic pain, and the uterus and cervix are normal. The report describes the uterine tubes, whose lateral ends open into the peritoneal cavity beside the ovaries. She asks which embryonic ducts formed these tubes. Her ovaries and external genitalia are normal. Which embryologic origin accounts for the uterine tubes?",
+              "stem": "A 22-year-old woman at 7 weeks of gestation asks when the ducts that will form her fetus's uterus and tubes first appear. A review of early development notes that these ducts arise as longitudinal invaginations of the coelomic epithelium on the anterolateral urogenital ridge. Around which week of development do the paramesonephric ducts appear?",
               "choices": {
-                "A": "Cranial müllerian duct segments that remain separate",
-                "B": "Caudal müllerian duct segments that fuse in the midline",
-                "C": "Sinovaginal bulbs arising in the urogenital sinus",
-                "D": "Mesonephric ducts that persist in the female fetus",
-                "E": "Surface epithelium covering the gonadal ridges"
+                "A": "Around the sixth week of development",
+                "B": "Around the third week of development",
+                "C": "Around the fourth week of development",
+                "D": "Around the tenth week of development",
+                "E": "Around the twelfth week of development"
               },
               "correct": "A",
-              "explanation": "The uterine tubes arise from the cranial müllerian duct segments that remain separate, and their open ends face the peritoneal cavity. Caudal müllerian duct segments that fuse in the midline form the uterus, cervix, and upper vagina. Sinovaginal bulbs arising in the urogenital sinus form the lower vagina and vestibule. Mesonephric ducts that persist in the female fetus do not form the tubes and instead leave small remnants. Surface epithelium covering the gonadal ridges contributes to the ovary rather than to the uterine tubes. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: the uterine tubes come from the cranial parts of the müllerian ducts that stay separate.",
-              "crossRef": "📖 SDL 9 Obj 3 — indifferent stage structures and genital homologues",
+              "explanation": "The paramesonephric ducts appear around the sixth week of development as longitudinal invaginations of the coelomic epithelium on the anterolateral urogenital ridge. Around the third week of development is earlier than the appearance of these ducts. Around the fourth week of development is still before these ducts appear. Around the tenth week of development is after these ducts have appeared and fused. Around the twelfth week of development is well after these ducts have appeared. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: the müllerian ducts appear around the sixth week as invaginations of the coelomic epithelium on the urogenital ridge.",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "B": "Caudal müllerian duct segments that fuse in the midline form the uterus, cervix, and upper vagina.",
-                "C": "Sinovaginal bulbs arising in the urogenital sinus form the lower vagina and vestibule.",
-                "D": "Mesonephric ducts that persist in the female fetus do not form the tubes and instead leave small remnants.",
-                "E": "Surface epithelium covering the gonadal ridges contributes to the ovary rather than to the uterine tubes."
+                "B": "Around the third week of development is earlier than the appearance of these ducts.",
+                "C": "Around the fourth week of development is still before these ducts appear.",
+                "D": "Around the tenth week of development is after these ducts have appeared and fused.",
+                "E": "Around the twelfth week of development is well after these ducts have appeared."
               }
             },
             {
@@ -8501,24 +8501,24 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify the distinct embryological origins that form the female internal genital tract, including the paramesonephric duct contribution to the fallopian tubes, uterus, cervix, and upper vagina, and the urogenital sinus contribution to the lower vagina.",
               "batch": 2,
-              "stem": "A 19-year-old woman is evaluated for pelvic pain, and imaging shows a normal uterus, cervix, and upper vagina with visible vaginal fornices around the cervix. The lower vagina and vestibule are also normal. She asks about the embryonic origin of the cervix and the upper vagina. Which origin accounts for the cervix and upper vagina?",
+              "stem": "A 25-year-old woman at 8 weeks of gestation reviews early pelvic development with her clinician. The paramesonephric ducts have appeared on the anterolateral urogenital ridge and are growing toward the pelvis. In which directions do the paramesonephric ducts grow before they fuse in the midline?",
               "choices": {
-                "A": "Cranial part of the paramesonephric ducts that stays separate",
-                "B": "Fused caudal part of the paramesonephric ducts",
-                "C": "Sinovaginal bulbs of the urogenital sinus",
-                "D": "Mesonephric ducts that persist in the female",
-                "E": "Genital folds of the external genitalia"
+                "A": "Cranially toward the diaphragm and then laterally",
+                "B": "Caudally into the pelvis and then medially",
+                "C": "Laterally toward the body wall and then cranially",
+                "D": "Caudally into the pelvis and then laterally",
+                "E": "Ventrally toward the anterior abdominal wall"
               },
               "correct": "B",
-              "explanation": "The fused caudal part of the paramesonephric ducts forms the uterine body, the cervix, and the upper vagina with its fornices. Cranial part of the paramesonephric ducts that stays separate forms the fallopian tubes. Sinovaginal bulbs of the urogenital sinus form the lower portion of the vagina. Mesonephric ducts that persist in the female do not form the cervix and instead regress. Genital folds of the external genitalia form the labia minora. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: the proximal vagina is paramesonephric, whereas the distal vagina is derived from the urogenital sinus (First Aid 2025, p.639). COMLEX: the cervix and upper vagina share a müllerian origin.",
-              "crossRef": "📖 SDL 9 Obj 3 — indifferent stage structures and genital homologues",
+              "explanation": "The paramesonephric ducts grow caudally into the pelvis and swing medially to fuse in the midline. Cranially toward the diaphragm and then laterally is the opposite of the caudal and medial course of these ducts. Laterally toward the body wall and then cranially does not match the course of these ducts toward the midline. Caudally into the pelvis and then laterally does not match the medial swing that brings these ducts together. Ventrally toward the anterior abdominal wall does not describe the course of these ducts. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: the müllerian ducts descend into the pelvis and turn toward the midline, where they join.",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "A": "Cranial part of the paramesonephric ducts that stays separate forms the fallopian tubes.",
-                "C": "Sinovaginal bulbs of the urogenital sinus form the lower portion of the vagina.",
-                "D": "Mesonephric ducts that persist in the female do not form the cervix and instead regress.",
-                "E": "Genital folds of the external genitalia form the labia minora."
+                "A": "Cranially toward the diaphragm and then laterally is the opposite of the caudal and medial course of these ducts.",
+                "C": "Laterally toward the body wall and then cranially does not match the course of these ducts toward the midline.",
+                "D": "Caudally into the pelvis and then laterally does not match the medial swing that brings these ducts together.",
+                "E": "Ventrally toward the anterior abdominal wall does not describe the course of these ducts."
               }
             },
             {
@@ -8526,24 +8526,24 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Identify the distinct embryological origins that form the female internal genital tract, including the paramesonephric duct contribution to the fallopian tubes, uterus, cervix, and upper vagina, and the urogenital sinus contribution to the lower vagina.",
               "batch": 2,
-              "stem": "A 4-day-old girl is examined after birth, and the external genitalia and vaginal opening are normal. A teaching discussion reviews how the lower vagina develops from outgrowths of the urogenital sinus. The upper vagina is described separately. Her mother asks which embryonic source forms the lower vagina. Which source is correct?",
+              "stem": "A 32-year-old woman at 18 weeks of gestation asks about the paired solid outgrowths in her fetus. These outgrowths form the lower portion of the vagina. Which other structure do the sinovaginal bulbs form?",
               "choices": {
-                "A": "Cranial segments of the paramesonephric ducts",
-                "B": "Caudal segments of the fused paramesonephric ducts",
-                "C": "Mesonephric ducts that regress in the female fetus",
-                "D": "Genital tubercle that forms the clitoris",
-                "E": "Paired solid buds beside the tubercle"
+                "A": "The labia minora of the external genitalia",
+                "B": "The clitoris and its glans",
+                "C": "The vaginal fornices around the cervix",
+                "D": "The paraurethral glands beside the urethra",
+                "E": "The vestibule of the external genitalia"
               },
               "correct": "E",
-              "explanation": "The lower portion of the vagina develops from paired solid buds beside the tubercle, the sinovaginal bulbs, which also form the vestibule. Cranial segments of the paramesonephric ducts form the fallopian tubes. Caudal segments of the fused paramesonephric ducts form the uterus, cervix, and upper vagina. Mesonephric ducts that regress in the female fetus leave remnants and do not form the vagina. Genital tubercle that forms the clitoris is an external genital primordium. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: the lower vagina is formed by sinovaginal bulbs that arise from the urogenital sinus.",
-              "crossRef": "📖 SDL 9 Obj 3 — indifferent stage structures and genital homologues",
+              "explanation": "The sinovaginal bulbs form the lower portion of the vagina as well as the vestibule of the external genitalia. The labia minora of the external genitalia develop from the urogenital folds. The clitoris and its glans develop from the genital tubercle. The vaginal fornices around the cervix form by vacuolization of paramesonephric tissue. The paraurethral glands beside the urethra are not formed by the sinovaginal bulbs. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: the sinovaginal bulbs form the lower vagina and also the vestibule.",
+              "crossRef": "📎 SDL 9 → Obj 3",
               "isHighYield": false,
               "whyNot": {
-                "A": "Cranial segments of the paramesonephric ducts form the fallopian tubes.",
-                "B": "Caudal segments of the fused paramesonephric ducts form the uterus, cervix, and upper vagina.",
-                "C": "Mesonephric ducts that regress in the female fetus leave remnants and do not form the vagina.",
-                "D": "Genital tubercle that forms the clitoris is an external genital primordium."
+                "A": "The labia minora of the external genitalia develop from the urogenital folds.",
+                "B": "The clitoris and its glans develop from the genital tubercle.",
+                "C": "The vaginal fornices around the cervix form by vacuolization of paramesonephric tissue.",
+                "D": "The paraurethral glands beside the urethra are not formed by the sinovaginal bulbs."
               }
             },
             {
@@ -8555,19 +8555,19 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Around the fourth week after fertilization",
                 "B": "Around the ninth week of pregnancy",
-                "C": "Around the sixth week after fertilization",
+                "C": "Around the fifth week after fertilization",
                 "D": "Around the fifth month of pregnancy",
                 "E": "Around the time of delivery at term"
               },
               "correct": "B",
-              "explanation": "The partition disappears around the ninth week of pregnancy, when the internal septum between the fused ducts is resorbed and the two channels become one uterine lumen. Around the fourth week after fertilization the paramesonephric ducts have not yet formed the uterine canal. Around the sixth week after fertilization the ducts are appearing and have not yet fused and lost the septum. Around the fifth month of pregnancy the uterine septum has already disappeared, and vaginal canalization is being completed. Around the time of delivery at term the single uterine cavity has been present since early fetal life. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
+              "explanation": "The partition disappears around the ninth week of pregnancy. Around the fourth week after fertilization the paramesonephric ducts have not yet formed the uterine canal. Around the fifth week after fertilization the ducts have not yet fused and lost the septum. Around the fifth month of pregnancy the uterine septum has already disappeared. Around the time of delivery at term the single uterine cavity has been present since early fetal life. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the septum inside the fused müllerian ducts is gone by about 9 weeks, leaving one uterine cavity.",
-              "crossRef": "📖 SDL 10 Obj 2 — paramesonephric and urogenital sinus origins of the female tract",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
                 "A": "Around the fourth week after fertilization the paramesonephric ducts have not yet formed the uterine canal.",
-                "C": "Around the sixth week after fertilization the ducts are appearing and have not yet fused and lost the septum.",
-                "D": "Around the fifth month of pregnancy the uterine septum has already disappeared, and vaginal canalization is being completed.",
+                "C": "Around the fifth week after fertilization the ducts have not yet fused and lost the septum.",
+                "D": "Around the fifth month of pregnancy the uterine septum has already disappeared.",
                 "E": "Around the time of delivery at term the single uterine cavity has been present since early fetal life."
               }
             },
@@ -8576,24 +8576,24 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe the formation of the uterus and vagina during embryonic development (Figures 16.29 and 16.30): a. Explain how the uterus forms a single cavity through the resorption of its internal septum. b. Explain how the upper and lower parts of the vagina develop from the paramesonephric ducts and sinovaginal bulbs and hollow out into a canal.",
               "batch": 2,
-              "stem": "A 35-year-old woman at 16 weeks of gestation asks how the vagina forms. The vaginal plate has formed from the sinovaginal bulbs and is beginning to hollow out. After canalization, the new vaginal lumen remains separated from the vestibule by a thin tissue plate. This plate usually develops a small opening around birth. Which structure is this thin plate?",
+              "stem": "A 35-year-old woman at 16 weeks of gestation asks how the vagina forms. The vaginal plate is beginning to hollow out. After canalization, the new vaginal lumen remains separated from the vestibule by a thin tissue plate. This plate usually develops a small opening around birth. Which structure is this thin plate?",
               "choices": {
                 "A": "Hymen, formed from sinus epithelium and vaginal cells",
                 "B": "Uterine septum, formed between the fused müllerian ducts",
-                "C": "Sinovaginal bulb, formed from the urogenital sinus",
+                "C": "Sinovaginal bulb",
                 "D": "Vaginal fornix, formed around the cervix",
                 "E": "Broad ligament, formed from a peritoneal fold"
               },
               "correct": "A",
-              "explanation": "The thin plate is the hymen, formed from sinus epithelium and vaginal cells, which separates the canalized vagina from the urogenital sinus and usually opens around the perinatal period. Uterine septum, formed between the fused müllerian ducts, is resorbed by 9 weeks to create a single uterine cavity. Sinovaginal bulb, formed from the urogenital sinus, is an outgrowth that forms the vaginal plate rather than the plate at the outlet. Vaginal fornix, formed around the cervix, is part of the upper vagina. Broad ligament, formed from a peritoneal fold, is created when the ducts fuse and does not close the vaginal outlet. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
+              "explanation": "The thin plate is the hymen, formed from sinus epithelium and vaginal cells, which separates the canalized vagina from the urogenital sinus and usually opens around the perinatal period. Uterine septum, formed between the fused müllerian ducts, lies inside the uterus rather than at the vaginal outlet. Sinovaginal bulb is not the thin plate at the vaginal outlet. Vaginal fornix, formed around the cervix, is part of the upper vagina. Broad ligament, formed from a peritoneal fold, does not close the vaginal outlet. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: the hymen is the thin plate that separates the canalized vagina from the vestibule.",
-              "crossRef": "📖 SDL 10 Obj 2 — paramesonephric and urogenital sinus origins of the female tract",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "B": "Uterine septum, formed between the fused müllerian ducts, is resorbed by 9 weeks to create a single uterine cavity.",
-                "C": "Sinovaginal bulb, formed from the urogenital sinus, is an outgrowth that forms the vaginal plate rather than the plate at the outlet.",
+                "B": "Uterine septum, formed between the fused müllerian ducts, lies inside the uterus rather than at the vaginal outlet.",
+                "C": "Sinovaginal bulb is not the thin plate at the vaginal outlet.",
                 "D": "Vaginal fornix, formed around the cervix, is part of the upper vagina.",
-                "E": "Broad ligament, formed from a peritoneal fold, is created when the ducts fuse and does not close the vaginal outlet."
+                "E": "Broad ligament, formed from a peritoneal fold, does not close the vaginal outlet."
               }
             },
             {
@@ -8601,24 +8601,24 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe the formation of the uterus and vagina during embryonic development (Figures 16.29 and 16.30): a. Explain how the uterus forms a single cavity through the resorption of its internal septum. b. Explain how the upper and lower parts of the vagina develop from the paramesonephric ducts and sinovaginal bulbs and hollow out into a canal.",
               "batch": 2,
-              "stem": "A 2-day-old girl has a small opening in the hymen, and a small amount of mucus drains from the vagina. The vaginal canal above the hymen is patent. The uterus has a single cavity. A teaching model divides the vagina into an upper part with fornices around the cervix and a lower part near the vestibule. Which portion of the vagina is formed by canalization of tissue derived from the sinovaginal bulbs?",
+              "stem": "A 2-day-old girl has a small opening in the hymen, and a small amount of mucus drains from the vagina. The vaginal canal above the hymen is patent. The uterus has a single cavity. A review of development notes that the left and right paramesonephric ducts fused to form the uterine canal. Which structure forms from the transverse peritoneal fold created at the same time as this fusion?",
               "choices": {
-                "A": "The upper part of the vaginal canal with the fornices",
-                "B": "The cervix surrounding the external os",
-                "C": "The uterine body above the cervix",
-                "D": "The distal part of the vaginal canal",
-                "E": "The fallopian tubes opening into the pelvis"
+                "A": "The round ligament of the uterus",
+                "B": "The suspensory ligament of the ovary",
+                "C": "The ovarian ligament",
+                "D": "The broad ligament of the uterus",
+                "E": "The cardinal ligament of the cervix"
               },
               "correct": "D",
-              "explanation": "The distal part of the vaginal canal, the lower vagina, is formed by canalization of the sinovaginal bulbs, which arise from the urogenital sinus. The upper part of the vaginal canal with the fornices is formed by canalization of paramesonephric tissue. The cervix surrounding the external os develops from the fused caudal paramesonephric ducts. The uterine body above the cervix also develops from the fused caudal paramesonephric ducts. The fallopian tubes opening into the pelvis develop from the cranial paramesonephric ducts that remain separate. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: the distal vagina comes from the urogenital sinus, while the proximal vagina comes from the paramesonephric duct (First Aid 2025, p.639). COMLEX: sinovaginal bulb tissue forms the lower part of the vagina.",
-              "crossRef": "📖 SDL 10 Obj 2 — paramesonephric and urogenital sinus origins of the female tract",
+              "explanation": "As the left and right paramesonephric ducts meet in the midline and fuse to form the uterine canal, they simultaneously create a transverse peritoneal fold that becomes the broad ligament of the uterus. The round ligament of the uterus is not the structure formed from this peritoneal fold. The suspensory ligament of the ovary is not the structure formed from this peritoneal fold. The ovarian ligament is not the structure formed from this peritoneal fold. The cardinal ligament of the cervix is not the structure formed from this peritoneal fold. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: when the müllerian ducts fuse, the peritoneal fold they create becomes the broad ligament.",
+              "crossRef": "📎 SDL 10 → Obj 2",
               "isHighYield": false,
               "whyNot": {
-                "A": "The upper part of the vaginal canal with the fornices is formed by canalization of paramesonephric tissue.",
-                "B": "The cervix surrounding the external os develops from the fused caudal paramesonephric ducts.",
-                "C": "The uterine body above the cervix also develops from the fused caudal paramesonephric ducts.",
-                "E": "The fallopian tubes opening into the pelvis develop from the cranial paramesonephric ducts that remain separate."
+                "A": "The round ligament of the uterus is not the structure formed from this peritoneal fold.",
+                "B": "The suspensory ligament of the ovary is not the structure formed from this peritoneal fold.",
+                "C": "The ovarian ligament is not the structure formed from this peritoneal fold.",
+                "E": "The cardinal ligament of the cervix is not the structure formed from this peritoneal fold."
               }
             },
             {
@@ -8626,49 +8626,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Correlate abnormalities in reproductive tract development, fusion or canalization with congenital uterine and vaginal anomalies, including Müllerian agenesis, unicornuate uterus, uterine didelphys, bicornuate uterus, septate uterus, arcuate uterus, longitudinal and transverse vaginal septrums, cervical atresia, and vaginal atresia.",
               "batch": 2,
-              "stem": "A 26-year-old woman is evaluated for infertility. Hysterosalpingography shows two separate uterine cavities, each ending in its own cervix. Speculum examination shows a longitudinal vaginal septum dividing the vagina into two canals. The external contour shows two separate uterine bodies. She has regular menses. Which anomaly is present?",
+              "stem": "A 29-year-old woman is evaluated for dyspareunia and difficulty inserting tampons. Speculum examination shows a septum running lengthwise that divides the vaginal canal into two passages. Imaging shows a single uterus and cervix. Which developmental failure produces a longitudinal vaginal septum?",
               "choices": {
-                "A": "Septate uterus with a smooth outer fundal contour",
-                "B": "Bicornuate uterus with two horns and one cervix",
-                "C": "Unicornuate uterus with a single uterine horn",
-                "D": "Arcuate uterus with a shallow fundal indentation",
-                "E": "Uterus didelphys with duplicated cervices"
+                "A": "Failure of canalization of the vaginal plate",
+                "B": "Failure of the sinovaginal bulbs to develop",
+                "C": "Incomplete disappearance of the partition inside the uterus",
+                "D": "Failure of both ducts to form a cervix",
+                "E": "Failure of the sinovaginal bulbs to fuse"
               },
               "correct": "E",
-              "explanation": "Two separate uterine cavities with two cervices and a double vagina indicate uterus didelphys with duplicated cervices, caused by failure of fusion of the paramesonephric ducts. Septate uterus with a smooth outer fundal contour is divided internally but has one cervix. Bicornuate uterus with two horns and one cervix has horns that join inferiorly. Unicornuate uterus with a single uterine horn follows incomplete development of one duct. Arcuate uterus with a shallow fundal indentation is the mildest septal defect in the lecture notes. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: uterus didelphys is a double uterus, cervix, and vagina from complete failure of fusion (First Aid 2025, p.640). COMLEX: duplicated uterine bodies with two cervices and a divided vagina are uterus didelphys.",
-              "crossRef": "📖 SDL 10 Obj 5 — complications of müllerian and vaginal anomalies",
+              "explanation": "A longitudinal vaginal septum results from failure of the sinovaginal bulbs to fuse, often alongside failed paramesonephric fusion, and produces a duplicated vaginal canal separated lengthwise. Failure of canalization of the vaginal plate does not produce a longitudinal vaginal septum. Failure of the sinovaginal bulbs to develop produces vaginal atresia. Incomplete disappearance of the partition inside the uterus does not produce a longitudinal vaginal septum. Failure of both ducts to form a cervix produces cervical atresia. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: a longitudinal vaginal septum divides the vaginal canal lengthwise while the uterus and cervix remain single.",
+              "crossRef": "📎 SDL 10 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Septate uterus with a smooth outer fundal contour is divided internally but has one cervix.",
-                "B": "Bicornuate uterus with two horns and one cervix has horns that join inferiorly.",
-                "C": "Unicornuate uterus with a single uterine horn follows incomplete development of one duct.",
-                "D": "Arcuate uterus with a shallow fundal indentation is the mildest septal defect in the lecture notes."
-              }
-            },
-            {
-              "id": "sdl10_q26",
-              "objective": 4,
-              "objectiveLabel": "Objective 4 — Correlate abnormalities in reproductive tract development, fusion or canalization with congenital uterine and vaginal anomalies, including Müllerian agenesis, unicornuate uterus, uterine didelphys, bicornuate uterus, septate uterus, arcuate uterus, longitudinal and transverse vaginal septrums, cervical atresia, and vaginal atresia.",
-              "batch": 2,
-              "stem": "A 31-year-old woman has had three first-trimester miscarriages. Three-dimensional ultrasound shows a uterus with a smooth external fundal contour. The cavity is divided by a longitudinal septum extending toward the cervix. There is one cervix. She has no renal anomaly on ultrasound. Which obstetric complication is classically linked to this uterine anomaly?",
-              "choices": {
-                "A": "Ectopic pregnancy implanting in a rudimentary horn",
-                "B": "Recurrent pregnancy loss from limited intrauterine space",
-                "C": "Primary amenorrhea with cyclic pelvic pain and hematocolpos",
-                "D": "Obstructed labor caused by a duplicated cervix",
-                "E": "Postpartum hemorrhage from uterine atony after delivery"
-              },
-              "correct": "B",
-              "explanation": "A septate uterus classically causes recurrent pregnancy loss from limited intrauterine space, because the persistent longitudinal septum narrows the uterine cavity so that a developing pregnancy may not fit. Ectopic pregnancy implanting in a rudimentary horn is a risk of a unicornuate uterus with a noncommunicating horn. Primary amenorrhea with cyclic pelvic pain and hematocolpos occurs with obstructive anomalies such as a transverse vaginal septum. Obstructed labor caused by a duplicated cervix is not the classic complication of a septate uterus, which has one cervix. Postpartum hemorrhage from uterine atony after delivery is unrelated to the septal anomaly. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
-              "boardPrep": "COMLEX: a septate uterus has a smooth outer fundus and an internal septum, and it classically causes repeated miscarriage.",
-              "crossRef": "📖 SDL 10 Obj 5 — complications of müllerian and vaginal anomalies",
-              "isHighYield": true,
-              "whyNot": {
-                "A": "Ectopic pregnancy implanting in a rudimentary horn is a risk of a unicornuate uterus with a noncommunicating horn.",
-                "C": "Primary amenorrhea with cyclic pelvic pain and hematocolpos occurs with obstructive anomalies such as a transverse vaginal septum.",
-                "D": "Obstructed labor caused by a duplicated cervix is not the classic complication of a septate uterus, which has one cervix.",
-                "E": "Postpartum hemorrhage from uterine atony after delivery is unrelated to the septal anomaly."
+                "A": "Failure of canalization of the vaginal plate does not produce a longitudinal vaginal septum.",
+                "B": "Failure of the sinovaginal bulbs to develop produces vaginal atresia.",
+                "C": "Incomplete disappearance of the partition inside the uterus does not produce a longitudinal vaginal septum.",
+                "D": "Failure of both ducts to form a cervix produces cervical atresia."
               }
             },
             {
@@ -8685,15 +8660,65 @@ window.QUIZ_DATA = {
                 "E": "Failure of canalization of the solid vaginal plate"
               },
               "correct": "C",
-              "explanation": "Two horns that fuse inferiorly into one cervix, with a deep external fundal cleft, indicate a bicornuate uterus caused by partial failure of fusion of the upper paramesonephric ducts. Failure of resorption of the internal uterine septum after fusion produces a septate uterus with a smooth external contour. Failure of fusion of the two ducts along their length yields a double uterus with two cervices. Atresia of one duct leaving a single horn produces a unicornuate uterus. Failure of canalization of the solid vaginal plate produces a transverse vaginal septum. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
+              "explanation": "Two horns that fuse inferiorly into one cervix, with a deep external fundal cleft, indicate a bicornuate uterus caused by partial failure of fusion of the upper paramesonephric ducts. Failure of resorption of the internal uterine septum after fusion does not produce this anatomy. Failure of fusion of the two ducts along their length does not produce this anatomy. Atresia of one duct leaving a single horn does not produce this anatomy. Failure of canalization of the solid vaginal plate produces a transverse vaginal septum. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
               "boardPrep": "Step 1: bicornuate uterus results from incomplete fusion of the Müllerian ducts (First Aid 2025, p.640). COMLEX: two horns joining into one cervix reflect partial failure of duct fusion.",
-              "crossRef": "📖 SDL 10 Obj 5 — complications of müllerian and vaginal anomalies",
+              "crossRef": "📎 SDL 10 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Failure of resorption of the internal uterine septum after fusion produces a septate uterus with a smooth external contour.",
-                "B": "Failure of fusion of the two ducts along their length yields a double uterus with two cervices.",
-                "D": "Atresia of one duct leaving a single horn produces a unicornuate uterus.",
+                "A": "Failure of resorption of the internal uterine septum after fusion does not produce this anatomy.",
+                "B": "Failure of fusion of the two ducts along their length does not produce this anatomy.",
+                "D": "Atresia of one duct leaving a single horn does not produce this anatomy.",
                 "E": "Failure of canalization of the solid vaginal plate produces a transverse vaginal septum."
+              }
+            },
+            {
+              "id": "sdl10_q30",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Correlate abnormalities in reproductive tract development, fusion or canalization with congenital uterine and vaginal anomalies, including Müllerian agenesis, unicornuate uterus, uterine didelphys, bicornuate uterus, septate uterus, arcuate uterus, longitudinal and transverse vaginal septrums, cervical atresia, and vaginal atresia.",
+              "batch": 2,
+              "stem": "A 13-year-old girl has never menstruated. She has had monthly lower abdominal pain for 5 months. Breast development is Tanner stage 3. The vaginal opening shows no bulging membrane. Examination under anesthesia finds a transverse septum in the upper vagina, and ultrasound shows blood distending the vagina above the septum and the uterus. The ovaries are normal. At which site does this type of septum most commonly lie?",
+              "choices": {
+                "A": "At the outlet, just inside the hymenal ring",
+                "B": "Where the cervix projects into the vaginal fornices",
+                "C": "At the junction of the lower third and the upper two-thirds",
+                "D": "Where the upper third meets the lower two-thirds",
+                "E": "Along the midline from front to back of the canal"
+              },
+              "correct": "D",
+              "explanation": "A transverse vaginal septum lies most commonly where the upper third meets the lower two-thirds, and it traps menstrual blood above it. At the outlet, just inside the hymenal ring, an imperforate hymen rather than a transverse septum obstructs outflow. Where the cervix projects into the vaginal fornices is the top of the vagina, above the usual site of a transverse septum. At the junction of the lower third and the upper two-thirds is lower than the usual site. Along the midline from front to back of the canal describes a longitudinal vaginal septum rather than a transverse one. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: a transverse vaginal septum usually sits where the upper third of the vagina joins the lower two-thirds.",
+              "crossRef": "📎 SDL 10 → Obj 5",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "At the outlet, just inside the hymenal ring, an imperforate hymen rather than a transverse septum obstructs outflow.",
+                "B": "Where the cervix projects into the vaginal fornices is the top of the vagina, above the usual site of a transverse septum.",
+                "C": "At the junction of the lower third and the upper two-thirds is lower than the usual site.",
+                "E": "Along the midline from front to back of the canal describes a longitudinal vaginal septum rather than a transverse one."
+              }
+            },
+            {
+              "id": "sdl10_q26",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Correlate Müllerian agenesis, septate uterus, bicornuate uterus, uterine didelphys, unicornuate uterus, and transverse vaginal septum with their key clinical and obstetric complications—including primary amenorrhea, recurrent pregnancy loss, preterm delivery, and associated renal malformations. (See supplemental document).",
+              "batch": 2,
+              "stem": "A 34-year-old woman is seen for preconception counseling. MRI shows a uterus with two horns that join inferiorly into a single cervix, and the external fundus has a deep midline cleft. Renal ultrasound is normal. Which obstetric outcomes are associated with this uterine anomaly?",
+              "choices": {
+                "A": "Primary amenorrhea with an absent uterus",
+                "B": "Recurrent pregnancy loss and preterm delivery",
+                "C": "Cyclic pelvic pain with hematocolpos at menarche",
+                "D": "Inability to conceive because the uterus is absent",
+                "E": "Ectopic pregnancy implanting in a noncommunicating rudimentary horn"
+              },
+              "correct": "B",
+              "explanation": "A bicornuate uterus, like uterine didelphys, is clinically associated with recurrent pregnancy loss and preterm delivery. Primary amenorrhea with an absent uterus occurs in müllerian agenesis. Cyclic pelvic pain with hematocolpos at menarche occurs with an obstructive anomaly that blocks menstrual outflow. Inability to conceive because the uterus is absent occurs in müllerian agenesis. Ectopic pregnancy implanting in a noncommunicating rudimentary horn is not the outcome associated with this anomaly. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: a bicornuate uterus is linked to repeated miscarriage and delivery before term.",
+              "crossRef": "📎 SDL 10 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Primary amenorrhea with an absent uterus occurs in müllerian agenesis.",
+                "C": "Cyclic pelvic pain with hematocolpos at menarche occurs with an obstructive anomaly that blocks menstrual outflow.",
+                "D": "Inability to conceive because the uterus is absent occurs in müllerian agenesis.",
+                "E": "Ectopic pregnancy implanting in a noncommunicating rudimentary horn is not the outcome associated with this anomaly."
               }
             },
             {
@@ -8701,24 +8726,24 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Correlate Müllerian agenesis, septate uterus, bicornuate uterus, uterine didelphys, unicornuate uterus, and transverse vaginal septum with their key clinical and obstetric complications—including primary amenorrhea, recurrent pregnancy loss, preterm delivery, and associated renal malformations. (See supplemental document).",
               "batch": 2,
-              "stem": "A 17-year-old girl has never menstruated. Breast development and pubic hair are Tanner stage 4, and the external genitalia are normal female. Pelvic ultrasound shows absent uterus and cervix with normal ovaries. Serum FSH is 6 mIU/mL (reference range: 3–10 mIU/mL). Renal ultrasound shows an absent left kidney. Which anomaly explains her primary amenorrhea?",
+              "stem": "A 16-year-old girl has never menstruated. She has normal breast development, and pelvic ultrasound shows an absent uterus with normal ovaries. Her clinician explains that the urinary and genital systems develop in close proximity from shared mesodermal primordia along the urogenital ridge. Which additional evaluation is required for any patient diagnosed with a müllerian anomaly?",
               "choices": {
-                "A": "Mayer-Rokitansky-Küster-Hauser syndrome",
-                "B": "Transverse vaginal septum with obstructed outflow",
-                "C": "Imperforate hymen with a bulging membrane",
-                "D": "Septate uterus with recurrent pregnancy loss",
-                "E": "Unicornuate uterus with a rudimentary horn"
+                "A": "Screening for concurrent renal anomalies",
+                "B": "Screening for concurrent cardiac septal defects",
+                "C": "Screening for concurrent thyroid dysfunction",
+                "D": "Screening for concurrent hearing loss",
+                "E": "Screening for concurrent adrenal insufficiency"
               },
               "correct": "A",
-              "explanation": "Primary amenorrhea with normal secondary sexual characteristics, an absent uterus, ovaries that function, and a renal anomaly indicates Mayer-Rokitansky-Küster-Hauser syndrome, a form of müllerian agenesis. Transverse vaginal septum with obstructed outflow causes cyclic pain and a uterus filled with blood. Imperforate hymen with a bulging membrane obstructs outflow and presents with cyclic pain and a bulging introitus. Septate uterus with recurrent pregnancy loss does not prevent menstruation. Unicornuate uterus with a rudimentary horn does not prevent menstruation. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
-              "boardPrep": "Step 1: Müllerian agenesis presents with primary amenorrhea, an absent uterus, and urinary tract anomalies such as renal agenesis (First Aid 2025, p.639). COMLEX: normal breasts, no uterus, and a missing kidney point to müllerian agenesis.",
-              "crossRef": "📖 SDL 10 Obj 4 — fusion, resorption, and canalization failures",
+              "explanation": "Because the urinary and genital systems develop in close proximity from shared mesodermal primordia along the urogenital ridge, any patient diagnosed with a müllerian anomaly must be screened for concurrent renal anomalies. Screening for concurrent cardiac septal defects is not the evaluation required for a müllerian anomaly. Screening for concurrent thyroid dysfunction is not the evaluation required for a müllerian anomaly. Screening for concurrent hearing loss is not the evaluation required for a müllerian anomaly. Screening for concurrent adrenal insufficiency is not the evaluation required for a müllerian anomaly. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: every patient with a müllerian anomaly needs imaging to look for kidney abnormalities.",
+              "crossRef": "📎 SDL 10 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Transverse vaginal septum with obstructed outflow causes cyclic pain and a uterus filled with blood.",
-                "C": "Imperforate hymen with a bulging membrane obstructs outflow and presents with cyclic pain and a bulging introitus.",
-                "D": "Septate uterus with recurrent pregnancy loss does not prevent menstruation.",
-                "E": "Unicornuate uterus with a rudimentary horn does not prevent menstruation."
+                "B": "Screening for concurrent cardiac septal defects is not the evaluation required for a müllerian anomaly.",
+                "C": "Screening for concurrent thyroid dysfunction is not the evaluation required for a müllerian anomaly.",
+                "D": "Screening for concurrent hearing loss is not the evaluation required for a müllerian anomaly.",
+                "E": "Screening for concurrent adrenal insufficiency is not the evaluation required for a müllerian anomaly."
               }
             },
             {
@@ -8735,40 +8760,15 @@ window.QUIZ_DATA = {
                 "E": "Obstructed labor from a duplicated cervix"
               },
               "correct": "C",
-              "explanation": "A unicornuate uterus with a noncommunicating rudimentary horn carries a risk of ectopic pregnancy implanting in the rudimentary horn, which can rupture, along with pregnancy loss, preterm delivery, and infertility. Primary amenorrhea from an absent uterine cavity occurs in müllerian agenesis, not in a unicornuate uterus. Hematocolpos from blocked menstrual outflow occurs with a transverse vaginal septum or imperforate hymen. Uncomplicated pregnancy without added obstetric risk does not fit, because unicornuate uterus is associated with pregnancy loss and preterm delivery. Obstructed labor from a duplicated cervix is not the specific risk of the rudimentary horn. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
+              "explanation": "A unicornuate uterus with a noncommunicating rudimentary horn carries a risk of ectopic pregnancy implanting in the rudimentary horn, which can rupture. Primary amenorrhea from an absent uterine cavity occurs in müllerian agenesis, not in a unicornuate uterus. Hematocolpos from blocked menstrual outflow does not describe the risk of the noncommunicating horn. Uncomplicated pregnancy without added obstetric risk does not fit the findings in this patient. Obstructed labor from a duplicated cervix is not the specific risk of the rudimentary horn. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: a pregnancy in a noncommunicating rudimentary horn is an ectopic pregnancy that can rupture.",
-              "crossRef": "📖 SDL 10 Obj 4 — fusion, resorption, and canalization failures",
+              "crossRef": "📎 SDL 10 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Primary amenorrhea from an absent uterine cavity occurs in müllerian agenesis, not in a unicornuate uterus.",
-                "B": "Hematocolpos from blocked menstrual outflow occurs with a transverse vaginal septum or imperforate hymen.",
-                "D": "Uncomplicated pregnancy without added obstetric risk does not fit, because unicornuate uterus is associated with pregnancy loss and preterm delivery.",
+                "B": "Hematocolpos from blocked menstrual outflow does not describe the risk of the noncommunicating horn.",
+                "D": "Uncomplicated pregnancy without added obstetric risk does not fit the findings in this patient.",
                 "E": "Obstructed labor from a duplicated cervix is not the specific risk of the rudimentary horn."
-              }
-            },
-            {
-              "id": "sdl10_q30",
-              "objective": 5,
-              "objectiveLabel": "Objective 5 — Correlate Müllerian agenesis, septate uterus, bicornuate uterus, uterine didelphys, unicornuate uterus, and transverse vaginal septum with their key clinical and obstetric complications—including primary amenorrhea, recurrent pregnancy loss, preterm delivery, and associated renal malformations. (See supplemental document).",
-              "batch": 2,
-              "stem": "A 13-year-old girl has never menstruated. She has had monthly lower abdominal pain for 5 months. Breast development is Tanner stage 3. The vaginal opening shows no bulging membrane. Examination under anesthesia finds a transverse septum in the upper vagina, and ultrasound shows blood distending the vagina above the septum and the uterus. The ovaries are normal. At which site does this type of septum most commonly lie?",
-              "choices": {
-                "A": "At the outlet, just inside the hymenal ring",
-                "B": "Where the cervix projects into the vaginal fornices",
-                "C": "At the junction of the lower third and the upper two-thirds",
-                "D": "Where the upper third meets the lower two-thirds",
-                "E": "Along the midline from front to back of the canal"
-              },
-              "correct": "D",
-              "explanation": "A transverse vaginal septum lies most commonly where the upper third meets the lower two-thirds, and it traps menstrual blood above it. At the outlet, just inside the hymenal ring, an imperforate hymen rather than a transverse septum obstructs outflow. Where the cervix projects into the vaginal fornices is the top of the vagina, above the usual site of a transverse septum. At the junction of the lower third and the upper two-thirds is lower than the usual site. Along the midline from front to back of the canal describes a longitudinal vaginal septum rather than a transverse one. Sources: OB/GYN Exam 1 SDL 10 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: a transverse vaginal septum usually sits where the upper third of the vagina joins the lower two-thirds.",
-              "crossRef": "📖 SDL 10 Obj 4 — fusion, resorption, and canalization failures",
-              "isHighYield": true,
-              "whyNot": {
-                "A": "At the outlet, just inside the hymenal ring, an imperforate hymen rather than a transverse septum obstructs outflow.",
-                "B": "Where the cervix projects into the vaginal fornices is the top of the vagina, above the usual site of a transverse septum.",
-                "C": "At the junction of the lower third and the upper two-thirds is lower than the usual site.",
-                "E": "Along the midline from front to back of the canal describes a longitudinal vaginal septum rather than a transverse one."
               }
             }
           ]
@@ -8791,13 +8791,13 @@ window.QUIZ_DATA = {
                 "E": "By age 16 years without spontaneous bleeding"
               },
               "correct": "E",
-              "explanation": "Primary amenorrhea in the presence of secondary sexual characteristics is defined by the absence of spontaneous menarche by age 16 years, or absent periods more than 2 to 3 years after breast budding. By age 12 years without spontaneous bleeding is too early because average menarche occurs around age 12 to 13 years. By age 13 years without spontaneous bleeding applies only when breast budding has not yet begun. By age 18 years without spontaneous bleeding delays evaluation well beyond the diagnostic cutoff. By age 20 years without spontaneous bleeding is far too late to initiate an amenorrhea workup. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
+              "explanation": "Primary amenorrhea in the presence of secondary sexual characteristics is defined by the absence of spontaneous menarche by age 16 years, or absent periods more than 2 to 3 years after breast budding. By age 12 years without spontaneous bleeding is too early because average menarche occurs around age 12 to 13 years. By age 13 years without spontaneous bleeding is earlier than the age at which evaluation begins when breast budding has not yet begun. By age 18 years without spontaneous bleeding delays evaluation well beyond the diagnostic cutoff. By age 20 years without spontaneous bleeding is far too late to initiate an amenorrhea workup. Current ASRM 2024 guidance instead starts evaluation at age 15 years, or 3 years after thelarche. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: with normal breasts and pubic hair, absent menarche by age 16 years or more than 2 to 3 years after thelarche warrants evaluation for primary amenorrhea.",
-              "crossRef": "📎 SDL 7 → Obj 3 — normal female pubertal sequence and menarche timing",
+              "crossRef": "📎 SDL 7 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "By age 12 years without spontaneous bleeding is too early because average menarche occurs around age 12 to 13 years.",
-                "B": "By age 13 years without spontaneous bleeding applies only when breast budding has not yet begun.",
+                "B": "By age 13 years without spontaneous bleeding is earlier than the age at which evaluation begins when breast budding has not yet begun.",
                 "C": "By age 18 years without spontaneous bleeding delays evaluation well beyond the diagnostic cutoff.",
                 "D": "By age 20 years without spontaneous bleeding is far too late to initiate an amenorrhea workup."
               }
@@ -8816,14 +8816,14 @@ window.QUIZ_DATA = {
                 "E": "By age 18 to 19 years"
               },
               "correct": "C",
-              "explanation": "Evaluation for primary amenorrhea begins earlier, by age 13 to 14 years, when breast development is absent because sexual infantilism signals missing gonadal estrogen. By age 10 to 11 years is within the normal range for pubertal onset and does not require a workup. By age 11 to 12 years is still too early to label absent thelarche as delayed. By age 16 to 17 years is the later threshold used when secondary sexual characteristics are already present. By age 18 to 19 years postpones detection of gonadal dysgenesis or pituitary disease unnecessarily. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
+              "explanation": "Evaluation for primary amenorrhea begins earlier, by age 13 to 14 years, when breast development is absent. By age 10 to 11 years is within the normal range for pubertal onset and does not require a workup. By age 11 to 12 years is still too early to label absent thelarche as delayed. By age 16 to 17 years is later than the threshold used when secondary sexual characteristics are already present. By age 18 to 19 years postpones detection of gonadal dysgenesis or pituitary disease unnecessarily. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: absent breast budding by age 13 to 14 years triggers early evaluation for primary amenorrhea with sexual infantilism.",
-              "crossRef": "📎 SDL 7 → Obj 3 — normal female pubertal sequence and menarche timing",
+              "crossRef": "📎 SDL 7 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "By age 10 to 11 years is within the normal range for pubertal onset and does not require a workup.",
                 "B": "By age 11 to 12 years is still too early to label absent thelarche as delayed.",
-                "D": "By age 16 to 17 years is the later threshold used when secondary sexual characteristics are already present.",
+                "D": "By age 16 to 17 years is later than the threshold used when secondary sexual characteristics are already present.",
                 "E": "By age 18 to 19 years postpones detection of gonadal dysgenesis or pituitary disease unnecessarily."
               }
             },
@@ -8841,9 +8841,9 @@ window.QUIZ_DATA = {
                 "E": "At least 18 months without menses"
               },
               "correct": "A",
-              "explanation": "Secondary amenorrhea is diagnosed when a patient who previously bled goes at least 6 months, or more than 3 cycles, without menstrual flow. At least 2 months without menses is shorter than the standard diagnostic threshold. At least 3 weeks without menses falls within a single normal menstrual interval. At least 12 months without menses describes the clinical definition of menopause rather than the minimum for secondary amenorrhea. At least 18 months without menses is unnecessarily long before diagnosing secondary amenorrhea. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: secondary amenorrhea means 6 months or more than 3 cycles without menses after prior menstruation, and pregnancy must be excluded first.",
-              "crossRef": "📎 SDL 7 → Obj 3 — normal female pubertal sequence and menarche timing",
+              "explanation": "At least 6 months without menses is the correct duration for a patient who has previously menstruated. At least 2 months without menses is shorter than the standard diagnostic threshold. At least 3 weeks without menses falls within a single normal menstrual interval. At least 12 months without menses describes the clinical definition of menopause rather than the minimum for secondary amenorrhea. At least 18 months without menses is unnecessarily long before diagnosing secondary amenorrhea. Current ASRM 2024 guidance uses 3 months if cycles were previously regular and 6 months if they were irregular. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: secondary amenorrhea is absent menses in a patient who has menstruated before.",
+              "crossRef": "📎 SDL 7 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "B": "At least 2 months without menses is shorter than the standard diagnostic threshold.",
@@ -8868,7 +8868,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Measuring a basal serum follicle-stimulating hormone level separates hypogonadotropic hypogonadism, where FSH is low, from hypergonadotropic hypogonadism, where FSH rises into the menopausal range above 20 to 40 mIU/mL. Random serum progesterone level during the day reflects luteal phase ovulation and does not distinguish central from gonadal failure. Fasting serum anti-müllerian hormone level estimates ovarian follicular reserve but is not the primary test separating central and gonadal causes. Morning serum dehydroepiandrosterone sulfate level evaluates adrenal androgen excess rather than gonadotropin output. Random serum free testosterone concentration assesses hyperandrogenism or androgen insensitivity rather than sexual infantilism. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 2).",
               "boardPrep": "Step 1: primary hypogonadism shows high gonadotropins with low sex steroids, whereas secondary hypogonadism shows low gonadotropins with low sex steroids (First Aid 2025, p.656). COMLEX: check basal FSH first when breast development is absent.",
-              "crossRef": "📎 SDL 10 → Obj 4 — congenital outflow and müllerian tract anomalies",
+              "crossRef": "📎 SDL 7 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Random serum progesterone level during the day reflects luteal phase ovulation and does not distinguish central from gonadal failure.",
@@ -8891,15 +8891,15 @@ window.QUIZ_DATA = {
                 "E": "Congenital deficiency of adrenal 17-hydroxylase"
               },
               "correct": "A",
-              "explanation": "Gonadal agenesis or dysgenesis with streak gonads, including Turner syndrome and pure gonadal dysgenesis, is the most common cause of primary amenorrhea overall and accounts for about 50% of cases. Congenital absence of the cervix and upper vagina is a much less common structural defect. Failed canalization of the transverse vaginal plate produces a transverse vaginal septum and represents only a small fraction of cases. Pituitary stalk compression by a suprasellar tumor is a rare central cause of hypogonadotropic hypogonadism. Congenital deficiency of adrenal 17-hydroxylase is a rare enzymatic cause of hypergonadotropic hypogonadism with hypertension. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 2).",
+              "explanation": "Gonadal agenesis or dysgenesis with streak gonads, including Turner syndrome and pure gonadal dysgenesis, is the most common cause of primary amenorrhea overall and accounts for about 50% of cases. Congenital absence of the cervix and upper vagina is a much less common structural defect. Failed canalization of the transverse vaginal plate produces a transverse vaginal septum and represents only a small fraction of cases. Pituitary stalk compression by a suprasellar tumor is a rare central cause of hypogonadotropic hypogonadism. Congenital deficiency of adrenal 17-hydroxylase is a rare enzymatic cause of hypergonadotropic hypogonadism. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 2).",
               "boardPrep": "Step 1: Turner syndrome with 45,XO streak gonads is a classic cause of hypergonadotropic primary amenorrhea (First Aid 2025, p.655). COMLEX: gonadal dysgenesis is the single largest group causing primary amenorrhea.",
-              "crossRef": "📎 SDL 10 → Obj 4 — congenital outflow and müllerian tract anomalies",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Congenital absence of the cervix and upper vagina is a much less common structural defect.",
                 "C": "Failed canalization of the transverse vaginal plate produces a transverse vaginal septum and represents only a small fraction of cases.",
                 "D": "Pituitary stalk compression by a suprasellar tumor is a rare central cause of hypogonadotropic hypogonadism.",
-                "E": "Congenital deficiency of adrenal 17-hydroxylase is a rare enzymatic cause of hypergonadotropic hypogonadism with hypertension."
+                "E": "Congenital deficiency of adrenal 17-hydroxylase is a rare enzymatic cause of hypergonadotropic hypogonadism."
               }
             },
             {
@@ -8918,7 +8918,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "When Y-chromosome material is detected in a patient with gonadal dysgenesis such as Swyer syndrome or mosaicism, removal of the dysgenetic gonads to prevent cancer is indicated because streak gonads carrying Y sequences risk malignant transformation. Total hysterectomy to prevent endometrial adenocarcinoma is not indicated because the uterus itself is not the source of gonadal neoplasia. Vaginoplasty to open a blind-ending vaginal pouch treats müllerian agenesis rather than Y-chromosome dysgenesis. Transsphenoidal resection of the anterior pituitary is reserved for compressive pituitary tumors. Bilateral salpingectomy to prevent ectopic pregnancy does not remove the dysgenetic gonadal tissue. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: any dysgenetic gonad with Y-chromosome material requires gonadectomy because of high risk of malignant transformation.",
-              "crossRef": "📎 SDL 10 → Obj 4 — congenital outflow and müllerian tract anomalies",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Total hysterectomy to prevent endometrial adenocarcinoma is not indicated because the uterus itself is not the source of gonadal neoplasia.",
@@ -8943,7 +8943,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Because pregnancy accounts for most physiologic cases of absent menses, the mandatory first step is to perform a serum or urine pregnancy test before further workup. Order a pelvic magnetic resonance imaging scan is reserved for suspected structural anomalies after initial screening. Administer a 10-day oral progestin challenge comes only after pregnancy has been ruled out. Measure a basal follicle-stimulating hormone level is part of the second-step hormonal panel once pregnancy is excluded. Perform a diagnostic hysterosalpingogram study is used later only when intrauterine scarring is suspected. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: rule out pregnancy first in any reproductive-aged patient presenting with secondary amenorrhea.",
-              "crossRef": "📎 SDL 12 → Obj 4 — polycystic ovary syndrome in hyperandrogenic amenorrhea",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Order a pelvic magnetic resonance imaging scan is reserved for suspected structural anomalies after initial screening.",
@@ -8966,12 +8966,12 @@ window.QUIZ_DATA = {
                 "E": "Pelvic ultrasound and serum progesterone level"
               },
               "correct": "D",
-              "explanation": "Karyotype analysis and serum testosterone levels distinguish androgen insensitivity syndrome, which shows a 46,XY karyotype and male-range testosterone, from 46,XX müllerian agenesis with normal female androgen levels. Serum prolactin and thyroid-stimulating hormone evaluate hyperprolactinemic secondary amenorrhea rather than an absent uterus. Progestin challenge test and serum estradiol fail to produce bleeding when the uterus is absent. Pituitary magnetic resonance imaging and cortisol investigate hypothalamic-pituitary tumors in sexual infantilism. Pelvic ultrasound and serum progesterone level confirm absent uterus and ovulation but do not separate 46,XY from 46,XX etiologies. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
+              "explanation": "Karyotype analysis and serum testosterone levels distinguish androgen insensitivity syndrome, which shows a 46,XY karyotype and male-range testosterone, from 46,XX müllerian agenesis with normal female androgen levels. Serum prolactin and thyroid-stimulating hormone do not distinguish the two causes of an absent uterus. Progestin challenge test and serum estradiol fail to produce bleeding when the uterus is absent. Pituitary magnetic resonance imaging and cortisol investigate hypothalamic-pituitary tumors in sexual infantilism. Pelvic ultrasound and serum progesterone level confirm absent uterus and ovulation but do not separate 46,XY from 46,XX etiologies. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
               "boardPrep": "Step 1: both müllerian agenesis and androgen insensitivity present with breasts and no uterus, so karyotype and testosterone separate 46,XX from 46,XY (First Aid 2025, p.656). COMLEX: check karyotype and serum androgens when the uterus is absent.",
-              "crossRef": "📎 SDL 12 → Obj 4 — polycystic ovary syndrome in hyperandrogenic amenorrhea",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Serum prolactin and thyroid-stimulating hormone evaluate hyperprolactinemic secondary amenorrhea rather than an absent uterus.",
+                "A": "Serum prolactin and thyroid-stimulating hormone do not distinguish the two causes of an absent uterus.",
                 "B": "Progestin challenge test and serum estradiol fail to produce bleeding when the uterus is absent.",
                 "C": "Pituitary magnetic resonance imaging and cortisol investigate hypothalamic-pituitary tumors in sexual infantilism.",
                 "E": "Pelvic ultrasound and serum progesterone level confirm absent uterus and ovulation but do not separate 46,XY from 46,XX etiologies."
@@ -8991,12 +8991,12 @@ window.QUIZ_DATA = {
                 "E": "Transabdominal ultrasound of the vaginal canal"
               },
               "correct": "A",
-              "explanation": "Brain magnetic resonance of the sellar region is indicated in hypogonadotropic hypogonadism to exclude central nervous system or pituitary tumors such as craniopharyngioma while screening TSH, GH, and ACTH. Intravenous pyelography of the kidneys and urinary tract screens for renal anomalies in müllerian agenesis rather than central hypogonadism. Hysterosalpingography of the uterine cavity evaluates intrauterine adhesions in secondary amenorrhea. Dual-energy x-ray absorptiometry of the hip assesses bone mineral density rather than central tumor etiology. Transabdominal ultrasound of the vaginal canal detects vaginal blood accumulation behind a blocked hymen. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
+              "explanation": "Brain magnetic resonance of the sellar region is indicated in hypogonadotropic hypogonadism to exclude central nervous system or pituitary tumors such as craniopharyngioma while screening TSH, GH, and ACTH. Intravenous pyelography of the kidneys and urinary tract images the urinary tract rather than the central nervous system. Hysterosalpingography of the uterine cavity evaluates intrauterine adhesions in secondary amenorrhea. Dual-energy x-ray absorptiometry of the hip assesses bone mineral density rather than central tumor etiology. Transabdominal ultrasound of the vaginal canal detects vaginal blood accumulation behind a blocked hymen. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
               "boardPrep": "Step 1: hypopituitarism can result from mass lesions such as pituitary adenomas or craniopharyngiomas visible on brain MRI (First Aid 2025, p.343). COMLEX: low FSH and LH with absent puberty require pituitary MRI and TSH, GH, and ACTH screening.",
-              "crossRef": "📎 SDL 12 → Obj 4 — polycystic ovary syndrome in hyperandrogenic amenorrhea",
+              "crossRef": "📎 SDL 7 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "B": "Intravenous pyelography of the kidneys and urinary tract screens for renal anomalies in müllerian agenesis rather than central hypogonadism.",
+                "B": "Intravenous pyelography of the kidneys and urinary tract images the urinary tract rather than the central nervous system.",
                 "C": "Hysterosalpingography of the uterine cavity evaluates intrauterine adhesions in secondary amenorrhea.",
                 "D": "Dual-energy x-ray absorptiometry of the hip assesses bone mineral density rather than central tumor etiology.",
                 "E": "Transabdominal ultrasound of the vaginal canal detects vaginal blood accumulation behind a blocked hymen."
@@ -9017,8 +9017,8 @@ window.QUIZ_DATA = {
               },
               "correct": "C",
               "explanation": "Severe weight loss, anorexia nervosa, excessive exercise, and stress suppress the arcuate nucleus of the hypothalamus, lowering FSH, LH, and estradiol. Supraoptic nucleus of the hypothalamus primarily synthesizes antidiuretic hormone rather than regulating pulsatile GnRH. Suprachiasmatic nucleus of the hypothalamus governs circadian rhythms rather than gonadotropin pulsing. Paraventricular nucleus of the hypothalamus synthesizes oxytocin and corticotropin-releasing hormone rather than driving cyclic GnRH pulses. Mammillary body of the hypothalamus participates in limbic memory circuits rather than reproductive hormone release. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: functional hypothalamic amenorrhea disrupts pulsatile GnRH secretion, lowering LH, FSH, and estrogen (First Aid 2025, p.663). COMLEX: energy deficit and stress suppress the arcuate nucleus and stop pulsatile GnRH.",
-              "crossRef": "📎 SDL 7 → Obj 1 — pulsatile GnRH, FSH, LH, and estradiol physiology",
+              "boardPrep": "Step 1: functional hypothalamic amenorrhea disrupts pulsatile GnRH secretion, lowering LH, FSH, and estrogen (First Aid 2025, p.663). COMLEX: energy deficit and stress suppress the hypothalamic center that drives gonadotropin release.",
+              "crossRef": "📎 SDL 7 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Supraoptic nucleus of the hypothalamus primarily synthesizes antidiuretic hormone rather than regulating pulsatile GnRH.",
@@ -9043,7 +9043,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Primary ovarian insufficiency, also termed premature ovarian failure, is defined as loss of ovarian function before age 40 years with elevated FSH and low estradiol. Before age 25 years is narrower than the clinical definition of primary ovarian insufficiency. Before age 30 years is a younger cutoff than the definition of primary ovarian insufficiency. Before age 45 years overlaps with early natural menopause rather than premature ovarian failure. Before age 50 years encompasses normal perimenopausal ovarian decline. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 4).",
               "boardPrep": "Step 1: primary ovarian insufficiency is a major cause of anovulatory infertility and hypergonadotropic amenorrhea (First Aid 2025, p.662). COMLEX: ovarian failure before age 40 defines POI.",
-              "crossRef": "📎 SDL 7 → Obj 1 — pulsatile GnRH, FSH, LH, and estradiol physiology",
+              "crossRef": "📎 SDL 7 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Before age 25 years is narrower than the clinical definition of primary ovarian insufficiency.",
@@ -9068,7 +9068,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "In primary ovarian insufficiency, follicle depletion prevents estradiol synthesis, so low estradiol removes negative feedback on the hypothalamus and anterior pituitary and drives marked FSH elevation. Autonomous pituitary gonadotroph tumors overproduce FSH rarely and are not the mechanism of ovarian failure. High ovarian progesterone stimulates hypothalamic GnRH is incorrect because progesterone is low and normally slows GnRH pulses. Elevated prolactin directly increases gonadotroph output is reversed because prolactin suppresses GnRH and lowers FSH. Excess adrenal cortisol stimulates anterior pituitary cells is incorrect because stress-related cortisol suppresses rather than elevates gonadotropins. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 4).",
               "boardPrep": "Step 1: hypergonadotropic hypogonadism shows high gonadotropins because failing gonads no longer produce sex steroids to provide negative feedback (First Aid 2025, p.656). COMLEX: high FSH, low estradiol, and normal prolactin define POI.",
-              "crossRef": "📎 SDL 7 → Obj 1 — pulsatile GnRH, FSH, LH, and estradiol physiology",
+              "crossRef": "📎 SDL 7 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Autonomous pituitary gonadotroph tumors overproduce FSH rarely and are not the mechanism of ovarian failure.",
@@ -9093,7 +9093,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Overaggressive dilation and curettage, particularly shortly after delivery, following infected pregnancy loss, or for a missed or spontaneous abortion, is the most common cause of Asherman syndrome. Diagnostic laparoscopy for chronic pelvic discomfort inspects the peritoneal cavity without traumatizing the endometrial basalis. Cervical conization performed for high-grade dysplasia can cause cervical stenosis but does not obliterate the uterine cavity. Simple ovarian cystectomy for a benign corpus luteum involves only the ovary and spares the endometrium. Routine Pap smear sampling of the transformation zone collects superficial cervical cells without injuring the endometrium. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
               "boardPrep": "Step 1: Asherman syndrome results from intrauterine adhesions after aggressive curettage that damages the basal endometrial layer (First Aid 2025, p.666). COMLEX: postpartum or post-abortion D&C is the classic trigger for Asherman syndrome.",
-              "crossRef": "📎 SDL 6 → Obj 4 — pathogenesis of Asherman syndrome after curettage",
+              "crossRef": "📎 SDL 6 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Diagnostic laparoscopy for chronic pelvic discomfort inspects the peritoneal cavity without traumatizing the endometrial basalis.",
@@ -9117,8 +9117,8 @@ window.QUIZ_DATA = {
               },
               "correct": "E",
               "explanation": "Pelvic tuberculosis or schistosomiasis can destroy the endometrial basalis layer and produce intrauterine synechiae even without prior curettage or surgery. Uncomplicated vulvovaginal candidiasis is confined to the vagina and vulva and does not scar the uterine cavity. Superficial bacterial vaginosis infection alters vaginal flora without causing intrauterine adhesions. Localized genital herpes simplex virus causes mucocutaneous vesicles rather than endometrial cavity obliteration. Asymptomatic cervical human papillomavirus infects cervical squamous epithelium and does not cause intrauterine scarring. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: although D&C is the most common trigger, tuberculosis and schistosomiasis can cause Asherman syndrome without instrumentation.",
-              "crossRef": "📎 SDL 6 → Obj 4 — pathogenesis of Asherman syndrome after curettage",
+              "boardPrep": "COMLEX: although curettage is a common cause, tuberculosis and schistosomiasis can cause Asherman syndrome without instrumentation.",
+              "crossRef": "📎 SDL 6 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Uncomplicated vulvovaginal candidiasis is confined to the vagina and vulva and does not scar the uterine cavity.",
@@ -9141,12 +9141,12 @@ window.QUIZ_DATA = {
                 "E": "Sharp rise in serum prolactin concentration"
               },
               "correct": "B",
-              "explanation": "Even though the ovaries continue normal ovulatory hormone cycling, severe Asherman syndrome destroys functional endometrium and obliterates the cavity, producing absence of withdrawal bleeding afterward. Heavy menstrual bleeding within two days requires an intact estrogen-primed endometrium and patent outflow tract. Normal withdrawal bleeding lasting five days would rule out complete cavity obliteration and point instead to anovulation. Marked drop in serum estradiol concentration is not caused by a brief oral progestin course. Sharp rise in serum prolactin concentration does not occur in response to medroxyprogesterone acetate. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
+              "explanation": "Even though the ovaries continue normal ovulatory hormone cycling, severe Asherman syndrome destroys functional endometrium and obliterates the cavity, producing absence of withdrawal bleeding afterward. Heavy menstrual bleeding within two days is not the expected result when adhesions obliterate the uterine cavity. Normal withdrawal bleeding lasting five days would rule out complete cavity obliteration and point instead to anovulation. Marked drop in serum estradiol concentration is not caused by a brief oral progestin course. Sharp rise in serum prolactin concentration does not occur in response to medroxyprogesterone acetate. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
               "boardPrep": "Step 1: Asherman syndrome causes secondary amenorrhea and infertility because intrauterine adhesions prevent endometrial shedding (First Aid 2025, p.666). COMLEX: a negative progestin challenge with normal ovarian hormones points to an endometrial defect.",
-              "crossRef": "📎 SDL 6 → Obj 4 — pathogenesis of Asherman syndrome after curettage",
+              "crossRef": "📎 SDL 6 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Heavy menstrual bleeding within two days requires an intact estrogen-primed endometrium and patent outflow tract.",
+                "A": "Heavy menstrual bleeding within two days is not the expected result when adhesions obliterate the uterine cavity.",
                 "C": "Normal withdrawal bleeding lasting five days would rule out complete cavity obliteration and point instead to anovulation.",
                 "D": "Marked drop in serum estradiol concentration is not caused by a brief oral progestin course.",
                 "E": "Sharp rise in serum prolactin concentration does not occur in response to medroxyprogesterone acetate."
@@ -9166,12 +9166,12 @@ window.QUIZ_DATA = {
                 "E": "Oxytocin released from the posterior pituitary"
               },
               "correct": "A",
-              "explanation": "Hypothalamic dopamine travels through the hypophysial portal vessels and acts as prolactin-inhibiting factor via dopamine acting on lactotroph D2 receptors to tonically suppress prolactin transcription and secretion. Thyrotropin-releasing hormone on thyrotrophs stimulates rather than inhibits prolactin release, which explains hyperprolactinemia in primary hypothyroidism. Gonadotropin-releasing hormone on gonadotrophs drives FSH and LH secretion and is suppressed by excess prolactin. Somatostatin acting on anterior somatotrophs inhibits growth hormone and TSH rather than serving as the primary tonic inhibitor of prolactin. Oxytocin released from the posterior pituitary mediates milk letdown rather than inhibiting lactotrophs. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
+              "explanation": "Hypothalamic dopamine travels through the hypophysial portal vessels and acts as prolactin-inhibiting factor via dopamine acting on lactotroph D2 receptors to tonically suppress prolactin transcription and secretion. Thyrotropin-releasing hormone on thyrotrophs does not inhibit prolactin release. Gonadotropin-releasing hormone on gonadotrophs drives FSH and LH secretion and is suppressed by excess prolactin. Somatostatin acting on anterior somatotrophs inhibits growth hormone and TSH rather than serving as the primary tonic inhibitor of prolactin. Oxytocin released from the posterior pituitary mediates milk letdown rather than inhibiting lactotrophs. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
               "boardPrep": "Step 1: tuberoinfundibular dopamine tonically inhibits anterior pituitary prolactin secretion, and TRH stimulates it (First Aid 2025, p.334). COMLEX: blocking D2 receptors removes tonic inhibition and elevates prolactin.",
-              "crossRef": "📎 SDL 7 → Obj 1 — GnRH and gonadotropin regulation by the hypothalamus",
+              "crossRef": "📎 SDL 7 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "B": "Thyrotropin-releasing hormone on thyrotrophs stimulates rather than inhibits prolactin release, which explains hyperprolactinemia in primary hypothyroidism.",
+                "B": "Thyrotropin-releasing hormone on thyrotrophs does not inhibit prolactin release.",
                 "C": "Gonadotropin-releasing hormone on gonadotrophs drives FSH and LH secretion and is suppressed by excess prolactin.",
                 "D": "Somatostatin acting on anterior somatotrophs inhibits growth hormone and TSH rather than serving as the primary tonic inhibitor of prolactin.",
                 "E": "Oxytocin released from the posterior pituitary mediates milk letdown rather than inhibiting lactotrophs."
@@ -9192,8 +9192,8 @@ window.QUIZ_DATA = {
               },
               "correct": "C",
               "explanation": "Metoclopramide acting as a D2 antagonist blocks D2-mediated tonic inhibition on pituitary lactotrophs, producing drug-induced hyperprolactinemia and galactorrhea. Ondansetron acting as a serotonin antagonist blocks 5-HT3 receptors for antiemesis without antagonizing pituitary D2 receptors. Omeprazole inhibiting gastric proton pumps reduces gastric acid secretion and does not block hypothalamic dopamine signaling. Loperamide activating intestinal opioid receptors acts peripherally in the gut wall and does not cross the blood-brain barrier appreciably. Sucralfate coating gastric mucosal ulcers acts locally within the gastrointestinal lumen with minimal systemic absorption. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
-              "boardPrep": "Step 1: dopamine antagonists such as most antipsychotics and metoclopramide stimulate prolactin secretion (First Aid 2025, p.334). COMLEX: review the medication list for metoclopramide and antipsychotics in any patient with galactorrhea.",
-              "crossRef": "📎 SDL 7 → Obj 1 — GnRH and gonadotropin regulation by the hypothalamus",
+              "boardPrep": "Step 1: metoclopramide blocks dopamine receptors and stimulates prolactin secretion (First Aid 2025, p.334). COMLEX: review the medication list for metoclopramide in any patient with galactorrhea.",
+              "crossRef": "📎 SDL 11 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "Ondansetron acting as a serotonin antagonist blocks 5-HT3 receptors for antiemesis without antagonizing pituitary D2 receptors.",
@@ -9218,7 +9218,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Empty sella syndrome results from arachnoid and cerebrospinal fluid herniation into the pituitary fossa across a deficient diaphragma sellae, compressing the pituitary and disrupting dopaminergic inhibition. Epithelial cyst growth from Rathke pouch remnants describes a craniopharyngioma rather than empty sella syndrome. Ischemic pituitary necrosis after postpartum hemorrhage describes Sheehan syndrome, which causes hypopituitarism and failure to lactate. Autonomous proliferation of anterior pituitary acidophils describes a prolactinoma or somatotroph adenoma rather than subarachnoid herniation. Autoimmune lymphocytic destruction of the hypothalamus is not the anatomic basis of empty sella syndrome. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
               "boardPrep": "Step 1: empty sella syndrome is a structural cause of pituitary compression and hypopituitarism on brain MRI (First Aid 2025, p.343). COMLEX: CSF herniation through an incompetent diaphragma sellae can elevate prolactin and coexist with an adenoma.",
-              "crossRef": "📎 SDL 7 → Obj 1 — GnRH and gonadotropin regulation by the hypothalamus",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Epithelial cyst growth from Rathke pouch remnants describes a craniopharyngioma rather than empty sella syndrome.",
@@ -9243,7 +9243,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Both bromocriptine and cabergoline are ergot-derived dopamine agonists that produce D2 receptor activation lowering intracellular cAMP, which inhibits prolactin gene transcription, reduces secretion, and shrinks the adenoma. D1 receptor activation raising intracellular cAMP would stimulate rather than inhibit signaling and is not how lactotroph suppression works. TRH receptor blockade lowering inositol triphosphate is not the mechanism of ergot dopamine agonists. Estrogen receptor blockade halting lactotroph mitosis describes selective estrogen receptor modulators rather than dopamine agonists. Somatostatin receptor blockade raising calcium influx would oppose inhibitory signaling and is not how these agents act. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
               "boardPrep": "Step 1: dopamine agonists such as bromocriptine and cabergoline inhibit prolactin secretion and are first-line therapy for prolactinomas (First Aid 2025, p.334). COMLEX: ergot D2 agonists lower cAMP, shrink prolactinomas, and restore GnRH pulses.",
-              "crossRef": "📎 SDL 11 → Obj 6 — causes and dopamine regulation of hyperprolactinemia",
+              "crossRef": "📎 SDL 11 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "D1 receptor activation raising intracellular cAMP would stimulate rather than inhibit signaling and is not how lactotroph suppression works.",
@@ -9266,14 +9266,14 @@ window.QUIZ_DATA = {
                 "E": "Complete absence of dopamine D2 receptor activity"
               },
               "correct": "D",
-              "explanation": "Cabergoline has a half-life of roughly 65 hours compared with about 7 hours for bromocriptine, giving it a longer half-life permitting twice-weekly dosing with less nausea and better tolerability. Shorter half-life requiring thrice-daily dosing is the opposite of cabergoline pharmacokinetics. Direct estrogen antagonism preventing tumor growth is incorrect because cabergoline acts as a dopamine D2 agonist. Lower cost with more extensive pregnancy safety data describes bromocriptine rather than cabergoline. Complete absence of dopamine D2 receptor activity is incorrect because D2 agonism is its primary mechanism. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
-              "boardPrep": "Step 1: both bromocriptine and cabergoline are dopamine agonists used to shrink prolactinomas and restore fertility (First Aid 2025, p.540). COMLEX: cabergoline is dosed twice weekly and causes less nausea, while bromocriptine has more pregnancy safety data.",
-              "crossRef": "📎 SDL 11 → Obj 6 — causes and dopamine regulation of hyperprolactinemia",
+              "explanation": "Cabergoline has a half-life of roughly 65 hours compared with about 7 hours for bromocriptine, giving it a longer half-life permitting twice-weekly dosing with less nausea and better tolerability. Shorter half-life requiring thrice-daily dosing is the opposite of cabergoline pharmacokinetics. Direct estrogen antagonism preventing tumor growth is incorrect because cabergoline acts as a dopamine D2 agonist. Lower cost with more extensive clinical experience describes bromocriptine rather than cabergoline. Complete absence of dopamine D2 receptor activity is incorrect because D2 agonism is its primary mechanism. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
+              "boardPrep": "Step 1: both bromocriptine and cabergoline are dopamine agonists used to shrink prolactinomas and restore fertility (First Aid 2025, p.540). COMLEX: cabergoline is dosed twice weekly and causes less nausea.",
+              "crossRef": "📎 SDL 11 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Shorter half-life requiring thrice-daily dosing is the opposite of cabergoline pharmacokinetics.",
                 "B": "Direct estrogen antagonism preventing tumor growth is incorrect because cabergoline acts as a dopamine D2 agonist.",
-                "C": "Lower cost with more extensive pregnancy safety data describes bromocriptine rather than cabergoline.",
+                "C": "Lower cost with more extensive clinical experience describes bromocriptine rather than cabergoline.",
                 "E": "Complete absence of dopamine D2 receptor activity is incorrect because D2 agonism is its primary mechanism."
               }
             },
@@ -9291,12 +9291,12 @@ window.QUIZ_DATA = {
                 "E": "Drug-induced hyperprolactinemia from antipsychotics"
               },
               "correct": "A",
-              "explanation": "Transsphenoidal surgery is reserved for visual field defects refractory to dopamine agonists or persistent mass-effect symptoms that fail to improve on medical therapy. Asymptomatic microadenomas with regular menses can be managed with observation and annual prolactin measurements. Mild galactorrhea responsive to twice-weekly cabergoline is well controlled medically without neurosurgery. Newly diagnosed macroadenomas before medical therapy are treated first-line with dopamine agonists because most shrink substantially. Drug-induced hyperprolactinemia from antipsychotics is managed by reviewing or switching the offending medication rather than pituitary surgery. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
+              "explanation": "Transsphenoidal surgery is reserved for visual field defects refractory to dopamine agonists or persistent mass-effect symptoms that fail to improve on medical therapy. Asymptomatic microadenomas with regular menses do not require surgical resection. Mild galactorrhea responsive to twice-weekly cabergoline is well controlled medically without neurosurgery. Newly diagnosed macroadenomas before medical therapy are treated first-line with dopamine agonists because most shrink substantially. Drug-induced hyperprolactinemia from antipsychotics is managed by reviewing or switching the offending medication rather than pituitary surgery. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
               "boardPrep": "Step 1: prolactinomas are treated first-line with dopamine agonists, with transsphenoidal resection reserved for refractory mass effect (First Aid 2025, p.540). COMLEX: medical therapy comes before surgery even for most macroadenomas.",
-              "crossRef": "📎 SDL 11 → Obj 6 — causes and dopamine regulation of hyperprolactinemia",
+              "crossRef": "📎 SDL 11 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "B": "Asymptomatic microadenomas with regular menses can be managed with observation and annual prolactin measurements.",
+                "B": "Asymptomatic microadenomas with regular menses do not require surgical resection.",
                 "C": "Mild galactorrhea responsive to twice-weekly cabergoline is well controlled medically without neurosurgery.",
                 "D": "Newly diagnosed macroadenomas before medical therapy are treated first-line with dopamine agonists because most shrink substantially.",
                 "E": "Drug-induced hyperprolactinemia from antipsychotics is managed by reviewing or switching the offending medication rather than pituitary surgery."
@@ -9317,8 +9317,8 @@ window.QUIZ_DATA = {
               },
               "correct": "A",
               "explanation": "Complete absence of breast development in early adolescence defines sexual infantilism and indicates absent gonadal estrogen secretion, prompting early evaluation for hypogonadotropic or hypergonadotropic hypogonadism. Excess ovarian androgen secretion causes hirsutism or virilization rather than isolated lack of breast budding. Isolated uterine outflow obstruction occurs in patients with intact ovaries who develop normal Tanner stage 4 to 5 breasts. Elevated luteal progesterone output occurs only after ovulation has been established. Premature adrenal cortisol excess causes Cushingoid features and growth arrest rather than simply signaling absent estrogenic thelarche. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: Tanner stage 1 breasts at age 13 to 14 years confirm absent gonadal estrogen and separate hormonal hypogonadism from structural outflow defects.",
-              "crossRef": "📎 SDL 7 → Obj 6 — delayed puberty definitions and evaluation",
+              "boardPrep": "COMLEX: Tanner stage 1 breasts in early adolescence confirm absent gonadal estrogen and separate hormonal hypogonadism from structural outflow defects.",
+              "crossRef": "📎 SDL 7 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Excess ovarian androgen secretion causes hirsutism or virilization rather than isolated lack of breast budding.",
@@ -9341,9 +9341,9 @@ window.QUIZ_DATA = {
                 "E": "Intact estrogen output and working androgen receptors"
               },
               "correct": "E",
-              "explanation": "Normal breast development confirms gonadal estrogen secretion, while normal pubic and axillary hair confirm intact estrogen output and working androgen receptors, steering the workup toward a structural outflow or müllerian anomaly. Complete absence of ovarian follicular steroidogenesis in puberty would leave the patient at Tanner stage 1 breasts without pubertal development. Loss of pituitary gonadotropin secretion during puberty causes sexual infantilism rather than Tanner stage 4 breasts. Defective peripheral androgen receptors in target skin produce scant or absent pubic and axillary hair, as seen in androgen insensitivity. Inadequate hypothalamic pulsatile GnRH release impairs estrogen output and prevents full breast maturation. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
+              "explanation": "Breast development confirms estrogen; pubic and axillary hair confirm androgen secretion and functional androgen receptors, steering the workup toward a structural outflow or müllerian anomaly. Complete absence of ovarian follicular steroidogenesis in puberty would leave the patient at Tanner stage 1 breasts without pubertal development. Loss of pituitary gonadotropin secretion during puberty causes sexual infantilism rather than Tanner stage 4 breasts. Defective peripheral androgen receptors in target skin produce scant or absent pubic and axillary hair, as seen in androgen insensitivity. Inadequate hypothalamic pulsatile GnRH release impairs estrogen output and prevents full breast maturation. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: normal breasts confirm estrogen and normal pubic hair confirms functional androgen receptors, pointing primary amenorrhea toward a 46,XX anatomic defect.",
-              "crossRef": "📎 SDL 7 → Obj 6 — delayed puberty definitions and evaluation",
+              "crossRef": "📎 SDL 7 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Complete absence of ovarian follicular steroidogenesis in puberty would leave the patient at Tanner stage 1 breasts without pubertal development.",
@@ -9367,8 +9367,8 @@ window.QUIZ_DATA = {
               },
               "correct": "D",
               "explanation": "Absence of menses for 7 months in a patient who previously menstruated regularly meets the criteria for secondary amenorrhea needing workup once pregnancy is excluded. Primary amenorrhea with sexual infantilism applies only to patients who have not previously menstruated and lack breast development. Primary amenorrhea with müllerian dysgenesis applies to patients who have not previously achieved menarche despite normal breasts. Normal physiologic oligomenorrhea of adulthood does not explain 7 consecutive months without bleeding. Early natural menopause requiring no workup is incorrect because ovarian cessation at age 26 is pathologic and demands investigation. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: six or more months without menses after prior bleeding defines secondary amenorrhea and triggers hormonal evaluation once pregnancy is ruled out.",
-              "crossRef": "📎 SDL 7 → Obj 6 — delayed puberty definitions and evaluation",
+              "boardPrep": "COMLEX: amenorrhea after prior regular cycles triggers hormonal evaluation once pregnancy is ruled out.",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Primary amenorrhea with sexual infantilism applies only to patients who have not previously menstruated and lack breast development.",
@@ -9393,7 +9393,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Cyclic pelvic pain without bleeding, normal breast development, a bulging bluish introital membrane, and a blood-distended vagina on ultrasound are classic for hematocolpos from an imperforate hymen, which is surgically correctable. Cervical agenesis requiring hysterectomy presents with absent cervix on MRI rather than an introital bulge. Müllerian agenesis with vaginal dimple lacks a uterus and does not cause monthly cyclic pain from trapped menstrual blood. Complete androgen insensitivity syndrome presents with scant pubic hair, absent uterus, and no cyclic menstrual bleeding. Gonadal dysgenesis with streak ovaries causes sexual infantilism rather than Tanner stage 4 breasts and hematocolpos. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 2).",
               "boardPrep": "Step 1: imperforate hymen causes primary amenorrhea, cyclic abdominal pain, and hematocolpos with a bulging bluish hymenal membrane (First Aid 2025, p.662). COMLEX: an introital bulge with cyclic pain points to imperforate hymen.",
-              "crossRef": "📎 SDL 9 → Obj 4 — Turner syndrome, Swyer syndrome, and androgen insensitivity",
+              "crossRef": "📎 SDL 10 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Cervical agenesis requiring hysterectomy presents with absent cervix on MRI rather than an introital bulge.",
@@ -9418,7 +9418,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "This 46,XX patient with normal breasts, female-range testosterone, a vaginal dimple, and an absent uterus has müllerian agenesis, which requires renal ultrasound or pyelography to detect associated urinary tract anomalies such as unilateral renal agenesis, horseshoe kidney, or reduplicated ureters. Pituitary magnetic resonance imaging scan is indicated for hypogonadotropic hypogonadism rather than 46,XX müllerian agenesis. Hysterosalpingography of the uterine tubes is not feasible when the uterus and cervix are absent. Cranial computed tomography with contrast evaluates intracranial masses rather than mesonephric-linked renal defects. Thyroid ultrasound with radioactive iodine is unrelated to paramesonephric duct agenesis. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 2).",
               "boardPrep": "Step 1: müllerian agenesis presents with primary amenorrhea, absent uterus, blind vaginal pouch, normal ovaries, and associated urinary tract anomalies such as renal agenesis (First Aid 2025, p.639). COMLEX: order renal imaging when diagnosing MRKH.",
-              "crossRef": "📎 SDL 9 → Obj 4 — Turner syndrome, Swyer syndrome, and androgen insensitivity",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Pituitary magnetic resonance imaging scan is indicated for hypogonadotropic hypogonadism rather than 46,XX müllerian agenesis.",
@@ -9443,7 +9443,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Sexual infantilism with elevated FSH, low estrogens and androgens, hypertension, and hypokalemia is the classic profile of adrenal 17-hydroxylase deficiency, which blocks sex steroid synthesis while shunting precursors toward mineralocorticoids. Kallmann syndrome with olfactory hypoplasia causes hypogonadotropic hypogonadism with low FSH and normal blood pressure. Constitutional delay of pubertal maturation shows low gonadotropins, delayed bone age, and normal blood pressure. Complete androgen insensitivity syndrome presents with well-developed breasts and high male-range testosterone rather than sexual infantilism and hypertension. Mayer-Rokitansky-Küster-Hauser syndrome features normal breasts, normal estradiol, and normal blood pressure. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 2).",
               "boardPrep": "Step 1: 17-alpha-hydroxylase deficiency decreases cortisol and sex steroids while increasing mineralocorticoids, causing hypertension, hypokalemia, and lack of secondary sexual development (First Aid 2025, p.339). COMLEX: high FSH plus hypertension and hypokalemia points to 17-hydroxylase deficiency.",
-              "crossRef": "📎 SDL 9 → Obj 4 — Turner syndrome, Swyer syndrome, and androgen insensitivity",
+              "crossRef": "📎 SDL 9 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Kallmann syndrome with olfactory hypoplasia causes hypogonadotropic hypogonadism with low FSH and normal blood pressure.",
@@ -9468,7 +9468,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Withdrawal bleeding after a progestin challenge confirms endogenous estrogen priming and a patent outflow tract, pointing toward chronic anovulation or mild hypothalamic dysfunction rather than hypoestrogenism or uterine scarring. Severe ovarian follicle depletion from premature failure causes hypoestrogenism, elevated FSH, and no withdrawal bleeding. Complete obliteration of the cavity by fibrous synechiae prevents menstrual shedding even when ovarian estrogen is normal. Profound hypoestrogenism from pituitary gonadotroph loss leaves the endometrium thin and unresponsive to progestin withdrawal. Autonomous prolactin excess suppressing GnRH pulses would produce elevated serum prolactin rather than 14 ng/mL. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: withdrawal bleeding after medroxyprogesterone acetate rules out severe hypoestrogenism and outflow scarring, confirming adequate estrogen and anovulation.",
-              "crossRef": "📎 SDL 11 → Obj 2 — hormonal and structural etiologies of primary amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "B": "Severe ovarian follicle depletion from premature failure causes hypoestrogenism, elevated FSH, and no withdrawal bleeding.",
@@ -9493,7 +9493,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Primary hypothyroidism raises hypothalamic TRH, which directly stimulates pituitary lactotrophs, so measuring a serum thyroid-stimulating hormone level is essential whenever serum prolactin is elevated. Serum 17-hydroxyprogesterone concentration screens for 21-hydroxylase congenital adrenal hyperplasia rather than hyperprolactinemia. Fasting serum insulin-like growth factor 1 evaluates suspected acromegaly from excess growth hormone. Evening salivary free cortisol level screens for Cushing syndrome rather than TRH-driven prolactin elevation. Serum dehydroepiandrosterone sulfate level assesses adrenal androgen excess in hyperandrogenic amenorrhea. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
               "boardPrep": "Step 1: elevated TRH in primary hypothyroidism stimulates prolactin secretion and can cause galactorrhea and amenorrhea (First Aid 2025, p.332). COMLEX: check TSH whenever prolactin is elevated.",
-              "crossRef": "📎 SDL 11 → Obj 2 — hormonal and structural etiologies of primary amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Serum 17-hydroxyprogesterone concentration screens for 21-hydroxylase congenital adrenal hyperplasia rather than hyperprolactinemia.",
@@ -9518,7 +9518,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Oligomenorrhea progressing to amenorrhea with hirsutism, acne, acanthosis nigricans reflecting insulin resistance, and elevated testosterone fits hyperandrogenic polycystic ovary syndrome, the most common endocrinologic disorder in reproductive-aged women. Hypoestrogenic amenorrhea from premature ovarian failure presents with hot flashes, low estrogen, and elevated FSH rather than androgen excess. Outflow tract amenorrhea from intrauterine adhesions follows uterine instrumentation and does not elevate serum testosterone. Hyperprolactinemic amenorrhea from a microadenoma is excluded by her normal prolactin of 15 ng/mL. Hypogonadotropic amenorrhea from low body fat occurs in underweight athletes or patients with anorexia rather than hyperandrogenic insulin resistance. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 3).",
               "boardPrep": "Step 1: polycystic ovary syndrome is the most common cause of anovulatory infertility and combines oligo-ovulation with hyperandrogenism and insulin resistance (First Aid 2025, p.662). COMLEX: hirsutism, acne, and acanthosis nigricans with amenorrhea point to PCOS.",
-              "crossRef": "📎 SDL 11 → Obj 2 — hormonal and structural etiologies of primary amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Hypoestrogenic amenorrhea from premature ovarian failure presents with hot flashes, low estrogen, and elevated FSH rather than androgen excess.",
@@ -9541,9 +9541,9 @@ window.QUIZ_DATA = {
                 "E": "Primary thyroid failure elevating hypothalamic TRH"
               },
               "correct": "C",
-              "explanation": "Severe energy deficit and low body fat suppress the hypothalamic arcuate nucleus, resulting in halted pulsatile GnRH release to gonadotrophs, which lowers FSH and LH and prevents ovarian estradiol synthesis. Autoimmune destruction of primordial ovarian follicles produces markedly elevated FSH rather than 2.1 mIU/mL. Autonomous lactotroph prolactin excess suppressing LH is ruled out by her normal prolactin of 9 ng/mL. Excess peripheral aromatization of adrenal androgens occurs in obesity rather than severe underweight states and would not produce an estradiol of 16 pg/mL. Primary thyroid failure elevating hypothalamic TRH typically raises prolactin rather than lowering it. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: caloric restriction and heavy training disrupt hypothalamic GnRH pulses, suppressing gonadotropins and estradiol (First Aid 2025, p.663). COMLEX: low FSH, low LH, low estradiol, and normal prolactin in a thin runner reflect arcuate nucleus suppression.",
-              "crossRef": "📎 SDL 7 → Obj 6 — hypogonadotropic and hypergonadotropic delayed puberty",
+              "explanation": "Severe energy deficit and low body fat suppress the hypothalamic center that drives gonadotropin release, resulting in halted pulsatile GnRH release to gonadotrophs, which lowers FSH and LH and prevents ovarian estradiol synthesis. Autoimmune destruction of primordial ovarian follicles produces markedly elevated FSH rather than 2.1 mIU/mL. Autonomous lactotroph prolactin excess suppressing LH is ruled out by her normal prolactin of 9 ng/mL. Excess peripheral aromatization of adrenal androgens occurs in obesity rather than severe underweight states and would not produce an estradiol of 16 pg/mL. Primary thyroid failure elevating hypothalamic TRH typically raises prolactin rather than lowering it. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: caloric restriction and heavy training disrupt hypothalamic GnRH pulses, suppressing gonadotropins and estradiol (First Aid 2025, p.663). COMLEX: low FSH, low LH, low estradiol, and normal prolactin in a thin runner reflect hypothalamic suppression from energy deficit.",
+              "crossRef": "📎 SDL 7 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Autoimmune destruction of primordial ovarian follicles produces markedly elevated FSH rather than 2.1 mIU/mL.",
@@ -9568,7 +9568,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "In patients under age 30 years with primary ovarian insufficiency, karyotype testing to exclude Y-chromosome mosaicism is indicated because any hidden Y-chromosome material carries a risk of gonadal malignancy requiring gonadectomy. Brain magnetic resonance imaging for a prolactinoma is unnecessary when prolactin is 12 ng/mL and FSH is 64 mIU/mL. Hysterosalpingography to detect uterine synechiae evaluates Asherman syndrome, where FSH and estradiol remain normal. Oral glucose tolerance testing for insulin resistance applies to hyperandrogenic PCOS rather than hypergonadotropic ovarian failure. Serum 17-hydroxyprogesterone for adrenal enzyme loss evaluates late-onset congenital adrenal hyperplasia rather than premature ovarian failure. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: order a karyotype in any patient younger than 30 years with primary ovarian insufficiency to screen for chromosomal disorders and Y-chromosome mosaicism.",
-              "crossRef": "📎 SDL 7 → Obj 6 — hypogonadotropic and hypergonadotropic delayed puberty",
+              "crossRef": "📎 SDL 7 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Brain magnetic resonance imaging for a prolactinoma is unnecessary when prolactin is 12 ng/mL and FSH is 64 mIU/mL.",
@@ -9593,7 +9593,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Patients with primary ovarian insufficiency suffer prolonged hypoestrogenism and require estrogen-progestin therapy for bone protection and relieve vasomotor symptoms, with progestin added to protect the intact endometrium. Twice-weekly cabergoline therapy to restore ovulation treats hyperprolactinemia and is ineffective when prolactin is normal. Continuous GnRH agonist therapy to suppress high FSH would worsen hypoestrogenism and accelerate bone loss. Metformin monotherapy to improve insulin sensitivity is used in PCOS rather than autoimmune ovarian failure. Spironolactone monotherapy to reduce adrenal androgens treats hirsutism and does not replace missing ovarian estrogen. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: autoimmune POI warrants screening for diabetes, hypothyroidism, hypoparathyroidism, and hypocortisolism, plus estrogen-progestin replacement to prevent osteoporosis.",
-              "crossRef": "📎 SDL 7 → Obj 6 — hypogonadotropic and hypergonadotropic delayed puberty",
+              "crossRef": "📎 SDL 7 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Twice-weekly cabergoline therapy to restore ovulation treats hyperprolactinemia and is ineffective when prolactin is normal.",
@@ -9618,7 +9618,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Hysteroscopic resection can injure the endometrial basalis and causes opposing myometrial walls to fuse, leading to hypomenorrhea and recurrent miscarriage from uterine cavity scarring in Asherman syndrome. Luteal phase failure from postpartum pituitary infarction would show low FSH and estradiol rather than normal values. Anovulation from autoimmune ovarian follicle loss would elevate FSH and lower estradiol. Cervical incompetence from congenital septation reflects a developmental müllerian anomaly rather than acquired scarring after hysteroscopic resection. Impaired implantation from elevated prolactin is excluded by her normal prolactin of 13 ng/mL. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
               "boardPrep": "Step 1: intrauterine adhesions in Asherman syndrome cause secondary amenorrhea, infertility, and recurrent pregnancy loss (First Aid 2025, p.666). COMLEX: scant menses and recurrent miscarriage after hysteroscopic resection point to Asherman syndrome.",
-              "crossRef": "📎 SDL 11 → Obj 3 — evaluation of secondary amenorrhea and progestin challenge",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Luteal phase failure from postpartum pituitary infarction would show low FSH and estradiol rather than normal values.",
@@ -9632,7 +9632,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Describe the etiology, pathophysiology of causing secondary amenorrhea, and clinical consequences of Asherman syndrome.",
               "batch": 2,
-              "stem": "A 34-year-old woman presents with 6 months of secondary amenorrhea that began after a second hysteroscopic resection of submucosal leiomyomas. She has no hot flashes, galactorrhea, or weight change, and urine beta-hCG testing is negative. Midluteal serum progesterone is 11.4 ng/mL (normal, 3–20 ng/mL), basal FSH is 5.9 mIU/mL (normal, 3–20 mIU/mL), and fasting prolactin is 16 ng/mL (normal, 4–23 ng/mL), and she has no bleeding after a 10-day course of oral medroxyprogesterone acetate. Which diagnostic study should be ordered next to confirm the suspected uterine cavity pathology?",
+              "stem": "A 34-year-old woman presents with 6 months of secondary amenorrhea that began after a second hysteroscopic resection of submucosal leiomyomas. She has no hot flashes, galactorrhea, or weight change, and urine beta-hCG testing is negative. Midluteal serum progesterone is 11.4 ng/mL (normal, 3–20 ng/mL), basal FSH is 5.9 mIU/mL (normal, 3–20 mIU/mL), and fasting prolactin is 16 ng/mL (normal, 4–23 ng/mL). Which diagnostic study should be ordered next to confirm the suspected uterine cavity pathology?",
               "choices": {
                 "A": "Pituitary magnetic resonance imaging with gadolinium",
                 "B": "Peripheral blood karyotype with fluorescence probes",
@@ -9641,15 +9641,15 @@ window.QUIZ_DATA = {
                 "E": "Serum anti-müllerian hormone and inhibin B panel"
               },
               "correct": "D",
-              "explanation": "Secondary amenorrhea after hysteroscopic fibroid resection with normal ovulatory progesterone and no progestin withdrawal bleeding strongly suggests Asherman syndrome, which is confirmed by hysterosalpingography or saline sonohysterography showing intrauterine filling defects. Pituitary magnetic resonance imaging with gadolinium is unwarranted when FSH, prolactin, and ovulation are normal. Peripheral blood karyotype with fluorescence probes evaluates primary ovarian insufficiency or primary amenorrhea rather than post-surgical scarring. Twenty-four-hour urinary free cortisol collection screens for Cushing syndrome rather than intrauterine adhesions. Serum anti-müllerian hormone and inhibin B panel assess ovarian reserve, which is already shown to be intact by her luteal progesterone. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: after hysteroscopic myomectomy or D&C, absent withdrawal bleeding with normal ovulatory hormones is confirmed by HSG or sonohysterography.",
-              "crossRef": "📎 SDL 11 → Obj 3 — evaluation of secondary amenorrhea and progestin challenge",
+              "explanation": "Secondary amenorrhea after hysteroscopic fibroid resection with normal ovulatory progesterone strongly suggests Asherman syndrome, which is confirmed by hysterosalpingography or saline sonohysterography showing intrauterine filling defects. Pituitary magnetic resonance imaging with gadolinium is unwarranted when FSH, prolactin, and ovulation are normal. Peripheral blood karyotype with fluorescence probes evaluates primary ovarian insufficiency or primary amenorrhea rather than post-surgical scarring. Twenty-four-hour urinary free cortisol collection screens for Cushing syndrome rather than intrauterine adhesions. Serum anti-müllerian hormone and inhibin B panel: AMH and inhibin B assess ovarian reserve; her luteal progesterone already shows she is ovulating. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: after hysteroscopic myomectomy or D&C, secondary amenorrhea with normal ovulatory hormones is confirmed by HSG or sonohysterography.",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Pituitary magnetic resonance imaging with gadolinium is unwarranted when FSH, prolactin, and ovulation are normal.",
                 "B": "Peripheral blood karyotype with fluorescence probes evaluates primary ovarian insufficiency or primary amenorrhea rather than post-surgical scarring.",
                 "C": "Twenty-four-hour urinary free cortisol collection screens for Cushing syndrome rather than intrauterine adhesions.",
-                "E": "Serum anti-müllerian hormone and inhibin B panel assess ovarian reserve, which is already shown to be intact by her luteal progesterone."
+                "E": "Serum anti-müllerian hormone and inhibin B panel: AMH and inhibin B assess ovarian reserve; her luteal progesterone already shows she is ovulating."
               }
             },
             {
@@ -9668,7 +9668,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "After hysteroscopic lysis of synechiae in Asherman syndrome, temporary IUD placement with conjugated estrogens is commonly used to physically separate the healing uterine walls and promote endometrial regeneration. Continuous GnRH agonist therapy for six months induces hypoestrogenism and prevents endometrial regrowth. Oral bromocriptine titrated to suppress prolactin treats hyperprolactinemia and does not prevent intrauterine re-adhesion. Depot medroxyprogesterone injections at three-month intervals thin the endometrium rather than stimulating proliferative repair. Long-term oral spironolactone and metformin therapy manage hyperandrogenic PCOS rather than postoperative uterine healing. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: after hysteroscopic adhesiolysis, a temporary intrauterine device keeps the uterine walls apart while estrogen promotes endometrial regrowth, reducing re-adhesion.",
-              "crossRef": "📎 SDL 11 → Obj 3 — evaluation of secondary amenorrhea and progestin challenge",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Continuous GnRH agonist therapy for six months induces hypoestrogenism and prevents endometrial regrowth.",
@@ -9682,7 +9682,7 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Explain the causes of hyperprolactinemia, focusing on medications, antipsychotics, metoclopramide, methyldopa, and verapamil, prolactinomas, pregnancy, craniopharyngioma, and empty sella syndrome.",
               "batch": 2,
-              "stem": "A 28-year-old woman with schizophrenia presents with 4 months of secondary amenorrhea and bilateral milky nipple discharge. She was started on oral risperidone 5 months ago and has had good control of her psychotic symptoms without headaches or vision loss. A urine beta-hCG test is negative, serum TSH is 2.0 mIU/L (normal, 0.4–4.0 mIU/L), while fasting prolactin is 92 ng/mL (normal, 4–23 ng/mL), and pituitary MRI shows a normal gland without an adenoma. Which mechanism explains her hyperprolactinemia?",
+              "stem": "A 28-year-old woman with schizophrenia presents with 7 months of secondary amenorrhea and bilateral milky nipple discharge. She was started on oral risperidone 9 months ago and has had good control of her psychotic symptoms without headaches or vision loss. A urine beta-hCG test is negative, serum TSH is 2.0 mIU/L (normal, 0.4–4.0 mIU/L), while fasting prolactin is 92 ng/mL (normal, 4–23 ng/mL), and pituitary MRI shows a normal gland without an adenoma. Which mechanism explains her hyperprolactinemia?",
               "choices": {
                 "A": "Direct stimulation of hypothalamic TRH synthesis",
                 "B": "Autonomous prolactin secretion from an occult tumor",
@@ -9693,7 +9693,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Risperidone, paliperidone, and older typical antipsychotics cause hyperprolactinemia through dopamine D2 receptor antagonism on pituitary lactotrophs, removing tonic hypothalamic inhibition and causing amenorrhea-galactorrhea. Direct stimulation of hypothalamic TRH synthesis is the mechanism of primary hypothyroidism, which is ruled out by her normal TSH. Autonomous prolactin secretion from an occult tumor is unsupported given her normal MRI and clear temporal link to risperidone. Impaired renal clearance of circulating prolactin occurs in advanced renal failure rather than antipsychotic therapy. Estrogen-mediated proliferation of pituitary lactotrophs drives physiologic hyperprolactinemia in pregnancy rather than risperidone use. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
               "boardPrep": "Step 1: dopamine antagonists including typical antipsychotics and risperidone block tonic dopaminergic inhibition and elevate prolactin (First Aid 2025, p.332). COMLEX: risperidone raises prolactin via D2 blockade, whereas aripiprazole has minimal effect.",
-              "crossRef": "📎 SDL 11 → Obj 7 — dopamine agonist therapy for prolactinomas",
+              "crossRef": "📎 SDL 11 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "Direct stimulation of hypothalamic TRH synthesis is the mechanism of primary hypothyroidism, which is ruled out by her normal TSH.",
@@ -9716,15 +9716,15 @@ window.QUIZ_DATA = {
                 "E": "Subarachnoid herniation through the diaphragma sellae"
               },
               "correct": "C",
-              "explanation": "Both methyldopa and verapamil are recognized medication causes of elevated prolactin, so with a negative pregnancy test, normal TSH, and normal pituitary MRI, the diagnosis is pharmacologic effect of her antihypertensive regimen. Physiologic lactotroph hyperplasia from early pregnancy is excluded by her negative pregnancy test. Primary ovarian insufficiency with loss of estrogen produces elevated FSH and normal prolactin rather than low FSH and elevated prolactin. Pituitary stalk compression by a suprasellar mass is excluded by her normal pituitary MRI. Subarachnoid herniation through the diaphragma sellae would appear as an empty sella on MRI. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
+              "explanation": "Both methyldopa and verapamil are recognized medication causes of elevated prolactin, so with a negative pregnancy test, normal TSH, and normal pituitary MRI, the diagnosis is pharmacologic effect of her antihypertensive regimen. Physiologic lactotroph hyperplasia from early pregnancy is excluded by her negative pregnancy test. Primary ovarian insufficiency with loss of estrogen produces elevated FSH and normal prolactin rather than low FSH and elevated prolactin. Pituitary stalk compression by a suprasellar mass is excluded by her normal pituitary MRI. Subarachnoid herniation through the diaphragma sellae is excluded by her normal pituitary MRI. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: beyond antipsychotics and metoclopramide, antihypertensives such as methyldopa and verapamil are classic pharmacologic causes of hyperprolactinemia.",
-              "crossRef": "📎 SDL 11 → Obj 7 — dopamine agonist therapy for prolactinomas",
+              "crossRef": "📎 SDL 11 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "Physiologic lactotroph hyperplasia from early pregnancy is excluded by her negative pregnancy test.",
                 "B": "Primary ovarian insufficiency with loss of estrogen produces elevated FSH and normal prolactin rather than low FSH and elevated prolactin.",
                 "D": "Pituitary stalk compression by a suprasellar mass is excluded by her normal pituitary MRI.",
-                "E": "Subarachnoid herniation through the diaphragma sellae would appear as an empty sella on MRI."
+                "E": "Subarachnoid herniation through the diaphragma sellae is excluded by her normal pituitary MRI."
               }
             },
             {
@@ -9743,7 +9743,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "A craniopharyngioma arising from Rathke pouch remnants causes mild-to-moderate hyperprolactinemia through interrupted hypothalamic dopamine portal delivery via the portal vessels to the anterior pituitary, releasing lactotrophs from tonic inhibition. Autonomous prolactin synthesis by neoplastic lactotrophs occurs in a prolactinoma rather than a non-lactotroph suprasellar craniopharyngioma. Ectopic secretion of thyrotropin-releasing hormone is not the mechanism of craniopharyngioma-associated hyperprolactinemia. Excessive placental estrogen stimulating the pituitary occurs in pregnancy, which is excluded by her negative pregnancy test. Direct activation of pituitary lactotroph D2 receptors would suppress rather than elevate serum prolactin. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 6).",
               "boardPrep": "Step 1: craniopharyngiomas arise from Rathke pouch remnants, often calcify, and cause bitemporal hemianopsia and pituitary stalk compression (First Aid 2025, p.542). COMLEX: stalk compression blocks portal dopamine delivery and raises prolactin.",
-              "crossRef": "📎 SDL 11 → Obj 7 — dopamine agonist therapy for prolactinomas",
+              "crossRef": "📎 SDL 11 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "Autonomous prolactin synthesis by neoplastic lactotrophs occurs in a prolactinoma rather than a non-lactotroph suprasellar craniopharyngioma.",
@@ -9766,12 +9766,12 @@ window.QUIZ_DATA = {
                 "E": "Bilateral oophorectomy to lower circulating estrogen"
               },
               "correct": "B",
-              "explanation": "Because microadenomas smaller than 10 mm grow slowly, a patient with monthly cycles showing intact estrogen and mild galactorrhea may be managed with periodic observation with annual hormone checks of serum prolactin. Immediate transsphenoidal resection of the adenoma is reserved for refractory visual field defects or mass effect. High-dose bromocriptine titrated to maximum daily dose exposes an asymptomatic eumenorrheic patient to unnecessary nausea and orthostatic hypotension. Stereotactic pituitary radiation to prevent enlargement is inappropriate for a small asymptomatic microadenoma. Bilateral oophorectomy to lower circulating estrogen would cause premature menopause and severe bone loss without indication. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
+              "explanation": "Because microadenomas smaller than 10 mm grow slowly, a patient with monthly cycles showing intact estrogen and mild galactorrhea may be managed with periodic observation with annual hormone checks of serum prolactin. Immediate transsphenoidal resection of the adenoma is not indicated for a small adenoma that causes no mass-effect symptoms. High-dose bromocriptine titrated to maximum daily dose exposes an asymptomatic eumenorrheic patient to unnecessary nausea and orthostatic hypotension. Stereotactic pituitary radiation to prevent enlargement is inappropriate for a small asymptomatic microadenoma. Bilateral oophorectomy to lower circulating estrogen would cause premature menopause and severe bone loss without indication. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: eumenorrheic women with prolactin microadenomas under 10 mm and non-bothersome galactorrhea need only observation and annual prolactin monitoring.",
-              "crossRef": "📎 SDL 11 → Obj 3 — clinical evaluation of hyperprolactinemic amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Immediate transsphenoidal resection of the adenoma is reserved for refractory visual field defects or mass effect.",
+                "A": "Immediate transsphenoidal resection of the adenoma is not indicated for a small adenoma that causes no mass-effect symptoms.",
                 "C": "High-dose bromocriptine titrated to maximum daily dose exposes an asymptomatic eumenorrheic patient to unnecessary nausea and orthostatic hypotension.",
                 "D": "Stereotactic pituitary radiation to prevent enlargement is inappropriate for a small asymptomatic microadenoma.",
                 "E": "Bilateral oophorectomy to lower circulating estrogen would cause premature menopause and severe bone loss without indication."
@@ -9791,13 +9791,13 @@ window.QUIZ_DATA = {
                 "E": "Discontinue cabergoline now that pregnancy is confirmed"
               },
               "correct": "E",
-              "explanation": "In patients with a prolactin microadenoma smaller than 10 mm, the risk of symptomatic tumor enlargement during pregnancy is only about 1% to 2.7%, so the standard recommendation is to discontinue cabergoline now that pregnancy is confirmed. Start higher-dose cabergoline to prevent tumor growth is unnecessary and exposes the fetus to avoidable medication. Schedule urgent transsphenoidal tumor debulking now is reserved for refractory visual compromise, not an asymptomatic microadenoma. Add daily oral bromocriptine alongside cabergoline is inappropriate when dopamine agonist therapy should be stopped. Obtain monthly contrast pituitary MRI scans in pregnancy is unnecessary in an asymptomatic microadenoma and avoids unneeded gadolinium exposure. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
+              "explanation": "In patients with a prolactin microadenoma smaller than 10 mm, the risk of symptomatic tumor enlargement during pregnancy is only about 1% to 2.7%, so the standard recommendation is to discontinue cabergoline now that pregnancy is confirmed. Start higher-dose cabergoline to prevent tumor growth is unnecessary and exposes the fetus to avoidable medication. Schedule urgent transsphenoidal tumor debulking now is not indicated for this asymptomatic microadenoma. Add daily oral bromocriptine alongside cabergoline is inappropriate when dopamine agonist therapy should be stopped. Obtain monthly contrast pituitary MRI scans in pregnancy is unnecessary in an asymptomatic microadenoma and avoids unneeded gadolinium exposure. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: once pregnancy is confirmed in a patient with a prolactin microadenoma, stop the dopamine agonist because symptomatic growth risk is very low.",
-              "crossRef": "📎 SDL 11 → Obj 3 — clinical evaluation of hyperprolactinemic amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Start higher-dose cabergoline to prevent tumor growth is unnecessary and exposes the fetus to avoidable medication.",
-                "B": "Schedule urgent transsphenoidal tumor debulking now is reserved for refractory visual compromise, not an asymptomatic microadenoma.",
+                "B": "Schedule urgent transsphenoidal tumor debulking now is not indicated for this asymptomatic microadenoma.",
                 "C": "Add daily oral bromocriptine alongside cabergoline is inappropriate when dopamine agonist therapy should be stopped.",
                 "D": "Obtain monthly contrast pituitary MRI scans in pregnancy is unnecessary in an asymptomatic microadenoma and avoids unneeded gadolinium exposure."
               }
@@ -9818,7 +9818,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Extrasellar macroadenomas carry a 15% to 30% risk of symptomatic enlargement during pregnancy, so when visual field defects develop on trimester monitoring, the preferred first-line step is to start oral bromocriptine given its fetal safety record, which shows no increase in fetal malformations. Start high-dose oral estrogen to suppress lactotrophs would worsen lactotroph proliferation and tumor growth. Initiate risperidone to block pituitary D2 receptors would elevate prolactin further and oppose tumor shrinkage. Withhold medical therapy until after term vaginal delivery risks permanent optic chiasm injury and vision loss. Start continuous leuprolide to shrink the pituitary mass targets gonadotrophs rather than lactotroph adenomas. Sources: OB/GYN Exam 1 SDL 11 lecture notes (Obj 7).",
               "boardPrep": "Step 1: prolactinomas compressing the optic chiasm cause bitemporal hemianopsia and are treated first-line with dopamine agonists such as bromocriptine (First Aid 2025, p.540). COMLEX: for symptomatic macroadenoma enlargement in pregnancy, restart bromocriptine.",
-              "crossRef": "📎 SDL 11 → Obj 3 — clinical evaluation of hyperprolactinemic amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "B": "Start high-dose oral estrogen to suppress lactotrophs would worsen lactotroph proliferation and tumor growth.",
@@ -9847,14 +9847,14 @@ window.QUIZ_DATA = {
                 "E": "The ovarian corpus luteum stroma"
               },
               "correct": "A",
-              "explanation": "Roughly 90% of circulating DHEA and DHEA-S in females arises from the adrenal zona reticularis under pituitary ACTH regulation, with only 10% from the ovaries. The ovarian granulosa cell layer aromatizes androgens into estrogens rather than producing most DHEA. The subcutaneous adipose compartment converts androstenedione into testosterone and estrone rather than synthesizing DHEA. The anterior pituitary corticotrophs secrete ACTH to stimulate the adrenal cortex rather than making DHEA directly. The ovarian corpus luteum stroma primarily secretes progesterone during the luteal phase. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: the adrenal zona reticularis is the primary site of adrenal androgen synthesis under ACTH stimulation (First Aid 2025, p.339). COMLEX: DHEA-S reflects adrenal androgen output because about 90% comes from the adrenal cortex.",
-              "crossRef": "📎 SDL 9 → Obj 5 — adrenal steroidogenesis and alternative androgen pathways",
+              "explanation": "Roughly 90% of circulating DHEA and DHEA-S in females arises from the adrenal zona reticularis, with only 10% from the ovaries. The ovarian granulosa cell layer aromatizes androgens into estrogens rather than producing most DHEA. The subcutaneous adipose compartment does not synthesize DHEA. The anterior pituitary corticotrophs secrete pituitary hormones rather than making DHEA directly. The ovarian corpus luteum stroma primarily secretes progesterone during the luteal phase. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the adrenal zona reticularis is the primary site of adrenal androgen synthesis (First Aid 2025, p.339). COMLEX: about 90% of circulating DHEA and DHEA-S comes from the adrenal cortex.",
+              "crossRef": "📎 SDL 9 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "B": "The ovarian granulosa cell layer aromatizes androgens into estrogens rather than producing most DHEA.",
-                "C": "The subcutaneous adipose compartment converts androstenedione into testosterone and estrone rather than synthesizing DHEA.",
-                "D": "The anterior pituitary corticotrophs secrete ACTH to stimulate the adrenal cortex rather than making DHEA directly.",
+                "C": "The subcutaneous adipose compartment does not synthesize DHEA.",
+                "D": "The anterior pituitary corticotrophs secrete pituitary hormones rather than making DHEA directly.",
                 "E": "The ovarian corpus luteum stroma primarily secretes progesterone during the luteal phase."
               }
             },
@@ -9872,12 +9872,12 @@ window.QUIZ_DATA = {
                 "E": "One hundred percent from peripheral adipocyte conversion"
               },
               "correct": "B",
-              "explanation": "Circulating androstenedione is split into equal fifty percent shares from adrenals and ovaries, without direct extraglandular synthesis, and it serves as a precursor for peripheral testosterone and estrone. Ninety percent from adrenals and ten percent from ovaries describes DHEA and DHEA-S rather than androstenedione. Fifty percent from adipose tissue and fifty from ovaries misstates the source because adipose converts rather than originates androstenedione. Seventy-five percent from ovaries and twenty-five from skin does not match the balanced adrenal-ovarian split. One hundred percent from peripheral adipocyte conversion confuses precursor production with downstream conversion. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
+              "explanation": "Circulating androstenedione is split into equal fifty percent shares from adrenals and ovaries, without direct extraglandular synthesis, and it serves as a precursor for peripheral testosterone and estrone. Ninety percent from adrenals and ten percent from ovaries does not describe androstenedione. Fifty percent from adipose tissue and fifty from ovaries misstates the source because adipose converts rather than originates androstenedione. Seventy-five percent from ovaries and twenty-five from skin does not match the balanced adrenal-ovarian split. One hundred percent from peripheral adipocyte conversion confuses precursor production with downstream conversion. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: androstenedione comes 50% from the adrenals and 50% from the ovaries, and it is rarely measured clinically because levels fluctuate.",
-              "crossRef": "📎 SDL 9 → Obj 5 — adrenal steroidogenesis and alternative androgen pathways",
+              "crossRef": "📎 SDL 9 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Ninety percent from adrenals and ten percent from ovaries describes DHEA and DHEA-S rather than androstenedione.",
+                "A": "Ninety percent from adrenals and ten percent from ovaries does not describe androstenedione.",
                 "C": "Fifty percent from adipose tissue and fifty from ovaries misstates the source because adipose converts rather than originates androstenedione.",
                 "D": "Seventy-five percent from ovaries and twenty-five from skin does not match the balanced adrenal-ovarian split.",
                 "E": "One hundred percent from peripheral adipocyte conversion confuses precursor production with downstream conversion."
@@ -9899,7 +9899,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Approximately 50% of circulating testosterone in females derives from peripheral conversion in adipose and skin from adrenal and ovarian androstenedione, while the lecture notes assign 25% directly to the adrenals and 25% to the ovaries, and Katzung describes roughly equal thirds from the ovaries, the adrenals, and peripheral conversion. Direct synthesis in the adrenal zona glomerulosa produces aldosterone rather than testosterone. Direct secretion by ovarian granulosa cells produces estradiol via aromatase rather than secreting half of circulating testosterone. Hepatic conjugation of circulating estradiol inactivates estrogens for excretion rather than generating testosterone. Renal tubular metabolism of serum DHEA-S does not generate half of circulating testosterone. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: the lecture notes split female testosterone into 25% adrenal, 25% ovarian, and 50% peripheral conversion from androstenedione, while Katzung describes roughly equal thirds from ovaries, adrenals, and peripheral conversion.",
-              "crossRef": "📎 SDL 9 → Obj 5 — adrenal steroidogenesis and alternative androgen pathways",
+              "crossRef": "📎 SDL 9 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Direct synthesis in the adrenal zona glomerulosa produces aldosterone rather than testosterone.",
@@ -9913,7 +9913,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Explain mechanisms of androgen action in hirsutism and virilization and distinguish them based on clinical findings.",
               "batch": 1,
-              "stem": "Within the pilosebaceous unit, which enzyme converts testosterone into the more potent, nonaromatizable dihydrotestosterone?",
+              "stem": "Within the pilosebaceous unit, which enzyme converts testosterone into dihydrotestosterone?",
               "choices": {
                 "A": "Aromatase expressed in adipose tissue",
                 "B": "Adrenal 21-hydroxylase in the cortex",
@@ -9922,9 +9922,9 @@ window.QUIZ_DATA = {
                 "E": "Hepatic sulfotransferase in hepatocytes"
               },
               "correct": "C",
-              "explanation": "Inside hair follicles and sebaceous glands, local 5-alpha-reductase in target skin converts free testosterone into dihydrotestosterone, a nonaromatizable androgen with much higher biologic potency. Aromatase expressed in adipose tissue converts androgens into estrogens rather than producing dihydrotestosterone. Adrenal 21-hydroxylase in the cortex participates in cortisol and aldosterone synthesis rather than cutaneous androgen activation. Cholesterol desmolase in mitochondria catalyzes the initial conversion of cholesterol to pregnenolone. Hepatic sulfotransferase in hepatocytes conjugates steroids such as DHEA into water-soluble sulfates. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: 5-alpha-reductase converts testosterone into the more potent androgen DHT in peripheral target tissues (First Aid 2025, p.339). COMLEX: heightened follicular 5-alpha-reductase activity can cause hirsutism even when serum testosterone is normal.",
-              "crossRef": "📎 SDL 9 → Obj 1 — dihydrotestosterone action in external genital skin",
+              "explanation": "Inside hair follicles and sebaceous glands, local 5-alpha-reductase in target skin converts free testosterone into dihydrotestosterone, the active androgen in the pilosebaceous unit. Aromatase expressed in adipose tissue converts androgens into estrogens rather than producing dihydrotestosterone. Adrenal 21-hydroxylase in the cortex participates in cortisol and aldosterone synthesis rather than cutaneous androgen activation. Cholesterol desmolase in mitochondria catalyzes the initial conversion of cholesterol to pregnenolone. Hepatic sulfotransferase in hepatocytes conjugates steroids such as DHEA into water-soluble sulfates. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: 5-alpha-reductase converts testosterone into the more potent androgen DHT in peripheral target tissues (First Aid 2025, p.339).",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Aromatase expressed in adipose tissue converts androgens into estrogens rather than producing dihydrotestosterone.",
@@ -9949,7 +9949,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Excessive male-pattern terminal hair on the upper lip, chin, chest, lower abdomen, and back is quantified clinically using the modified Ferriman-Gallwey scoring system. Tanner staging of pubertal breast maturation assesses pubertal progression rather than scoring androgen-dependent terminal hair distribution. Rotterdam ultrasound follicle grading scale refers to ovarian diagnostic criteria for PCOS rather than a hair-scoring sheet. Bishop cervical readiness scoring index predicts labor induction success rather than hirsutism severity. Apgar neonatal cardiopulmonary rating scale evaluates newborn status immediately after birth. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: document male-distribution terminal hair with the modified Ferriman-Gallwey score and ask about cosmetic hair removal that may mask severity.",
-              "crossRef": "📎 SDL 9 → Obj 1 — dihydrotestosterone action in external genital skin",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "Tanner staging of pubertal breast maturation assesses pubertal progression rather than scoring androgen-dependent terminal hair distribution.",
@@ -9972,9 +9972,9 @@ window.QUIZ_DATA = {
                 "E": "Clitoral enlargement before other changes"
               },
               "correct": "E",
-              "explanation": "A virilized patient with markedly elevated testosterone typically notices clitoral enlargement before other changes, followed by temporal balding, voice deepening, breast involution, and loss of female fat distribution. Velvety hyperpigmented plaques on the neck represent acanthosis nigricans from insulin resistance rather than virilization. Mild facial comedones along the forehead reflect common acne and do not signify severe virilization. Bilateral milky discharge from the nipples indicates hyperprolactinemia rather than androgenic masculinization. Symmetric enlargement of the thyroid gland points to thyroid disease rather than virilization. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: clitoromegaly is typically the earliest sign of virilization and signals severe androgen excess needing prompt tumor workup.",
-              "crossRef": "📎 SDL 9 → Obj 1 — dihydrotestosterone action in external genital skin",
+              "explanation": "A virilized patient with markedly elevated testosterone typically notices clitoral enlargement before other changes, followed later by other masculinizing changes. Velvety hyperpigmented plaques on the neck represent acanthosis nigricans from insulin resistance rather than virilization. Mild facial comedones along the forehead reflect common acne and do not signify severe virilization. Bilateral milky discharge from the nipples indicates hyperprolactinemia rather than androgenic masculinization. Symmetric enlargement of the thyroid gland points to thyroid disease rather than virilization. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: severe androgen excess needs prompt tumor workup.",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Velvety hyperpigmented plaques on the neck represent acanthosis nigricans from insulin resistance rather than virilization.",
@@ -9998,8 +9998,8 @@ window.QUIZ_DATA = {
               },
               "correct": "C",
               "explanation": "Roughly 45% to 65% of circulating testosterone binds tightly to SHBG and most of the rest binds weakly to albumin, leaving about one to three percent unbound to enter cells and activate androgen receptors. About twenty to thirty percent overestimates the free fraction and reflects albumin-bound steroid more closely. About forty-five to sixty-five percent describes the high-affinity SHBG-bound fraction, which is biologically inactive. About seventy to eighty percent far exceeds the tiny unbound pool. About ninety to ninety-five percent approximates total protein-bound testosterone rather than free hormone. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: only 1% to 3% of circulating testosterone is free, so drops in SHBG can raise bioavailable androgen even if total testosterone looks normal.",
-              "crossRef": "📎 SDL 12 → Obj 4 — insulin resistance and hyperandrogenism in PCOS",
+              "boardPrep": "COMLEX: only 1% to 3% of circulating testosterone is free.",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "About twenty to thirty percent overestimates the free fraction and reflects albumin-bound steroid more closely.",
@@ -10022,14 +10022,14 @@ window.QUIZ_DATA = {
                 "E": "Anterior pituitary gonadotrophs"
               },
               "correct": "A",
-              "explanation": "Sex hormone-binding globulin is an alpha-2 globulin produced by parenchymal cells of the liver, where hormones and insulin tightly regulate its synthesis. Theca interna cells of the ovary synthesize androstenedione and testosterone under LH control rather than binding globulins. Zona reticularis of the adrenal synthesizes DHEA and androstenedione rather than plasma transport proteins. Subcutaneous adipocytes of skin convert androstenedione into testosterone and estrone rather than making SHBG. Anterior pituitary gonadotrophs secrete FSH and LH rather than circulating transport globulins. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: the liver synthesizes SHBG; oral estrogens and thyroxine raise hepatic SHBG output, whereas insulin and androgens suppress it.",
-              "crossRef": "📎 SDL 12 → Obj 4 — insulin resistance and hyperandrogenism in PCOS",
+              "explanation": "Sex hormone-binding globulin is an alpha-2 globulin produced by parenchymal cells of the liver, where hormones and insulin tightly regulate its synthesis. Theca interna cells of the ovary synthesize ovarian steroid hormones rather than binding globulins. Zona reticularis of the adrenal does not synthesize plasma transport proteins. Subcutaneous adipocytes of skin do not make SHBG. Anterior pituitary gonadotrophs secrete FSH and LH rather than circulating transport globulins. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: the liver synthesizes SHBG; its synthesis is regulated by hormones and insulin.",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Theca interna cells of the ovary synthesize androstenedione and testosterone under LH control rather than binding globulins.",
-                "C": "Zona reticularis of the adrenal synthesizes DHEA and androstenedione rather than plasma transport proteins.",
-                "D": "Subcutaneous adipocytes of skin convert androstenedione into testosterone and estrone rather than making SHBG.",
+                "B": "Theca interna cells of the ovary synthesize ovarian steroid hormones rather than binding globulins.",
+                "C": "Zona reticularis of the adrenal does not synthesize plasma transport proteins.",
+                "D": "Subcutaneous adipocytes of skin do not make SHBG.",
                 "E": "Anterior pituitary gonadotrophs secrete FSH and LH rather than circulating transport globulins."
               }
             },
@@ -10047,15 +10047,15 @@ window.QUIZ_DATA = {
                 "E": "Estrogens and thyroid hormone"
               },
               "correct": "E",
-              "explanation": "Estrogens and thyroid hormone, as well as hepatic cirrhosis, elevate plasma SHBG concentrations and reduce the fraction of free, biologically active testosterone. Hyperinsulinemia and central obesity suppress hepatic SHBG synthesis and increase free testosterone. Exogenous androgens and growth hormone lower SHBG levels rather than raising them. Compensatory insulin and excess testosterone both inhibit hepatic SHBG production and amplify hyperandrogenism. Severe adiposity and endogenous androgens reduce SHBG and raise unbound testosterone availability. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
+              "explanation": "Estrogens and thyroid hormone, as well as hepatic cirrhosis, elevate plasma SHBG concentrations and reduce the fraction of free, biologically active testosterone. Hyperinsulinemia and central obesity are not associated with higher SHBG. Exogenous androgens and growth hormone lower SHBG levels rather than raising them. Compensatory insulin and excess testosterone both inhibit SHBG production and amplify hyperandrogenism. Severe adiposity and endogenous androgens do not increase plasma SHBG. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: oral estrogens and thyroid hormone raise SHBG and lower free testosterone, which is one way combined oral contraceptives improve hirsutism.",
-              "crossRef": "📎 SDL 12 → Obj 4 — insulin resistance and hyperandrogenism in PCOS",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Hyperinsulinemia and central obesity suppress hepatic SHBG synthesis and increase free testosterone.",
+                "A": "Hyperinsulinemia and central obesity are not associated with higher SHBG.",
                 "B": "Exogenous androgens and growth hormone lower SHBG levels rather than raising them.",
-                "C": "Compensatory insulin and excess testosterone both inhibit hepatic SHBG production and amplify hyperandrogenism.",
-                "D": "Severe adiposity and endogenous androgens reduce SHBG and raise unbound testosterone availability."
+                "C": "Compensatory insulin and excess testosterone both inhibit SHBG production and amplify hyperandrogenism.",
+                "D": "Severe adiposity and endogenous androgens do not increase plasma SHBG."
               }
             },
             {
@@ -10074,7 +10074,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Under the Rotterdam criteria, diagnosing PCOS requires at least two of the three core criteria: oligo-ovulation or anovulation, clinical or biochemical hyperandrogenism, and polycystic ovaries on ultrasound, after excluding mimics. A single ultrasound showing enlarged ovaries is insufficient by itself without anovulation or hyperandrogenism. Body mass index exceeding thirty with regular cycles is not a diagnostic requirement because many PCOS patients are non-obese. Elevated LH-to-FSH ratio without clinical features reflects pathophysiology rather than an official Rotterdam diagnostic rule. Elevated fasting glucose with regular menses reflects insulin resistance without fulfilling PCOS criteria. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
               "boardPrep": "Step 1: PCOS is diagnosed when at least two of three features are present: oligo-/anovulation, hyperandrogenism, and cystic enlarged ovaries on ultrasound (First Aid 2025, p.662). COMLEX: exclude CAH, Cushing syndrome, and hyperprolactinemia before applying Rotterdam criteria.",
-              "crossRef": "📎 SDL 11 → Obj 3 — evaluation of hyperandrogenic amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "A single ultrasound showing enlarged ovaries is insufficient by itself without anovulation or hyperandrogenism.",
@@ -10099,7 +10099,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Chronic anovulation prevents corpus luteum formation, exposing the uterine lining to prolonged unopposed estrogen without progesterone, including peripheral estrone, which raises endometrial carcinoma risk roughly 2.7-fold. Excess luteal progesterone stimulating glandular atypia is reversed because progesterone protects against hyperplasia. Complete absence of circulating estrone and estradiol causes endometrial atrophy rather than hyperplasia. Direct malignant transformation by pituitary LH surges is not the mechanism of endometrial neoplasia. Autoimmune destruction of the endometrial basalis layer leads to scarring rather than estrogen-driven hyperplasia. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
               "boardPrep": "Step 1: PCOS increases the risk of endometrial cancer secondary to unopposed estrogen from repeated anovulatory cycles (First Aid 2025, p.662). COMLEX: provide progestin or combined oral contraceptives to protect the endometrium in anovulatory PCOS.",
-              "crossRef": "📎 SDL 11 → Obj 3 — evaluation of hyperandrogenic amenorrhea",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Excess luteal progesterone stimulating glandular atypia is reversed because progesterone protects against hyperplasia.",
@@ -10122,14 +10122,14 @@ window.QUIZ_DATA = {
                 "E": "Bilateral surgical wedge resection"
               },
               "correct": "D",
-              "explanation": "Combined oral contraceptive pills are first-line therapy in PCOS patients not seeking pregnancy because they suppress pituitary LH, raise hepatic SHBG to lower free testosterone, improve acne and hair growth, and protect the endometrium with progestin. Exogenous injectable gonadotropins are second-line ovulation induction agents for patients actively seeking fertility. Oral clomiphene citrate monotherapy induces ovulation for pregnancy rather than providing cycle protection and androgen suppression. Oral letrozole aromatase inhibition is used for ovulation induction in patients desiring pregnancy. Bilateral surgical wedge resection is not first-line medical therapy for cycle regulation. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: combined oral contraceptives prevent endometrial hyperplasia from unopposed estrogen and help regulate cycles in PCOS (First Aid 2025, p.662). COMLEX: OCs suppress LH, raise SHBG, and protect the endometrium.",
-              "crossRef": "📎 SDL 11 → Obj 3 — evaluation of hyperandrogenic amenorrhea",
+              "explanation": "Combined oral contraceptive pills are first-line therapy in PCOS patients not seeking pregnancy because they suppress pituitary LH, raise SHBG to lower free testosterone, improve acne and hair growth, and protect the endometrium with progestin. Exogenous injectable gonadotropins are second-line ovulation induction agents for patients actively seeking fertility. Oral clomiphene citrate monotherapy is a fertility agent rather than a treatment for cycle protection and androgen suppression. Oral letrozole aromatase inhibition is a fertility agent used in patients desiring pregnancy. Bilateral surgical wedge resection is not first-line medical therapy for cycle regulation. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: combined oral contraceptives provide endometrial protection and help regulate cycles in PCOS (First Aid 2025, p.662). COMLEX: OCs suppress LH, raise SHBG, and protect the endometrium.",
+              "crossRef": "📎 SDL 11 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Exogenous injectable gonadotropins are second-line ovulation induction agents for patients actively seeking fertility.",
-                "B": "Oral clomiphene citrate monotherapy induces ovulation for pregnancy rather than providing cycle protection and androgen suppression.",
-                "C": "Oral letrozole aromatase inhibition is used for ovulation induction in patients desiring pregnancy.",
+                "B": "Oral clomiphene citrate monotherapy is a fertility agent rather than a treatment for cycle protection and androgen suppression.",
+                "C": "Oral letrozole aromatase inhibition is a fertility agent used in patients desiring pregnancy.",
                 "E": "Bilateral surgical wedge resection is not first-line medical therapy for cycle regulation."
               }
             },
@@ -10147,9 +10147,9 @@ window.QUIZ_DATA = {
                 "E": "Family history of constitutional hair growth"
               },
               "correct": "C",
-              "explanation": "Clinical virilization on physical examination, such as clitoromegaly, voice deepening, temporal balding, and breast involution, is the single best predictor of an androgen-secreting tumor and occurs in roughly 98% of cases. Gradual onset of mild facial hair at puberty is typical of PCOS or idiopathic hirsutism rather than a neoplasm. Elevated body mass index with neck plaques reflects insulin resistance and acanthosis nigricans in PCOS. Mild irregular menses since early adolescence points to benign chronic anovulation rather than a rapidly growing tumor. Family history of constitutional hair growth favors benign idiopathic hirsutism. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
+              "explanation": "Clinical virilization on physical examination is the single best predictor of an androgen-secreting tumor and occurs in roughly 98% of cases. Gradual onset of mild facial hair at puberty is typical of PCOS or idiopathic hirsutism rather than a neoplasm. Elevated body mass index with neck plaques reflects insulin resistance and acanthosis nigricans in PCOS. Mild irregular menses since early adolescence points to benign chronic anovulation rather than a rapidly growing tumor. Family history of constitutional hair growth favors benign idiopathic hirsutism. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
               "boardPrep": "COMLEX: sudden, rapidly progressive symptoms and virilization are the strongest red flags for an androgen-secreting ovarian or adrenal tumor.",
-              "crossRef": "📎 SDL 9 → Obj 5 — congenital adrenal hyperplasia enzyme defects",
+              "crossRef": "📎 SDL 9 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Gradual onset of mild facial hair at puberty is typical of PCOS or idiopathic hirsutism rather than a neoplasm.",
@@ -10173,8 +10173,8 @@ window.QUIZ_DATA = {
               },
               "correct": "B",
               "explanation": "Total serum testosterone exceeding 200 ng/dL strongly suggests an androgen-secreting ovarian neoplasm such as a Sertoli-Leydig cell, Leydig/hilar cell, or lipoid cell tumor. Greater than 45 ng/dL falls well within the normal female reference range. Greater than 70 ng/dL represents mild elevation commonly seen in benign PCOS. Greater than 90 ng/dL is still typical of PCOS or late-onset congenital adrenal hyperplasia rather than a neoplasm. Greater than 120 ng/dL remains below the classic 200 ng/dL tumor threshold. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: total testosterone above 200 ng/dL points strongly to an ovarian androgen-secreting tumor, which is managed surgically.",
-              "crossRef": "📎 SDL 9 → Obj 5 — congenital adrenal hyperplasia enzyme defects",
+              "boardPrep": "COMLEX: total testosterone above 200 ng/dL points strongly to an ovarian androgen-secreting tumor.",
+              "crossRef": "📎 SDL 9 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Greater than 45 ng/dL falls well within the normal female reference range.",
@@ -10198,8 +10198,8 @@ window.QUIZ_DATA = {
               },
               "correct": "D",
               "explanation": "A serum DHEA-S level greater than 700 mcg/dL, equivalent to 7,000 ng/mL, raises strong suspicion for an adrenocortical adenoma or carcinoma secreting excess androgens. Greater than 150 mcg/dL lies comfortably inside the normal reproductive-age female range. Greater than 250 mcg/dL is borderline or mildly elevated and common in PCOS. Greater than 350 mcg/dL may occur in benign hyperandrogenism or late-onset CAH without indicating an adrenal neoplasm. Greater than 450 mcg/dL still sits well below the 700 mcg/dL adrenal tumor threshold. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: markedly elevated DHEA-S over 700 mcg/dL points to an adrenal androgen-secreting neoplasm requiring surgical management.",
-              "crossRef": "📎 SDL 9 → Obj 5 — congenital adrenal hyperplasia enzyme defects",
+              "boardPrep": "COMLEX: DHEA-S is measured when an adrenal source is suspected.",
+              "crossRef": "📎 SDL 9 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Greater than 150 mcg/dL lies comfortably inside the normal reproductive-age female range.",
@@ -10224,7 +10224,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Spironolactone competes with testosterone and DHT at target androgen receptors and lowers circulating testosterone and androstenedione via inhibition of 17-alpha-hydroxylase activity and other steroidogenic enzymes. Stimulation of adrenal 21-hydroxylase activity is not a pharmacologic action of spironolactone. Direct blockade of pituitary GnRH receptors describes GnRH antagonists rather than aldosterone-antagonist antiandrogens. Irreversible inhibition of aromatase enzymes describes aromatase inhibitors such as exemestane rather than spironolactone. Activation of hepatic cortisol degradation does not explain how spironolactone reduces androgen synthesis. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 7).",
               "boardPrep": "Step 1: spironolactone inhibits both the androgen receptor and 17-alpha-hydroxylase/17,20-lyase and is used for hirsutism in PCOS (First Aid 2025, p.676). COMLEX: spironolactone is the most commonly used US antiandrogen for hirsutism.",
-              "crossRef": "📎 SDL 12 → Obj 4 — combined oral contraceptives and PCOS treatment",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Stimulation of adrenal 21-hydroxylase activity is not a pharmacologic action of spironolactone.",
@@ -10249,7 +10249,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Because spironolactone antagonizes renal aldosterone receptors, clinicians must monitor for elevated serum potassium concentration, along with watching for menstrual irregularities and orthostatic or cardiac effects. Severe hypokalemia with metabolic alkalosis occurs with excess mineralocorticoid activity or loop diuretics rather than aldosterone blockade. Marked hypercalcemia with low parathyroid hormone is not an adverse effect of spironolactone. Profound hypernatremia with diabetes insipidus does not result from aldosterone antagonism. Elevated serum phosphate with low vitamin D is unrelated to spironolactone therapy. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: check serum potassium in patients taking spironolactone because aldosterone receptor blockade can cause hyperkalemia.",
-              "crossRef": "📎 SDL 12 → Obj 4 — combined oral contraceptives and PCOS treatment",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Severe hypokalemia with metabolic alkalosis occurs with excess mineralocorticoid activity or loop diuretics rather than aldosterone blockade.",
@@ -10274,7 +10274,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Flutamide is a nonsteroidal competitive antagonist at intracellular androgen receptors that carries a risk of hepatotoxicity, usually reversible on stopping, rarely fulminant liver failure, so liver enzymes are monitored during therapy. Pulmonary fibrosis that is usually irreversible with dyspnea is classically associated with amiodarone or bleomycin rather than flutamide. Nephrogenic diabetes insipidus with polyuria and hypernatremia is linked to lithium rather than nonsteroidal antiandrogens. Retinal pigmentary degeneration with loss of central vision is associated with phenothiazines or hydroxychloroquine rather than flutamide. Autoimmune thyroiditis with a firm goiter and hypothyroidism is not a recognized toxicity of flutamide. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 7).",
               "boardPrep": "Step 1: flutamide is a nonsteroidal competitive inhibitor at the androgen receptor used as an antiandrogen (First Aid 2025, p.676). COMLEX: monitor for hepatotoxicity with flutamide, and avoid it in pregnancy.",
-              "crossRef": "📎 SDL 12 → Obj 4 — combined oral contraceptives and PCOS treatment",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Pulmonary fibrosis that is usually irreversible with dyspnea is classically associated with amiodarone or bleomycin rather than flutamide.",
@@ -10297,12 +10297,12 @@ window.QUIZ_DATA = {
                 "E": "Serum dehydroepiandrosterone sulfate level"
               },
               "correct": "E",
-              "explanation": "Because about 90% originates from the adrenal cortex and its sulfated form has a long circulating half-life, a serum dehydroepiandrosterone sulfate level provides the most reliable clinical marker of adrenal androgen output. Random serum unconjugated androstenedione level is generally omitted because it fluctuates widely and comes equally from adrenals and ovaries. Midluteal serum progesterone concentration documents ovulation rather than adrenal androgen production. Fasting serum estrone-to-estradiol ratio reflects peripheral adipose aromatization rather than adrenal output. Random serum follicle-stimulating hormone level assesses ovarian reserve and pituitary feedback rather than adrenal androgenesis. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: order DHEA-S rather than DHEA or androstenedione to assess adrenal androgen output because DHEA-S has a long half-life and is 90% adrenal.",
-              "crossRef": "📎 SDL 12 → Obj 3 — sex hormone-binding globulin and free testosterone",
+              "explanation": "Because its sulfated form has a long circulating half-life, a serum dehydroepiandrosterone sulfate level provides the most reliable clinical marker of adrenal androgen output. Random serum unconjugated androstenedione level is generally omitted because it fluctuates widely from day to day. Midluteal serum progesterone concentration documents ovulation rather than adrenal androgen production. Fasting serum estrone-to-estradiol ratio reflects peripheral adipose aromatization rather than adrenal output. Random serum follicle-stimulating hormone level assesses ovarian reserve and pituitary feedback rather than adrenal androgenesis. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: order DHEA-S rather than DHEA or androstenedione to assess adrenal androgen output because DHEA-S has a long half-life.",
+              "crossRef": "📎 SDL 12 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Random serum unconjugated androstenedione level is generally omitted because it fluctuates widely and comes equally from adrenals and ovaries.",
+                "A": "Random serum unconjugated androstenedione level is generally omitted because it fluctuates widely from day to day.",
                 "B": "Midluteal serum progesterone concentration documents ovulation rather than adrenal androgen production.",
                 "C": "Fasting serum estrone-to-estradiol ratio reflects peripheral adipose aromatization rather than adrenal output.",
                 "D": "Random serum follicle-stimulating hormone level assesses ovarian reserve and pituitary feedback rather than adrenal androgenesis."
@@ -10324,7 +10324,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Pituitary LH directly stimulates theca interna cells of the follicle to synthesize androstenedione and testosterone from cholesterol, so sustained LH elevation increases ovarian androgen secretion. Granulosa cells expressing aromatase enzyme respond primarily to FSH and convert androgens into estrogens rather than synthesizing androgens de novo. Surface epithelial cells covering the cortex do not produce ovarian steroid hormones under LH control. Primordial oocytes arrested in prophase I are germ cells rather than steroidogenic endocrine cells. Luteinized stromal cells of the corpus albicans represent involuted fibrous scar tissue without active androgen synthesis. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
               "boardPrep": "Step 1: in PCOS, an elevated LH-to-FSH ratio drives ovarian theca interna cells to overproduce androgens such as testosterone (First Aid 2025, p.662). COMLEX: LH drives theca interna androgen synthesis, whereas FSH drives granulosa aromatization.",
-              "crossRef": "📎 SDL 12 → Obj 3 — sex hormone-binding globulin and free testosterone",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Granulosa cells expressing aromatase enzyme respond primarily to FSH and convert androgens into estrogens rather than synthesizing androgens de novo.",
@@ -10347,12 +10347,12 @@ window.QUIZ_DATA = {
                 "E": "Oxytocin from the posterior pituitary"
               },
               "correct": "A",
-              "explanation": "The inner adrenal cortex makes DHEA and androstenedione from cholesterol, and pituitary adrenocorticotropic hormone regulates this synthesis. Luteinizing hormone from the anterior pituitary regulates ovarian theca cell androgen production rather than adrenal androgen synthesis. Thyroid-stimulating hormone from the anterior pituitary controls thyroid hormone production rather than adrenal androgen synthesis. Prolactin from the anterior pituitary lactotrophs supports lactation and can suppress GnRH rather than driving adrenal androgen synthesis. Oxytocin from the posterior pituitary mediates milk letdown and uterine contraction rather than regulating adrenal androgens. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: pituitary ACTH drives adrenal DHEA and androstenedione synthesis, whereas LH drives ovarian theca cell androgen production.",
-              "crossRef": "📎 SDL 12 → Obj 3 — sex hormone-binding globulin and free testosterone",
+              "explanation": "The inner adrenal cortex makes DHEA and androstenedione from cholesterol, and pituitary adrenocorticotropic hormone regulates this synthesis. Luteinizing hormone from the anterior pituitary acts on the ovary rather than on adrenal androgen synthesis. Thyroid-stimulating hormone from the anterior pituitary controls thyroid hormone production rather than adrenal androgen synthesis. Prolactin from the anterior pituitary lactotrophs supports lactation and can suppress GnRH rather than driving adrenal androgen synthesis. Oxytocin from the posterior pituitary mediates milk letdown and uterine contraction rather than regulating adrenal androgens. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: pituitary ACTH drives adrenal DHEA and androstenedione synthesis, whereas LH acts on the ovary.",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "B": "Luteinizing hormone from the anterior pituitary regulates ovarian theca cell androgen production rather than adrenal androgen synthesis.",
+                "B": "Luteinizing hormone from the anterior pituitary acts on the ovary rather than on adrenal androgen synthesis.",
                 "C": "Thyroid-stimulating hormone from the anterior pituitary controls thyroid hormone production rather than adrenal androgen synthesis.",
                 "D": "Prolactin from the anterior pituitary lactotrophs supports lactation and can suppress GnRH rather than driving adrenal androgen synthesis.",
                 "E": "Oxytocin from the posterior pituitary mediates milk letdown and uterine contraction rather than regulating adrenal androgens."
@@ -10363,24 +10363,24 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Explain mechanisms of androgen action in hirsutism and virilization and distinguish them based on clinical findings.",
               "batch": 2,
-              "stem": "A 21-year-old woman seeks evaluation for coarse dark hair on her upper lip, chin, and periareolar region that developed gradually after puberty. Her menstrual cycles occur every 28 days, BMI is 22.1 kg/m², and examination shows a modified Ferriman-Gallwey score of 14 without clitoromegaly, balding, or galactorrhea. Total serum testosterone is 36 ng/dL (reference, 15–70 ng/dL), unbound testosterone measures 2.5 pg/mL (reference, 0.5–4.2 pg/mL), DHEA-S is 140 mcg/dL (reference, 45–270 mcg/dL), and pelvic ultrasound shows ovaries of expected size. Which set of findings supports idiopathic hirsutism rather than polycystic ovary syndrome in this patient?",
+              "stem": "A 21-year-old woman seeks evaluation for coarse dark hair on her upper lip, chin, and periareolar region that developed gradually after puberty. Her menstrual cycles occur every 28 days, BMI is 22.1 kg/m², and examination shows a modified Ferriman-Gallwey score of 14 without clitoromegaly, balding, or galactorrhea. Total serum testosterone is 36 ng/dL (reference, 15–70 ng/dL), unbound testosterone measures 2.5 pg/mL (reference, 0.5–4.2 pg/mL), DHEA-S is 140 mcg/dL (reference, 45–270 mcg/dL), and pelvic ultrasound shows ovaries of expected size. Which mechanism best explains the idiopathic hirsutism in this patient?",
               "choices": {
-                "A": "Irregular anovulatory cycles with elevated serum androgens",
-                "B": "Sudden rapidly progressive hair growth with virilization",
-                "C": "Cystic enlarged ovaries with an elevated LH-to-FSH ratio",
-                "D": "Acanthosis nigricans with fasting hyperinsulinemia",
-                "E": "Regular ovulatory cycles with normal serum androgens"
+                "A": "Irregular anovulatory cycles with elevated serum androgen levels",
+                "B": "Sudden and rapidly progressive hair growth with signs of virilization",
+                "C": "Bilaterally cystic and enlarged ovaries with an elevated LH-to-FSH ratio",
+                "D": "Acanthosis nigricans of the neck and axillae with fasting hyperinsulinemia",
+                "E": "Hair growth driven by local follicular androgen sensitivity"
               },
               "correct": "E",
-              "explanation": "Idiopathic or constitutional hirsutism is supported by regular ovulatory cycles with normal serum androgens, because the excess hair reflects increased local follicular sensitivity or 5-alpha-reductase activity rather than systemic androgen excess. Irregular anovulatory cycles with elevated serum androgens favor polycystic ovary syndrome rather than idiopathic hirsutism. Sudden rapidly progressive hair growth with virilization raises concern for an androgen-secreting neoplasm. Cystic enlarged ovaries with an elevated LH-to-FSH ratio are features of polycystic ovary syndrome. Acanthosis nigricans with fasting hyperinsulinemia reflects insulin resistance associated with polycystic ovary syndrome. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
+              "explanation": "Idiopathic or constitutional hirsutism is supported by regular ovulatory cycles with normal serum androgens, because the excess hair reflects increased local follicular sensitivity or 5-alpha-reductase activity rather than systemic androgen excess. Irregular anovulatory cycles with elevated serum androgen levels favor polycystic ovary syndrome rather than idiopathic hirsutism. Sudden and rapidly progressive hair growth with signs of virilization raises concern for an androgen-secreting neoplasm. Bilaterally cystic and enlarged ovaries with an elevated LH-to-FSH ratio are features of polycystic ovary syndrome. Acanthosis nigricans of the neck and axillae with fasting hyperinsulinemia reflects insulin resistance associated with polycystic ovary syndrome. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: gradual hirsutism with regular cycles, normal androgens, and normal ovaries points to idiopathic hirsutism rather than PCOS.",
-              "crossRef": "📎 SDL 12 → Obj 6 — clinical evaluation of hirsutism and virilization",
+              "crossRef": "📎 SDL 12 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Irregular anovulatory cycles with elevated serum androgens favor polycystic ovary syndrome rather than idiopathic hirsutism.",
-                "B": "Sudden rapidly progressive hair growth with virilization raises concern for an androgen-secreting neoplasm.",
-                "C": "Cystic enlarged ovaries with an elevated LH-to-FSH ratio are features of polycystic ovary syndrome.",
-                "D": "Acanthosis nigricans with fasting hyperinsulinemia reflects insulin resistance associated with polycystic ovary syndrome."
+                "A": "Irregular anovulatory cycles with elevated serum androgen levels favor polycystic ovary syndrome rather than idiopathic hirsutism.",
+                "B": "Sudden and rapidly progressive hair growth with signs of virilization raises concern for an androgen-secreting neoplasm.",
+                "C": "Bilaterally cystic and enlarged ovaries with an elevated LH-to-FSH ratio are features of polycystic ovary syndrome.",
+                "D": "Acanthosis nigricans of the neck and axillae with fasting hyperinsulinemia reflects insulin resistance associated with polycystic ovary syndrome."
               }
             },
             {
@@ -10390,19 +10390,19 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 47-year-old woman comes to the clinic because her voice has deepened markedly over the past 4 months and she has noticed receding hair at her temples. She also reports decreased breast fullness, increased shoulder musculature, and new coarse facial hair requiring daily shaving. Physical examination reveals frontal alopecia, breast involution, clitoral enlargement, and rugation of the genital skin. Serum total testosterone is 310 ng/dL (normal, 15–70 ng/dL). How is this constellation of physical findings best classified?",
               "choices": {
-                "A": "Constitutional hirsutism from local skin sensitivity",
+                "A": "Constitutional hirsutism without defeminizing changes",
                 "B": "Virilization reflecting severe systemic androgen excess",
                 "C": "Physiologic perimenopausal estrogen withdrawal",
                 "D": "Mild hyperandrogenism typical of idiopathic acne",
                 "E": "Isolated adrenarche without systemic androgen elevation"
               },
               "correct": "B",
-              "explanation": "Clitoromegaly, temporal balding, voice deepening, breast involution, shoulder-girdle remodeling, and genital rugation with testosterone of 310 ng/dL define virilization reflecting severe systemic androgen excess, strongly raising concern for an androgen-secreting neoplasm or exogenous androgens. Constitutional hirsutism from local skin sensitivity produces male-pattern hair with normal serum testosterone and no defeminization. Physiologic perimenopausal estrogen withdrawal causes hot flashes and vaginal atrophy rather than clitoromegaly and voice deepening. Mild hyperandrogenism typical of idiopathic acne does not cause masculinization or a testosterone level of 310 ng/dL. Isolated adrenarche without systemic androgen elevation occurs in childhood and does not virilize an adult. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
+              "explanation": "Clitoromegaly, temporal balding, voice deepening, breast involution, shoulder-girdle remodeling, and genital rugation with testosterone of 310 ng/dL define virilization reflecting severe systemic androgen excess, strongly raising concern for an androgen-secreting neoplasm or exogenous androgens. Constitutional hirsutism without defeminizing changes does not explain her virilization and high testosterone. Physiologic perimenopausal estrogen withdrawal causes hot flashes and vaginal atrophy rather than clitoromegaly and voice deepening. Mild hyperandrogenism typical of idiopathic acne does not cause masculinization or a testosterone level of 310 ng/dL. Isolated adrenarche without systemic androgen elevation occurs in childhood and does not virilize an adult. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: unlike simple hirsutism, virilization adds clitoromegaly, temporal balding, voice deepening, and breast involution and demands an urgent tumor evaluation.",
-              "crossRef": "📎 SDL 12 → Obj 6 — clinical evaluation of hirsutism and virilization",
+              "crossRef": "📎 SDL 12 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Constitutional hirsutism from local skin sensitivity produces male-pattern hair with normal serum testosterone and no defeminization.",
+                "A": "Constitutional hirsutism without defeminizing changes does not explain her virilization and high testosterone.",
                 "C": "Physiologic perimenopausal estrogen withdrawal causes hot flashes and vaginal atrophy rather than clitoromegaly and voice deepening.",
                 "D": "Mild hyperandrogenism typical of idiopathic acne does not cause masculinization or a testosterone level of 310 ng/dL.",
                 "E": "Isolated adrenarche without systemic androgen elevation occurs in childhood and does not virilize an adult."
@@ -10424,7 +10424,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Within target skin cells, dihydrotestosterone exerts greater receptor potency and aromatase resistance, because it is nonaromatizable and has substantially higher biologic potency at the intracellular androgen receptor than testosterone. Tighter binding to plasma sex hormone-binding globulin reduces rather than enhances free cellular entry. Rapid conversion into estrone inside sebaceous glands is incorrect because dihydrotestosterone resists aromatization. Direct stimulation of pituitary LH and FSH secretion is not how dihydrotestosterone acts locally in hair follicles. Exclusive synthesis within the adrenal zona fasciculata is incorrect because dihydrotestosterone is produced peripherally by 5-alpha-reductase. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: DHT is nonaromatizable and far more potent than testosterone at intracellular androgen receptors inside the pilosebaceous unit.",
-              "crossRef": "📎 SDL 12 → Obj 6 — clinical evaluation of hirsutism and virilization",
+              "crossRef": "📎 SDL 12 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Tighter binding to plasma sex hormone-binding globulin reduces rather than enhances free cellular entry.",
@@ -10441,20 +10441,20 @@ window.QUIZ_DATA = {
               "stem": "A 29-year-old woman presents with progressive chin hair, facial acne, and irregular 45- to 60-day menstrual cycles. BMI is 36.1 kg/m², blood pressure is 132/84 mm Hg, and examination reveals velvety hyperpigmented skin in both axillae. Fasting insulin is 28 mcU/mL (normal, 2–20 mcU/mL), total serum testosterone is 52 ng/dL (normal, 15–70 ng/dL), serum SHBG is 16 nmol/L (normal, 30–120 nmol/L), and calculated free testosterone is 7.8 pg/mL (normal, 0.5–4.2 pg/mL). Why does she display prominent clinical hyperandrogenism despite a normal total testosterone?",
               "choices": {
                 "A": "Suppressed hepatic SHBG raising unbound testosterone",
-                "B": "Elevated hepatic SHBG enhancing cellular hormone entry",
+                "B": "Elevated SHBG enhancing cellular hormone entry",
                 "C": "Excess albumin synthesis blocking androgen receptors",
                 "D": "High thyroid hormone accelerating testosterone synthesis",
                 "E": "Pituitary prolactin excess directly activating hair follicles"
               },
               "correct": "A",
-              "explanation": "Obesity and compensatory hyperinsulinemia inhibit hepatic SHBG synthesis, resulting in suppressed hepatic SHBG raising unbound testosterone that readily diffuses into hair follicles and sebaceous glands even when total testosterone appears normal. Elevated hepatic SHBG enhancing cellular hormone entry is reversed because SHBG-bound hormone stays biologically inactive outside cells. Excess albumin synthesis blocking androgen receptors is incorrect because albumin binds testosterone weakly in plasma and does not block intracellular receptors. High thyroid hormone accelerating testosterone synthesis is incorrect because thyroid hormone raises SHBG and lowers free testosterone. Pituitary prolactin excess directly activating hair follicles is not the mechanism behind her low SHBG and high free testosterone. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: hyperinsulinemia and obesity suppress hepatic SHBG, elevating the biologically active free testosterone fraction even when total testosterone is normal.",
-              "crossRef": "📎 SDL 12 → Obj 1 — adrenal, ovarian, and peripheral androgen sources",
+              "explanation": "Obesity and compensatory hyperinsulinemia inhibit SHBG synthesis, resulting in suppressed SHBG raising unbound testosterone that readily diffuses into hair follicles and sebaceous glands even when total testosterone appears normal. Elevated SHBG enhancing cellular hormone entry is reversed, because her SHBG is low. Excess albumin synthesis blocking androgen receptors is incorrect because albumin binds testosterone weakly in plasma and does not block intracellular receptors. High thyroid hormone accelerating testosterone synthesis is incorrect because thyroid hormone does not drive ovarian or adrenal androgen production. Pituitary prolactin excess directly activating hair follicles is not the mechanism behind her low SHBG and high free testosterone. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: hyperinsulinemia and obesity suppress SHBG, elevating the biologically active free testosterone fraction even when total testosterone is normal.",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "B": "Elevated hepatic SHBG enhancing cellular hormone entry is reversed because SHBG-bound hormone stays biologically inactive outside cells.",
+                "B": "Elevated SHBG enhancing cellular hormone entry is reversed, because her SHBG is low.",
                 "C": "Excess albumin synthesis blocking androgen receptors is incorrect because albumin binds testosterone weakly in plasma and does not block intracellular receptors.",
-                "D": "High thyroid hormone accelerating testosterone synthesis is incorrect because thyroid hormone raises SHBG and lowers free testosterone.",
+                "D": "High thyroid hormone accelerating testosterone synthesis is incorrect because thyroid hormone does not drive ovarian or adrenal androgen production.",
                 "E": "Pituitary prolactin excess directly activating hair follicles is not the mechanism behind her low SHBG and high free testosterone."
               }
             },
@@ -10472,15 +10472,15 @@ window.QUIZ_DATA = {
                 "E": "Albumin displaces free testosterone into renal tubules"
               },
               "correct": "B",
-              "explanation": "Because protein-bound steroid fails to cross cell membranes to reach cytosolic androgen receptors, SHBG-bound testosterone is biologically inactive, so estrogen-stimulated SHBG elevation lowers bioavailable androgen exposure. SHBG enzymatically degrades testosterone into estriol is incorrect because SHBG is a binding protein rather than a metabolizing enzyme. Bound hormone directly blocks pituitary LH release misstates how oral contraceptives suppress LH via estrogen and progestin feedback. SHBG transports testosterone directly into hair nuclei is incorrect because SHBG stays extracellular in plasma. Albumin displaces free testosterone into renal tubules is not how SHBG lowers tissue androgen activity. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: SHBG-bound testosterone is biologically inactive because it does not cross plasma membranes, so estrogen-driven SHBG elevation reduces target-tissue androgen exposure.",
-              "crossRef": "📎 SDL 12 → Obj 1 — adrenal, ovarian, and peripheral androgen sources",
+              "explanation": "Because protein-bound steroid fails to cross cell membranes to reach cytosolic androgen receptors, SHBG-bound testosterone is biologically inactive, so higher SHBG lowers bioavailable androgen exposure. The claim that SHBG enzymatically degrades testosterone into estriol is incorrect because SHBG is a binding protein rather than a metabolizing enzyme. The claim that bound hormone directly blocks pituitary LH release misstates how oral contraceptives suppress LH via estrogen and progestin feedback. The claim that SHBG transports testosterone directly into hair nuclei is incorrect because SHBG stays extracellular in plasma. The claim that albumin displaces free testosterone into renal tubules is not how SHBG lowers tissue androgen activity. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: SHBG-bound testosterone is biologically inactive because it does not cross plasma membranes, so higher SHBG reduces target-tissue androgen exposure.",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "SHBG enzymatically degrades testosterone into estriol is incorrect because SHBG is a binding protein rather than a metabolizing enzyme.",
-                "C": "Bound hormone directly blocks pituitary LH release misstates how oral contraceptives suppress LH via estrogen and progestin feedback.",
-                "D": "SHBG transports testosterone directly into hair nuclei is incorrect because SHBG stays extracellular in plasma.",
-                "E": "Albumin displaces free testosterone into renal tubules is not how SHBG lowers tissue androgen activity."
+                "A": "The claim that SHBG enzymatically degrades testosterone into estriol is incorrect because SHBG is a binding protein rather than a metabolizing enzyme.",
+                "C": "The claim that bound hormone directly blocks pituitary LH release misstates how oral contraceptives suppress LH via estrogen and progestin feedback.",
+                "D": "The claim that SHBG transports testosterone directly into hair nuclei is incorrect because SHBG stays extracellular in plasma.",
+                "E": "The claim that albumin displaces free testosterone into renal tubules is not how SHBG lowers tissue androgen activity."
               }
             },
             {
@@ -10497,15 +10497,15 @@ window.QUIZ_DATA = {
                 "E": "Less testosterone is cleared by the liver and kidneys"
               },
               "correct": "D",
-              "explanation": "Because SHBG-bound testosterone does not enter target cells, a larger share of circulating testosterone is protein-bound when thyroid hormone raises hepatic SHBG, so total testosterone rises while the free, biologically active fraction stays normal and hirsutism does not develop. More testosterone is converted into dihydrotestosterone in skin would increase androgenic effects rather than explain a normal free level. Less testosterone is bound weakly to circulating albumin would raise rather than lower the bioavailable fraction. More testosterone is produced by the ovarian theca cells would raise free testosterone and promote hirsutism. Less testosterone is cleared by the liver and kidneys is not the mechanism linking high SHBG to a high total with a normal free level. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: when SHBG rises, as in hyperthyroidism, total testosterone can be high while free testosterone stays normal, so the free level better reflects androgen exposure.",
-              "crossRef": "📎 SDL 12 → Obj 1 — adrenal, ovarian, and peripheral androgen sources",
+              "explanation": "A larger share of circulating testosterone is protein-bound when SHBG is higher, so total testosterone rises while the free, biologically active fraction stays normal and hirsutism does not develop. If more testosterone is converted into dihydrotestosterone in skin, androgenic effects would increase, which does not explain a normal free level. If less testosterone is bound weakly to circulating albumin, the bioavailable fraction would rise rather than fall. If more testosterone is produced by the ovarian theca cells, free testosterone would rise and promote hirsutism. The claim that less testosterone is cleared by the liver and kidneys is not the mechanism linking high SHBG to a high total with a normal free level. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: when SHBG rises, total testosterone can be high while free testosterone stays normal, so the free level better reflects androgen exposure.",
+              "crossRef": "📎 SDL 12 → Obj 1",
               "isHighYield": true,
               "whyNot": {
-                "A": "More testosterone is converted into dihydrotestosterone in skin would increase androgenic effects rather than explain a normal free level.",
-                "B": "Less testosterone is bound weakly to circulating albumin would raise rather than lower the bioavailable fraction.",
-                "C": "More testosterone is produced by the ovarian theca cells would raise free testosterone and promote hirsutism.",
-                "E": "Less testosterone is cleared by the liver and kidneys is not the mechanism linking high SHBG to a high total with a normal free level."
+                "A": "If more testosterone is converted into dihydrotestosterone in skin, androgenic effects would increase, which does not explain a normal free level.",
+                "B": "If less testosterone is bound weakly to circulating albumin, the bioavailable fraction would rise rather than fall.",
+                "C": "If more testosterone is produced by the ovarian theca cells, free testosterone would rise and promote hirsutism.",
+                "E": "The claim that less testosterone is cleared by the liver and kidneys is not the mechanism linking high SHBG to a high total with a normal free level."
               }
             },
             {
@@ -10522,9 +10522,9 @@ window.QUIZ_DATA = {
                 "E": "Kallmann syndrome with olfactory bulb hypoplasia"
               },
               "correct": "B",
-              "explanation": "The triad of hyperandrogenism, severe insulin resistance with hyperinsulinemia, and acanthosis nigricans defines HAIR-AN syndrome with acanthosis nigricans, a recognized clinical subset of PCOS with elevated diabetes and metabolic risk. Swyer syndrome with pure gonadal dysgenesis presents with 46,XY primary amenorrhea and sexual infantilism rather than hyperandrogenic insulin resistance. Asherman syndrome with intrauterine adhesions causes secondary amenorrhea after curettage without acanthosis nigricans. Sheehan syndrome with postpartum hypopituitarism causes failure to lactate and low gonadotropins rather than hyperandrogenism. Kallmann syndrome with olfactory bulb hypoplasia presents with anosmia and hypogonadotropic hypogonadism. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
+              "explanation": "The triad of hyperandrogenism, severe insulin resistance with hyperinsulinemia, and acanthosis nigricans defines HAIR-AN syndrome, a recognized clinical subset of PCOS with elevated diabetes and metabolic risk. Swyer syndrome with pure gonadal dysgenesis presents with 46,XY primary amenorrhea and sexual infantilism rather than hyperandrogenic insulin resistance. Asherman syndrome with intrauterine adhesions causes secondary amenorrhea after curettage without acanthosis nigricans. Sheehan syndrome with postpartum hypopituitarism causes failure to lactate and low gonadotropins rather than hyperandrogenism. Kallmann syndrome with olfactory bulb hypoplasia presents with anosmia and hypogonadotropic hypogonadism. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
               "boardPrep": "Step 1: PCOS is closely linked to obesity, insulin resistance, and acanthosis nigricans (First Aid 2025, p.662). COMLEX: hyperandrogenism plus insulin resistance plus acanthosis nigricans defines HAIR-AN syndrome.",
-              "crossRef": "📎 SDL 12 → Obj 4 — PCOS characteristics, consequences, and treatment options",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Swyer syndrome with pure gonadal dysgenesis presents with 46,XY primary amenorrhea and sexual infantilism rather than hyperandrogenic insulin resistance.",
@@ -10538,7 +10538,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Recognize the symptoms and characteristics of PMOS-Polyendocrine metabolic ovarian syndrome (formerly called PCOS) as well as its diagnostic criteria, reproductive, metabolic, and endometrial consequences, and treatment options.",
               "batch": 2,
-              "stem": "A 31-year-old woman with confirmed polycystic ovary syndrome visits her gynecologist because she and her partner wish to conceive. She has been taking a combined oral contraceptive for 4 years to control irregular menses and hirsutism. BMI is 33.4 kg/m², blood pressure is 126/78 mm Hg, fasting glucose is 108 mg/dL (normal, 70–99 mg/dL), and her partner has a normal semen analysis. After discontinuing her oral contraceptive, what is the recommended first-line initial intervention to restore spontaneous ovulation and reduce metabolic risk?",
+              "stem": "A 31-year-old woman with confirmed polycystic ovary syndrome visits her gynecologist because she and her partner wish to conceive. She has been taking a combined oral contraceptive for 4 years to control irregular menses and hirsutism. BMI is 33.4 kg/m², blood pressure is 126/78 mm Hg, fasting glucose is 108 mg/dL (normal, 70–99 mg/dL), and her partner has a normal semen analysis. After discontinuing her oral contraceptive, what is the recommended first-line intervention to restore spontaneous ovulation and reduce metabolic risk?",
               "choices": {
                 "A": "Weight reduction through diet and exercise",
                 "B": "Switching to oral spironolactone monotherapy",
@@ -10547,14 +10547,14 @@ window.QUIZ_DATA = {
                 "E": "Performing bilateral laparoscopic oophorectomy"
               },
               "correct": "A",
-              "explanation": "In overweight or obese patients with PCOS desiring pregnancy, weight reduction through diet and exercise is first-line because it reduces peripheral estrone formation and insulin resistance, frequently restoring spontaneous ovulation while lowering diabetes and cardiovascular risk. Switching to oral spironolactone monotherapy is contraindicated when attempting pregnancy because antiandrogens risk undermasculinizing a male fetus. Starting injectable exogenous gonadotropins immediately skips lifestyle and first-line oral ovulation induction therapy. Beginning oral flutamide to lower free testosterone is contraindicated in patients attempting pregnancy due to teratogenicity and hepatotoxicity. Performing bilateral laparoscopic oophorectomy would cause permanent sterility and surgical menopause. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
+              "explanation": "In overweight or obese patients with PCOS desiring pregnancy, weight reduction through diet and exercise is first-line because it reduces peripheral estrone formation and insulin resistance, frequently restoring spontaneous ovulation while lowering diabetes and cardiovascular risk. Switching to oral spironolactone monotherapy is contraindicated when attempting pregnancy because antiandrogens are teratogenic. Starting injectable exogenous gonadotropins immediately skips lifestyle and first-line oral ovulation induction therapy. Beginning oral flutamide to lower free testosterone is contraindicated in patients attempting pregnancy due to teratogenicity. Performing bilateral laparoscopic oophorectomy would cause permanent sterility and surgical menopause. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
               "boardPrep": "Step 1: weight reduction lowers peripheral estrone formation and helps restore ovulatory cycles in PCOS (First Aid 2025, p.662). COMLEX: diet and exercise are first-line for overweight PCOS patients who want to conceive.",
-              "crossRef": "📎 SDL 12 → Obj 4 — PCOS characteristics, consequences, and treatment options",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Switching to oral spironolactone monotherapy is contraindicated when attempting pregnancy because antiandrogens risk undermasculinizing a male fetus.",
+                "B": "Switching to oral spironolactone monotherapy is contraindicated when attempting pregnancy because antiandrogens are teratogenic.",
                 "C": "Starting injectable exogenous gonadotropins immediately skips lifestyle and first-line oral ovulation induction therapy.",
-                "D": "Beginning oral flutamide to lower free testosterone is contraindicated in patients attempting pregnancy due to teratogenicity and hepatotoxicity.",
+                "D": "Beginning oral flutamide to lower free testosterone is contraindicated in patients attempting pregnancy due to teratogenicity.",
                 "E": "Performing bilateral laparoscopic oophorectomy would cause permanent sterility and surgical menopause."
               }
             },
@@ -10574,7 +10574,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "For a patient with PCOS desiring pregnancy who needs pharmacologic ovulation induction, oral letrozole or clomiphene citrate is first-line, and the 2023 International PCOS Guideline prefers letrozole as the first-line ovulation-induction agent, with metformin as an optional insulin-sensitizing adjunct and exogenous gonadotropins reserved as second-line. Combined ethinyl estradiol contraceptive pills prevent ovulation and pregnancy rather than inducing fertility. Daily oral finasteride for six months is strictly contraindicated in patients attempting pregnancy because of male fetal teratogenicity. Continuous depot medroxyprogesterone injections suppress ovulation and provide contraception rather than inducing fertility. High-dose oral spironolactone monotherapy is contraindicated during conception attempts and does not induce ovulation. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 4).",
               "boardPrep": "Step 1: ovulation induction is used for infertility in anovulatory PCOS (First Aid 2025, p.662). COMLEX: oral letrozole or clomiphene citrate is first-line pharmacologic ovulation induction, with gonadotropins second-line.",
-              "crossRef": "📎 SDL 12 → Obj 4 — PCOS characteristics, consequences, and treatment options",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Combined ethinyl estradiol contraceptive pills prevent ovulation and pregnancy rather than inducing fertility.",
@@ -10599,7 +10599,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "A basal morning 17-hydroxyprogesterone above 2.0 ng/mL warrants a one-hour cosyntropin stimulation test, where a stimulated level above 10 to 15 ng/mL indicates late-onset 21-hydroxylase deficiency, confirmed by CYP21 genotyping. Twenty-four-hour urinary free cortisol screens for Cushing syndrome rather than confirming late-onset CAH. Diagnostic pelvic laparoscopy with biopsy is invasive and unnecessary when adrenal enzyme deficiency is suspected. Overnight dexamethasone suppression test evaluates suspected hypercortisolism rather than 21-hydroxylase deficiency. Bilateral selective adrenal venous sampling is used to lateralize aldosterone-producing adenomas rather than to confirm CAH. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
               "boardPrep": "Step 1: 21-hydroxylase deficiency elevates 17-hydroxyprogesterone and shunts adrenal precursors toward androgens (First Aid 2025, p.339). COMLEX: basal 17-OHP above 2 ng/mL prompts a 1-hour cosyntropin test to diagnose late-onset CAH.",
-              "crossRef": "📎 SDL 12 → Obj 2 — distinguishing hirsutism from virilization",
+              "crossRef": "📎 SDL 12 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Twenty-four-hour urinary free cortisol screens for Cushing syndrome rather than confirming late-onset CAH.",
@@ -10622,9 +10622,9 @@ window.QUIZ_DATA = {
                 "E": "High-dose oral dexamethasone suppression"
               },
               "correct": "D",
-              "explanation": "Rapid virilization, asymmetric ovarian enlargement, normal DHEA-S, and total testosterone above 200 ng/dL indicate an ovarian androgen-secreting neoplasm such as a Sertoli-Leydig cell tumor, and definitive treatment is surgical resection of the neoplasm. Observation with repeat labs in one year risks malignant progression and permanent voice deepening. Combined oral contraceptive pill therapy does not eliminate autonomous neoplastic androgen production. Daily oral spironolactone without imaging fails to remove the underlying tumor. High-dose oral dexamethasone suppression is used for diagnostic testing rather than definitive treatment of an ovarian neoplasm. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: rapid virilization with total testosterone above 200 ng/dL and normal DHEA-S points to an ovarian androgen-secreting tumor requiring surgical removal.",
-              "crossRef": "📎 SDL 12 → Obj 2 — distinguishing hirsutism from virilization",
+              "explanation": "Rapid virilization, asymmetric ovarian enlargement, normal DHEA-S, and markedly elevated total testosterone indicate an ovarian androgen-secreting neoplasm such as a Sertoli-Leydig cell tumor, and definitive treatment is surgical resection of the neoplasm. Observation with repeat labs in one year risks malignant progression and permanent voice deepening. Combined oral contraceptive pill therapy does not eliminate autonomous neoplastic androgen production. Daily oral spironolactone without imaging fails to remove the underlying tumor. High-dose oral dexamethasone suppression is used for diagnostic testing rather than definitive treatment of an ovarian neoplasm. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: rapid virilization with markedly elevated total testosterone and normal DHEA-S points to an ovarian androgen-secreting tumor requiring surgical removal.",
+              "crossRef": "📎 SDL 12 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Observation with repeat labs in one year risks malignant progression and permanent voice deepening.",
@@ -10644,18 +10644,18 @@ window.QUIZ_DATA = {
                 "B": "Ovarian Sertoli-Leydig cell neoplasm",
                 "C": "Adrenocortical androgen-secreting tumor",
                 "D": "Constitutional idiopathic facial hirsutism",
-                "E": "Pituitary lactotroph microadenoma with excess"
+                "E": "Pituitary lactotroph microadenoma with excess prolactin"
               },
               "correct": "C",
-              "explanation": "Sudden virilization with Cushingoid features, failed overnight dexamethasone suppression, and serum DHEA-S well above 700 mcg/dL strongly point to an adrenocortical androgen-secreting tumor such as an adrenal adenoma or carcinoma, managed surgically. Benign polycystic ovary syndrome without tumor produces gradual pubertal hirsutism without sudden virilization or DHEA-S of 920 mcg/dL. Ovarian Sertoli-Leydig cell neoplasm typically elevates total testosterone above 200 ng/dL with normal DHEA-S and no Cushingoid features. Constitutional idiopathic facial hirsutism features normal serum androgens and no virilization. Pituitary lactotroph microadenoma with excess causes hyperprolactinemia and galactorrhea rather than markedly elevated DHEA-S. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: sudden virilization with DHEA-S above 700 mcg/dL (7,000 ng/mL) and Cushingoid features points strongly to an adrenal androgen-producing tumor.",
-              "crossRef": "📎 SDL 12 → Obj 2 — distinguishing hirsutism from virilization",
+              "explanation": "Sudden virilization with Cushingoid features, failed overnight dexamethasone suppression, and a markedly elevated serum DHEA-S strongly point to an adrenocortical androgen-secreting tumor such as an adrenal adenoma or carcinoma. Benign polycystic ovary syndrome without tumor produces gradual pubertal hirsutism without sudden virilization or DHEA-S of 920 mcg/dL. Ovarian Sertoli-Leydig cell neoplasm typically elevates total testosterone markedly with normal DHEA-S and no Cushingoid features. Constitutional idiopathic facial hirsutism features normal serum androgens and no virilization. Pituitary lactotroph microadenoma with excess prolactin causes hyperprolactinemia and galactorrhea rather than markedly elevated DHEA-S. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: sudden virilization with markedly elevated DHEA-S and Cushingoid features points strongly to an adrenal androgen-producing tumor.",
+              "crossRef": "📎 SDL 12 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Benign polycystic ovary syndrome without tumor produces gradual pubertal hirsutism without sudden virilization or DHEA-S of 920 mcg/dL.",
-                "B": "Ovarian Sertoli-Leydig cell neoplasm typically elevates total testosterone above 200 ng/dL with normal DHEA-S and no Cushingoid features.",
+                "B": "Ovarian Sertoli-Leydig cell neoplasm typically elevates total testosterone markedly with normal DHEA-S and no Cushingoid features.",
                 "D": "Constitutional idiopathic facial hirsutism features normal serum androgens and no virilization.",
-                "E": "Pituitary lactotroph microadenoma with excess causes hyperprolactinemia and galactorrhea rather than markedly elevated DHEA-S."
+                "E": "Pituitary lactotroph microadenoma with excess prolactin causes hyperprolactinemia and galactorrhea rather than markedly elevated DHEA-S."
               }
             },
             {
@@ -10674,7 +10674,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Spironolactone and other peripheral antiandrogens cross the placenta and block fetal androgen signaling, so reliable contraception is required for preventing undermasculinization of a male fetus, while also providing synergistic LH suppression and SHBG elevation. Preventing severe maternal hypercalcemia in pregnancy is not a risk of spironolactone. Blocking placental aromatization of maternal estrogen is not how spironolactone causes fetal harm. Preventing premature luteal progesterone surges is not the teratogenic concern with antiandrogens. Avoiding maternal adrenal cortical insufficiency is not the reason contraception is paired with spironolactone. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: pair peripheral antiandrogens such as spironolactone with a combined oral contraceptive in reproductive-aged patients to prevent pregnancy and male fetal undermasculinization.",
-              "crossRef": "📎 SDL 9 → Obj 1 — 5-alpha-reductase and DHT in male genital development",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Preventing severe maternal hypercalcemia in pregnancy is not a risk of spironolactone.",
@@ -10697,13 +10697,13 @@ window.QUIZ_DATA = {
                 "E": "Neonatal hypoglycemia from excess insulin"
               },
               "correct": "D",
-              "explanation": "Finasteride is a 5-alpha-reductase inhibitor that blocks peripheral conversion of testosterone to dihydrotestosterone, so prenatal exposure causes male hypospadias from blocked DHT synthesis and abnormal external genital development in a male fetus. Virilization of a female fetus from high DHT is opposite to finasteride action, which lowers DHT. Neural tube defects from folate antagonism occur with anticonvulsants or methotrexate rather than 5-alpha-reductase inhibitors. Fetal renal agenesis from aldosterone blockade is not the teratogenic mechanism of finasteride. Neonatal hypoglycemia from excess insulin occurs with maternal diabetes rather than finasteride exposure. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 7).",
-              "boardPrep": "Step 1: finasteride inhibits 5-alpha-reductase, blocking conversion of testosterone to DHT (First Aid 2025, p.676). COMLEX: pregnant women must not take or handle crushed finasteride tablets because DHT blockade causes male fetal hypospadias.",
-              "crossRef": "📎 SDL 9 → Obj 1 — 5-alpha-reductase and DHT in male genital development",
+              "explanation": "Prenatal exposure to finasteride causes male hypospadias from blocked DHT synthesis and abnormal external genital development in a male fetus. Virilization of a female fetus from high DHT is opposite to finasteride action, which lowers DHT. Neural tube defects from folate antagonism occur with anticonvulsants or methotrexate rather than finasteride. Fetal renal agenesis from aldosterone blockade is not the teratogenic mechanism of finasteride. Neonatal hypoglycemia from excess insulin occurs with maternal diabetes rather than finasteride exposure. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: pregnant women must not take or handle crushed finasteride tablets because DHT blockade causes male fetal hypospadias.",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "A": "Virilization of a female fetus from high DHT is opposite to finasteride action, which lowers DHT.",
-                "B": "Neural tube defects from folate antagonism occur with anticonvulsants or methotrexate rather than 5-alpha-reductase inhibitors.",
+                "B": "Neural tube defects from folate antagonism occur with anticonvulsants or methotrexate rather than finasteride.",
                 "C": "Fetal renal agenesis from aldosterone blockade is not the teratogenic mechanism of finasteride.",
                 "E": "Neonatal hypoglycemia from excess insulin occurs with maternal diabetes rather than finasteride exposure."
               }
@@ -10724,7 +10724,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Pharmacologic antiandrogen therapy suppresses new hair growth rather than removing existing shafts, so visible progress takes up to six months, and mechanical removal can manage existing hair meanwhile. Spironolactone's effect appears by about 2 months and peaks around 6 months, and guidelines use a 6-month trial before judging the response. Complete hair shedding occurs within two weeks sets an unrealistic timeline because hair follicle cycles turn over slowly. Existing terminal hairs dissolve within one month is incorrect because medical therapy prevents new growth rather than dissolving established hair. Treatment failure is confirmed at four weeks would prematurely abandon effective therapy. Maximal hair reduction finishes by eight weeks underestimates the months needed for a meaningful response. Sources: OB/GYN Exam 1 SDL 12 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: spironolactone begins to reduce new hair growth by about 2 months and peaks around 6 months, so guidelines use a 6-month trial and pair drug therapy with mechanical removal of existing hair.",
-              "crossRef": "📎 SDL 9 → Obj 1 — 5-alpha-reductase and DHT in male genital development",
+              "crossRef": "📎 SDL 9 → Obj 1",
               "isHighYield": true,
               "whyNot": {
                 "B": "Complete hair shedding occurs within two weeks sets an unrealistic timeline because hair follicle cycles turn over slowly.",
