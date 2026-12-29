@@ -10759,8 +10759,8 @@ window.QUIZ_DATA = {
                 "E": "Twenty-four consecutive months of oligomenorrhea"
               },
               "correct": "C",
-              "explanation": "Natural menopause represents permanent cessation of menstruation from declining ovarian follicular activity and is diagnosed clinically after twelve consecutive months of spontaneous amenorrhea without another biologic cause, occurring at a median age of 51 years in the United States. Three consecutive months of irregular menstrual bleeding reflects early transitional variability rather than established menopause. Six consecutive months of spontaneous amenorrhea is too brief to confirm permanent cessation of ovarian function. Eighteen consecutive months of anovulatory spotting does not meet the standard amenorrhea threshold and warrants evaluation for abnormal uterine bleeding. Twenty-four consecutive months of oligomenorrhea describes infrequent bleeding rather than complete cessation of menses. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: natural menopause is diagnosed clinically after 12 straight months without menses, averaging age 51 years (First Aid 2025, p.653). COMLEX: confirm 12 consecutive months of amenorrhea with no other cause before labeling menopause.",
+              "explanation": "Natural menopause represents permanent cessation of menstruation from declining ovarian follicular activity and is recognized after twelve consecutive months of spontaneous amenorrhea without another biologic cause, occurring at a median age of 51 years in the United States. Three consecutive months of irregular menstrual bleeding reflects early transitional variability rather than established menopause. Six consecutive months of spontaneous amenorrhea is too brief to confirm permanent cessation of ovarian function. Eighteen consecutive months of anovulatory spotting does not meet the standard amenorrhea threshold and warrants evaluation for abnormal uterine bleeding. Twenty-four consecutive months of oligomenorrhea describes infrequent bleeding rather than complete cessation of menses. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: natural menopause is recognized after 12 straight months without menses, averaging age 51 years (First Aid 2025, p.653). COMLEX: confirm 12 consecutive months of amenorrhea with no other cause before labeling menopause.",
               "crossRef": "📎 SDL 11 → Obj 4 — primary ovarian insufficiency hormonal mechanisms",
               "isHighYield": true,
               "whyNot": {
@@ -10784,14 +10784,14 @@ window.QUIZ_DATA = {
                 "E": "Continuous daily bleeding requiring urgent uterine curettage"
               },
               "correct": "A",
-              "explanation": "Roughly one to three years before menses stop permanently, late-transition patients develop prolonged amenorrhea intervals lasting sixty days or more, accompanied by FSH levels above 25 IU/L and frequent onset of vasomotor symptoms. Cycle length shifts of three to five days without skipped menses fall below the seven-day variability threshold of even the early transition. Regular twenty-eight-day cycles with heavier luteal spotting do not reflect the late menopausal transition. Shortened follicular phases producing frequent three-week bleeding occur earlier in perimenopause rather than during the late transition. Continuous daily bleeding requiring urgent uterine curettage suggests structural or malignant uterine pathology rather than normal late perimenopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: early perimenopause brings cycle shifts of at least 7 days, whereas the late transition brings skipped periods of 60 days or longer with rising FSH.",
+              "explanation": "Roughly one to three years before menses stop permanently, late-transition patients develop prolonged amenorrhea intervals lasting sixty days or more, accompanied by FSH levels above 25 IU/L and frequent onset of vasomotor symptoms. Cycle length shifts of three to five days without skipped menses do not represent the prolonged interruptions of menstruation seen in the late transition. Regular twenty-eight-day cycles with heavier luteal spotting do not reflect the late menopausal transition. Shortened follicular phases producing frequent three-week bleeding do not characterize the late menopausal transition. Continuous daily bleeding requiring urgent uterine curettage suggests structural or malignant uterine pathology rather than normal late perimenopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: the late menopausal transition brings skipped periods of 60 days or longer with rising FSH.",
               "crossRef": "📎 SDL 11 → Obj 4 — primary ovarian insufficiency hormonal mechanisms",
               "isHighYield": true,
               "whyNot": {
-                "B": "Cycle length shifts of three to five days without skipped menses fall below the seven-day variability threshold of even the early transition.",
+                "B": "Cycle length shifts of three to five days without skipped menses do not represent the prolonged interruptions of menstruation seen in the late transition.",
                 "C": "Regular twenty-eight-day cycles with heavier luteal spotting do not reflect the late menopausal transition.",
-                "D": "Shortened follicular phases producing frequent three-week bleeding occur earlier in perimenopause rather than during the late transition.",
+                "D": "Shortened follicular phases producing frequent three-week bleeding do not characterize the late menopausal transition.",
                 "E": "Continuous daily bleeding requiring urgent uterine curettage suggests structural or malignant uterine pathology rather than normal late perimenopause."
               }
             },
@@ -10809,7 +10809,7 @@ window.QUIZ_DATA = {
                 "E": "Between ages 51 and 56 years"
               },
               "correct": "B",
-              "explanation": "Early natural menopause occurs between ages 40 and 45 years in roughly 5% of women, whereas permanent ovarian failure prior to age 40 defines primary ovarian insufficiency and affects about 1% of women. Between ages 30 and 35 years falls well inside the range of primary ovarian insufficiency rather than early natural menopause. Between ages 35 and 39 years still represents primary ovarian insufficiency because ovarian cessation precedes age 40. Between ages 46 and 50 years falls within the typical window for natural menopause. Between ages 51 and 56 years encompasses the median and upper typical age range for natural menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
+              "explanation": "Early natural menopause occurs between ages 40 and 45 years in roughly 5% of women, whereas primary ovarian insufficiency is loss of normal ovarian function before 40, which may be intermittent, and affects about 1% of women. Between ages 30 and 35 years falls well inside the range of primary ovarian insufficiency rather than early natural menopause. Between ages 35 and 39 years still represents primary ovarian insufficiency because ovarian cessation precedes age 40. Between ages 46 and 50 years falls within the typical window for natural menopause. Between ages 51 and 56 years encompasses the median and upper typical age range for natural menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: cessation of menses under age 40 is primary ovarian insufficiency (~1%), ages 40 to 45 is early natural menopause (~5%), and typical menopause spans 45 to 56.",
               "crossRef": "📎 SDL 11 → Obj 4 — primary ovarian insufficiency hormonal mechanisms",
               "isHighYield": true,
@@ -10834,7 +10834,7 @@ window.QUIZ_DATA = {
                 "E": "Serum LH exceeding FSH by threefold"
               },
               "correct": "C",
-              "explanation": "When follicular depletion removes negative feedback from estradiol and inhibins, pituitary gonadotropin release rises continuously, with FSH climbing more prominently than LH so that serum FSH exceeding 30 mIU/mL serves as an objective laboratory marker of menopause. Serum FSH below 5 mIU/mL points toward hypothalamic or pituitary suppression rather than ovarian failure. Serum FSH between 8 and 12 mIU/mL falls within the normal premenopausal follicular range. Serum LH below 4 mIU/mL is inconsistent with the hypergonadotropic state of menopause. Serum LH exceeding FSH by threefold is classically associated with polycystic ovary syndrome rather than postmenopausal follicular exhaustion. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
+              "explanation": "Serum FSH exceeding 30 mIU/mL serves as an objective laboratory marker of menopause. Serum FSH below 5 mIU/mL points toward hypothalamic or pituitary suppression rather than ovarian failure. Serum FSH between 8 and 12 mIU/mL falls within the normal premenopausal follicular range. Serum LH below 4 mIU/mL is inconsistent with the hypergonadotropic state of menopause. Serum LH exceeding FSH by threefold is classically associated with polycystic ovary syndrome rather than postmenopausal follicular exhaustion. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
               "boardPrep": "Step 1: menopause produces elevated FSH and LH with low estrogen due to follicular exhaustion (First Aid 2025, p.653). COMLEX: FSH rises more steeply than LH, and a level above 30 mIU/mL supports menopause.",
               "crossRef": "📎 SDL 2 → Obj 4 — HPO axis feedback from inhibin and estradiol",
               "isHighYield": true,
@@ -10860,7 +10860,7 @@ window.QUIZ_DATA = {
               },
               "correct": "A",
               "explanation": "Progressive loss of ovarian granulosa cells lowers ovarian secretion of ovarian inhibin B and antimüllerian hormone alongside estradiol, although routine measurement of these two peptides is not used to diagnose menopause. Prolactin and thyroid-stimulating hormone are anterior pituitary hormones evaluated to exclude secondary amenorrhea rather than granulosa-cell products. Oxytocin and antidiuretic hormone are posterior pituitary peptides unrelated to ovarian follicular reserve. Activin A and human chorionic gonadotropin do not represent the declining granulosa-cell reserve markers of menopause. Adrenocorticotropic hormone and corticotropin-releasing hormone govern the adrenal axis rather than ovarian follicle depletion. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: granulosa cell loss lowers estradiol, inhibin B, and AMH, but menopause remains a clinical diagnosis and neither inhibin B nor AMH is routinely ordered.",
+              "boardPrep": "COMLEX: granulosa cell loss lowers estradiol, inhibin B, and AMH, but neither inhibin B nor AMH is routinely ordered.",
               "crossRef": "📎 SDL 2 → Obj 4 — HPO axis feedback from inhibin and estradiol",
               "isHighYield": true,
               "whyNot": {
@@ -10884,7 +10884,7 @@ window.QUIZ_DATA = {
                 "E": "Osteoblasts stop forming bone matrix while turnover drops"
               },
               "correct": "D",
-              "explanation": "After menopause, estrogen withdrawal raises marrow and blood levels of IL-6, TNF, IL-1, and Th17-derived IL-17, and these inflammatory cytokines raise RANKL while lowering osteoprotegerin, driving osteoclast recruitment and high-turnover bone loss. Inflammatory cytokines lower RANKL while raising osteoprotegerin reverses the actual shift in the RANKL-to-OPG ratio. Parathyroid hormone suppression halts osteoclast differentiation would reduce rather than accelerate bone resorption. Estrogen loss stimulates osteoclast apoptosis and slows resorption describes the protective action of adequate estrogen rather than estrogen deficiency. Osteoblasts stop forming bone matrix while turnover drops describes low-turnover states rather than high-turnover postmenopausal osteoporosis. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
+              "explanation": "After menopause, estrogen withdrawal raises marrow and blood levels of IL-6, TNF, IL-1, and Th17-derived IL-17, and these inflammatory cytokines raise RANKL while lowering osteoprotegerin. Inflammatory cytokines lower RANKL while raising osteoprotegerin reverses the actual shift in the RANKL-to-OPG ratio. Parathyroid hormone suppression halts osteoclast differentiation would reduce rather than accelerate bone resorption. Estrogen loss stimulates osteoclast apoptosis and slows resorption describes the protective action of adequate estrogen rather than estrogen deficiency. Osteoblasts stop forming bone matrix while turnover drops is incorrect because bone turnover does not fall after menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
               "boardPrep": "Step 1: estrogen suppresses osteoclast activity via the RANKL/OPG pathway, so menopause shifts remodeling toward resorption (First Aid 2025, p.462). COMLEX: postmenopausal IL-1, IL-6, TNF, and IL-17 raise RANKL and drop OPG.",
               "crossRef": "📎 SDL 2 → Obj 4 — HPO axis feedback from inhibin and estradiol",
               "isHighYield": true,
@@ -10892,7 +10892,7 @@ window.QUIZ_DATA = {
                 "A": "Inflammatory cytokines lower RANKL while raising osteoprotegerin reverses the actual shift in the RANKL-to-OPG ratio.",
                 "B": "Parathyroid hormone suppression halts osteoclast differentiation would reduce rather than accelerate bone resorption.",
                 "C": "Estrogen loss stimulates osteoclast apoptosis and slows resorption describes the protective action of adequate estrogen rather than estrogen deficiency.",
-                "E": "Osteoblasts stop forming bone matrix while turnover drops describes low-turnover states rather than high-turnover postmenopausal osteoporosis."
+                "E": "Osteoblasts stop forming bone matrix while turnover drops is incorrect because bone turnover does not fall after menopause."
               }
             },
             {
@@ -10909,14 +10909,14 @@ window.QUIZ_DATA = {
                 "E": "Estrone from peripheral aromatization of androgen precursors"
               },
               "correct": "E",
-              "explanation": "Once ovarian estradiol output ceases, estrone from peripheral aromatization of androgen precursors—chiefly adrenal and residual ovarian androstenedione and DHEA—in adipose and other extraglandular tissues becomes the main circulating estrogen, carrying about one-third the potency of estradiol. Estriol secreted by residual ovarian corpus luteum tissue is incorrect because estriol predominates in pregnancy via the placenta and corpora lutea no longer form after menopause. Estradiol synthesized directly by the adrenal zona glomerulosa is incorrect because the zona glomerulosa makes aldosterone rather than estradiol. Estetrol produced by hepatic hydroxylation of progesterone is a fetal-liver pregnancy estrogen rather than a postmenopausal steroid. Estradiol released continuously by pituitary gonadotrophs is incorrect because gonadotrophs secrete FSH and LH, not sex steroids. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: after menopause, peripheral androgen conversion makes estrone the main circulating estrogen (First Aid 2025, p.653). COMLEX: estrone has roughly one-third the potency of estradiol.",
+              "explanation": "Once ovarian estradiol output ceases, estrone from peripheral aromatization of androgen precursors becomes the main circulating estrogen and is less potent than estradiol. Estriol secreted by residual ovarian corpus luteum tissue is incorrect because estriol predominates in pregnancy via the placenta and corpora lutea no longer form after menopause. Estradiol synthesized directly by the adrenal zona glomerulosa is incorrect because the zona glomerulosa makes aldosterone rather than estradiol. Estetrol produced by hepatic hydroxylation of progesterone is incorrect because the fetal liver produces estetrol from estrogen precursors during pregnancy. Estradiol released continuously by pituitary gonadotrophs is incorrect because gonadotrophs secrete FSH and LH, not sex steroids. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: after menopause, peripheral androgen conversion makes estrone the main circulating estrogen (First Aid 2025, p.653). COMLEX: estrone is less potent than estradiol.",
               "crossRef": "📎 SDL 14 → Obj 1 — predominant estrogens by life stage and production sites",
               "isHighYield": true,
               "whyNot": {
                 "A": "Estriol secreted by residual ovarian corpus luteum tissue is incorrect because estriol predominates in pregnancy via the placenta and corpora lutea no longer form after menopause.",
                 "B": "Estradiol synthesized directly by the adrenal zona glomerulosa is incorrect because the zona glomerulosa makes aldosterone rather than estradiol.",
-                "C": "Estetrol produced by hepatic hydroxylation of progesterone is a fetal-liver pregnancy estrogen rather than a postmenopausal steroid.",
+                "C": "Estetrol produced by hepatic hydroxylation of progesterone is incorrect because the fetal liver produces estetrol from estrogen precursors during pregnancy.",
                 "D": "Estradiol released continuously by pituitary gonadotrophs is incorrect because gonadotrophs secrete FSH and LH, not sex steroids."
               }
             },
@@ -10934,8 +10934,8 @@ window.QUIZ_DATA = {
                 "E": "Ovarian granulosa cells convert remaining estrone into testosterone"
               },
               "correct": "C",
-              "explanation": "During early menopause, adrenal androgen secretion and residual ovarian stromal steroidogenesis maintain stable testosterone output, so estradiol falls sharply while testosterone stays preserved, raising the testosterone-to-estrogen ratio. Adrenal glands abruptly triple their cortisol and DHEA output does not occur in normal menopause. Pituitary prolactin surges and stimulates hair follicle growth is not a feature of physiologic menopause. Hepatic sex hormone-binding globulin rises sharply after menopause is incorrect because lower estrogen tends to reduce rather than elevate SHBG. Ovarian granulosa cells convert remaining estrone into testosterone reverses the direction of aromatase activity. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: early menopause preserves adrenal and ovarian stromal testosterone while estradiol plunges, increasing the testosterone-to-estrogen ratio.",
+              "explanation": "During early menopause, estradiol falls sharply while testosterone stays preserved. Adrenal glands abruptly triple their cortisol and DHEA output does not occur in normal menopause. Pituitary prolactin surges and stimulates hair follicle growth is not a feature of physiologic menopause. Hepatic sex hormone-binding globulin rises sharply after menopause is incorrect because lower estrogen tends to reduce rather than elevate SHBG. Ovarian granulosa cells convert remaining estrone into testosterone reverses the direction of aromatase activity. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: in early menopause, testosterone is preserved while estradiol falls sharply.",
               "crossRef": "📎 SDL 14 → Obj 1 — predominant estrogens by life stage and production sites",
               "isHighYield": true,
               "whyNot": {
@@ -10950,7 +10950,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe the sources of estrogen and androgens after menopause, including peripheral conversion of adrenal androgens, the relative rise in the testosterone-to-estrogen ratio, and pathologic estrogen production by a granulosa cell tumor.",
               "batch": 1,
-              "stem": "Which uterine manifestation classically follows excess estrogen secreted by a postmenopausal ovarian sex cord-stromal neoplasm?",
+              "stem": "Which uterine manifestation classically follows excess estrogen secreted by a postmenopausal ovarian neoplasm?",
               "choices": {
                 "A": "Endometrial atrophy with painless amenorrhea and dry mucosa",
                 "B": "Endometrial hyperplasia with unexpected vaginal bleeding",
@@ -10959,14 +10959,14 @@ window.QUIZ_DATA = {
                 "E": "Rapid shrinkage of uterine fibroids with severe hot flashes"
               },
               "correct": "B",
-              "explanation": "Some malignant ovarian sex cord-stromal neoplasms with low metastatic risk most commonly arise after menopause and secrete excess unopposed estrogen, classically causing endometrial hyperplasia with unexpected vaginal bleeding. Endometrial atrophy with painless amenorrhea and dry mucosa reflects estrogen deficiency rather than tumor-driven estrogen excess. Intrauterine synechiae with cyclic pelvic cramping describe Asherman syndrome after instrumentation rather than a hormone-secreting ovarian tumor. Acute purulent endometritis with fever and cervical motion tenderness points to pelvic infection rather than a sex cord-stromal neoplasm. Rapid shrinkage of uterine fibroids with severe hot flashes reflects hypoestrogenism rather than pathologic estrogen secretion. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: estrogen-secreting sex cord-stromal ovarian neoplasms can cause endometrial hyperplasia and bleeding after menopause (First Aid 2025, p.665). COMLEX: these tumors are classified as malignant yet rarely metastasize.",
+              "explanation": "Excess unopposed estrogen secreted by an ovarian neoplasm stimulates the postmenopausal endometrium, classically causing endometrial hyperplasia with unexpected vaginal bleeding. Endometrial atrophy with painless amenorrhea and dry mucosa reflects estrogen deficiency rather than tumor-driven estrogen excess. Intrauterine synechiae with cyclic pelvic cramping describe Asherman syndrome after instrumentation rather than a hormone-secreting ovarian tumor. Acute purulent endometritis with fever and cervical motion tenderness points to pelvic infection rather than a hormonal effect on the endometrium. Rapid shrinkage of uterine fibroids with severe hot flashes reflects hypoestrogenism rather than pathologic estrogen secretion. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: unopposed tumor-derived estrogen stimulates the endometrium after menopause and causes unexpected vaginal bleeding.",
               "crossRef": "📎 SDL 14 → Obj 1 — predominant estrogens by life stage and production sites",
               "isHighYield": true,
               "whyNot": {
                 "A": "Endometrial atrophy with painless amenorrhea and dry mucosa reflects estrogen deficiency rather than tumor-driven estrogen excess.",
                 "C": "Intrauterine synechiae with cyclic pelvic cramping describe Asherman syndrome after instrumentation rather than a hormone-secreting ovarian tumor.",
-                "D": "Acute purulent endometritis with fever and cervical motion tenderness points to pelvic infection rather than a sex cord-stromal neoplasm.",
+                "D": "Acute purulent endometritis with fever and cervical motion tenderness points to pelvic infection rather than a hormonal effect on the endometrium.",
                 "E": "Rapid shrinkage of uterine fibroids with severe hot flashes reflects hypoestrogenism rather than pathologic estrogen secretion."
               }
             },
@@ -10975,7 +10975,7 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Describe the symptoms and changes of menopause, including hot flashes, dyspareunia, vaginal dryness, sleep and mood disturbances, and bone changes.",
               "batch": 1,
-              "stem": "Which central hypothalamic signaling pathway drives menopausal vasomotor hot flashes after loss of estrogen negative feedback?",
+              "stem": "Which central hypothalamic signaling pathway drives menopausal vasomotor hot flashes?",
               "choices": {
                 "A": "Neurokinin B stimulating infundibular NK3 receptors",
                 "B": "Dopamine inhibiting lactotrophs in the anterior pituitary",
@@ -10985,8 +10985,8 @@ window.QUIZ_DATA = {
               },
               "correct": "A",
               "explanation": "Hot flashes affect 75% to 80% of menopausal women and stem from altered hypothalamic thermoregulation driven by disrupted norepinephrine control and neurokinin B stimulating infundibular NK3 receptors. Dopamine inhibiting lactotrophs in the anterior pituitary regulates prolactin secretion rather than thermoregulation. Oxytocin stimulating myoepithelial cells from the paraventricular nucleus mediates milk ejection rather than vasomotor flushing. Melatonin acting on suprachiasmatic receptors during daytime governs circadian rhythm rather than acute hot flashes. Somatostatin suppressing growth hormone release in the median eminence does not trigger menopausal flushing. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 4).",
-              "boardPrep": "COMLEX: loss of estrogen feedback disrupts hypothalamic norepinephrine control and activates neurokinin B/NK3R signaling in the infundibular nucleus, causing hot flashes.",
-              "crossRef": "📎 SDL 13 → Obj 5 — local vaginal estrogen therapy for urogenital atrophy",
+              "boardPrep": "COMLEX: disrupted hypothalamic norepinephrine control and activated neurokinin B/NK3R signaling in the infundibular nucleus cause hot flashes.",
+              "crossRef": "📎 SDL 13 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Dopamine inhibiting lactotrophs in the anterior pituitary regulates prolactin secretion rather than thermoregulation.",
@@ -11009,7 +11009,7 @@ window.QUIZ_DATA = {
                 "E": "Hyperplastic Lactobacillus overgrowth invading the bladder trigone"
               },
               "correct": "C",
-              "explanation": "Estrogen deficiency in genitourinary syndrome of menopause thins the vaginal epithelium, increases parabasal cells, and causes elevated vaginal pH permitting bladder pathogen colonization, which predisposes postmenopausal women to recurrent urinary tract infections alongside urethral and trigone atrophy. Markedly acidic vaginal pH destroying protective urothelial mucus is backwards because postmenopausal vaginal pH becomes more alkaline, not more acidic. Thickened stratified vaginal epithelium obstructing urethral outflow contradicts the mucosal thinning of menopause. Excessive cervical mucus production trapping anaerobic bacteria is incorrect because secretions decline after menopause. Hyperplastic Lactobacillus overgrowth invading the bladder trigone is wrong because protective lactobacilli are lost rather than overgrown. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 4).",
+              "explanation": "In genitourinary syndrome of menopause, estrogen deficiency causes elevated vaginal pH permitting bladder pathogen colonization, which predisposes postmenopausal women to recurrent urinary tract infections. Markedly acidic vaginal pH destroying protective urothelial mucus is backwards because postmenopausal vaginal pH becomes more alkaline, not more acidic. Thickened stratified vaginal epithelium obstructing urethral outflow contradicts the mucosal thinning of menopause. Excessive cervical mucus production trapping anaerobic bacteria is incorrect because secretions decline after menopause. Hyperplastic Lactobacillus overgrowth invading the bladder trigone is wrong because protective lactobacilli are lost rather than overgrown. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: menopausal estrogen loss raises vaginal pH, depletes lactobacilli, and promotes uropathogen colonization and recurrent UTIs.",
               "crossRef": "📎 SDL 13 → Obj 5 — local vaginal estrogen therapy for urogenital atrophy",
               "isHighYield": true,
@@ -11036,7 +11036,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Bone mineral density decline starts several years before the final menstrual period and accelerates sharply after menopause from unopposed osteoclastic resorption, predisposing women to fragility fractures of the vertebrae, hip, and wrist. Skull, clavicle, and scapula are not classic osteoporotic fragility fracture sites. Sternum, mandible, and patella do not represent the typical triad of postmenopausal fragility fractures. Phalanges, nasal bone, and coccyx are usually fractured by direct trauma rather than trabecular bone loss. Fibula, calcaneus, and metatarsals are more linked to stress or high-impact trauma than the classic postmenopausal triad. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: postmenopausal bone loss begins before the final menstrual period and accelerates afterward, classically causing vertebral, hip, and wrist fragility fractures.",
-              "crossRef": "📎 SDL 13 → Obj 5 — local vaginal estrogen therapy for urogenital atrophy",
+              "crossRef": "📎 SDL 13 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Skull, clavicle, and scapula are not classic osteoporotic fragility fracture sites.",
@@ -11056,10 +11056,10 @@ window.QUIZ_DATA = {
                 "B": "Low blood absorption lowers cardiovascular and clot risks",
                 "C": "Complete suppression of pituitary FSH eliminates hot flashes simultaneously",
                 "D": "Direct stimulation of bone osteoblasts prevents vertebral fractures",
-                "E": "Mandatory coadministration with oral progestin prevents uterine bleeding"
+                "E": "Increased circulating estrogen stimulates new ovarian follicle development"
               },
               "correct": "B",
-              "explanation": "For postmenopausal women with isolated urogenital symptoms, local vaginal creams, tablets, or low-dose rings are recommended over systemic therapy because low blood absorption lowers cardiovascular and clot risks as well as breast cancer concerns while effectively reversing vulvovaginal atrophy. Higher hepatic first-pass metabolism boosts circulating estradiol levels is wrong because vaginal administration bypasses first-pass metabolism and keeps systemic levels low. Complete suppression of pituitary FSH eliminates hot flashes simultaneously is incorrect because low-dose local vaginal estrogen does not treat systemic vasomotor symptoms. Direct stimulation of bone osteoblasts prevents vertebral fractures requires systemic rather than low-dose local therapy. Mandatory coadministration with oral progestin prevents uterine bleeding is false because that choice misstates why local therapy is preferred over systemic hormone therapy. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
+              "explanation": "For postmenopausal women with isolated urogenital symptoms, local vaginal creams, tablets, or low-dose rings are recommended over systemic therapy because low blood absorption lowers cardiovascular and clot risks as well as breast cancer concerns while effectively reversing vulvovaginal atrophy. Higher hepatic first-pass metabolism boosts circulating estradiol levels is wrong because vaginal administration bypasses first-pass metabolism and keeps systemic levels low. Complete suppression of pituitary FSH eliminates hot flashes simultaneously is incorrect because low-dose local vaginal estrogen does not treat systemic vasomotor symptoms. Direct stimulation of bone osteoblasts prevents vertebral fractures requires systemic rather than low-dose local therapy. Increased circulating estrogen stimulates new ovarian follicle development is false because local vaginal estrogen does not restore ovarian follicle development. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: treat isolated genitourinary syndrome of menopause with local vaginal estrogen rather than systemic HRT to minimize VTE, cardiovascular, and breast cancer risks.",
               "crossRef": "📎 SDL 13 → Obj 4 — genitourinary syndrome of menopause and dyspareunia",
               "isHighYield": true,
@@ -11067,7 +11067,7 @@ window.QUIZ_DATA = {
                 "A": "Higher hepatic first-pass metabolism boosts circulating estradiol levels is wrong because vaginal administration bypasses first-pass metabolism and keeps systemic levels low.",
                 "C": "Complete suppression of pituitary FSH eliminates hot flashes simultaneously is incorrect because low-dose local vaginal estrogen does not treat systemic vasomotor symptoms.",
                 "D": "Direct stimulation of bone osteoblasts prevents vertebral fractures requires systemic rather than low-dose local therapy.",
-                "E": "Mandatory coadministration with oral progestin prevents uterine bleeding is false because that choice misstates why local therapy is preferred over systemic hormone therapy."
+                "E": "Increased circulating estrogen stimulates new ovarian follicle development is false because local vaginal estrogen does not restore ovarian follicle development."
               }
             },
             {
@@ -11084,8 +11084,8 @@ window.QUIZ_DATA = {
                 "E": "Two to three months of therapy"
               },
               "correct": "E",
-              "explanation": "Local vaginal estrogen increases urogenital blood flow, thickens atrophic mucosa, lowers vaginal pH, and restores Lactobacillus-dominant flora, with full vulvovaginal improvement typically requiring two to three months of therapy. Two to three days of therapy is far too short for epithelial maturation and flora restoration. One to two weeks of therapy may initiate moisture changes but does not achieve full tissue recovery. Six to nine months of therapy overstates the usual time needed for maximal vulvovaginal response. Twelve to eighteen months of therapy is much longer than the expected clinical response window. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: local vaginal estrogen restores vaginal pH and lactobacilli, reduces recurrent UTIs, and typically needs 2 to 3 months for full vulvovaginal relief.",
+              "explanation": "Full vulvovaginal improvement typically requires two to three months of therapy with local vaginal estrogen. Two to three days of therapy is far too short for epithelial maturation and flora restoration. One to two weeks of therapy may initiate moisture changes but does not achieve full tissue recovery. Six to nine months of therapy overstates the usual time needed for maximal vulvovaginal response. Twelve to eighteen months of therapy is much longer than the expected clinical response window. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: local vaginal estrogen typically needs 2 to 3 months for full vulvovaginal relief.",
               "crossRef": "📎 SDL 13 → Obj 4 — genitourinary syndrome of menopause and dyspareunia",
               "isHighYield": true,
               "whyNot": {
@@ -11104,20 +11104,20 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Monitoring during therapy to prevent excessive dosing",
                 "B": "Establishing the initial diagnosis before starting treatment",
-                "C": "Predicting improvement in depressive mood and memory",
+                "C": "Adjusting therapy to reach premenopausal peak testosterone levels",
                 "D": "Screening for postmenopausal vertebral bone mineral loss",
                 "E": "Confirming complete cessation of ovarian follicular activity"
               },
               "correct": "A",
-              "explanation": "In postmenopausal hypoactive sexual desire disorder, testosterone therapy can improve desire, arousal, orgasm, and sexual distress, and serum testosterone levels are reserved for monitoring during therapy to prevent excessive dosing rather than making the diagnosis. Establishing the initial diagnosis before starting treatment is incorrect because clinical criteria, not serum testosterone levels, diagnose HSDD. Predicting improvement in depressive mood and memory is unsupported because testosterone shows no meaningful mood or cognitive benefit in menopause. Screening for postmenopausal vertebral bone mineral loss relies on dual-energy X-ray absorptiometry rather than serum testosterone. Confirming complete cessation of ovarian follicular activity is assessed clinically and, if needed, with FSH rather than testosterone. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
+              "explanation": "In postmenopausal hypoactive sexual desire disorder, testosterone therapy can improve desire, arousal, orgasm, and sexual distress, and serum testosterone levels are reserved for monitoring during therapy to prevent excessive dosing rather than making the diagnosis. Establishing the initial diagnosis before starting treatment is incorrect because clinical criteria, not serum testosterone levels, diagnose HSDD. Adjusting therapy to reach premenopausal peak testosterone levels is incorrect because testosterone levels are not used to reach a target premenopausal concentration. Screening for postmenopausal vertebral bone mineral loss relies on dual-energy X-ray absorptiometry rather than serum testosterone. Confirming complete cessation of ovarian follicular activity does not require testosterone measurement, which is not used to determine menopausal status. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: do not use serum testosterone to diagnose postmenopausal HSDD; check levels during treatment to avoid supraphysiologic dosing.",
               "crossRef": "📎 SDL 13 → Obj 4 — genitourinary syndrome of menopause and dyspareunia",
               "isHighYield": true,
               "whyNot": {
                 "B": "Establishing the initial diagnosis before starting treatment is incorrect because clinical criteria, not serum testosterone levels, diagnose HSDD.",
-                "C": "Predicting improvement in depressive mood and memory is unsupported because testosterone shows no meaningful mood or cognitive benefit in menopause.",
+                "C": "Adjusting therapy to reach premenopausal peak testosterone levels is incorrect because testosterone levels are not used to reach a target premenopausal concentration.",
                 "D": "Screening for postmenopausal vertebral bone mineral loss relies on dual-energy X-ray absorptiometry rather than serum testosterone.",
-                "E": "Confirming complete cessation of ovarian follicular activity is assessed clinically and, if needed, with FSH rather than testosterone."
+                "E": "Confirming complete cessation of ovarian follicular activity does not require testosterone measurement, which is not used to determine menopausal status."
               }
             },
             {
@@ -11150,24 +11150,24 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Describe nonhormonal treatments for vasomotor symptoms (paroxetine, gabapentin, fezolinetant), including fezolinetant's mechanism of action, FDA approval status, relative efficacy, and the paroxetine–tamoxifen interaction.",
               "batch": 1,
-              "stem": "By what mechanism does fezolinetant reduce moderate-to-severe menopausal vasomotor symptoms?",
+              "stem": "Which dosing regimen is FDA-approved for fezolinetant treatment of moderate-to-severe menopausal vasomotor symptoms?",
               "choices": {
-                "A": "Selective antagonism of hypothalamic NK3 receptors",
-                "B": "Agonism of central alpha-2 adrenergic autoreceptors",
-                "C": "Blockade of alpha-2-delta subunits on calcium channels",
-                "D": "Partial agonism of peripheral uterine estrogen receptors",
-                "E": "Irreversible inhibition of peripheral adipose aromatase"
+                "A": "One fixed 45 mg dose daily without titration",
+                "B": "One daily dose increased weekly over four weeks",
+                "C": "Three divided doses daily increased to 150 mg",
+                "D": "Two doses weekly during the initial treatment month",
+                "E": "One dose taken as needed when hot flashes begin"
               },
               "correct": "A",
-              "explanation": "Fezolinetant is an FDA-approved nonhormonal therapy dosed at 45 mg once daily without titration that works via selective antagonism of hypothalamic NK3 receptors in the infundibular nucleus, blocking neurokinin B activation of the thermoregulatory center. Agonism of central alpha-2 adrenergic autoreceptors describes clonidine, which is less effective than SSRIs, SNRIs, and gabapentin. Blockade of alpha-2-delta subunits on calcium channels describes gabapentin rather than fezolinetant. Partial agonism of peripheral uterine estrogen receptors describes selective estrogen receptor modulators such as tamoxifen or ospemifene. Irreversible inhibition of peripheral adipose aromatase describes exemestane and worsens rather than relieves hot flashes. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: fezolinetant selectively blocks hypothalamic NK3R at 45 mg daily without titration, is FDA-approved for VMS, and outperforms SNRIs in early trials.",
-              "crossRef": "📎 SDL 14 → Obj 4 — tamoxifen mechanism, indications, and adverse effects",
+              "explanation": "Fezolinetant is FDA-approved for moderate-to-severe vasomotor symptoms as one fixed 45 mg dose daily without titration. One daily dose increased weekly over four weeks is incorrect because fezolinetant starts at its approved maintenance dose. Three divided doses daily increased to 150 mg is incorrect because fezolinetant is not given in divided doses. Two doses weekly during the initial treatment month is incorrect because fezolinetant is taken daily from the start. One dose taken as needed when hot flashes begin is incorrect because fezolinetant is taken once daily rather than as needed. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: fezolinetant is FDA-approved for moderate-to-severe vasomotor symptoms at a fixed dose of 45 mg once daily.",
+              "crossRef": "📎 SDL 13 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Agonism of central alpha-2 adrenergic autoreceptors describes clonidine, which is less effective than SSRIs, SNRIs, and gabapentin.",
-                "C": "Blockade of alpha-2-delta subunits on calcium channels describes gabapentin rather than fezolinetant.",
-                "D": "Partial agonism of peripheral uterine estrogen receptors describes selective estrogen receptor modulators such as tamoxifen or ospemifene.",
-                "E": "Irreversible inhibition of peripheral adipose aromatase describes exemestane and worsens rather than relieves hot flashes."
+                "B": "One daily dose increased weekly over four weeks is incorrect because fezolinetant starts at its approved maintenance dose.",
+                "C": "Three divided doses daily increased to 150 mg is incorrect because fezolinetant is not given in divided doses.",
+                "D": "Two doses weekly during the initial treatment month is incorrect because fezolinetant is taken daily from the start.",
+                "E": "One dose taken as needed when hot flashes begin is incorrect because fezolinetant is taken once daily rather than as needed."
               }
             },
             {
@@ -11209,13 +11209,13 @@ window.QUIZ_DATA = {
                 "E": "Before age 45 even without vasomotor symptoms"
               },
               "correct": "B",
-              "explanation": "The timing hypothesis states that the benefit-to-risk balance of systemic hormone therapy depends on age, elapsed time since menopause, and baseline atherosclerosis, with initiation before age 60 and within ten years of menopause offering the favorable window for moderate-to-severe vasomotor symptoms. After age 65 and beyond fifteen years of menopause falls outside the favorable window and carries higher cardiovascular risk. After age 70 for primary coronary disease prevention violates both the age window and the rule against using HRT for primary prevention of chronic disease. Between ages 60 and 70 across any menopausal interval ignores both the age-60 and 10-year thresholds. Before age 45 even without vasomotor symptoms is not the general timing-hypothesis window for natural menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
-              "boardPrep": "COMLEX: start systemic HRT for moderate-to-severe VMS before age 60 and within 10 years of the final menstrual period, at the lowest effective dose, not for primary disease prevention.",
+              "explanation": "The timing hypothesis states that the benefit-to-risk balance of systemic hormone therapy depends on age, elapsed time since menopause, and baseline atherosclerosis, with initiation before age 60 and within ten years of menopause offering the favorable window for moderate-to-severe vasomotor symptoms. After age 65 and beyond fifteen years of menopause falls outside the favorable window. After age 70 for primary coronary disease prevention falls outside the favorable age window. Between ages 60 and 70 across any menopausal interval ignores both the age-60 and 10-year thresholds. Before age 45 even without vasomotor symptoms is not the general timing-hypothesis window for natural menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: start systemic HRT for moderate-to-severe VMS before age 60 and within 10 years of the final menstrual period, at the lowest effective dose.",
               "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and progression to endometrial hyperplasia",
               "isHighYield": true,
               "whyNot": {
-                "A": "After age 65 and beyond fifteen years of menopause falls outside the favorable window and carries higher cardiovascular risk.",
-                "C": "After age 70 for primary coronary disease prevention violates both the age window and the rule against using HRT for primary prevention of chronic disease.",
+                "A": "After age 65 and beyond fifteen years of menopause falls outside the favorable window.",
+                "C": "After age 70 for primary coronary disease prevention falls outside the favorable age window.",
                 "D": "Between ages 60 and 70 across any menopausal interval ignores both the age-60 and 10-year thresholds.",
                 "E": "Before age 45 even without vasomotor symptoms is not the general timing-hypothesis window for natural menopause."
               }
@@ -11227,22 +11227,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "How does adding a progestin protect the endometrium of a woman with an intact uterus who receives systemic estrogen?",
               "choices": {
-                "A": "Blocking peripheral adipose aromatase from producing estrone",
+                "A": "Promoting renal elimination of circulating estrogen metabolites",
                 "B": "Increasing hepatic first-pass clearance of oral estradiol",
                 "C": "Stimulating pituitary FSH to restore ovulatory cycles",
-                "D": "Binding hypothalamic NK3 receptors to halt flushing",
+                "D": "Activating endometrial estrogen receptors to increase proliferation",
                 "E": "Slowing mitosis and inducing glandular differentiation"
               },
               "correct": "E",
-              "explanation": "Unopposed systemic estrogen drives continuous endometrial proliferation, pushing endometrial hyperplasia incidence near 30% within 1 year and raising endometrial carcinoma risk, whereas adding a progestin protects the uterus by slowing mitosis and inducing glandular differentiation and atrophy. Blocking peripheral adipose aromatase from producing estrone describes aromatase inhibitors rather than progestins. Increasing hepatic first-pass clearance of oral estradiol is not how progestins oppose endometrial proliferation. Stimulating pituitary FSH to restore ovulatory cycles does not occur after follicular exhaustion and is not a progestin effect. Binding hypothalamic NK3 receptors to halt flushing describes fezolinetant rather than progestins. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
+              "explanation": "Unopposed systemic estrogen drives continuous endometrial proliferation, pushing endometrial hyperplasia incidence near 30% within 1 year and raising endometrial carcinoma risk, whereas adding a progestin protects the uterus by slowing mitosis and inducing glandular differentiation and atrophy. Promoting renal elimination of circulating estrogen metabolites is incorrect because progestins act directly on progesterone receptors in the endometrium. Increasing hepatic first-pass clearance of oral estradiol is not how progestins oppose endometrial proliferation. Stimulating pituitary FSH to restore ovulatory cycles does not occur after follicular exhaustion and is not a progestin effect. Activating endometrial estrogen receptors to increase proliferation is the opposite of the protective effect of progestins. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
               "boardPrep": "Step 1: progestins bind progesterone receptors to curb endometrial growth and vascularization (First Aid 2025, p.675). COMLEX: women with an intact uterus need a progestin with systemic estrogen to prevent hyperplasia and cancer.",
               "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and progression to endometrial hyperplasia",
               "isHighYield": true,
               "whyNot": {
-                "A": "Blocking peripheral adipose aromatase from producing estrone describes aromatase inhibitors rather than progestins.",
+                "A": "Promoting renal elimination of circulating estrogen metabolites is incorrect because progestins act directly on progesterone receptors in the endometrium.",
                 "B": "Increasing hepatic first-pass clearance of oral estradiol is not how progestins oppose endometrial proliferation.",
                 "C": "Stimulating pituitary FSH to restore ovulatory cycles does not occur after follicular exhaustion and is not a progestin effect.",
-                "D": "Binding hypothalamic NK3 receptors to halt flushing describes fezolinetant rather than progestins."
+                "D": "Activating endometrial estrogen receptors to increase proliferation is the opposite of the protective effect of progestins."
               }
             },
             {
@@ -11275,7 +11275,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Define menopause, perimenopause, and primary ovarian insufficiency.",
               "batch": 2,
-              "stem": "A 48-year-old woman visits her gynecologist because her menstrual cycles have become erratic over the past 10 months. Previously regular at 29 days, her cycles initially shortened to 21 days and now vary by 9 to 11 days from month to month, with occasional heavier bleeding after a longer interval. A urine pregnancy test is negative, thyroid-stimulating hormone measures 1.8 mIU/L (reference, 0.4–4.0 mIU/L), and transvaginal ultrasound shows a normal uterus and ovaries. She has not yet experienced prolonged amenorrhea lasting two months. Which reproductive stage best accounts for her current bleeding pattern?",
+              "stem": "A 48-year-old woman visits her gynecologist because her menstrual cycles have become erratic over the past 10 months. Previously regular at 29 days, her cycles initially shortened to 21 days and now vary by 9 to 11 days from month to month, with occasional heavier bleeding after a longer interval. A urine pregnancy test is negative, thyroid-stimulating hormone measures 1.8 mIU/L (reference, 0.4–4.0 mIU/L), and transvaginal ultrasound shows a normal uterus and ovaries. Which reproductive stage best accounts for her current bleeding pattern?",
               "choices": {
                 "A": "Early menopausal transition with brief follicular phases",
                 "B": "Late menopausal transition with prolonged amenorrhea",
@@ -11284,13 +11284,13 @@ window.QUIZ_DATA = {
                 "E": "Postmenopausal bleeding from malignant endometrial pathology"
               },
               "correct": "A",
-              "explanation": "Cycle-length variability differing by 7 or more days, often starting with shortening of the follicular phase and more frequent bleeding before progressing to longer anovulatory cycles, characterizes early menopausal transition with brief follicular phases. Late menopausal transition with prolonged amenorrhea is marked by skipped intervals of 60 days or more and FSH above 25 IU/L, which she has not yet developed. Established natural menopause with permanent follicular arrest requires 12 consecutive months without menses. Primary ovarian insufficiency with premature ovarian failure applies to cessation of menses prior to age 40 rather than cycle shifts at age 48. Postmenopausal bleeding from malignant endometrial pathology does not fit a woman who is still actively menstruating with a normal ultrasound. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
+              "explanation": "Cycle-length variability differing by 7 or more days, often starting with shortening of the follicular phase and more frequent bleeding before progressing to longer anovulatory cycles, characterizes early menopausal transition with brief follicular phases. Late menopausal transition with prolonged amenorrhea differs from her current pattern, because she began with shortened cycles and has not developed the long interruptions of that stage. Established natural menopause with permanent follicular arrest is inconsistent with her continuing, though variable, menstrual cycles. Primary ovarian insufficiency with premature ovarian failure applies to cessation of menses prior to age 40 rather than cycle shifts at age 48. Postmenopausal bleeding from malignant endometrial pathology does not fit a woman who is still actively menstruating with a normal ultrasound. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: early perimenopause presents with cycle differences of at least 7 days and shortened follicular phases before later anovulatory cycles.",
               "crossRef": "📎 SDL 13 → Obj 2 — follicular depletion and menopausal hormone profile",
               "isHighYield": true,
               "whyNot": {
-                "B": "Late menopausal transition with prolonged amenorrhea is marked by skipped intervals of 60 days or more and FSH above 25 IU/L, which she has not yet developed.",
-                "C": "Established natural menopause with permanent follicular arrest requires 12 consecutive months without menses.",
+                "B": "Late menopausal transition with prolonged amenorrhea differs from her current pattern, because she began with shortened cycles and has not developed the long interruptions of that stage.",
+                "C": "Established natural menopause with permanent follicular arrest is inconsistent with her continuing, though variable, menstrual cycles.",
                 "D": "Primary ovarian insufficiency with premature ovarian failure applies to cessation of menses prior to age 40 rather than cycle shifts at age 48.",
                 "E": "Postmenopausal bleeding from malignant endometrial pathology does not fit a woman who is still actively menstruating with a normal ultrasound."
               }
@@ -11302,20 +11302,20 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 52-year-old woman presents for a routine annual visit and reports that her final menstrual period occurred 13 months ago. Over the past year she has noticed brief upper-body flushing episodes and occasional night sweats, without pelvic pain, galactorrhea, or weight loss. Physical examination is unremarkable, BMI is 24.5 kg/m², and she takes no medications that alter menstruation. She asks whether blood work is mandatory before her physician can confirm what is happening. Which statement best describes how this is established?",
               "choices": {
-                "A": "Mandatory serial serum inhibin B measurements below detection",
-                "B": "Mandatory serum antimüllerian hormone confirmation on two visits",
+                "A": "Required serial serum prolactin testing over two months",
+                "B": "Required serum testosterone confirmation on two separate visits",
                 "C": "Required transvaginal ovarian follicle count showing zero antral follicles",
                 "D": "Required progesterone withdrawal challenge producing no bleeding",
                 "E": "Clinical diagnosis needing no laboratory tests in women over 45"
               },
               "correct": "E",
-              "explanation": "In a healthy woman older than 45 years with no alternative cause of amenorrhea, menopause is a clinical diagnosis needing no laboratory tests in women over 45, so blood panels are unnecessary to confirm it. Mandatory serial serum inhibin B measurements below detection is incorrect because inhibin B is not routinely measured to diagnose menopause. Mandatory serum antimüllerian hormone confirmation on two visits is wrong because AMH testing is not used routinely for menopause diagnosis. Required transvaginal ovarian follicle count showing zero antral follicles is not part of the clinical diagnostic definition of menopause. Required progesterone withdrawal challenge producing no bleeding is used in secondary amenorrhea workups rather than routine natural menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
+              "explanation": "In a healthy woman older than 45 years with no alternative cause of amenorrhea, menopause is a clinical diagnosis needing no laboratory tests in women over 45, so blood panels are unnecessary to confirm it. Required serial serum prolactin testing over two months is not needed to establish menopause. Required serum testosterone confirmation on two separate visits is not needed to establish menopause. Required transvaginal ovarian follicle count showing zero antral follicles is not part of the clinical diagnostic definition of menopause. Required progesterone withdrawal challenge producing no bleeding is used in secondary amenorrhea workups rather than routine natural menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
               "boardPrep": "Step 1: menopause is a clinical diagnosis based on the menstrual history, with an average onset around age 51 (First Aid 2025, p.653). COMLEX: in women older than 45, the history establishes menopause and routine laboratory panels are not required.",
               "crossRef": "📎 SDL 13 → Obj 2 — follicular depletion and menopausal hormone profile",
               "isHighYield": true,
               "whyNot": {
-                "A": "Mandatory serial serum inhibin B measurements below detection is incorrect because inhibin B is not routinely measured to diagnose menopause.",
-                "B": "Mandatory serum antimüllerian hormone confirmation on two visits is wrong because AMH testing is not used routinely for menopause diagnosis.",
+                "A": "Required serial serum prolactin testing over two months is not needed to establish menopause.",
+                "B": "Required serum testosterone confirmation on two separate visits is not needed to establish menopause.",
                 "C": "Required transvaginal ovarian follicle count showing zero antral follicles is not part of the clinical diagnostic definition of menopause.",
                 "D": "Required progesterone withdrawal challenge producing no bleeding is used in secondary amenorrhea workups rather than routine natural menopause."
               }
@@ -11325,7 +11325,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Define menopause, perimenopause, and primary ovarian insufficiency.",
               "batch": 2,
-              "stem": "A 38-year-old woman whose older sister entered menopause in her thirties reports that her periods stopped 15 months ago. She has occasional mild night sweats, has never been pregnant, and hopes to conceive with donor eggs in the future. Urine pregnancy test is negative. Repeat testing 6 weeks apart shows FSH at 74 mIU/mL (normal, 3–20 mIU/mL), estradiol at 12 pg/mL (normal, 20–150 pg/mL), serum TSH of 2.0 mIU/mL (normal, 0.4–4.0 mIU/mL), and prolactin of 10 ng/mL (normal, 4–23 ng/mL). Although her vasomotor symptoms are mild, her clinician advises starting systemic hormone replacement. Which long-term consequence of untreated primary ovarian insufficiency most supports this advice?",
+              "stem": "A 38-year-old woman whose older sister entered menopause in her thirties reports that her periods stopped 15 months ago. She has occasional mild night sweats, has never been pregnant, and hopes to conceive with donor eggs in the future. Urine pregnancy test is negative. Repeat testing 6 weeks apart shows FSH at 74 mIU/mL (normal, 3–20 mIU/mL), estradiol at 12 pg/mL (normal, 20–150 pg/mL), serum TSH of 2.0 mIU/L (normal, 0.4–4.0 mIU/L), and prolactin of 10 ng/mL (normal, 4–23 ng/mL). Although her vasomotor symptoms are mild, her clinician advises starting systemic hormone replacement. Which long-term consequence of untreated primary ovarian insufficiency most supports this advice?",
               "choices": {
                 "A": "Rapid progression to endometrial carcinoma from low estradiol",
                 "B": "Severe pituitary lactotroph hyperplasia from elevated FSH",
@@ -11334,7 +11334,7 @@ window.QUIZ_DATA = {
                 "E": "Acute thromboembolism from declining ovarian inhibin B"
               },
               "correct": "D",
-              "explanation": "Primary ovarian insufficiency causes permanent cessation of menses before age 40, and systemic hormone replacement therapy is strongly recommended to prevent accelerated bone loss from early hypoestrogenism, which otherwise leads to early osteoporosis. Rapid progression to endometrial carcinoma from low estradiol is backwards because endometrial cancer stems from unopposed estrogen excess, not hypoestrogenism. Severe pituitary lactotroph hyperplasia from elevated FSH does not occur because prolactin is normal and gonadotrophs, not lactotrophs, secrete FSH. Progressive virilization from unopposed adrenal cortisol output is not a consequence of primary ovarian insufficiency. Acute thromboembolism from declining ovarian inhibin B is not a physiologic mechanism of POI. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
+              "explanation": "Primary ovarian insufficiency is loss of normal ovarian function before 40, which may be intermittent. Systemic hormone replacement therapy is strongly recommended to prevent accelerated bone loss from early hypoestrogenism, which otherwise leads to early osteoporosis. Rapid progression to endometrial carcinoma from low estradiol is backwards because endometrial cancer stems from unopposed estrogen excess, not hypoestrogenism. Severe pituitary lactotroph hyperplasia from elevated FSH does not occur because prolactin is normal and gonadotrophs, not lactotrophs, secrete FSH. Progressive virilization from unopposed adrenal cortisol output is not a consequence of primary ovarian insufficiency. Acute thromboembolism from declining ovarian inhibin B is not a physiologic mechanism of POI. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: primary ovarian insufficiency occurs before age 40 (~1% of women) and requires systemic HRT even when hot flashes are mild to prevent accelerated bone loss and osteoporosis.",
               "crossRef": "📎 SDL 13 → Obj 2 — follicular depletion and menopausal hormone profile",
               "isHighYield": true,
@@ -11361,7 +11361,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Exhaustion of functional primordial follicles reduces granulosa-cell estradiol and inhibin A and B, causing lost ovarian steroid and inhibin negative feedback on the hypothalamus and anterior pituitary and producing sustained elevation of FSH and LH, with FSH rising more sharply. Autonomous gonadotropin secretion by a pituitary macroadenoma is rare and does not explain physiologic follicular exhaustion at age 51. Excessive ovarian granulosa cell production of activin B is incorrect because granulosa cells are depleted rather than expanded in menopause. Positive estrogen feedback sustaining a continuous LH surge requires high preovulatory estradiol rather than a level of 13 pg/mL. Peripheral adipose conversion of cortisol into pituitary GnRH does not occur physiologically. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
               "boardPrep": "Step 1: follicular depletion removes negative feedback, driving elevated FSH and LH with low estradiol (First Aid 2025, p.653). COMLEX: loss of both estradiol and inhibin A/B feedback raises FSH more prominently than LH.",
-              "crossRef": "📎 SDL 13 → Obj 4 — postmenopausal bone mineral density loss and fractures",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Autonomous gonadotropin secretion by a pituitary macroadenoma is rare and does not explain physiologic follicular exhaustion at age 51.",
@@ -11386,7 +11386,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "Although ovarian estradiol output eventually drops below 20 pg/mL after menopause, perimenopausal estradiol fluctuates widely and can average higher—often 20% to 30% above premenopausal levels—so a single elevated value does not exclude the menopausal transition. Perimenopausal estradiol stays uniformly undetectable from onset is false because marked hormonal swings define perimenopause. Elevated estradiol confirms an occult ovarian granulosa tumor is unsupported given her normal pelvic ultrasound and classic perimenopausal pattern. High estradiol proves normal ovulatory function without transition ignores her irregular cycles and vasomotor symptoms. Random estradiol above 150 pg/mL diagnoses established menopause is backwards because postmenopausal estradiol typically falls below 20 pg/mL. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: serum estradiol under 20 pg/mL suggests established menopause, whereas perimenopausal estradiol fluctuates and can average 20% to 30% higher than premenopausal levels.",
-              "crossRef": "📎 SDL 13 → Obj 4 — postmenopausal bone mineral density loss and fractures",
+              "crossRef": "📎 SDL 2 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Perimenopausal estradiol stays uniformly undetectable from onset is false because marked hormonal swings define perimenopause.",
@@ -11409,8 +11409,8 @@ window.QUIZ_DATA = {
                 "E": "Subperiosteal cortical resorption from primary parathyroid excess"
               },
               "correct": "C",
-              "explanation": "In postmenopausal osteoporosis, estrogen withdrawal increases marrow inflammatory cytokines and elevates the RANKL-to-OPG ratio, producing accelerated skeletal turnover with net osteoclastic loss even though both osteoclastic and osteoblastic activity increase. Low-turnover bone loss from complete osteoblast arrest describes senile or glucocorticoid-induced suppression rather than early postmenopausal high-turnover loss. Defective osteoid mineralization from severe vitamin D depletion describes osteomalacia, which typically alters calcium, phosphate, and PTH. Disordered mosaic bone remodeling from giant osteoclasts describes Paget disease of bone rather than postmenopausal osteoporosis. Subperiosteal cortical resorption from primary parathyroid excess is excluded by her normal serum calcium and intact PTH. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: menopause raises RANKL relative to OPG, increasing osteoclast-mediated bone resorption (First Aid 2025, p.462). COMLEX: postmenopausal osteoporosis is a high-turnover state in which both resorption and formation rise, but resorption predominates.",
+              "explanation": "In postmenopausal osteoporosis, estrogen withdrawal produces accelerated skeletal turnover with net osteoclastic loss even though both osteoclastic and osteoblastic activity increase. Low-turnover bone loss from complete osteoblast arrest describes senile or glucocorticoid-induced suppression rather than early postmenopausal high-turnover loss. Defective osteoid mineralization from severe vitamin D depletion describes osteomalacia, which typically alters calcium, phosphate, and PTH. Disordered mosaic bone remodeling from giant osteoclasts describes Paget disease of bone rather than postmenopausal osteoporosis. Subperiosteal cortical resorption from primary parathyroid excess is excluded by her normal serum calcium and intact PTH. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: menopause increases osteoclast-mediated bone resorption (First Aid 2025, p.462). COMLEX: postmenopausal osteoporosis is a high-turnover state in which both resorption and formation rise, but resorption predominates.",
               "crossRef": "📎 SDL 13 → Obj 4 — postmenopausal bone mineral density loss and fractures",
               "isHighYield": true,
               "whyNot": {
@@ -11434,8 +11434,8 @@ window.QUIZ_DATA = {
                 "E": "Greater adipose aromatization raising peripheral estrogen"
               },
               "correct": "E",
-              "explanation": "Adipose tissue is a major extraglandular site where adrenal and residual ovarian androgens such as androstenedione and DHEA undergo conversion to estrone, so obese postmenopausal women experience greater adipose aromatization raising peripheral estrogen and tend to report fewer vasomotor symptoms. Persistent ovarian follicular synthesis of active estradiol is excluded by her postmenopausal FSH of 54 mIU/mL and estradiol of 14 pg/mL. Reduced hepatic degradation of adrenal progesterone does not explain higher postmenopausal estrogen exposure. Direct adipose secretion of hypothalamic neurokinin B antagonists does not occur physiologically. Elevated pituitary FSH suppressing peripheral cutaneous vasodilation is incorrect because elevated FSH accompanies rather than prevents hot flashes. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: postmenopausal estrogen comes chiefly from peripheral conversion of androgens to estrone in adipose tissue (First Aid 2025, p.653). COMLEX: greater adipose mass increases estrone synthesis, often lessening hot flashes.",
+              "explanation": "Obese postmenopausal women have greater adipose aromatization raising peripheral estrogen and tend to report fewer vasomotor symptoms. Persistent ovarian follicular synthesis of active estradiol is excluded by her postmenopausal FSH of 54 mIU/mL and estradiol of 14 pg/mL. Reduced hepatic degradation of adrenal progesterone does not explain higher postmenopausal estrogen exposure. Direct adipose secretion of hypothalamic neurokinin B antagonists does not occur physiologically. Elevated pituitary FSH suppressing peripheral cutaneous vasodilation is incorrect because elevated FSH accompanies rather than prevents hot flashes. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: greater adipose mass increases peripheral aromatization, often lessening hot flashes.",
               "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
               "isHighYield": true,
               "whyNot": {
@@ -11450,24 +11450,24 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe the sources of estrogen and androgens after menopause, including peripheral conversion of adrenal androgens, the relative rise in the testosterone-to-estrogen ratio, and pathologic estrogen production by a granulosa cell tumor.",
               "batch": 2,
-              "stem": "A 54-year-old woman who entered menopause 2 years ago notices several new coarse hairs on her chin and mildly oilier facial skin over the past 6 months. She has no deepening of the voice, temporal balding, clitoromegaly, or pelvic masses on bimanual examination. Laboratory studies show total serum testosterone of 41 ng/dL (normal female, 15–70 ng/dL), serum DHEA-S of 132 mcg/dL (normal, 45–270 mcg/dL), and serum estradiol of 11 pg/mL (normal premenopausal follicular, 20–150 pg/mL). Transvaginal ultrasound shows small normal postmenopausal ovaries. Which endocrine shift best explains her mild androgenic signs?",
+              "stem": "A 54-year-old woman who entered menopause 2 years ago notices several new coarse hairs on her chin and mildly oilier facial skin over the past 6 months. She has no deepening of the voice, temporal balding, clitoromegaly, or pelvic masses on bimanual examination. Laboratory studies show total serum testosterone of 41 ng/dL (normal female, 15–70 ng/dL), serum DHEA-S of 132 mcg/dL (normal, 45–270 mcg/dL), and serum estradiol of 11 pg/mL (normal premenopausal follicular, 20–150 pg/mL). Transvaginal ultrasound shows small normal postmenopausal ovaries. Which sources account for her maintained testosterone level?",
               "choices": {
-                "A": "Autonomous testosterone hypersecretion by an ovarian Leydig tumor",
-                "B": "Marked adrenal zona reticularis hyperplasia raising DHEA-S",
-                "C": "Pituitary ACTH excess causing Cushingoid virilization",
-                "D": "Elevated androgen-to-estrogen balance as ovarian steroids fall",
-                "E": "Exogenous estrogen excess stimulating dermal androgen receptors"
+                "A": "New hormone secretion by hypertrophied anterior pituitary gonadotroph cells",
+                "B": "Continued production by numerous growing ovarian follicles",
+                "C": "Conversion of thyroid hormone by peripheral adipose tissue",
+                "D": "Ongoing adrenal secretion and residual ovarian stromal production",
+                "E": "Increased synthesis by hypothalamic neurons and pancreatic cells"
               },
               "correct": "D",
-              "explanation": "Because adrenal androgen release and residual ovarian stromal steroidogenesis keep circulating testosterone nearly unchanged while estradiol drops abruptly after menopause, an elevated androgen-to-estrogen balance as ovarian steroids fall can unmask mild signs of relative androgen excess. Autonomous testosterone hypersecretion by an ovarian Leydig tumor would produce markedly elevated testosterone, rapid virilization, and an adnexal mass. Marked adrenal zona reticularis hyperplasia raising DHEA-S is excluded by her normal DHEA-S of 132 mcg/dL. Pituitary ACTH excess causing Cushingoid virilization is not suggested by her isolated mild chin hair and normal adrenal androgen level. Exogenous estrogen excess stimulating dermal androgen receptors is physiologically backwards. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: normal total testosterone with low estradiol in early menopause raises the testosterone-to-estrogen ratio and can cause mild androgenic features without a tumor.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
+              "explanation": "In early menopause, testosterone levels change minimally because of ongoing adrenal secretion and residual ovarian stromal production. New hormone secretion by hypertrophied anterior pituitary gonadotroph cells does not account for the testosterone in early menopause. Continued production by numerous growing ovarian follicles is inconsistent with the depletion of ovarian follicles after menopause. Conversion of thyroid hormone by peripheral adipose tissue does not produce testosterone. Increased synthesis by hypothalamic neurons and pancreatic cells does not account for circulating testosterone after menopause. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: after menopause, the adrenal glands and remaining ovarian stroma continue to produce androgens.",
+              "crossRef": "📎 SDL 13 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Autonomous testosterone hypersecretion by an ovarian Leydig tumor would produce markedly elevated testosterone, rapid virilization, and an adnexal mass.",
-                "B": "Marked adrenal zona reticularis hyperplasia raising DHEA-S is excluded by her normal DHEA-S of 132 mcg/dL.",
-                "C": "Pituitary ACTH excess causing Cushingoid virilization is not suggested by her isolated mild chin hair and normal adrenal androgen level.",
-                "E": "Exogenous estrogen excess stimulating dermal androgen receptors is physiologically backwards."
+                "A": "New hormone secretion by hypertrophied anterior pituitary gonadotroph cells does not account for the testosterone in early menopause.",
+                "B": "Continued production by numerous growing ovarian follicles is inconsistent with the depletion of ovarian follicles after menopause.",
+                "C": "Conversion of thyroid hormone by peripheral adipose tissue does not produce testosterone.",
+                "E": "Increased synthesis by hypothalamic neurons and pancreatic cells does not account for circulating testosterone after menopause."
               }
             },
             {
@@ -11475,7 +11475,7 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Describe the sources of estrogen and androgens after menopause, including peripheral conversion of adrenal androgens, the relative rise in the testosterone-to-estrogen ratio, and pathologic estrogen production by a granulosa cell tumor.",
               "batch": 2,
-              "stem": "A 64-year-old woman who has been postmenopausal for 12 years presents with 3 weeks of painless bright-red vaginal bleeding. She takes no hormone therapy, her BMI is 23.8 kg/m², and pelvic examination reveals a slightly enlarged uterus and a firm right adnexal mass. Serum estradiol is markedly elevated at 152 pg/mL (normal postmenopausal, <20 pg/mL), and transvaginal ultrasound demonstrates an 11-mm thickened endometrium with a 6-cm solid right ovarian neoplasm. Endometrial biopsy confirms simple endometrial hyperplasia without atypia. Which ovarian neoplasm is the most likely source of her pathologic estrogen excess?",
+              "stem": "A 64-year-old woman who has been postmenopausal for 12 years presents with 3 weeks of lower abdominal fullness. She takes no hormone therapy, her BMI is 23.8 kg/m², and pelvic examination reveals a firm right adnexal mass. Serum estradiol is markedly elevated at 152 pg/mL (normal postmenopausal, <20 pg/mL), and transvaginal ultrasound demonstrates a 6-cm solid right ovarian neoplasm. Which ovarian neoplasm is the most likely source of her pathologic estrogen excess?",
               "choices": {
                 "A": "High-grade serous epithelial ovarian adenocarcinoma",
                 "B": "Mature cystic teratoma containing ectodermal tissue",
@@ -11484,8 +11484,8 @@ window.QUIZ_DATA = {
                 "E": "Ovarian dysgerminoma secreting lactate dehydrogenase"
               },
               "correct": "C",
-              "explanation": "An ovarian granulosa-theca cell sex cord-stromal tumor most commonly arises after menopause and secretes unopposed estrogen that stimulates the postmenopausal endometrium, causing endometrial hyperplasia and uterine bleeding while carrying minimal metastatic risk despite malignant classification. High-grade serous epithelial ovarian adenocarcinoma is a surface epithelial malignancy that does not classically secrete estrogen. Mature cystic teratoma containing ectodermal tissue is a benign germ cell tumor usually seen in reproductive-age women without estrogen excess. Ovarian fibroma associated with pleural effusion (Meigs syndrome) is a hormonally inactive stromal tumor. Ovarian dysgerminoma secreting lactate dehydrogenase is a germ cell tumor of younger women rather than an estrogen-secreting postmenopausal neoplasm. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: granulosa cell tumors are estrogen-producing sex cord-stromal malignancies presenting with postmenopausal bleeding and endometrial hyperplasia (First Aid 2025, p.665). COMLEX: high postmenopausal estradiol with a solid adnexal mass and hyperplasia points to a granulosa-theca cell tumor.",
+              "explanation": "An ovarian granulosa-theca cell sex cord-stromal tumor most commonly arises after menopause and secretes estrogen. High-grade serous epithelial ovarian adenocarcinoma is a surface epithelial malignancy that does not classically secrete estrogen. Mature cystic teratoma containing ectodermal tissue is a benign germ cell tumor usually seen in reproductive-age women without estrogen excess. Ovarian fibroma associated with pleural effusion (Meigs syndrome) is a hormonally inactive stromal tumor. Ovarian dysgerminoma secreting lactate dehydrogenase is a germ cell tumor of younger women rather than an estrogen-secreting postmenopausal neoplasm. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: granulosa cell tumors often produce estrogen (First Aid 2025, p.665). COMLEX: high postmenopausal estradiol with a solid adnexal mass suggests a granulosa-theca cell tumor.",
               "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
               "isHighYield": true,
               "whyNot": {
@@ -11509,7 +11509,7 @@ window.QUIZ_DATA = {
                 "E": "Urogenital atrophy from postmenopausal estrogen deficiency"
               },
               "correct": "E",
-              "explanation": "Estrogen deficiency causes urogenital atrophy from postmenopausal estrogen deficiency (genitourinary syndrome of menopause)—affecting 50% to 75% of postmenopausal women—characterized by epithelial thinning, parabasal cells, tissue friability, dyspareunia, urethral and bladder-trigone atrophy, urinary urgency and frequency, and elevated vaginal pH that promotes uropathogen colonization. Recurrent vulvovaginal candidiasis with acidic vaginal secretions typically shows pH below 4.5 and pseudohyphae rather than parabasal cells. Bacterial vaginosis with clue cells and fishy amine odor is excluded by the absence of clue cells and presence of atrophic friable mucosa. Lichen sclerosus confined strictly to the perianal skin does not explain vaginal mucosal thinning, friability, and urinary urgency. Interstitial cystitis with normal estrogenized vaginal rugae conflicts with her thin, pale mucosa and parabasal cells. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 4).",
+              "explanation": "Her findings indicate urogenital atrophy from postmenopausal estrogen deficiency, also called genitourinary syndrome of menopause, which affects 50% to 75% of postmenopausal women. This condition causes epithelial thinning, parabasal cells, tissue friability, dyspareunia, and urinary urgency and frequency from urethral and bladder-trigone atrophy. Recurrent vulvovaginal candidiasis with acidic vaginal secretions typically shows pH below 4.5 and pseudohyphae rather than parabasal cells. Bacterial vaginosis with clue cells and fishy amine odor is excluded by the absence of clue cells and presence of atrophic friable mucosa. Lichen sclerosus confined strictly to the perianal skin does not explain vaginal mucosal thinning, friability, and urinary urgency. Interstitial cystitis with normal estrogenized vaginal rugae conflicts with her thin, erythematous, friable mucosa and parabasal cells. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: genitourinary syndrome of menopause causes thin friable mucosa, parabasal cells, dyspareunia, and urinary urgency or frequency from urethral and bladder-trigone atrophy.",
               "crossRef": "📎 SDL 13 → Obj 6 — nonhormonal therapies for vasomotor symptoms",
               "isHighYield": true,
@@ -11517,7 +11517,7 @@ window.QUIZ_DATA = {
                 "A": "Recurrent vulvovaginal candidiasis with acidic vaginal secretions typically shows pH below 4.5 and pseudohyphae rather than parabasal cells.",
                 "B": "Bacterial vaginosis with clue cells and fishy amine odor is excluded by the absence of clue cells and presence of atrophic friable mucosa.",
                 "C": "Lichen sclerosus confined strictly to the perianal skin does not explain vaginal mucosal thinning, friability, and urinary urgency.",
-                "D": "Interstitial cystitis with normal estrogenized vaginal rugae conflicts with her thin, pale mucosa and parabasal cells."
+                "D": "Interstitial cystitis with normal estrogenized vaginal rugae conflicts with her thin, erythematous, friable mucosa and parabasal cells."
               }
             },
             {
@@ -11536,7 +11536,7 @@ window.QUIZ_DATA = {
               "correct": "B",
               "explanation": "Menopausal women commonly experience difficulty initiating sleep, nighttime awakenings, and early morning awakening from both vasomotor awakenings and independent primary sleep disorders such as primary insomnia, obstructive sleep apnea, and restless legs syndrome. Nocturnal sweating without coexisting primary sleep disorders misses her sleep-onset difficulty on non-flushing nights, snoring, and leg restlessness. Primary circadian phase delay restricted to adolescent physiology does not fit a postmenopausal patient with early morning awakening. Isolated narcolepsy triggered directly by elevated serum FSH is not a recognized mechanism of menopausal sleep disruption. Secondary hypersomnia caused by postmenopausal hypothyroidism is ruled out by her normal TSH of 2.0 mIU/L. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: menopausal sleep complaints stem from vasomotor awakenings as well as separate insomnia, obstructive apnea, and restless legs.",
-              "crossRef": "📎 SDL 13 → Obj 6 — nonhormonal therapies for vasomotor symptoms",
+              "crossRef": "📎 SDL 13 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Nocturnal sweating without coexisting primary sleep disorders misses her sleep-onset difficulty on non-flushing nights, snoring, and leg restlessness.",
@@ -11575,24 +11575,24 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Describe vaginal estrogen therapy for vaginal atrophy, dryness, and dyspareunia, and testosterone therapy for postmenopausal hypoactive sexual desire disorder.",
               "batch": 2,
-              "stem": "A 62-year-old woman with an intact uterus and no hot flashes starts low-dose vaginal estradiol inserts for severe vaginal dryness, dyspareunia, and recurrent urinary tract infections. She has a history of controlled hypertension and asks whether she must also take oral medroxyprogesterone acetate and whether local therapy will help prevent further bladder infections. Speculum examination confirms atrophic vaginitis with vaginal pH 6.1 (normal premenopausal, 3.8–4.5), and urinalysis today is negative for infection. Which counseling accurately addresses both endometrial protection and urinary tract infection prevention?",
+              "stem": "A 62-year-old woman with an intact uterus and no hot flashes starts low-dose vaginal estradiol inserts for severe vaginal dryness and dyspareunia. She has a history of controlled hypertension and asks whether she must also take oral medroxyprogesterone acetate. Speculum examination confirms atrophic vaginitis with vaginal pH 6.1 (normal premenopausal, 3.8–4.5), and urinalysis today is negative for infection. Which treatment plan is most appropriate for this patient?",
               "choices": {
-                "A": "Oral progestin is required while urinary infections remain unaffected",
-                "B": "No progestin needed while local acidification reduces recurrent UTIs",
-                "C": "Systemic oral estrogen is required to reduce recurrent urinary infections",
-                "D": "Local estrogen raises vaginal pH and worsens bacterial colonization",
-                "E": "Progestin monotherapy is preferred to restore Lactobacillus flora"
+                "A": "Add continuous oral progestin for the duration of vaginal treatment",
+                "B": "Continue the vaginal treatment without another hormonal medication",
+                "C": "Add cyclic oral progestin during the first year of vaginal treatment",
+                "D": "Switch to systemic oral estrogen combined with continuous progestin",
+                "E": "Replace the vaginal estrogen with daily oral progestin monotherapy"
               },
               "correct": "B",
-              "explanation": "Low-dose vaginal estrogen formulations carry minimal systemic absorption, so there is no progestin needed while local acidification reduces recurrent UTIs by restoring a Lactobacillus-dominant vaginal flora—a urinary benefit not achieved by systemic HRT. Oral progestin is required while urinary infections remain unaffected is wrong on both counts for low-dose local inserts (progestin is added only for high-dose rings with substantial systemic absorption). Systemic oral estrogen is required to reduce recurrent urinary infections is backwards because systemic HRT does not provide the same local UTI-reduction benefit. Local estrogen raises vaginal pH and worsens bacterial colonization reverses its actual acidifying effect. Progestin monotherapy is preferred to restore Lactobacillus flora is incorrect because estrogen, not progestin, reverses vaginal atrophy. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: low-dose local vaginal estrogen needs no progestin (unlike high-dose systemic rings), acidifies vaginal pH, restores lactobacilli, and lowers recurrent UTIs—a benefit systemic HRT lacks.",
+              "explanation": "She can continue the vaginal treatment without another hormonal medication, because low-dose vaginal estrogen does not require an added progestin. Add continuous oral progestin for the duration of vaginal treatment is not required for low-dose vaginal estrogen inserts. Add cyclic oral progestin during the first year of vaginal treatment is not required for low-dose vaginal estrogen inserts. Switch to systemic oral estrogen combined with continuous progestin is not required because her symptoms are localized and she has no hot flashes. Replace the vaginal estrogen with daily oral progestin monotherapy is incorrect because progestin monotherapy is not the treatment for her localized symptoms. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: low-dose local vaginal estrogen needs no progestin, unlike high-dose vaginal rings with substantial systemic absorption.",
               "crossRef": "📎 SDL 13 → Obj 7 — systemic HRT timing window and progestin requirement",
               "isHighYield": true,
               "whyNot": {
-                "A": "Oral progestin is required while urinary infections remain unaffected is wrong on both counts for low-dose local inserts (progestin is added only for high-dose rings with substantial systemic absorption).",
-                "C": "Systemic oral estrogen is required to reduce recurrent urinary infections is backwards because systemic HRT does not provide the same local UTI-reduction benefit.",
-                "D": "Local estrogen raises vaginal pH and worsens bacterial colonization reverses its actual acidifying effect.",
-                "E": "Progestin monotherapy is preferred to restore Lactobacillus flora is incorrect because estrogen, not progestin, reverses vaginal atrophy."
+                "A": "Add continuous oral progestin for the duration of vaginal treatment is not required for low-dose vaginal estrogen inserts.",
+                "C": "Add cyclic oral progestin during the first year of vaginal treatment is not required for low-dose vaginal estrogen inserts.",
+                "D": "Switch to systemic oral estrogen combined with continuous progestin is not required because her symptoms are localized and she has no hot flashes.",
+                "E": "Replace the vaginal estrogen with daily oral progestin monotherapy is incorrect because progestin monotherapy is not the treatment for her localized symptoms."
               }
             },
             {
@@ -11634,14 +11634,14 @@ window.QUIZ_DATA = {
                 "E": "Eliminates vasomotor hot flashes as effectively as systemic estradiol"
               },
               "correct": "D",
-              "explanation": "In postmenopausal women with hypoactive sexual desire disorder, testosterone therapy improves intimate desire without mood or cognitive gains—specifically improving desire, arousal, orgasm, and sexual distress for quality of life, while evidence shows no meaningful gain in overall well-being, mood, cognition, or musculoskeletal health. Improves cognitive memory and bone mass without altering desire reverses the actual clinical evidence. Improves general well-being and depressive mood as primary outcomes is unsupported, so testosterone is not recommended for those indications. Requires subnormal baseline testosterone before initiating therapy is wrong because HSDD is diagnosed clinically and levels are checked to prevent overdosing. Eliminates vasomotor hot flashes as effectively as systemic estradiol is false because testosterone is not a vasomotor therapy. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
+              "explanation": "In postmenopausal women with hypoactive sexual desire disorder, testosterone therapy improves intimate desire without mood or cognitive gains—specifically improving desire, arousal, orgasm, and sexual distress for quality of life, while evidence shows no meaningful gain in overall well-being, mood, cognition, or musculoskeletal health. Improves cognitive memory and bone mass without altering desire reverses the actual clinical evidence. Improves general well-being and depressive mood as primary outcomes is unsupported, so testosterone is not recommended for those indications. Requires subnormal baseline testosterone before initiating therapy is wrong because HSDD is diagnosed from clinical symptoms and history. Eliminates vasomotor hot flashes as effectively as systemic estradiol is false because testosterone is not a vasomotor therapy. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: testosterone for postmenopausal HSDD improves sexual desire, arousal, orgasm, and distress, but has no proven benefit for mood, cognition, overall well-being, or musculoskeletal health.",
-              "crossRef": "📎 SDL 13 → Obj 7 — systemic HRT timing window and progestin requirement",
+              "crossRef": "📎 SDL 14 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Improves cognitive memory and bone mass without altering desire reverses the actual clinical evidence.",
                 "B": "Improves general well-being and depressive mood as primary outcomes is unsupported, so testosterone is not recommended for those indications.",
-                "C": "Requires subnormal baseline testosterone before initiating therapy is wrong because HSDD is diagnosed clinically and levels are checked to prevent overdosing.",
+                "C": "Requires subnormal baseline testosterone before initiating therapy is wrong because HSDD is diagnosed from clinical symptoms and history.",
                 "E": "Eliminates vasomotor hot flashes as effectively as systemic estradiol is false because testosterone is not a vasomotor therapy."
               }
             },
@@ -11650,23 +11650,23 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Describe nonhormonal treatments for vasomotor symptoms (paroxetine, gabapentin, fezolinetant), including fezolinetant's mechanism of action, FDA approval status, relative efficacy, and the paroxetine–tamoxifen interaction.",
               "batch": 2,
-              "stem": "A 56-year-old postmenopausal woman has moderate-to-severe hot flashes and night sweats that disrupt her sleep and work. She has a history of estrogen receptor-positive breast cancer treated with lumpectomy and radiation, so systemic estrogen is contraindicated. She completed a trial of an SNRI with only partial relief and now asks about switching to fezolinetant, an FDA-approved neurokinin 3 receptor antagonist. TSH measures 2.3 mIU/L (adult reference, 0.4–4.0 mIU/L), and hepatic enzymes are within normal limits. Which statement best describes the relative efficacy of fezolinetant suggested by early studies?",
+              "stem": "A 56-year-old postmenopausal woman has moderate-to-severe hot flashes and night sweats that disrupt her sleep and work. She has a history of estrogen receptor-positive breast cancer treated with lumpectomy and radiation, so systemic estrogen is contraindicated. She completed a trial of an SNRI with only partial relief and now asks about switching to fezolinetant. TSH measures 2.3 mIU/L (adult reference, 0.4–4.0 mIU/L). Which statement best describes the relative efficacy of fezolinetant suggested by early studies?",
               "choices": {
                 "A": "Lower effectiveness than clonidine for reducing vasomotor hot flashes",
                 "B": "Greater effectiveness than serotonin-norepinephrine reuptake inhibitors",
                 "C": "Effectiveness limited to women who also receive systemic estrogen therapy",
-                "D": "Less effectiveness than gabapentin given at standard divided daily doses",
+                "D": "Worsening of hot flash frequency and severity during continued use",
                 "E": "Equal effectiveness to placebo once nighttime sweating becomes predominant"
               },
               "correct": "B",
-              "explanation": "Early studies suggest that neurokinin 3 receptor antagonists such as fezolinetant show greater effectiveness than serotonin-norepinephrine reuptake inhibitors for moderate-to-severe vasomotor symptoms. Lower effectiveness than clonidine for reducing vasomotor hot flashes reverses the ranking, because clonidine is less effective than SSRIs, SNRIs, and gabapentin. Effectiveness limited to women who also receive systemic estrogen therapy is false because fezolinetant is a nonhormonal option used when estrogen is contraindicated. Less effectiveness than gabapentin given at standard divided daily doses is not supported, since gabapentin is described as comparable to estrogen rather than superior to fezolinetant. Equal effectiveness to placebo once nighttime sweating becomes predominant is incorrect because fezolinetant is FDA-approved for moderate-to-severe vasomotor symptoms, including night sweats. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: early trials suggest fezolinetant, an NK3 receptor antagonist, reduces vasomotor symptoms more effectively than SNRIs.",
+              "explanation": "Early studies suggest that fezolinetant shows greater effectiveness than serotonin-norepinephrine reuptake inhibitors for moderate-to-severe vasomotor symptoms. Lower effectiveness than clonidine for reducing vasomotor hot flashes reverses the ranking, because clonidine is less effective than SSRIs, SNRIs, and gabapentin. Effectiveness limited to women who also receive systemic estrogen therapy is false because fezolinetant is a nonhormonal option used when estrogen is contraindicated. Worsening of hot flash frequency and severity during continued use is false because fezolinetant treats moderate-to-severe vasomotor symptoms. Equal effectiveness to placebo once nighttime sweating becomes predominant is incorrect because fezolinetant is FDA-approved for moderate-to-severe vasomotor symptoms, including night sweats. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: early trials suggest fezolinetant reduces vasomotor symptoms more effectively than SNRIs.",
               "crossRef": "📎 SDL 13 → Obj 4 — hypothalamic thermoregulation and vasomotor symptoms",
               "isHighYield": true,
               "whyNot": {
                 "A": "Lower effectiveness than clonidine for reducing vasomotor hot flashes reverses the ranking, because clonidine is less effective than SSRIs, SNRIs, and gabapentin.",
                 "C": "Effectiveness limited to women who also receive systemic estrogen therapy is false because fezolinetant is a nonhormonal option used when estrogen is contraindicated.",
-                "D": "Less effectiveness than gabapentin given at standard divided daily doses is not supported, since gabapentin is described as comparable to estrogen rather than superior to fezolinetant.",
+                "D": "Worsening of hot flash frequency and severity during continued use is false because fezolinetant treats moderate-to-severe vasomotor symptoms.",
                 "E": "Equal effectiveness to placebo once nighttime sweating becomes predominant is incorrect because fezolinetant is FDA-approved for moderate-to-severe vasomotor symptoms, including night sweats."
               }
             },
@@ -11675,7 +11675,7 @@ window.QUIZ_DATA = {
               "objective": 6,
               "objectiveLabel": "Objective 6 — Describe nonhormonal treatments for vasomotor symptoms (paroxetine, gabapentin, fezolinetant), including fezolinetant's mechanism of action, FDA approval status, relative efficacy, and the paroxetine–tamoxifen interaction.",
               "batch": 2,
-              "stem": "A 60-year-old postmenopausal woman with a history of unprovoked deep vein thrombosis experiences ten severe hot flashes daily that interfere with sleep and daily activities. Because systemic hormone therapy is contraindicated, her clinician prescribes fezolinetant 45 mg orally once daily without dose titration. She asks which safety concern requires laboratory monitoring before and during treatment. Which counseling point is most accurate?",
+              "stem": "A 60-year-old postmenopausal woman with a history of unprovoked deep vein thrombosis experiences ten severe hot flashes daily that interfere with sleep and daily activities. Because systemic hormone therapy is contraindicated, her clinician prescribes fezolinetant. She asks which safety concern requires laboratory monitoring before and during treatment. Which counseling point is most accurate?",
               "choices": {
                 "A": "Hepatotoxicity requiring baseline and follow-up liver tests",
                 "B": "Nephrotoxicity requiring weekly serum creatinine checks",
@@ -11684,8 +11684,8 @@ window.QUIZ_DATA = {
                 "E": "Ototoxicity requiring regular audiometry during therapy"
               },
               "correct": "A",
-              "explanation": "Fezolinetant is an FDA-approved NK3 receptor antagonist dosed at 45 mg daily without titration, and it carries a risk of hepatotoxicity requiring baseline and follow-up liver tests, so hepatic enzymes are checked before starting and during treatment. Nephrotoxicity requiring weekly serum creatinine checks is not a labeled monitoring requirement for fezolinetant. Pulmonary fibrosis requiring serial pulmonary function tests is associated with drugs such as bleomycin or amiodarone rather than fezolinetant. Agranulocytosis requiring weekly complete blood counts is linked to agents such as clozapine rather than fezolinetant. Ototoxicity requiring regular audiometry during therapy is associated with aminoglycosides and loop diuretics rather than fezolinetant. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 6).",
-              "boardPrep": "COMLEX: fezolinetant is FDA-approved at 45 mg once daily without titration and carries a hepatotoxicity warning, so check liver enzymes at baseline and during follow-up.",
+              "explanation": "Fezolinetant has a boxed warning for hepatotoxicity requiring baseline and follow-up liver tests. Nephrotoxicity requiring weekly serum creatinine checks is not a labeled monitoring requirement for fezolinetant. Pulmonary fibrosis requiring serial pulmonary function tests is associated with drugs such as bleomycin or amiodarone rather than fezolinetant. Agranulocytosis requiring weekly complete blood counts is linked to agents such as clozapine rather than fezolinetant. Ototoxicity requiring regular audiometry during therapy is associated with aminoglycosides and loop diuretics rather than fezolinetant. Sources: VEOZAH (fezolinetant) prescribing information (revised February 2026).",
+              "boardPrep": "COMLEX: fezolinetant carries a hepatotoxicity warning, so check liver enzymes at baseline and during follow-up.",
               "crossRef": "📎 SDL 13 → Obj 4 — hypothalamic thermoregulation and vasomotor symptoms",
               "isHighYield": true,
               "whyNot": {
@@ -11703,19 +11703,19 @@ window.QUIZ_DATA = {
               "stem": "A 46-year-old woman who recently entered menopause after bilateral oophorectomy has severe nighttime hot flashes and declines both estrogen therapy and antidepressants. Her physician recommends off-label gabapentin titrated to 1,200 mg/day in divided doses. Serum creatinine is 0.8 mg/dL (normal female, 0.6–1.1 mg/dL), and she takes no interacting medications. She asks how gabapentin works and how strongly it reduces hot flashes compared with estrogen. Which explanation is most accurate?",
               "choices": {
                 "A": "Inhibits serotonin reuptake with inferior relief to clonidine",
-                "B": "Antagonizes hypothalamic NK3 receptors with FDA approval",
+                "B": "Activates hypothalamic serotonin receptors with transient symptom relief",
                 "C": "Activates peripheral estrogen receptors with endometrial proliferation",
                 "D": "Blocks calcium-channel alpha-2-delta subunits with strong relief",
                 "E": "Blocks central dopamine receptors with negligible symptom reduction"
               },
               "correct": "D",
-              "explanation": "Although gabapentin lacks FDA approval for vasomotor symptoms, it blocks calcium-channel alpha-2-delta subunits with strong relief comparable to estrogen at doses of 900 to 2,400 mg/day, reducing hot flashes by up to two episodes per day. Inhibits serotonin reuptake with inferior relief to clonidine is wrong because gabapentin does not block SERT and clonidine provides weaker vasomotor relief than SSRIs, SNRIs, or gabapentinoids. Antagonizes hypothalamic NK3 receptors with FDA approval describes fezolinetant rather than gabapentin. Activates peripheral estrogen receptors with endometrial proliferation describes systemic estrogen rather than a gabapentinoid. Blocks central dopamine receptors with negligible symptom reduction describes antipsychotics rather than gabapentin. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 6).",
-              "boardPrep": "Step 1: gabapentinoids block voltage-gated calcium channels (First Aid 2025, p.560). COMLEX: off-label gabapentin (900–2,400 mg/day) binds α2δ subunits and lowers hot flashes comparably to estrogen, by up to 2 episodes/day.",
+              "explanation": "Although gabapentin lacks FDA approval for vasomotor symptoms, it blocks calcium-channel alpha-2-delta subunits with strong relief at doses of 900 to 2,400 mg/day, reducing hot flashes by up to two episodes per day. Gabapentin reduces hot flashes, but HT remains most effective. Inhibits serotonin reuptake with inferior relief to clonidine is wrong because gabapentin does not block SERT and clonidine provides weaker vasomotor relief than SSRIs, SNRIs, or gabapentinoids. Activates hypothalamic serotonin receptors with transient symptom relief is false because gabapentin does not treat hot flashes by activating serotonin receptors. Activates peripheral estrogen receptors with endometrial proliferation describes systemic estrogen rather than a gabapentinoid. Blocks central dopamine receptors with negligible symptom reduction describes antipsychotics rather than gabapentin. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: gabapentinoids block voltage-gated calcium channels (First Aid 2025, p.560). COMLEX: off-label gabapentin (900–2,400 mg/day) binds α2δ subunits and reduces hot flashes by up to 2 episodes/day, but HT remains most effective.",
               "crossRef": "📎 SDL 13 → Obj 4 — hypothalamic thermoregulation and vasomotor symptoms",
               "isHighYield": true,
               "whyNot": {
                 "A": "Inhibits serotonin reuptake with inferior relief to clonidine is wrong because gabapentin does not block SERT and clonidine provides weaker vasomotor relief than SSRIs, SNRIs, or gabapentinoids.",
-                "B": "Antagonizes hypothalamic NK3 receptors with FDA approval describes fezolinetant rather than gabapentin.",
+                "B": "Activates hypothalamic serotonin receptors with transient symptom relief is false because gabapentin does not treat hot flashes by activating serotonin receptors.",
                 "C": "Activates peripheral estrogen receptors with endometrial proliferation describes systemic estrogen rather than a gabapentinoid.",
                 "E": "Blocks central dopamine receptors with negligible symptom reduction describes antipsychotics rather than gabapentin."
               }
@@ -11725,24 +11725,24 @@ window.QUIZ_DATA = {
               "objective": 7,
               "objectiveLabel": "Objective 7 — Describe the timing hypothesis, the safe window for starting HRT relative to the final menstrual period, and why a progestin is needed for women with a uterus.",
               "batch": 2,
-              "stem": "A 67-year-old woman who experienced natural menopause at age 51 visits her internist asking to start systemic oral estrogen-progestin therapy to prevent future coronary heart disease and dementia. She has no hot flashes, no vaginal discomfort, and a history of hypertension and carotid plaque on prior ultrasound. Fasting LDL cholesterol is 142 mg/dL (normal, 0–99 mg/dL) and hemoglobin A1c is 5.6% (normal, 4.0–5.6%). Based on the timing hypothesis and current indications, what is the best clinical counseling?",
+              "stem": "A 67-year-old woman who experienced natural menopause at age 51 visits her internist asking to start systemic oral estrogen-progestin therapy to prevent future coronary heart disease and dementia. She has no hot flashes, no vaginal discomfort, and a history of hypertension and carotid plaque on prior ultrasound. Fasting LDL cholesterol is 142 mg/dL (normal, 0–99 mg/dL) and hemoglobin A1c is 5.6% (normal, 4.0–5.6%). Which counseling is most appropriate for her request?",
               "choices": {
-                "A": "Favorable primary cardiovascular prevention window at age 67",
-                "B": "Mandatory systemic estrogen initiation to reverse carotid plaque",
-                "C": "Unfavorable vascular risk beyond ten years past final menses",
-                "D": "Safe indefinite oral therapy whenever a progestin is included",
-                "E": "Guaranteed neuroprotection against dementia across older ages"
+                "A": "Start systemic hormone therapy to prevent future coronary artery disease",
+                "B": "Start systemic estrogen therapy to reduce her risk of future dementia",
+                "C": "Avoid systemic hormone therapy intended for chronic disease prevention",
+                "D": "Start combined hormone therapy to reverse her established carotid plaque",
+                "E": "Start oral estrogen therapy as treatment for her chronic hypertension"
               },
               "correct": "C",
-              "explanation": "Under the timing hypothesis, starting systemic hormone therapy carries an unfavorable vascular risk beyond ten years past final menses or after age 60, especially with established atherosclerosis, and systemic HRT is not recommended for primary prevention of chronic diseases. Favorable primary cardiovascular prevention window at age 67 contradicts both the age-60 cutoff and the rule against primary prevention. Mandatory systemic estrogen initiation to reverse carotid plaque is false because late initiation increases cardiovascular risk in atherosclerotic vessels. Safe indefinite oral therapy whenever a progestin is included ignores systemic vascular risks and the principle of lowest effective dose for the shortest needed duration. Guaranteed neuroprotection against dementia across older ages is unsupported by clinical evidence. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
-              "boardPrep": "COMLEX: starting systemic HRT after age 60 or more than 10 years past menopause carries an unfavorable risk-to-benefit profile, and HRT is not indicated for primary prevention of chronic disease.",
+              "explanation": "The internist should advise her to avoid systemic hormone therapy intended for chronic disease prevention, because this treatment is indicated for moderate-to-severe vasomotor symptoms. Start systemic hormone therapy to prevent future coronary artery disease is incorrect because systemic hormone therapy is not recommended to prevent coronary artery disease. Start systemic estrogen therapy to reduce her risk of future dementia is incorrect because systemic hormone therapy is not recommended to prevent dementia. Start combined hormone therapy to reverse her established carotid plaque is incorrect because systemic hormone therapy is not used to reverse carotid plaque. Start oral estrogen therapy as treatment for her chronic hypertension is incorrect because systemic hormone therapy is not a treatment for hypertension. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: systemic hormone therapy is not recommended for primary prevention of chronic disease.",
               "crossRef": "📎 SDL 14 → Obj 2 — estrogens and progestins in gynecologic pharmacology",
               "isHighYield": true,
               "whyNot": {
-                "A": "Favorable primary cardiovascular prevention window at age 67 contradicts both the age-60 cutoff and the rule against primary prevention.",
-                "B": "Mandatory systemic estrogen initiation to reverse carotid plaque is false because late initiation increases cardiovascular risk in atherosclerotic vessels.",
-                "D": "Safe indefinite oral therapy whenever a progestin is included ignores systemic vascular risks and the principle of lowest effective dose for the shortest needed duration.",
-                "E": "Guaranteed neuroprotection against dementia across older ages is unsupported by clinical evidence."
+                "A": "Start systemic hormone therapy to prevent future coronary artery disease is incorrect because systemic hormone therapy is not recommended to prevent coronary artery disease.",
+                "B": "Start systemic estrogen therapy to reduce her risk of future dementia is incorrect because systemic hormone therapy is not recommended to prevent dementia.",
+                "D": "Start combined hormone therapy to reverse her established carotid plaque is incorrect because systemic hormone therapy is not used to reverse carotid plaque.",
+                "E": "Start oral estrogen therapy as treatment for her chronic hypertension is incorrect because systemic hormone therapy is not a treatment for hypertension."
               }
             },
             {
@@ -11755,18 +11755,18 @@ window.QUIZ_DATA = {
                 "A": "Systemic estrogen monotherapy without added progestin",
                 "B": "Combined systemic estrogen plus continuous medroxyprogesterone",
                 "C": "Progestin monotherapy without any systemic estrogen",
-                "D": "Conjugated estrogens paired with bazedoxifene for uterine safety",
+                "D": "Transdermal progestin combined with systemic androgen replacement",
                 "E": "Low-dose vaginal estrogen cream for severe vasomotor flushing"
               },
               "correct": "A",
-              "explanation": "Because she is under age 60, within 10 years of menopause, and has no uterus after total hysterectomy, she is an ideal candidate for systemic estrogen monotherapy without added progestin, as progestin is required to protect an intact endometrium against hyperplasia and carcinoma. Combined systemic estrogen plus continuous medroxyprogesterone adds unnecessary progestin exposure in a woman without a uterus. Progestin monotherapy without any systemic estrogen is not standard first-line replacement after surgical menopause. Conjugated estrogens paired with bazedoxifene for uterine safety is designed for women who still have an intact uterus. Low-dose vaginal estrogen cream for severe vasomotor flushing treats localized urogenital atrophy rather than systemic hot flashes. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
-              "boardPrep": "COMLEX: women who have had a hysterectomy do not need a progestin and can receive systemic estrogen alone when within the safe initiation window.",
+              "explanation": "Because she has no uterus after total hysterectomy, she is a candidate for systemic estrogen monotherapy without added progestin, as progestin is required to protect an intact endometrium against hyperplasia and carcinoma. Combined systemic estrogen plus continuous medroxyprogesterone adds unnecessary progestin exposure in a woman without a uterus. Progestin monotherapy without any systemic estrogen is not standard first-line replacement after surgical menopause. Transdermal progestin combined with systemic androgen replacement neither replaces the missing estrogen nor avoids unnecessary progestin exposure. Low-dose vaginal estrogen cream for severe vasomotor flushing treats localized urogenital atrophy rather than systemic hot flashes. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
+              "boardPrep": "COMLEX: women who have had a hysterectomy do not need a progestin and can receive systemic estrogen alone.",
               "crossRef": "📎 SDL 14 → Obj 2 — estrogens and progestins in gynecologic pharmacology",
               "isHighYield": true,
               "whyNot": {
                 "B": "Combined systemic estrogen plus continuous medroxyprogesterone adds unnecessary progestin exposure in a woman without a uterus.",
                 "C": "Progestin monotherapy without any systemic estrogen is not standard first-line replacement after surgical menopause.",
-                "D": "Conjugated estrogens paired with bazedoxifene for uterine safety is designed for women who still have an intact uterus.",
+                "D": "Transdermal progestin combined with systemic androgen replacement neither replaces the missing estrogen nor avoids unnecessary progestin exposure.",
                 "E": "Low-dose vaginal estrogen cream for severe vasomotor flushing treats localized urogenital atrophy rather than systemic hot flashes."
               }
             },
@@ -11775,7 +11775,7 @@ window.QUIZ_DATA = {
               "objective": 7,
               "objectiveLabel": "Objective 7 — Describe the timing hypothesis, the safe window for starting HRT relative to the final menstrual period, and why a progestin is needed for women with a uterus.",
               "batch": 2,
-              "stem": "A 43-year-old woman with early natural menopause experiences severe daily hot flashes that disrupt her work as a nurse. She has an intact uterus, BMI of 32.1 kg/m², fasting triglycerides of 210 mg/dL (normal, <150 mg/dL), and a history of migraine with aura, with no prior venous thromboembolism or breast cancer. Her physician recommends transdermal estradiol paired with a progestin rather than oral estrogen pills. Why may transdermal estrogen carry a lower thromboembolic and cardiovascular risk than oral formulations?",
+              "stem": "A 51-year-old woman with natural menopause experiences severe daily hot flashes that disrupt her work as a nurse. She has an intact uterus, BMI of 32.1 kg/m², fasting triglycerides of 210 mg/dL (normal, <150 mg/dL), and a history of migraine with aura, with no prior venous thromboembolism or breast cancer. Her physician recommends transdermal estradiol paired with a progestin rather than oral estrogen pills. Why may transdermal estrogen carry a lower thromboembolic and cardiovascular risk than oral formulations?",
               "choices": {
                 "A": "Complete conversion to estriol eliminates systemic estrogenic effects",
                 "B": "Bypassing hepatic first-pass metabolism limits clotting shifts",
@@ -11784,7 +11784,7 @@ window.QUIZ_DATA = {
                 "E": "Selective blockade of platelet cyclooxygenase prevents venous stasis"
               },
               "correct": "B",
-              "explanation": "Transdermal and vaginal estrogen routes may carry lower cardiovascular and thromboembolic risk than oral pills because bypassing hepatic first-pass metabolism limits clotting shifts in liver-synthesized coagulation proteins while still delivering effective systemic vasomotor relief via the patch. Complete conversion to estriol eliminates systemic estrogenic effects is incorrect because transdermal estradiol delivers active estradiol systemically. Direct cutaneous binding prevents estrogen from entering circulation is false because transdermal patches achieve systemic hormone levels. Accelerated renal excretion clears estradiol before vascular contact is not the pharmacokinetic advantage of transdermal delivery. Selective blockade of platelet cyclooxygenase prevents venous stasis describes aspirin rather than transdermal estrogen. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
+              "explanation": "Transdermal estrogen may carry lower cardiovascular and thromboembolic risk than oral pills because bypassing hepatic first-pass metabolism limits clotting shifts in liver-synthesized coagulation proteins while still delivering effective systemic vasomotor relief via the patch. Complete conversion to estriol eliminates systemic estrogenic effects is incorrect because transdermal estradiol delivers active estradiol systemically. Direct cutaneous binding prevents estrogen from entering circulation is false because transdermal patches achieve systemic hormone levels. Accelerated renal excretion clears estradiol before vascular contact is not the pharmacokinetic advantage of transdermal delivery. Selective blockade of platelet cyclooxygenase prevents venous stasis describes aspirin rather than transdermal estrogen. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: transdermal estrogen bypasses hepatic first-pass metabolism and may carry lower cardiovascular and thromboembolic risk than oral estrogen, while women with a uterus still need a progestin.",
               "crossRef": "📎 SDL 14 → Obj 2 — estrogens and progestins in gynecologic pharmacology",
               "isHighYield": true,
@@ -11815,15 +11815,15 @@ window.QUIZ_DATA = {
                 "E": "Estriol synthesized by maternal hepatic parenchymal cells"
               },
               "correct": "D",
-              "explanation": "Estriol is a weak estrogen present in meaningful quantities during gestation, and it is estriol synthesized by placental syncytiotrophoblasts from adrenal androgen precursors. Estrone synthesized by maternal adipose fibroblasts describes the main postmenopausal estrogen pathway rather than pregnancy. Estradiol synthesized by the maternal corpus luteum supports early implantation but does not remain the principal circulating estrogen of pregnancy. Estrone synthesized by the fetal adrenal zona fasciculata is incorrect because fetal adrenals supply androgen precursors rather than synthesizing estrone directly. Estriol synthesized by maternal hepatic parenchymal cells accounts for minor oxidative metabolism outside pregnancy rather than the major gestational source. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
+              "explanation": "The predominant circulating estrogen of pregnancy is estriol synthesized by placental syncytiotrophoblasts from adrenal androgen precursors. Estrone synthesized by maternal adipose fibroblasts is incorrect because this estrogen and site do not account for the predominant estrogen of pregnancy. Estradiol synthesized by the maternal corpus luteum supports early implantation but does not remain the principal circulating estrogen of pregnancy. Estrone synthesized by the fetal adrenal zona fasciculata is incorrect because fetal adrenals supply androgen precursors rather than synthesizing estrone directly. Estriol synthesized by maternal hepatic parenchymal cells is incorrect because the liver is not the major source of estriol during pregnancy. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: estriol (E3) is the predominant circulating estrogen during pregnancy, synthesized mainly by placental syncytiotrophoblasts from maternal and fetal adrenal DHEA precursors.",
-              "crossRef": "📎 SDL 13 → Obj 3 — postmenopausal peripheral estrogen synthesis from adrenal androgens",
+              "crossRef": "📎 SDL 13 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Estrone synthesized by maternal adipose fibroblasts describes the main postmenopausal estrogen pathway rather than pregnancy.",
+                "A": "Estrone synthesized by maternal adipose fibroblasts is incorrect because this estrogen and site do not account for the predominant estrogen of pregnancy.",
                 "B": "Estradiol synthesized by the maternal corpus luteum supports early implantation but does not remain the principal circulating estrogen of pregnancy.",
                 "C": "Estrone synthesized by the fetal adrenal zona fasciculata is incorrect because fetal adrenals supply androgen precursors rather than synthesizing estrone directly.",
-                "E": "Estriol synthesized by maternal hepatic parenchymal cells accounts for minor oxidative metabolism outside pregnancy rather than the major gestational source."
+                "E": "Estriol synthesized by maternal hepatic parenchymal cells is incorrect because the liver is not the major source of estriol during pregnancy."
               }
             },
             {
@@ -11831,7 +11831,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Match the predominant circulating form of estrogen (estradiol, estriol, estrone) to the appropriate life stage: reproductive years, pregnancy, and menopause, and identify where they are produced.",
               "batch": 1,
-              "stem": "How do ovarian follicular cells cooperate to produce the principal circulating estrogen of the reproductive years?",
+              "stem": "How do ovarian follicular cells cooperate to synthesize estradiol?",
               "choices": {
                 "A": "Theca aromatase converts granulosa progesterone into estriol",
                 "B": "Granulosa aromatase converts theca androgens into estradiol",
@@ -11840,15 +11840,15 @@ window.QUIZ_DATA = {
                 "E": "Ovarian stroma converts circulating cholesterol into estriol"
               },
               "correct": "B",
-              "explanation": "During the reproductive years, 17β-estradiol is the most potent and predominant circulating estrogen, produced as theca interna cells make androstenedione and testosterone under LH control and granulosa aromatase converts theca androgens into estradiol under FSH stimulation. Theca aromatase converts granulosa progesterone into estriol is wrong because theca cells make androgens rather than estriol. Granulosa enzymes convert adrenal DHEA directly into estrone describes peripheral postmenopausal aromatization rather than premenopausal ovarian synthesis. Theca cells secrete estradiol directly under FSH stimulation reverses the gonadotropin targets of the two-cell model. Ovarian stroma converts circulating cholesterol into estriol does not occur physiologically. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: in reproductive-age women, 17β-estradiol (E2) predominates as LH drives theca androgen synthesis and FSH drives granulosa aromatase conversion to estradiol.",
-              "crossRef": "📎 SDL 13 → Obj 3 — postmenopausal peripheral estrogen synthesis from adrenal androgens",
+              "explanation": "In the ovarian follicle, theca interna cells make androstenedione and testosterone under LH control and granulosa aromatase converts theca androgens into estradiol under FSH stimulation. Theca aromatase converts granulosa progesterone into estriol is incorrect because theca cells make androgens rather than estriol. Granulosa enzymes convert adrenal DHEA directly into estrone is incorrect because adrenal DHEA is not converted directly into estrone by the ovarian follicle. Theca cells secrete estradiol directly under FSH stimulation reverses the gonadotropin targets of the two-cell model. Ovarian stroma converts circulating cholesterol into estriol is incorrect because ovarian stromal cells do not produce estriol from circulating cholesterol. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: in the ovarian follicle, LH drives theca androgen synthesis and FSH drives granulosa aromatase conversion to estradiol.",
+              "crossRef": "📎 SDL 13 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Theca aromatase converts granulosa progesterone into estriol is wrong because theca cells make androgens rather than estriol.",
-                "C": "Granulosa enzymes convert adrenal DHEA directly into estrone describes peripheral postmenopausal aromatization rather than premenopausal ovarian synthesis.",
+                "A": "Theca aromatase converts granulosa progesterone into estriol is incorrect because theca cells make androgens rather than estriol.",
+                "C": "Granulosa enzymes convert adrenal DHEA directly into estrone is incorrect because adrenal DHEA is not converted directly into estrone by the ovarian follicle.",
                 "D": "Theca cells secrete estradiol directly under FSH stimulation reverses the gonadotropin targets of the two-cell model.",
-                "E": "Ovarian stroma converts circulating cholesterol into estriol does not occur physiologically."
+                "E": "Ovarian stroma converts circulating cholesterol into estriol is incorrect because ovarian stromal cells do not produce estriol from circulating cholesterol."
               }
             },
             {
@@ -11856,7 +11856,7 @@ window.QUIZ_DATA = {
               "objective": 1,
               "objectiveLabel": "Objective 1 — Match the predominant circulating form of estrogen (estradiol, estriol, estrone) to the appropriate life stage: reproductive years, pregnancy, and menopause, and identify where they are produced.",
               "batch": 1,
-              "stem": "Why does placental syncytiotrophoblast tissue depend on maternal and fetal adrenal glands to manufacture gestational estriol?",
+              "stem": "Why does the placenta depend on maternal and fetal adrenal glands to manufacture estrogens during pregnancy?",
               "choices": {
                 "A": "Placental cells lack de novo estrogen synthesis from cholesterol",
                 "B": "Placental cells lack aromatase needed to convert androgen precursors",
@@ -11865,13 +11865,13 @@ window.QUIZ_DATA = {
                 "E": "Syncytiotrophoblasts degrade endogenous estradiol into inactive lipids"
               },
               "correct": "A",
-              "explanation": "Because placental cells lack de novo estrogen synthesis from cholesterol, syncytiotrophoblasts rely on weak androgen precursors—specifically DHEA and 16-hydroxy-DHEA supplied by maternal and fetal adrenal glands—to generate estriol. Placental cells lack aromatase needed to convert androgen precursors is backwards because placental aromatase is essential for converting those adrenal precursors into estriol. Maternal ovaries stop supplying progesterone after week twelve does not explain why the placenta needs adrenal androgen precursors for estriol. Fetal kidneys excrete estriol unless bound to adrenal cortisol is physiologically inaccurate. Syncytiotrophoblasts degrade endogenous estradiol into inactive lipids is not why adrenal precursors are required. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: the placenta lacks de novo estrogen synthesis and instead aromatizes maternal and fetal adrenal DHEA and 16-hydroxy-DHEA into estriol.",
-              "crossRef": "📎 SDL 13 → Obj 3 — postmenopausal peripheral estrogen synthesis from adrenal androgens",
+              "explanation": "Because placental cells lack de novo estrogen synthesis from cholesterol, the placenta relies on weak androgen precursors—specifically DHEA and 16-hydroxy-DHEA supplied by maternal and fetal adrenal glands—to generate estrogen. Placental cells lack aromatase needed to convert androgen precursors is backwards because placental aromatase is essential for converting those adrenal precursors into estrogen. Maternal ovaries stop supplying progesterone after week twelve does not explain why the placenta needs adrenal androgen precursors for estrogen synthesis. Fetal kidneys excrete estriol unless bound to adrenal cortisol is physiologically inaccurate. Syncytiotrophoblasts degrade endogenous estradiol into inactive lipids is not why adrenal precursors are required. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: the placenta lacks de novo estrogen synthesis and instead aromatizes maternal and fetal adrenal DHEA and 16-hydroxy-DHEA into estrogen.",
+              "crossRef": "📎 SDL 13 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "B": "Placental cells lack aromatase needed to convert androgen precursors is backwards because placental aromatase is essential for converting those adrenal precursors into estriol.",
-                "C": "Maternal ovaries stop supplying progesterone after week twelve does not explain why the placenta needs adrenal androgen precursors for estriol.",
+                "B": "Placental cells lack aromatase needed to convert androgen precursors is backwards because placental aromatase is essential for converting those adrenal precursors into estrogen.",
+                "C": "Maternal ovaries stop supplying progesterone after week twelve does not explain why the placenta needs adrenal androgen precursors for estrogen synthesis.",
                 "D": "Fetal kidneys excrete estriol unless bound to adrenal cortisol is physiologically inaccurate.",
                 "E": "Syncytiotrophoblasts degrade endogenous estradiol into inactive lipids is not why adrenal precursors are required."
               }
@@ -11885,20 +11885,20 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Activating ovarian LH receptors directly without pituitary input",
                 "B": "Blocking hypothalamic estrogen feedback to elevate gonadotropins",
-                "C": "Inhibiting peripheral adipose aromatase to lower serum estrone",
+                "C": "Increasing ovarian progesterone release to trigger follicular rupture",
                 "D": "Suppressing hypothalamic GnRH pulses to synchronize follicles",
-                "E": "Antagonizing endometrial progesterone receptors to trigger bleeding"
+                "E": "Activating uterine estrogen receptors to suppress ovarian follicles"
               },
               "correct": "B",
-              "explanation": "Clomiphene is a selective estrogen receptor modulator that competes at hypothalamic and pituitary estrogen receptors as a partial agonist, blocking hypothalamic estrogen feedback to elevate gonadotropins (GnRH, FSH, and LH) and induce ovulation in patients with intact HPO axes. Activating ovarian LH receptors directly without pituitary input is false because clomiphene is ineffective in ovarian or pituitary failure. Inhibiting peripheral adipose aromatase to lower serum estrone describes letrozole rather than clomiphene. Suppressing hypothalamic GnRH pulses to synchronize follicles is the opposite of clomiphene action. Antagonizing endometrial progesterone receptors to trigger bleeding describes mifepristone rather than clomiphene. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
+              "explanation": "Clomiphene is a selective estrogen receptor modulator that competes at hypothalamic and pituitary estrogen receptors as a partial agonist, blocking hypothalamic estrogen feedback to elevate gonadotropins (GnRH, FSH, and LH) and induce ovulation in patients with intact HPO axes. Activating ovarian LH receptors directly without pituitary input is false because clomiphene is ineffective in ovarian or pituitary failure. Increasing ovarian progesterone release to trigger follicular rupture is false because clomiphene acts through the hypothalamus rather than directly on ovarian progesterone release. Suppressing hypothalamic GnRH pulses to synchronize follicles is the opposite of clomiphene action. Activating uterine estrogen receptors to suppress ovarian follicles is false because clomiphene promotes follicular maturation. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
               "boardPrep": "Step 1: clomiphene blocks estrogen receptors in the hypothalamus, lifting negative feedback to raise LH and FSH for ovulation induction (First Aid 2025, p.674). COMLEX: ineffective in ovarian or pituitary failure.",
-              "crossRef": "📎 SDL 13 → Obj 7 — progestin endometrial protection during systemic hormone therapy",
+              "crossRef": "📎 SDL 13 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "Activating ovarian LH receptors directly without pituitary input is false because clomiphene is ineffective in ovarian or pituitary failure.",
-                "C": "Inhibiting peripheral adipose aromatase to lower serum estrone describes letrozole rather than clomiphene.",
+                "C": "Increasing ovarian progesterone release to trigger follicular rupture is false because clomiphene acts through the hypothalamus rather than directly on ovarian progesterone release.",
                 "D": "Suppressing hypothalamic GnRH pulses to synchronize follicles is the opposite of clomiphene action.",
-                "E": "Antagonizing endometrial progesterone receptors to trigger bleeding describes mifepristone rather than clomiphene."
+                "E": "Activating uterine estrogen receptors to suppress ovarian follicles is false because clomiphene promotes follicular maturation."
               }
             },
             {
@@ -11917,7 +11917,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Danazol is an attenuated androgen that suppresses the midcycle LH and FSH surge and inhibits multiple steroidogenic enzymes, and it is contraindicated during gestation and lactation because fetal exposure produces virilization of a female fetus and urogenital anomalies in offspring. Severe maternal hypoglycemia from pancreatic beta-cell injury is not a recognized teratogenic effect of danazol. Premature closure of the fetal ductus arteriosus in utero is linked to late-pregnancy NSAIDs rather than danazol. Complete maternal ovarian hyperstimulation with twin pregnancy is associated with ovulation-inducing agents rather than danazol. Profound neonatal hyperthyroidism from placental TSH release is unrelated to attenuated androgen therapy. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
               "boardPrep": "Step 1: danazol is a synthetic androgen used for endometriosis that causes androgenic adverse effects (First Aid 2025, p.676). COMLEX: strictly contraindicated in pregnancy due to female fetal virilization and urogenital anomalies.",
-              "crossRef": "📎 SDL 13 → Obj 7 — progestin endometrial protection during systemic hormone therapy",
+              "crossRef": "📎 SDL 13 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "B": "Severe maternal hypoglycemia from pancreatic beta-cell injury is not a recognized teratogenic effect of danazol.",
@@ -11942,7 +11942,7 @@ window.QUIZ_DATA = {
               "correct": "C",
               "explanation": "Mifepristone is a 19-norsteroid derivative that works via competitive antagonism at intracellular progesterone receptors—producing luteolysis and myometrial contractions that terminate early pregnancy—and also antagonizes glucocorticoid receptors at high doses. Irreversible inhibition of placental syncytiotrophoblast aromatase does not describe mifepristone. Direct agonism at pituitary GnRH receptors causing receptor loss describes leuprolide rather than mifepristone. Selective blockade of uterine prostaglandin E1 receptors does not describe the receptor mechanism of mifepristone. Competitive inhibition of ovarian theca cholesterol transport is not the mechanism of mifepristone. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
               "boardPrep": "Step 1: mifepristone is a competitive progesterone receptor antagonist used for medical termination of pregnancy (First Aid 2025, p.675). COMLEX: high doses also antagonize glucocorticoid receptors.",
-              "crossRef": "📎 SDL 13 → Obj 7 — progestin endometrial protection during systemic hormone therapy",
+              "crossRef": "📎 SDL 13 → Obj 7",
               "isHighYield": true,
               "whyNot": {
                 "A": "Irreversible inhibition of placental syncytiotrophoblast aromatase does not describe mifepristone.",
@@ -11958,19 +11958,19 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which early clinical phenomenon distinguishes continuous GnRH agonist initiation from competitive GnRH antagonist initiation?",
               "choices": {
-                "A": "Immediate drop in pituitary gonadotropins within twenty-four hours",
+                "A": "Sustained rise in thyroid-stimulating hormone and thyroid hormones",
                 "B": "Transient seven-to-ten-day hormone surge worsening symptoms",
                 "C": "Permanent irreversible destruction of anterior pituitary gonadotrophs",
                 "D": "Sustained elevation of serum prolactin with bilateral galactorrhea",
                 "E": "Acute hyperkalemia from suppression of adrenal zona glomerulosa"
               },
               "correct": "B",
-              "explanation": "Unlike competitive GnRH antagonists, continuous GnRH agonists (leuprolide, goserelin) produce a biphasic effect beginning with a transient seven-to-ten-day hormone surge worsening symptoms (and potentially forming ovarian cysts) before pituitary GnRH receptor down-regulation suppresses FSH and LH. Immediate drop in pituitary gonadotropins within twenty-four hours describes GnRH antagonists rather than agonists. Permanent irreversible destruction of anterior pituitary gonadotrophs is wrong because agonist suppression is reversible. Sustained elevation of serum prolactin with bilateral galactorrhea is linked to dopamine antagonists rather than GnRH analogs. Acute hyperkalemia from suppression of adrenal zona glomerulosa is not an effect of GnRH agonists. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: continuous GnRH agonists cause a transient initial tumor/hormone flare before downregulating pituitary GnRH receptors, whereas antagonists have no flare (First Aid 2025, p.674). COMLEX: expect a 7–10 day flare with leuprolide or goserelin.",
-              "crossRef": "📎 SDL 7 → Obj 2 — pulsatile versus continuous GnRH analog effects on gonadotropins",
+              "explanation": "Unlike competitive GnRH antagonists, continuous GnRH agonists (leuprolide, goserelin) produce a biphasic effect beginning with a transient seven-to-ten-day hormone surge worsening symptoms (and potentially forming ovarian cysts) before pituitary GnRH receptor down-regulation suppresses FSH and LH. Sustained rise in thyroid-stimulating hormone and thyroid hormones is false because GnRH agonists act on pituitary gonadotropins. Permanent irreversible destruction of anterior pituitary gonadotrophs is wrong because agonist suppression is reversible. Sustained elevation of serum prolactin with bilateral galactorrhea is linked to dopamine antagonists rather than GnRH analogs. Acute hyperkalemia from suppression of adrenal zona glomerulosa is not an effect of GnRH agonists. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: continuous GnRH agonists cause a transient initial tumor/hormone flare before downregulating pituitary GnRH receptors (First Aid 2025, p.674). COMLEX: expect a 7–10 day flare with leuprolide or goserelin.",
+              "crossRef": "📎 SDL 7 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Immediate drop in pituitary gonadotropins within twenty-four hours describes GnRH antagonists rather than agonists.",
+                "A": "Sustained rise in thyroid-stimulating hormone and thyroid hormones is false because GnRH agonists act on pituitary gonadotropins.",
                 "C": "Permanent irreversible destruction of anterior pituitary gonadotrophs is wrong because agonist suppression is reversible.",
                 "D": "Sustained elevation of serum prolactin with bilateral galactorrhea is linked to dopamine antagonists rather than GnRH analogs.",
                 "E": "Acute hyperkalemia from suppression of adrenal zona glomerulosa is not an effect of GnRH agonists."
@@ -11983,20 +11983,20 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "How do GnRH antagonists such as elagolix, relugolix, cetrorelix, and ganirelix suppress ovarian steroidogenesis?",
               "choices": {
-                "A": "Direct competitive pituitary GnRH receptor blockade without flare",
-                "B": "Biphasic stimulation of GnRH receptors followed by desensitization",
+                "A": "Direct competitive pituitary GnRH receptor blockade",
+                "B": "Continuous stimulation of ovarian FSH receptors by GnRH analogs",
                 "C": "Direct inhibition of ovarian granulosa aromatase without LH change",
                 "D": "Stimulation of hypothalamic dopamine release blocking GnRH pulses",
                 "E": "Selective destruction of ovarian primordial follicles in the cortex"
               },
               "correct": "A",
-              "explanation": "Competitive GnRH antagonists (injectable cetrorelix/ganirelix and oral elagolix/relugolix) produce dose-dependent suppression of FSH and LH via direct competitive pituitary GnRH receptor blockade without flare. Biphasic stimulation of GnRH receptors followed by desensitization describes continuous GnRH agonists such as leuprolide rather than antagonists. Direct inhibition of ovarian granulosa aromatase without LH change describes aromatase inhibitors rather than GnRH antagonists. Stimulation of hypothalamic dopamine release blocking GnRH pulses describes dopamine agonists rather than GnRH antagonists. Selective destruction of ovarian primordial follicles in the cortex does not occur because GnRH antagonist suppression is reversible. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: GnRH antagonists directly block pituitary GnRH receptors with no start-up flare (First Aid 2025, p.674). COMLEX: plain oral elagolix treats endometriosis pain, while the fibroid indications belong to the combination products Oriahnn (elagolix) and Myfembree (relugolix); injectable cetrorelix/ganirelix prevent premature LH surges in IVF.",
-              "crossRef": "📎 SDL 7 → Obj 2 — pulsatile versus continuous GnRH analog effects on gonadotropins",
+              "explanation": "Competitive GnRH antagonists (injectable cetrorelix/ganirelix and oral elagolix/relugolix) produce dose-dependent suppression of FSH and LH via direct competitive pituitary GnRH receptor blockade. Continuous stimulation of ovarian FSH receptors by GnRH analogs is false because GnRH analogs do not act directly on ovarian FSH receptors. Direct inhibition of ovarian granulosa aromatase without LH change is false because GnRH antagonists do not inhibit ovarian granulosa aromatase. Stimulation of hypothalamic dopamine release blocking GnRH pulses describes dopamine agonists rather than GnRH antagonists. Selective destruction of ovarian primordial follicles in the cortex does not occur because GnRH antagonist suppression is reversible. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: GnRH antagonists directly block pituitary GnRH receptors (First Aid 2025, p.674). COMLEX: plain oral elagolix treats endometriosis pain, while the fibroid indications belong to the combination products Oriahnn (elagolix) and Myfembree (relugolix).",
+              "crossRef": "📎 SDL 7 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "B": "Biphasic stimulation of GnRH receptors followed by desensitization describes continuous GnRH agonists such as leuprolide rather than antagonists.",
-                "C": "Direct inhibition of ovarian granulosa aromatase without LH change describes aromatase inhibitors rather than GnRH antagonists.",
+                "B": "Continuous stimulation of ovarian FSH receptors by GnRH analogs is false because GnRH analogs do not act directly on ovarian FSH receptors.",
+                "C": "Direct inhibition of ovarian granulosa aromatase without LH change is false because GnRH antagonists do not inhibit ovarian granulosa aromatase.",
                 "D": "Stimulation of hypothalamic dopamine release blocking GnRH pulses describes dopamine agonists rather than GnRH antagonists.",
                 "E": "Selective destruction of ovarian primordial follicles in the cortex does not occur because GnRH antagonist suppression is reversible."
               }
@@ -12015,14 +12015,14 @@ window.QUIZ_DATA = {
                 "E": "Low-dose estrogen and progestin add-back regimen"
               },
               "correct": "E",
-              "explanation": "Because prolonged hypogonadotropic hypogonadism from continuous GnRH agonists causes menopausal symptoms and osteoporotic bone mineral density loss, clinicians often mitigate skeletal loss with a low-dose estrogen and progestin add-back regimen. High-dose systemic glucocorticoid taper during each cycle would worsen rather than prevent bone loss. Concurrent aromatase inhibitor to deepen estrogen suppression would accelerate demineralization. Daily intramuscular depot medroxyprogesterone monotherapy carries its own bone-loss risk and is not standard add-back therapy. Continuous oral danazol to replace missing estradiol causes androgenic toxicity rather than physiologic estrogen add-back. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
+              "explanation": "Because prolonged hypogonadotropic hypogonadism from continuous GnRH agonists causes menopausal symptoms and osteoporotic bone mineral density loss, clinicians often mitigate skeletal loss with a low-dose estrogen and progestin add-back regimen. High-dose systemic glucocorticoid taper during each cycle would worsen rather than prevent bone loss. Concurrent aromatase inhibitor to deepen estrogen suppression would accelerate demineralization. Daily intramuscular depot medroxyprogesterone monotherapy is not standard add-back therapy during prolonged continuous GnRH agonist treatment. Continuous oral danazol to replace missing estradiol causes androgenic toxicity rather than physiologic estrogen add-back. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
               "boardPrep": "COMLEX: prolonged continuous GnRH agonist therapy causes hypoestrogenic symptoms and bone mineral density loss, which can be mitigated with low-dose estrogen-progestin add-back therapy.",
-              "crossRef": "📎 SDL 7 → Obj 2 — pulsatile versus continuous GnRH analog effects on gonadotropins",
+              "crossRef": "📎 SDL 7 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "High-dose systemic glucocorticoid taper during each cycle would worsen rather than prevent bone loss.",
                 "B": "Concurrent aromatase inhibitor to deepen estrogen suppression would accelerate demineralization.",
-                "C": "Daily intramuscular depot medroxyprogesterone monotherapy carries its own bone-loss risk and is not standard add-back therapy.",
+                "C": "Daily intramuscular depot medroxyprogesterone monotherapy is not standard add-back therapy during prolonged continuous GnRH agonist treatment.",
                 "D": "Continuous oral danazol to replace missing estradiol causes androgenic toxicity rather than physiologic estrogen add-back."
               }
             },
@@ -12031,24 +12031,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the medication class, mechanism of action, clinical indications, adverse effects, contraindications, and agonist/antagonist properties for tamoxifen and raloxifene.",
               "batch": 1,
-              "stem": "How do tamoxifen and raloxifene differ in their estrogen-receptor activity within the uterine endometrium?",
+              "stem": "Which pair of adverse effects is associated with raloxifene treatment?",
               "choices": {
-                "A": "Raloxifene stimulates uterine lining whereas tamoxifen opposes it",
-                "B": "Both agents strongly stimulate endometrial glandular proliferation",
-                "C": "Tamoxifen stimulates uterine lining whereas raloxifene opposes it",
-                "D": "Neither agent binds nuclear estrogen receptors in pelvic organs",
-                "E": "Both agents destroy endometrial stroma through cytotoxic alkylation"
+                "A": "Gingival hyperplasia and tooth loss",
+                "B": "Pulmonary fibrosis and chronic cough",
+                "C": "Leg cramps and peripheral edema",
+                "D": "Severe neutropenia and recurrent infections",
+                "E": "Optic neuritis and bilateral hearing loss"
               },
               "correct": "C",
-              "explanation": "Both SERMs antagonize estrogen receptors in breast tissue and act as agonists in bone and lipids, yet tamoxifen stimulates uterine lining whereas raloxifene opposes it, explaining why tamoxifen increases endometrial hyperplasia and carcinoma risk while raloxifene does not. Raloxifene stimulates uterine lining whereas tamoxifen opposes it reverses the uterine profiles of the two drugs. Both agents strongly stimulate endometrial glandular proliferation wrongly attributes endometrial stimulation to raloxifene. Neither agent binds nuclear estrogen receptors in pelvic organs contradicts their core SERM mechanism. Both agents destroy endometrial stroma through cytotoxic alkylation is false because SERMs are nonsteroidal receptor modulators. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: tamoxifen is an antagonist at breast and partial agonist at uterus and bone, while raloxifene is an antagonist at breast and uterus and agonist at bone (First Aid 2025, p.674). COMLEX: only tamoxifen raises endometrial cancer risk.",
-              "crossRef": "📎 SDL 13 → Obj 6 — paroxetine–tamoxifen CYP2D6 interaction in breast cancer patients",
+              "explanation": "Raloxifene can cause leg cramps and peripheral edema, as well as hot flashes. Gingival hyperplasia and tooth loss are not recognized adverse effects of raloxifene. Pulmonary fibrosis and chronic cough are not recognized adverse effects of raloxifene. Severe neutropenia and recurrent infections are not recognized adverse effects of raloxifene. Optic neuritis and bilateral hearing loss are not recognized adverse effects of raloxifene. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: raloxifene adverse effects include hot flashes, leg cramps, and peripheral edema.",
+              "crossRef": "📎 SDL 13 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "Raloxifene stimulates uterine lining whereas tamoxifen opposes it reverses the uterine profiles of the two drugs.",
-                "B": "Both agents strongly stimulate endometrial glandular proliferation wrongly attributes endometrial stimulation to raloxifene.",
-                "D": "Neither agent binds nuclear estrogen receptors in pelvic organs contradicts their core SERM mechanism.",
-                "E": "Both agents destroy endometrial stroma through cytotoxic alkylation is false because SERMs are nonsteroidal receptor modulators."
+                "A": "Gingival hyperplasia and tooth loss are not recognized adverse effects of raloxifene.",
+                "B": "Pulmonary fibrosis and chronic cough are not recognized adverse effects of raloxifene.",
+                "D": "Severe neutropenia and recurrent infections are not recognized adverse effects of raloxifene.",
+                "E": "Optic neuritis and bilateral hearing loss are not recognized adverse effects of raloxifene."
               }
             },
             {
@@ -12067,7 +12067,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Both tamoxifen and raloxifene carry an elevated risk of venous thromboembolism such as deep thrombosis and embolism (DVT/PE), along with hot flashes. Severe bradycardia with third-degree atrioventricular block is not a shared SERM toxicity. Autoimmune necrotizing vasculitis of the renal glomeruli is unrelated to SERM therapy. Acute aortic dissection from medial collagen degradation is not a complication of tamoxifen or raloxifene. Vasospastic coronary angina triggered by nitric oxide excess is physiologically contradictory and unrelated to SERMs. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
               "boardPrep": "Step 1: both tamoxifen and raloxifene increase thromboembolic event risk and hot flashes (First Aid 2025, p.674). COMLEX: hot flashes are another shared adverse effect of both SERMs.",
-              "crossRef": "📎 SDL 13 → Obj 6 — paroxetine–tamoxifen CYP2D6 interaction in breast cancer patients",
+              "crossRef": "📎 SDL 13 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Severe bradycardia with third-degree atrioventricular block is not a shared SERM toxicity.",
@@ -12090,9 +12090,9 @@ window.QUIZ_DATA = {
                 "E": "Vertebral spine fractures without reducing hip fractures"
               },
               "correct": "E",
-              "explanation": "Raloxifene acts as an estrogen agonist on bone to increase bone mineral density and reduce breast cancer risk in high-risk postmenopausal women, specifically preventing vertebral spine fractures without reducing hip fractures. Proximal femoral neck fractures without reducing spine fractures reverses raloxifene clinical fracture efficacy. Distal tibial stress fractures without altering spine density contradicts its proven lumbar spine benefit. Pelvic ring fractures without changing lumbar bone mass misstates its skeletal target. Clavicular shaft fractures without affecting trabecular bone ignores its primary vertebral trabecular effect. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
+              "explanation": "In postmenopausal osteoporosis, raloxifene specifically prevents vertebral spine fractures without reducing hip fractures. Proximal femoral neck fractures without reducing spine fractures reverses raloxifene clinical fracture efficacy. Distal tibial stress fractures without altering spine density contradicts its proven lumbar spine benefit. Pelvic ring fractures without changing lumbar bone mass misstates its skeletal target. Clavicular shaft fractures without affecting trabecular bone ignores its primary vertebral trabecular effect. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: raloxifene increases postmenopausal bone density and lowers vertebral spine fracture risk, but does not reduce hip fractures.",
-              "crossRef": "📎 SDL 13 → Obj 6 — paroxetine–tamoxifen CYP2D6 interaction in breast cancer patients",
+              "crossRef": "📎 SDL 13 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Proximal femoral neck fractures without reducing spine fractures reverses raloxifene clinical fracture efficacy.",
@@ -12117,7 +12117,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Anastrozole and letrozole are selective nonsteroidal competitive aromatase inhibitors that block the final step of estrogen biosynthesis—peripheral aromatization of androgens into estrogens (estrone and 17β-estradiol)—making them first-line agents for postmenopausal hormone receptor-positive breast cancer. Adrenal side-chain cleavage of cholesterol into pregnenolone is catalyzed by P450scc rather than aromatase. Hepatic conjugation of circulating estradiol into glucuronides mediates clearance rather than synthesis. Pituitary cleavage of pro-opiomelanocortin into active ACTH is unrelated to sex-steroid aromatization. Dermal reduction of testosterone into active dihydrotestosterone is catalyzed by 5-alpha-reductase, the target of finasteride. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
               "boardPrep": "Step 1: anastrozole and letrozole inhibit peripheral conversion of androgens to estrogen for ER-positive postmenopausal breast cancer (First Aid 2025, p.675). COMLEX: they are reversible nonsteroidal competitive inhibitors.",
-              "crossRef": "📎 SDL 12 → Obj 4 — letrozole ovulation induction in polycystic ovary syndrome",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Adrenal side-chain cleavage of cholesterol into pregnenolone is catalyzed by P450scc rather than aromatase.",
@@ -12142,7 +12142,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "In premenopausal women, aromatase inhibitors are ineffective as monotherapy for breast cancer because intact HPO feedback compensates and pushes estrogen back up via rising pituitary gonadotropins. Premenopausal breast tumors lack nuclear estrogen receptor expression is false because many premenopausal tumors are ER-positive. Premenopausal liver enzymes destroy nonsteroidal aromatase inhibitors rapidly is not the reason for monotherapy failure. Ovarian granulosa cells synthesize estradiol without using aromatase contradicts basic steroidogenesis. High premenopausal progesterone blocks aromatase inhibitor absorption is inaccurate. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: aromatase inhibitors do not work as monotherapy for breast cancer in premenopausal women because intact HPO feedback drives ovarian estrogen back up.",
-              "crossRef": "📎 SDL 12 → Obj 4 — letrozole ovulation induction in polycystic ovary syndrome",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Premenopausal breast tumors lack nuclear estrogen receptor expression is false because many premenopausal tumors are ER-positive.",
@@ -12165,14 +12165,14 @@ window.QUIZ_DATA = {
                 "E": "Irreversible voice deepening from peripheral androgen agonism"
               },
               "correct": "C",
-              "explanation": "By profoundly depleting circulating estrogens, anastrozole and letrozole cause hot flashes, nausea, hypercholesterolemia, and decreased bone mineral density with osteoporotic fracture risk, making osteoporosis a major clinical precaution. Excessive cortical bone thickening with osteosclerosis is opposite to the osteopenic effect of estrogen depletion. Marked endometrial hyperplasia with postmenopausal uterine bleeding is a complication of tamoxifen rather than aromatase inhibitors. Severe deep venous thrombosis from hepatic estrogen agonism is associated with estrogens and SERMs rather than aromatase inhibitors. Irreversible voice deepening from peripheral androgen agonism describes danazol rather than aromatase inhibitors. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
-              "boardPrep": "Step 1: aromatase inhibitors suppress peripheral estrogen production for ER-positive breast carcinoma after menopause (First Aid 2025, p.675). COMLEX: key adverse effects include bone mineral density loss/osteoporosis, hot flashes, nausea, and hypercholesterolemia.",
-              "crossRef": "📎 SDL 12 → Obj 4 — letrozole ovulation induction in polycystic ovary syndrome",
+              "explanation": "By profoundly depleting circulating estrogens, anastrozole and letrozole cause hot flashes, nausea, hypercholesterolemia, and decreased bone mineral density with osteoporotic fracture risk, making osteoporosis a major clinical precaution. Excessive cortical bone thickening with osteosclerosis is opposite to the osteopenic effect of estrogen depletion. Marked endometrial hyperplasia with postmenopausal uterine bleeding is a complication of tamoxifen rather than aromatase inhibitors. Severe deep venous thrombosis from hepatic estrogen agonism is not an adverse effect of aromatase inhibitors. Irreversible voice deepening from peripheral androgen agonism describes danazol rather than aromatase inhibitors. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: anastrozole and letrozole treat ER-positive breast carcinoma after menopause (First Aid 2025, p.675). COMLEX: key adverse effects include bone mineral density loss/osteoporosis, hot flashes, nausea, and hypercholesterolemia.",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Excessive cortical bone thickening with osteosclerosis is opposite to the osteopenic effect of estrogen depletion.",
                 "B": "Marked endometrial hyperplasia with postmenopausal uterine bleeding is a complication of tamoxifen rather than aromatase inhibitors.",
-                "D": "Severe deep venous thrombosis from hepatic estrogen agonism is associated with estrogens and SERMs rather than aromatase inhibitors.",
+                "D": "Severe deep venous thrombosis from hepatic estrogen agonism is not an adverse effect of aromatase inhibitors.",
                 "E": "Irreversible voice deepening from peripheral androgen agonism describes danazol rather than aromatase inhibitors."
               }
             },
@@ -12183,21 +12183,21 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 29-year-old nonpregnant woman with regular 28-day cycles takes part in a reproductive endocrine research study on cycle day 8. She uses no hormonal contraception, and a urine pregnancy test is negative. Blood pressure is 112/68 mm Hg, and pelvic ultrasound shows a developing dominant follicle. Laboratory studies show serum progesterone of 0.6 ng/mL (normal follicular, 0.1–0.9 ng/mL), and a trace concentration of estriol in her serum. The investigator explains that small amounts of this weak estrogen are formed even outside pregnancy. Which process forms these small amounts of estriol outside pregnancy?",
               "choices": {
-                "A": "Placental aromatization of fetal 16-hydroxy-DHEA precursors",
-                "B": "Adipose aromatization of adrenal androstenedione precursors",
+                "A": "Pancreatic beta-cell synthesis of estriol from insulin precursors",
+                "B": "Thyroid follicular synthesis of estriol from circulating tyrosine",
                 "C": "Hepatic oxidative metabolism of estradiol and estrone",
-                "D": "Ovarian granulosa conversion of theca-derived androgens",
+                "D": "Intestinal absorption of estriol from dietary cholesterol",
                 "E": "Renal conjugation of circulating estrone sulfate esters"
               },
               "correct": "C",
-              "explanation": "Outside pregnancy, small amounts of estriol are formed as hepatic oxidative metabolism of estradiol and estrone, whereas the large gestational estriol pool comes from the placenta. Placental aromatization of fetal 16-hydroxy-DHEA precursors produces the predominant estriol of pregnancy rather than the trace amounts found in a nonpregnant woman. Adipose aromatization of adrenal androstenedione precursors generates estrone, the main postmenopausal estrogen, rather than estriol. Ovarian granulosa conversion of theca-derived androgens produces 17β-estradiol during the reproductive years rather than estriol. Renal conjugation of circulating estrone sulfate esters is an excretory step rather than a source of estriol. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
-              "boardPrep": "COMLEX: outside pregnancy, small amounts of estriol are formed in the liver as an oxidative metabolite of estradiol and estrone; in pregnancy, estriol is made mainly by the placenta.",
-              "crossRef": "📎 SDL 2 → Obj 3 — ovarian two-cell steroidogenesis from cholesterol to 17β-estradiol",
+              "explanation": "Outside pregnancy, small amounts of estriol are formed as hepatic oxidative metabolism of estradiol and estrone. Pancreatic beta-cell synthesis of estriol from insulin precursors is false because pancreatic beta cells do not synthesize estriol. Thyroid follicular synthesis of estriol from circulating tyrosine is false because the thyroid does not synthesize estriol. Intestinal absorption of estriol from dietary cholesterol is not the process that forms estriol outside pregnancy. Renal conjugation of circulating estrone sulfate esters is an excretory step rather than a source of estriol. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: outside pregnancy, small amounts of estriol are formed in the liver as an oxidative metabolite of estradiol and estrone.",
+              "crossRef": "📎 SDL 2 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Placental aromatization of fetal 16-hydroxy-DHEA precursors produces the predominant estriol of pregnancy rather than the trace amounts found in a nonpregnant woman.",
-                "B": "Adipose aromatization of adrenal androstenedione precursors generates estrone, the main postmenopausal estrogen, rather than estriol.",
-                "D": "Ovarian granulosa conversion of theca-derived androgens produces 17β-estradiol during the reproductive years rather than estriol.",
+                "A": "Pancreatic beta-cell synthesis of estriol from insulin precursors is false because pancreatic beta cells do not synthesize estriol.",
+                "B": "Thyroid follicular synthesis of estriol from circulating tyrosine is false because the thyroid does not synthesize estriol.",
+                "D": "Intestinal absorption of estriol from dietary cholesterol is not the process that forms estriol outside pregnancy.",
                 "E": "Renal conjugation of circulating estrone sulfate esters is an excretory step rather than a source of estriol."
               }
             },
@@ -12208,22 +12208,22 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 24-year-old healthy woman with regular 28-day menstrual cycles participates in a reproductive endocrinology clinic evaluation on cycle day 10. Physical examination is unremarkable, BMI is 22.4 kg/m², and pelvic ultrasound demonstrates a dominant 15-mm right ovarian follicle. Laboratory studies show serum FSH of 7.4 mIU/mL (normal, 3–20 mIU/mL), serum LH of 8.2 mIU/mL (normal, 2–15 mIU/mL), and total testosterone of 32 ng/dL (normal, 15–70 ng/dL). She asks which natural estrogen dominates her circulation right now and how its potency compares with the other two natural estrogens. Which characterization is most accurate?",
               "choices": {
-                "A": "Placental estriol as the strongest circulating natural estrogen",
+                "A": "Thyroid estriol as the strongest circulating natural estrogen",
                 "B": "Ovarian 17-beta-estradiol as the strongest follicular steroid",
                 "C": "Adipose estrone as the strongest circulating natural estrogen",
                 "D": "Hepatic estriol as the principal premenopausal ovarian steroid",
                 "E": "Adrenal estrone as the principal follicular-phase ovarian steroid"
               },
               "correct": "B",
-              "explanation": "During the reproductive years, ovarian 17-beta-estradiol as the strongest follicular steroid predominates, produced by follicular cooperation between LH-stimulated theca cells and FSH-stimulated granulosa cells. Placental estriol as the strongest circulating natural estrogen is doubly wrong because estriol is the weakest natural estrogen and predominates in pregnancy. Adipose estrone as the strongest circulating natural estrogen is incorrect because estrone is weaker than 17β-estradiol and predominates after menopause. Hepatic estriol as the principal premenopausal ovarian steroid misidentifies both the site and dominant reproductive-age hormone. Adrenal estrone as the principal follicular-phase ovarian steroid confuses postmenopausal estrone with reproductive-age estradiol. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
+              "explanation": "During the reproductive years, ovarian 17-beta-estradiol as the strongest follicular steroid predominates. Thyroid estriol as the strongest circulating natural estrogen is wrong because the thyroid does not produce this estrogen and estriol is a weak estrogen. Adipose estrone as the strongest circulating natural estrogen is incorrect because estrone is weaker than 17β-estradiol. Hepatic estriol as the principal premenopausal ovarian steroid misidentifies both the site and dominant reproductive-age hormone. Adrenal estrone as the principal follicular-phase ovarian steroid is incorrect because estrone is not the principal follicular-phase ovarian steroid. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: ovarian 17β-estradiol (E2) has the highest estrogenic potency and dominates during reproductive years.",
-              "crossRef": "📎 SDL 2 → Obj 3 — ovarian two-cell steroidogenesis from cholesterol to 17β-estradiol",
+              "crossRef": "📎 SDL 2 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Placental estriol as the strongest circulating natural estrogen is doubly wrong because estriol is the weakest natural estrogen and predominates in pregnancy.",
-                "C": "Adipose estrone as the strongest circulating natural estrogen is incorrect because estrone is weaker than 17β-estradiol and predominates after menopause.",
+                "A": "Thyroid estriol as the strongest circulating natural estrogen is wrong because the thyroid does not produce this estrogen and estriol is a weak estrogen.",
+                "C": "Adipose estrone as the strongest circulating natural estrogen is incorrect because estrone is weaker than 17β-estradiol.",
                 "D": "Hepatic estriol as the principal premenopausal ovarian steroid misidentifies both the site and dominant reproductive-age hormone.",
-                "E": "Adrenal estrone as the principal follicular-phase ovarian steroid confuses postmenopausal estrone with reproductive-age estradiol."
+                "E": "Adrenal estrone as the principal follicular-phase ovarian steroid is incorrect because estrone is not the principal follicular-phase ovarian steroid."
               }
             },
             {
@@ -12240,9 +12240,9 @@ window.QUIZ_DATA = {
                 "E": "Adipose aromatization of adrenal androstenedione and DHEA"
               },
               "correct": "E",
-              "explanation": "After ovarian follicular estradiol synthesis stops, estrone becomes the principal circulating estrogen via adipose aromatization of adrenal androstenedione and DHEA (along with residual ovarian androgen precursors). Ovarian granulosa aromatization of pituitary gonadotropin peptides does not occur because follicles are depleted and gonadotropins are peptides, not steroid precursors. Placental syncytiotrophoblast conversion of fetal 16-hydroxy-DHEA occurs during pregnancy rather than menopause. Hepatic oxidation of luteal progesterone into active estradiol does not occur and corpora lutea are absent postmenopausally. Adrenal zona glomerulosa secretion of conjugated equine estrogens is false because the zona glomerulosa secretes aldosterone. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
-              "boardPrep": "Step 1: estrone becomes the predominant postmenopausal estrogen through peripheral conversion of androgens in adipose tissue (First Aid 2025, p.653). COMLEX: adrenal DHEA and androstenedione supply the key extraglandular precursors.",
-              "crossRef": "📎 SDL 2 → Obj 3 — ovarian two-cell steroidogenesis from cholesterol to 17β-estradiol",
+              "explanation": "After ovarian follicular estradiol synthesis stops, estrone becomes the principal circulating estrogen via adipose aromatization of adrenal androstenedione and DHEA. Ovarian granulosa aromatization of pituitary gonadotropin peptides does not occur because follicles are depleted and gonadotropins are peptides, not steroid precursors. Placental syncytiotrophoblast conversion of fetal 16-hydroxy-DHEA occurs during pregnancy rather than menopause. Hepatic oxidation of luteal progesterone into active estradiol does not occur and corpora lutea are absent postmenopausally. Adrenal zona glomerulosa secretion of conjugated equine estrogens is false because the zona glomerulosa secretes aldosterone. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: aromatization in fat is a source of estrone (First Aid 2025, p.653). COMLEX: adrenal DHEA and androstenedione supply the key extraglandular precursors.",
+              "crossRef": "📎 SDL 2 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Ovarian granulosa aromatization of pituitary gonadotropin peptides does not occur because follicles are depleted and gonadotropins are peptides, not steroid precursors.",
@@ -12261,18 +12261,18 @@ window.QUIZ_DATA = {
                 "A": "Driving precaution and roughly ten percent multiple gestation",
                 "B": "Immediate surgical oophorectomy and permanent loss of future fertility",
                 "C": "Routine reassurance of zero twin risk and mandatory retinal laser surgery",
-                "D": "Irreversible voice deepening and female fetal virilization risk",
+                "D": "Irreversible bone marrow suppression and severe neutropenia",
                 "E": "High risk of endometrial carcinoma within one ovulation cycle"
               },
               "correct": "A",
-              "explanation": "Clomiphene causes dose-related visual disturbances (intensification or prolongation of afterimages) alongside hot flushes, ovarian enlargement, and twin-predominant multiple births, warranting driving precaution and roughly ten percent multiple gestation. Immediate surgical oophorectomy and permanent loss of future fertility is unwarranted for reversible visual afterimages. Routine reassurance of zero twin risk and mandatory retinal laser surgery is wrong on both counts. Irreversible voice deepening and female fetal virilization risk describe danazol rather than clomiphene. High risk of endometrial carcinoma within one ovulation cycle does not occur with brief clomiphene courses. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
+              "explanation": "Clomiphene causes dose-related visual disturbances (intensification or prolongation of afterimages) alongside hot flushes, ovarian enlargement, and twin-predominant multiple births, warranting driving precaution and roughly ten percent multiple gestation. Immediate surgical oophorectomy and permanent loss of future fertility is unwarranted for reversible visual afterimages. Routine reassurance of zero twin risk and mandatory retinal laser surgery is wrong on both counts. Irreversible bone marrow suppression and severe neutropenia are not effects of a brief course of clomiphene. High risk of endometrial carcinoma within one ovulation cycle does not occur with brief clomiphene courses. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
               "boardPrep": "Step 1: clomiphene adverse effects include hot flashes, ovarian enlargement, multiple simultaneous pregnancies, and visual disturbances (First Aid 2025, p.674). COMLEX: counsel about driving hazards with visual afterimages and ~10% multiple gestation risk.",
-              "crossRef": "📎 SDL 12 → Obj 4 — ovulation induction and medical management of PCOS",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "B": "Immediate surgical oophorectomy and permanent loss of future fertility is unwarranted for reversible visual afterimages.",
                 "C": "Routine reassurance of zero twin risk and mandatory retinal laser surgery is wrong on both counts.",
-                "D": "Irreversible voice deepening and female fetal virilization risk describe danazol rather than clomiphene.",
+                "D": "Irreversible bone marrow suppression and severe neutropenia are not effects of a brief course of clomiphene.",
                 "E": "High risk of endometrial carcinoma within one ovulation cycle does not occur with brief clomiphene courses."
               }
             },
@@ -12284,19 +12284,19 @@ window.QUIZ_DATA = {
               "stem": "A 27-year-old woman with no history of migraine, liver disease, or thrombosis starts a combined oral contraceptive containing ethinyl estradiol and a progestin. Her blood pressure is 114/70 mm Hg, and a urine pregnancy test shows no pregnancy. She asks how the estrogen component of the pill helps prevent pregnancy through its effect on the anterior pituitary. Which mechanism of exogenous estrogen accounts for this contraceptive effect?",
               "choices": {
                 "A": "Direct stimulation of pituitary LH release to trigger premature ovulation",
-                "B": "Competitive blockade of pituitary GnRH receptors to stop gonadotropin release",
+                "B": "Stimulation of adrenal progesterone secretion through pituitary ACTH release",
                 "C": "Increased pituitary prolactin secretion to suppress ovarian steroidogenesis",
                 "D": "Pituitary FSH suppression blocking follicular development",
                 "E": "Direct destruction of pituitary gonadotrophs to abolish cyclic hormone surges"
               },
               "correct": "D",
-              "explanation": "In hormonal contraception, exogenous estrogen acts by pituitary FSH suppression blocking follicular development, while the progestin component thickens cervical mucus and suppresses the LH surge. Direct stimulation of pituitary LH release to trigger premature ovulation is the opposite of the suppressive feedback exerted by exogenous estrogen. Competitive blockade of pituitary GnRH receptors to stop gonadotropin release describes GnRH antagonists rather than estrogen. Increased pituitary prolactin secretion to suppress ovarian steroidogenesis is not the contraceptive mechanism of estrogen. Direct destruction of pituitary gonadotrophs to abolish cyclic hormone surges does not occur, because estrogen feedback is functional and reversible. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
+              "explanation": "In hormonal contraception, exogenous estrogen acts by pituitary FSH suppression blocking follicular development, while the progestin component thickens cervical mucus and suppresses the LH surge. Direct stimulation of pituitary LH release to trigger premature ovulation is the opposite of the suppressive feedback exerted by exogenous estrogen. Stimulation of adrenal progesterone secretion through pituitary ACTH release is not the contraceptive mechanism of exogenous estrogen. Increased pituitary prolactin secretion to suppress ovarian steroidogenesis is not the contraceptive mechanism of estrogen. Direct destruction of pituitary gonadotrophs to abolish cyclic hormone surges does not occur, because estrogen feedback is functional and reversible. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: in combined hormonal contraception, exogenous estrogen provides negative feedback that suppresses pituitary FSH secretion and prevents follicular maturation.",
-              "crossRef": "📎 SDL 12 → Obj 4 — ovulation induction and medical management of PCOS",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Direct stimulation of pituitary LH release to trigger premature ovulation is the opposite of the suppressive feedback exerted by exogenous estrogen.",
-                "B": "Competitive blockade of pituitary GnRH receptors to stop gonadotropin release describes GnRH antagonists rather than estrogen.",
+                "B": "Stimulation of adrenal progesterone secretion through pituitary ACTH release is not the contraceptive mechanism of exogenous estrogen.",
                 "C": "Increased pituitary prolactin secretion to suppress ovarian steroidogenesis is not the contraceptive mechanism of estrogen.",
                 "E": "Direct destruction of pituitary gonadotrophs to abolish cyclic hormone surges does not occur, because estrogen feedback is functional and reversible."
               }
@@ -12311,19 +12311,19 @@ window.QUIZ_DATA = {
                 "A": "Immediate ovulation within forty-eight hours and high twin risk",
                 "B": "Permanent irreversible menopause and severe endometrial hyperplasia",
                 "C": "Acute hepatic adenoma rupture and elevated arterial thrombosis",
-                "D": "Rapid fetal virilization if conceived after stopping injections",
+                "D": "Rapid increase in bone density within one injection cycle",
                 "E": "Delayed fertility return up to eighteen months and bone loss"
               },
               "correct": "E",
-              "explanation": "Injectable DMPA commonly causes amenorrhea, weight gain, and adverse lipid shifts, along with delayed fertility return up to eighteen months and bone loss (bone mineral density decline that may not be completely reversible, so DMPA is generally avoided beyond 2 years unless other contraceptive options are inadequate). Immediate ovulation within forty-eight hours and high twin risk contradicts DMPA prolonged suppression of ovulation. Permanent irreversible menopause and severe endometrial hyperplasia are false because fertility recovers and progestins thin rather than thicken the endometrium. Acute hepatic adenoma rupture and elevated arterial thrombosis are classic estrogen-related risks rather than DMPA hallmarks. Rapid fetal virilization if conceived after stopping injections describes danazol rather than DMPA. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
+              "explanation": "Injectable DMPA commonly causes amenorrhea, weight gain, and adverse lipid shifts, along with delayed fertility return up to eighteen months and bone loss (bone mineral density decline that may not be completely reversible, so DMPA is generally avoided beyond 2 years unless other contraceptive options are inadequate). Immediate ovulation within forty-eight hours and high twin risk contradicts DMPA prolonged suppression of ovulation. Permanent irreversible menopause and severe endometrial hyperplasia are false because fertility recovers and progestins thin rather than thicken the endometrium. Acute hepatic adenoma rupture and elevated arterial thrombosis are classic estrogen-related risks rather than DMPA hallmarks. Rapid increase in bone density within one injection cycle is incorrect because extended DMPA use does not increase bone density. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
               "boardPrep": "Step 1: medroxyprogesterone acetate is an injectable progestin contraceptive (First Aid 2025, p.675). COMLEX: avoid DMPA in women seeking imminent pregnancy (fertility return delayed up to 18 months) and continued use is generally avoided beyond 2 years because bone loss may not be completely reversible.",
-              "crossRef": "📎 SDL 12 → Obj 4 — ovulation induction and medical management of PCOS",
+              "crossRef": "📎 SDL 12 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Immediate ovulation within forty-eight hours and high twin risk contradicts DMPA prolonged suppression of ovulation.",
                 "B": "Permanent irreversible menopause and severe endometrial hyperplasia are false because fertility recovers and progestins thin rather than thicken the endometrium.",
                 "C": "Acute hepatic adenoma rupture and elevated arterial thrombosis are classic estrogen-related risks rather than DMPA hallmarks.",
-                "D": "Rapid fetal virilization if conceived after stopping injections describes danazol rather than DMPA."
+                "D": "Rapid increase in bone density within one injection cycle is incorrect because extended DMPA use does not increase bone density."
               }
             },
             {
@@ -12341,8 +12341,8 @@ window.QUIZ_DATA = {
               },
               "correct": "D",
               "explanation": "For uterine leiomyomas, continuous GnRH agonists are given preoperatively for three to six months of therapy to shrink fibroids and reduce blood loss. Single dose on the day of surgery to trigger ovulation before incision is not a use of continuous GnRH agonist therapy. Twelve months of therapy to restore bone density lost to fibroid bleeding is wrong because prolonged GnRH agonist use lowers, rather than restores, bone density. Lifelong continuous therapy to replace estrogen after the uterus is removed misstates both the duration and the hypoestrogenic effect. Two weeks of therapy to stimulate fibroid growth and ease surgical planes is backwards because agonists shrink fibroids. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: continuous GnRH agonists such as leuprolide suppress gonadotropins after an initial flare (First Aid 2025, p.674). COMLEX: before myomectomy, a 3-to-6-month GnRH agonist course reduces fibroid size and operative bleeding.",
-              "crossRef": "📎 SDL 4 → Obj 6 — clinical features and hormonal management of endometriosis",
+              "boardPrep": "Step 1: continuous GnRH agonists such as leuprolide are used to treat uterine leiomyomas (First Aid 2025, p.674). COMLEX: before myomectomy, a 3-to-6-month GnRH agonist course reduces fibroid size and operative bleeding.",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "A": "Single dose on the day of surgery to trigger ovulation before incision is not a use of continuous GnRH agonist therapy.",
@@ -12356,24 +12356,24 @@ window.QUIZ_DATA = {
               "objective": 3,
               "objectiveLabel": "Objective 3 — Explain the medication class, mechanism of action, clinical indications, adverse effects, contraindications, and pregnancy safety for gynecologic medications: GnRH agonists (leuprolide and goserelin), GnRH antagonists (elagolix, relugolix, cetrorelix, and ganirelix), including which has flare symptoms (Students do not need to distinguish between individual agents within the same class).",
               "batch": 2,
-              "stem": "A 32-year-old woman with moderate-to-severe endometriosis pain asks about starting plain oral elagolix, a nonpeptide GnRH antagonist labeled for endometriosis pain, so she can avoid an initial hormone flare. Her medical history includes a kidney transplant 4 years ago maintained on oral cyclosporine and mycophenolate, with normal serum creatinine of 0.9 mg/dL (normal, 0.6–1.1 mg/dL) and normal serum ALT of 22 U/L (normal, 7–56 U/L). Urine pregnancy test is negative, and her bone density scan is normal. Why is elagolix contraindicated in this patient?",
+              "stem": "A 39-year-old woman with moderate pelvic pain from endometriosis comes to the gynecology clinic because her menstrual period is 6 weeks late. She has had morning nausea for 2 weeks and uses no contraception. Her physician had planned to start a GnRH antagonist for her endometriosis. She has uterine leiomyomas with heavy menstrual bleeding, seasonal allergic rhinitis, and recurrent headaches that improve with acetaminophen. Her temperature is 36.8 C, and her blood pressure is 112/70 mm Hg. Pelvic examination shows mild uterine tenderness. Laboratory studies show a serum β-hCG of 8420 mIU/mL (reference range for nonpregnant women: <5 mIU/mL). Which of her conditions contraindicates starting treatment with a GnRH antagonist?",
               "choices": {
-                "A": "History of uterine leiomyomas with heavy menstrual bleeding",
-                "B": "Concurrent use of a strong OATP1B1 inhibitor",
-                "C": "Normal baseline serum creatinine and hepatic transaminases",
-                "D": "Need to avoid an initial seven-day gonadotropin surge",
-                "E": "Absence of prior surgical oophorectomy before oral therapy"
+                "A": "History of uterine leiomyomas with heavy bleeding",
+                "B": "Known or suspected pregnancy before drug administration",
+                "C": "Moderate pelvic pain attributed to pelvic endometriosis",
+                "D": "Seasonal allergic rhinitis occurring each spring season",
+                "E": "Occasional use of acetaminophen for benign headaches"
               },
               "correct": "B",
-              "explanation": "Alongside pregnancy, hypersensitivity, known osteoporosis, and severe hepatic impairment, oral elagolix is contraindicated during concurrent use of a strong OATP1B1 inhibitor such as cyclosporine or gemfibrozil. History of uterine leiomyomas with heavy menstrual bleeding is an indication for oral GnRH antagonists rather than a contraindication. Normal baseline serum creatinine and hepatic transaminases do not contraindicate elagolix. Need to avoid an initial seven-day gonadotropin surge favors a GnRH antagonist rather than contraindicating it. Absence of prior surgical oophorectomy before oral therapy is not a contraindication. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: oral GnRH antagonists like elagolix treat endometriosis pain without a flare (fibroid bleeding is an indication for the combination products Oriahnn and Myfembree), but are contraindicated in pregnancy, osteoporosis, severe liver impairment, and with strong OATP1B1 inhibitors (cyclosporine, gemfibrozil).",
-              "crossRef": "📎 SDL 4 → Obj 6 — clinical features and hormonal management of endometriosis",
+              "explanation": "Her amenorrhea, nausea, and elevated β-hCG indicate pregnancy. Known or suspected pregnancy before drug administration is a contraindication shared by all GnRH antagonists. History of uterine leiomyomas with heavy bleeding is an indication for oral GnRH antagonists rather than a contraindication. Moderate pelvic pain attributed to pelvic endometriosis is an indication for GnRH antagonist therapy. Seasonal allergic rhinitis occurring each spring season does not indicate hypersensitivity to GnRH antagonists. Occasional use of acetaminophen for benign headaches is not a contraindication to GnRH antagonist therapy. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: GnRH antagonists as a class are contraindicated in known or suspected pregnancy and in patients with hypersensitivity to these drugs.",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
-                "A": "History of uterine leiomyomas with heavy menstrual bleeding is an indication for oral GnRH antagonists rather than a contraindication.",
-                "C": "Normal baseline serum creatinine and hepatic transaminases do not contraindicate elagolix.",
-                "D": "Need to avoid an initial seven-day gonadotropin surge favors a GnRH antagonist rather than contraindicating it.",
-                "E": "Absence of prior surgical oophorectomy before oral therapy is not a contraindication."
+                "A": "History of uterine leiomyomas with heavy bleeding is an indication for oral GnRH antagonists rather than a contraindication.",
+                "C": "Moderate pelvic pain attributed to pelvic endometriosis is an indication for GnRH antagonist therapy.",
+                "D": "Seasonal allergic rhinitis occurring each spring season does not indicate hypersensitivity to GnRH antagonists.",
+                "E": "Occasional use of acetaminophen for benign headaches is not a contraindication to GnRH antagonist therapy."
               }
             },
             {
@@ -12390,9 +12390,9 @@ window.QUIZ_DATA = {
                 "E": "Replacing exogenous FSH to recruit primordial follicles"
               },
               "correct": "A",
-              "explanation": "Injectable competitive GnRH antagonists (cetrorelix, ganirelix) directly block pituitary GnRH receptors without a flare, serving during controlled ovarian stimulation for preventing a premature endogenous pituitary LH surge until follicles are ready for scheduled retrieval. Triggering immediate final oocyte maturation and ovulation is accomplished by hCG or an agonist trigger rather than a GnRH antagonist. Inducing endometrial hyperplasia to thicken implantation stroma is not a GnRH antagonist effect. Stimulating adrenal DHEA release to boost follicular growth is inaccurate. Replacing exogenous FSH to recruit primordial follicles is backwards because GnRH antagonists suppress endogenous gonadotropins. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
-              "boardPrep": "COMLEX: subcutaneous GnRH antagonists (cetrorelix, ganirelix) immediately block pituitary GnRH receptors during IVF stimulation to prevent a premature endogenous LH surge.",
-              "crossRef": "📎 SDL 4 → Obj 6 — clinical features and hormonal management of endometriosis",
+              "explanation": "Injectable GnRH antagonists (cetrorelix, ganirelix) are added during controlled ovarian stimulation for preventing a premature endogenous pituitary LH surge until follicles are ready for scheduled retrieval. Triggering immediate final oocyte maturation and ovulation is accomplished by hCG or an agonist trigger rather than a GnRH antagonist. Inducing endometrial hyperplasia to thicken implantation stroma is not a GnRH antagonist effect. Stimulating adrenal DHEA release to boost follicular growth is inaccurate. Replacing exogenous FSH to recruit primordial follicles is backwards because GnRH antagonists suppress endogenous gonadotropins. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: subcutaneous GnRH antagonists (cetrorelix, ganirelix) are used during IVF stimulation to prevent a premature endogenous LH surge.",
+              "crossRef": "📎 SDL 4 → Obj 6",
               "isHighYield": true,
               "whyNot": {
                 "B": "Triggering immediate final oocyte maturation and ovulation is accomplished by hCG or an agonist trigger rather than a GnRH antagonist.",
@@ -12409,21 +12409,21 @@ window.QUIZ_DATA = {
               "stem": "A 61-year-old postmenopausal woman begins adjuvant oral tamoxifen 20 mg daily after lumpectomy and radiation for estrogen receptor-positive, HER2-negative invasive ductal carcinoma. She has no history of thrombosis, and baseline laboratory studies show hemoglobin of 13.1 g/dL (normal, 12.0–16.0 g/dL) and serum ALT of 24 U/L (normal, 7–56 U/L). Her oncologist explains that tamoxifen is a selective estrogen receptor modulator whose antitumor benefit depends on its action in breast tissue. Which tissue-specific receptor action of tamoxifen accounts for this benefit?",
               "choices": {
                 "A": "Estrogen receptor agonism that stimulates breast tumor cell growth",
-                "B": "Aromatase inhibition that lowers circulating estrogen in adipose tissue",
-                "C": "Progesterone receptor antagonism that triggers breast tumor apoptosis",
+                "B": "Estrogen receptor agonism that increases thyroid hormone release",
+                "C": "Direct destruction of breast tumor DNA by alkylating adducts",
                 "D": "Pituitary GnRH receptor blockade that suppresses ovarian estradiol output",
                 "E": "Estrogen receptor antagonism that blocks breast tumor cell growth"
               },
               "correct": "E",
-              "explanation": "Tamoxifen is a selective estrogen receptor modulator that acts in the breast through estrogen receptor antagonism that blocks breast tumor cell growth, which is the basis of its use in estrogen receptor-positive breast cancer. Estrogen receptor agonism that stimulates breast tumor cell growth is the opposite of tamoxifen's breast action. Aromatase inhibition that lowers circulating estrogen in adipose tissue describes anastrozole and letrozole rather than tamoxifen. Progesterone receptor antagonism that triggers breast tumor apoptosis describes mifepristone rather than tamoxifen. Pituitary GnRH receptor blockade that suppresses ovarian estradiol output describes GnRH antagonists rather than tamoxifen. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: tamoxifen is an estrogen antagonist in breast tissue and is used to treat and prevent estrogen receptor-positive breast cancer (First Aid 2025, p.674). COMLEX: tamoxifen is a partial agonist in the uterus and bone.",
-              "crossRef": "📎 SDL 5 → Obj 4 — tamoxifen as a risk factor for Type 1 endometrial carcinoma",
+              "explanation": "Tamoxifen is a selective estrogen receptor modulator that acts in the breast through estrogen receptor antagonism that blocks breast tumor cell growth, which is the basis of its use in estrogen receptor-positive breast cancer. Estrogen receptor agonism that stimulates breast tumor cell growth is the opposite of tamoxifen's breast action. Estrogen receptor agonism that increases thyroid hormone release is false because tamoxifen does not act by increasing thyroid hormone release. Direct destruction of breast tumor DNA by alkylating adducts is false because tamoxifen is not an alkylating agent. Pituitary GnRH receptor blockade that suppresses ovarian estradiol output is not the breast tissue action of tamoxifen. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: tamoxifen is an estrogen antagonist in breast tissue and is used to treat and prevent estrogen receptor-positive breast cancer (First Aid 2025, p.674).",
+              "crossRef": "📎 SDL 5 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Estrogen receptor agonism that stimulates breast tumor cell growth is the opposite of tamoxifen's breast action.",
-                "B": "Aromatase inhibition that lowers circulating estrogen in adipose tissue describes anastrozole and letrozole rather than tamoxifen.",
-                "C": "Progesterone receptor antagonism that triggers breast tumor apoptosis describes mifepristone rather than tamoxifen.",
-                "D": "Pituitary GnRH receptor blockade that suppresses ovarian estradiol output describes GnRH antagonists rather than tamoxifen."
+                "B": "Estrogen receptor agonism that increases thyroid hormone release is false because tamoxifen does not act by increasing thyroid hormone release.",
+                "C": "Direct destruction of breast tumor DNA by alkylating adducts is false because tamoxifen is not an alkylating agent.",
+                "D": "Pituitary GnRH receptor blockade that suppresses ovarian estradiol output is not the breast tissue action of tamoxifen."
               }
             },
             {
@@ -12431,24 +12431,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the medication class, mechanism of action, clinical indications, adverse effects, contraindications, and agonist/antagonist properties for tamoxifen and raloxifene.",
               "batch": 2,
-              "stem": "A 70-year-old postmenopausal woman with an intact uterus returns for results after a low-trauma distal radius fracture 3 months ago. She takes calcium and vitamin D, walks daily, and has never used hormone therapy. Dual-energy X-ray absorptiometry shows a lumbar spine T-score of −2.8 (normal, ≥−1.0), serum calcium is 9.4 mg/dL (reference range 8.5–10.2 mg/dL); serum 25-hydroxyvitamin D is 34 ng/mL (normal, 30–100 ng/mL). She has no history of venous thromboembolism or stroke, and her clinician recommends an oral selective estrogen receptor modulator approved for postmenopausal osteoporosis. Which agent and receptor profile match this recommendation?",
+              "stem": "A 70-year-old postmenopausal woman with an intact uterus returns for results after a low-trauma distal radius fracture 3 months ago. She takes calcium and vitamin D, walks daily, and has never used hormone therapy. Dual-energy X-ray absorptiometry shows a lumbar spine T-score of −2.8 (normal, ≥−1.0), serum calcium is 9.4 mg/dL (reference range 8.5–10.2 mg/dL); serum 25-hydroxyvitamin D is 34 ng/mL (normal, 30–100 ng/mL). Her clinician recommends raloxifene. Which receptor profile describes raloxifene?",
               "choices": {
-                "A": "Tamoxifen acting as bone antagonist and uterine antagonist",
-                "B": "Clomiphene acting as bone agonist and breast agonist",
+                "A": "Raloxifene acting as estrogen antagonist in skeletal bone",
+                "B": "Raloxifene acting as progesterone antagonist in myocardial cells",
                 "C": "Raloxifene acting as bone agonist and uterine antagonist",
-                "D": "Anastrozole acting as bone agonist and uterine agonist",
-                "E": "Danazol acting as breast agonist and endometrial agonist"
+                "D": "Raloxifene acting as androgen receptor agonist in mammary ducts",
+                "E": "Raloxifene acting as glucocorticoid agonist in uterine myometrium"
               },
               "correct": "C",
-              "explanation": "Raloxifene is indicated for postmenopausal osteoporosis prevention/treatment (reducing vertebral fractures) and lowers mammary cancer risk among elevated-risk postmenopausal patients because of raloxifene acting as bone agonist and uterine antagonist while also antagonizing breast estrogen receptors. Tamoxifen acting as bone antagonist and uterine antagonist is wrong on both tissues because tamoxifen is a bone and uterine agonist. Clomiphene acting as bone agonist and breast agonist is used for ovulation induction rather than osteoporosis or breast cancer prevention. Anastrozole acting as bone agonist and uterine agonist is false because aromatase inhibitors lower bone density rather than acting as agonists. Danazol acting as breast agonist and endometrial agonist misstates its attenuated-androgen profile. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: raloxifene is an estrogen antagonist at breast and uterus and an agonist at bone, treating osteoporosis without increasing endometrial cancer risk (First Aid 2025, p.674). COMLEX: lowers spine fractures and postmenopausal breast cancer risk.",
-              "crossRef": "📎 SDL 5 → Obj 4 — tamoxifen as a risk factor for Type 1 endometrial carcinoma",
+              "explanation": "The receptor profile of this drug is raloxifene acting as bone agonist and uterine antagonist. Raloxifene acting as estrogen antagonist in skeletal bone is false because raloxifene increases bone density. Raloxifene acting as progesterone antagonist in myocardial cells is false because raloxifene targets estrogen receptors. Raloxifene acting as androgen receptor agonist in mammary ducts is false because raloxifene binds estrogen receptors. Raloxifene acting as glucocorticoid agonist in uterine myometrium is false because raloxifene is an estrogen receptor modulator. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: raloxifene is used primarily to treat postmenopausal osteoporosis (First Aid 2025, p.674). COMLEX: raloxifene also lowers postmenopausal breast cancer risk in high-risk women.",
+              "crossRef": "📎 SDL 5 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Tamoxifen acting as bone antagonist and uterine antagonist is wrong on both tissues because tamoxifen is a bone and uterine agonist.",
-                "B": "Clomiphene acting as bone agonist and breast agonist is used for ovulation induction rather than osteoporosis or breast cancer prevention.",
-                "D": "Anastrozole acting as bone agonist and uterine agonist is false because aromatase inhibitors lower bone density rather than acting as agonists.",
-                "E": "Danazol acting as breast agonist and endometrial agonist misstates its attenuated-androgen profile."
+                "A": "Raloxifene acting as estrogen antagonist in skeletal bone is false because raloxifene increases bone density.",
+                "B": "Raloxifene acting as progesterone antagonist in myocardial cells is false because raloxifene targets estrogen receptors.",
+                "D": "Raloxifene acting as androgen receptor agonist in mammary ducts is false because raloxifene binds estrogen receptors.",
+                "E": "Raloxifene acting as glucocorticoid agonist in uterine myometrium is false because raloxifene is an estrogen receptor modulator."
               }
             },
             {
@@ -12456,24 +12456,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Explain the medication class, mechanism of action, clinical indications, adverse effects, contraindications, and agonist/antagonist properties for tamoxifen and raloxifene.",
               "batch": 2,
-              "stem": "A 68-year-old postmenopausal woman with lumbar spine osteoporosis (T-score −2.6; normal, ≥−1.0) asks her internist to prescribe raloxifene because her friend takes it without uterine bleeding. Her medical history includes an unprovoked left femoral deep vein thrombosis 2 years ago, controlled hypertension, and mild osteoarthritis. Laboratory results show serum calcium of 9.2 mg/dL (normal, 8.5–10.2 mg/dL) and creatinine at 0.8 mg/dL (normal adult, 0.6–1.1 mg/dL). Why should raloxifene be withheld in this patient?",
+              "stem": "A 68-year-old postmenopausal woman comes to the oncology clinic for follow-up of estrogen receptor-positive breast cancer, for which she has taken tamoxifen for 2 years. Over the past 3 months she has had low mood, poor sleep, and loss of interest in gardening. Her primary care physician proposes fluoxetine, a strong CYP2D6 inhibitor, for her depression. Her blood pressure is 126/78 mm Hg, and her pulse is 72/min. Laboratory studies show a serum ALT of 24 U/L (reference range: 7–56 U/L). Which interaction makes the proposed combination inappropriate?",
               "choices": {
-                "A": "Contraindicated in patients with lumbar spine osteoporosis",
-                "B": "Contraindicated in patients with prior venous thromboembolism",
-                "C": "Contraindicated in patients with normal serum calcium levels",
-                "D": "Contraindicated in patients with an intact postmenopausal uterus",
-                "E": "Contraindicated in patients older than sixty-five years"
+                "A": "Increased renal clearance of unchanged tamoxifen molecules",
+                "B": "Reduced formation of the active metabolites of tamoxifen",
+                "C": "Direct blockade of progesterone receptors by tamoxifen",
+                "D": "Reduced intestinal absorption of orally administered tamoxifen",
+                "E": "Accelerated conversion of tamoxifen into circulating estradiol"
               },
               "correct": "B",
-              "explanation": "Because SERMs increase thromboembolic risk (DVT and pulmonary embolism) alongside hot flashes, leg cramps, and peripheral edema, raloxifene is contraindicated in patients with prior venous thromboembolism or active clotting events. Contraindicated in patients with lumbar spine osteoporosis is backwards because vertebral osteoporosis is a primary indication. Contraindicated in patients with normal serum calcium levels is false because postmenopausal osteoporosis typically presents with normal calcium. Contraindicated in patients with an intact postmenopausal uterus is incorrect because raloxifene does not stimulate the endometrium. Contraindicated in patients older than sixty-five years is not a contraindication to raloxifene. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: raloxifene increases the risk of thromboembolic events (First Aid 2025, p.674). COMLEX: prior or active DVT/PE is an absolute contraindication to raloxifene.",
-              "crossRef": "📎 SDL 5 → Obj 4 — tamoxifen as a risk factor for Type 1 endometrial carcinoma",
+              "explanation": "Strong CYP2D6 inhibitors should be avoided with tamoxifen because they cause reduced formation of the active metabolites of tamoxifen. Increased renal clearance of unchanged tamoxifen molecules is false because strong CYP2D6 inhibitors interfere with tamoxifen metabolism. Direct blockade of progesterone receptors by tamoxifen is false because tamoxifen binds estrogen receptors. Reduced intestinal absorption of orally administered tamoxifen is false because CYP2D6 inhibition affects metabolic activation of tamoxifen. Accelerated conversion of tamoxifen into circulating estradiol is false because tamoxifen is not converted into estradiol. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: avoid combining tamoxifen with strong CYP2D6 inhibitors, which block its activation.",
+              "crossRef": "📎 SDL 5 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Contraindicated in patients with lumbar spine osteoporosis is backwards because vertebral osteoporosis is a primary indication.",
-                "C": "Contraindicated in patients with normal serum calcium levels is false because postmenopausal osteoporosis typically presents with normal calcium.",
-                "D": "Contraindicated in patients with an intact postmenopausal uterus is incorrect because raloxifene does not stimulate the endometrium.",
-                "E": "Contraindicated in patients older than sixty-five years is not a contraindication to raloxifene."
+                "A": "Increased renal clearance of unchanged tamoxifen molecules is false because strong CYP2D6 inhibitors interfere with tamoxifen metabolism.",
+                "C": "Direct blockade of progesterone receptors by tamoxifen is false because tamoxifen binds estrogen receptors.",
+                "D": "Reduced intestinal absorption of orally administered tamoxifen is false because CYP2D6 inhibition affects metabolic activation of tamoxifen.",
+                "E": "Accelerated conversion of tamoxifen into circulating estradiol is false because tamoxifen is not converted into estradiol."
               }
             },
             {
@@ -12481,7 +12481,7 @@ window.QUIZ_DATA = {
               "objective": 5,
               "objectiveLabel": "Objective 5 — Explain the medication class, mechanism of action, clinical indications, adverse effects, contraindications, and pregnancy safety of anastrozole and letrozole.",
               "batch": 2,
-              "stem": "A 53-year-old postmenopausal woman whose hormone receptor-positive breast cancer progressed after 3 years of tamoxifen is switched to oral anastrozole. Her medical history is notable for stable coronary artery disease with a prior drug-eluting stent, dyslipidemia with fasting LDL cholesterol of 134 mg/dL (normal, 0–99 mg/dL), and normal renal function with creatinine of 0.8 mg/dL (normal, 0.6–1.1 mg/dL). Baseline dual-energy X-ray absorptiometry shows osteopenia. Which cardiovascular precaution is specifically associated with anastrozole in her clinical setting?",
+              "stem": "A 53-year-old postmenopausal woman whose hormone receptor-positive breast cancer progressed after 3 years of tamoxifen is switched to oral anastrozole. Her medical history is notable for stable coronary artery disease with a prior drug-eluting stent, dyslipidemia with fasting LDL cholesterol of 134 mg/dL (normal, 0–99 mg/dL), and normal renal function with creatinine of 0.8 mg/dL (normal, 0.6–1.1 mg/dL). Which cardiovascular precaution is specifically associated with anastrozole in her clinical setting?",
               "choices": {
                 "A": "Higher ischemic cardiac risk with underlying atherosclerosis",
                 "B": "Severe torsades de pointes from potassium channel blockade",
@@ -12490,9 +12490,9 @@ window.QUIZ_DATA = {
                 "E": "Hypertensive crisis from peripheral alpha-1 receptor agonism"
               },
               "correct": "A",
-              "explanation": "Anastrozole is effective for postmenopausal hormone receptor-positive breast cancer including tamoxifen-resistant tumors, yet clinicians must monitor for bone loss, hypercholesterolemia, and higher ischemic cardiac risk with underlying atherosclerosis. Severe torsades de pointes from potassium channel blockade is linked to QT-prolonging drugs rather than anastrozole. High-output heart failure from severe thyroid hormone excess is unrelated to aromatase inhibition. Acute pericardial tamponade from autoimmune serositis is not an adverse effect of anastrozole. Hypertensive crisis from peripheral alpha-1 receptor agonism does not occur with nonsteroidal aromatase inhibitors. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
-              "boardPrep": "COMLEX: anastrozole treats postmenopausal ER-positive and tamoxifen-resistant breast cancer, but requires caution for bone loss, hypercholesterolemia, and ischemic cardiovascular events in preexisting ischemic heart disease.",
-              "crossRef": "📎 SDL 13 → Obj 2 — mechanism of estrogen-deficiency osteoporosis and bone loss",
+              "explanation": "Anastrozole is effective for postmenopausal hormone receptor-positive breast cancer including tamoxifen-resistant tumors, yet clinicians must monitor for hypercholesterolemia and higher ischemic cardiac risk with underlying atherosclerosis. Severe torsades de pointes from potassium channel blockade is linked to QT-prolonging drugs rather than anastrozole. High-output heart failure from severe thyroid hormone excess is unrelated to aromatase inhibition. Acute pericardial tamponade from autoimmune serositis is not an adverse effect of anastrozole. Hypertensive crisis from peripheral alpha-1 receptor agonism does not occur with nonsteroidal aromatase inhibitors. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: anastrozole treats postmenopausal ER-positive and tamoxifen-resistant breast cancer, but requires caution for hypercholesterolemia and ischemic cardiovascular events in preexisting ischemic heart disease.",
+              "crossRef": "📎 SDL 13 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "B": "Severe torsades de pointes from potassium channel blockade is linked to QT-prolonging drugs rather than anastrozole.",
@@ -12508,21 +12508,21 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 41-year-old premenopausal woman with regular menstrual cycles undergoes lumpectomy for stage II estrogen receptor-positive breast cancer. Laboratory evaluation shows premenopausal serum FSH of 6.8 mIU/mL (normal, 3–20 mIU/mL) and serum estradiol of 118 pg/mL (normal, 20–150 pg/mL). She asks her medical oncologist whether she can take oral letrozole by itself to avoid tamoxifen uterine risks. Her oncologist explains that letrozole cannot be used without an additional intervention in premenopausal patients. What must accompany letrozole if it is used for breast cancer before menopause?",
               "choices": {
-                "A": "Concurrent oral clomiphene to raise pituitary gonadotropin output",
+                "A": "Concurrent oral metformin to increase letrozole absorption",
                 "B": "Concurrent exogenous estradiol to maintain bone mineral density",
-                "C": "Concurrent ovarian suppression preventing hormonal rebound",
+                "C": "Concurrent ovarian suppression using pharmacologic treatment",
                 "D": "Concurrent paroxetine to accelerate hepatic drug bioactivation",
                 "E": "Concurrent danazol to stimulate ovarian granulosa aromatase"
               },
               "correct": "C",
-              "explanation": "Because intact premenopausal HPO feedback responds to peripheral aromatase blockade by raising gonadotropins and pushing ovarian estrogen back up, anastrozole and letrozole require concurrent ovarian suppression preventing hormonal rebound when used for premenopausal breast cancer. Concurrent oral clomiphene to raise pituitary gonadotropin output would worsen ovarian estrogen surge. Concurrent exogenous estradiol to maintain bone mineral density is contraindicated in ER-positive breast cancer. Concurrent paroxetine to accelerate hepatic drug bioactivation is false and relates to tamoxifen CYP2D6 inhibition rather than letrozole. Concurrent danazol to stimulate ovarian granulosa aromatase is incorrect because danazol suppresses rather than stimulates ovulation and is not paired with aromatase inhibitors. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
-              "boardPrep": "Step 1: aromatase inhibitors are used in postmenopausal ER-positive breast cancer (First Aid 2025, p.675). COMLEX: in premenopausal women, pair aromatase inhibitors with ovarian suppression because intact HPO feedback otherwise restores estrogen.",
-              "crossRef": "📎 SDL 13 → Obj 2 — mechanism of estrogen-deficiency osteoporosis and bone loss",
+              "explanation": "Anastrozole and letrozole require concurrent ovarian suppression using pharmacologic treatment when used for premenopausal breast cancer. Concurrent oral metformin to increase letrozole absorption is incorrect because metformin does not increase letrozole absorption. Concurrent exogenous estradiol to maintain bone mineral density is contraindicated in ER-positive breast cancer. Concurrent paroxetine to accelerate hepatic drug bioactivation is false because paroxetine does not supply the additional intervention needed with letrozole. Concurrent danazol to stimulate ovarian granulosa aromatase is incorrect because danazol suppresses rather than stimulates ovulation and is not paired with aromatase inhibitors. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: aromatase inhibitors are used in postmenopausal ER-positive breast cancer (First Aid 2025, p.675). COMLEX: in premenopausal women, pair aromatase inhibitors with ovarian suppression.",
+              "crossRef": "📎 SDL 13 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Concurrent oral clomiphene to raise pituitary gonadotropin output would worsen ovarian estrogen surge.",
+                "A": "Concurrent oral metformin to increase letrozole absorption is incorrect because metformin does not increase letrozole absorption.",
                 "B": "Concurrent exogenous estradiol to maintain bone mineral density is contraindicated in ER-positive breast cancer.",
-                "D": "Concurrent paroxetine to accelerate hepatic drug bioactivation is false and relates to tamoxifen CYP2D6 inhibition rather than letrozole.",
+                "D": "Concurrent paroxetine to accelerate hepatic drug bioactivation is false because paroxetine does not supply the additional intervention needed with letrozole.",
                 "E": "Concurrent danazol to stimulate ovarian granulosa aromatase is incorrect because danazol suppresses rather than stimulates ovulation and is not paired with aromatase inhibitors."
               }
             },
@@ -12542,7 +12542,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Both anastrozole and letrozole are contraindicated in pregnancy (requiring effective contraception during breast cancer therapy and for roughly three weeks afterward), yet off-label PCOS ovulation induction works because brief follicular dosing clears before conception occurs. Letrozole stimulates placental estriol synthesis during implantation is backwards because aromatase inhibition blocks estrogen synthesis. Aromatase inhibitors are proven safe during each trimester contradicts their pregnancy contraindication and animal evidence of fetal harm and loss. Oral letrozole remains confined to the gut without absorption is false because systemic absorption is required for its pharmacologic effect. Short-course letrozole suppresses ovulation to prevent early loss reverses its ovulation-inducing purpose. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 5).",
               "boardPrep": "Step 1: letrozole can be used to treat infertility from anovulation such as PCOS (First Aid 2025, p.675). COMLEX: aromatase inhibitors are contraindicated in pregnancy (contraception for ~3 weeks after cancer dosing), but early-cycle PCOS letrozole clears before conception.",
-              "crossRef": "📎 SDL 13 → Obj 2 — mechanism of estrogen-deficiency osteoporosis and bone loss",
+              "crossRef": "📎 SDL 13 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Letrozole stimulates placental estriol synthesis during implantation is backwards because aromatase inhibition blocks estrogen synthesis.",
@@ -12573,7 +12573,7 @@ window.QUIZ_DATA = {
               "correct": "E",
               "explanation": "CA-125 is a mucin glycoprotein serum marker whose appropriate role in known ovarian epithelial cancer is monitoring treatment response and detecting recurrence, along with tracking disease progression. Screening asymptomatic women in the general population is not appropriate because CA-125 lacks sufficient sensitivity and specificity for population screening. Diagnosing early-stage disease before symptoms appear is unreliable for the same reason, so CA-125 is not an early diagnostic tool. Confirming benign functional cysts in adolescents is not a use of CA-125, which is not specific for benign cysts. Replacing histologic grading of resected tumor tissue is incorrect because grading depends on microscopic examination. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
               "boardPrep": "Step 1: CA-125 is measured to follow response to therapy and relapse in ovarian cancer and is not good for screening (First Aid 2025, p.664). COMLEX: use CA-125 to track known epithelial ovarian cancer, not to screen healthy women.",
-              "crossRef": "📎 SDL 16 → Obj 5 — pathophysiology of ovarian torsion and involved ligaments",
+              "crossRef": "📎 SDL 16 → Obj 4",
               "isHighYield": true,
               "whyNot": {
                 "A": "Screening asymptomatic women in the general population is not appropriate because CA-125 lacks sufficient sensitivity and specificity for population screening.",
@@ -12590,21 +12590,21 @@ window.QUIZ_DATA = {
               "stem": "Which laboratory test must be obtained to exclude an important obstetric cause in every reproductive-aged patient who presents with an adnexal mass?",
               "choices": {
                 "A": "Serum CA-125 to exclude surface epithelial carcinoma",
-                "B": "Plasma inhibin peptide to exclude a sex cord-stromal neoplasm",
-                "C": "Serum alpha-fetoprotein to exclude a germ cell tumor",
+                "B": "Plasma inhibin peptide to exclude ascending pelvic infection",
+                "C": "Serum alpha-fetoprotein to exclude rupture of a luteal cyst",
                 "D": "Serum beta-hCG to exclude ectopic pregnancy",
-                "E": "Plasma lactate dehydrogenase to exclude dysgerminoma"
+                "E": "Plasma lactate dehydrogenase to exclude a tubo-ovarian abscess"
               },
               "correct": "D",
-              "explanation": "Because an ectopic pregnancy can present as an adnexal mass, clinicians must obtain serum beta-hCG to exclude ectopic pregnancy in all reproductive-aged patients with an adnexal mass. Serum CA-125 to exclude surface epithelial carcinoma is not required in every reproductive-aged patient and is not used for diagnosis. Plasma inhibin peptide to exclude a sex cord-stromal neoplasm is a tumor marker used in selected evaluations rather than a mandatory exclusion test. Serum alpha-fetoprotein to exclude a germ cell tumor is likewise not required for every adnexal mass. Plasma lactate dehydrogenase to exclude dysgerminoma is not part of the initial mandatory workup. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
+              "explanation": "Because an ectopic pregnancy can present as an adnexal mass, clinicians must obtain serum beta-hCG to exclude ectopic pregnancy in all reproductive-aged patients with an adnexal mass. Serum CA-125 to exclude surface epithelial carcinoma is not required in every reproductive-aged patient and is not used for diagnosis. Plasma inhibin peptide to exclude ascending pelvic infection is not used to exclude pelvic infection. Serum alpha-fetoprotein to exclude rupture of a luteal cyst is not used to exclude rupture of a luteal cyst. Plasma lactate dehydrogenase to exclude a tubo-ovarian abscess is not part of the initial mandatory workup. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: in any reproductive-age patient with an adnexal mass, check serum beta-hCG first to rule out ectopic pregnancy.",
               "crossRef": "📎 SDL 16 → Obj 5 — pathophysiology of ovarian torsion and involved ligaments",
               "isHighYield": true,
               "whyNot": {
                 "A": "Serum CA-125 to exclude surface epithelial carcinoma is not required in every reproductive-aged patient and is not used for diagnosis.",
-                "B": "Plasma inhibin peptide to exclude a sex cord-stromal neoplasm is a tumor marker used in selected evaluations rather than a mandatory exclusion test.",
-                "C": "Serum alpha-fetoprotein to exclude a germ cell tumor is likewise not required for every adnexal mass.",
-                "E": "Plasma lactate dehydrogenase to exclude dysgerminoma is not part of the initial mandatory workup."
+                "B": "Plasma inhibin peptide to exclude ascending pelvic infection is not used to exclude pelvic infection.",
+                "C": "Serum alpha-fetoprotein to exclude rupture of a luteal cyst is not used to exclude rupture of a luteal cyst.",
+                "E": "Plasma lactate dehydrogenase to exclude a tubo-ovarian abscess is not part of the initial mandatory workup."
               }
             },
             {
@@ -12623,7 +12623,7 @@ window.QUIZ_DATA = {
               "correct": "A",
               "explanation": "Most ovarian neoplasms are nonfunctional and stay silent until they grow large, so most ovarian neoplasms cause few symptoms until large and most patients present with advanced disease. Most ovarian neoplasms cause severe pain at microscopic size is the opposite of their typically silent early course. Routine population screening detects tumors late in their course is incorrect because no reliable screening test is recommended for the general population. Early tumors reliably elevate serum CA-125 above normal is false because CA-125 lacks the sensitivity and specificity for early detection. Ovarian carcinomas arise mainly after age eighty overstates the age pattern, since malignant surface epithelial tumors arise most commonly between ages 60 and 70. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
               "boardPrep": "Step 1: ovarian tumors can present with abdominal distention once large (First Aid 2025, p.664). COMLEX: nonfunctional ovarian cancers stay silent until bulky, so most are diagnosed at an advanced stage.",
-              "crossRef": "📎 SDL 16 → Obj 5 — pathophysiology of ovarian torsion and involved ligaments",
+              "crossRef": "📎 SDL 15 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "B": "Most ovarian neoplasms cause severe pain at microscopic size is the opposite of their typically silent early course.",
@@ -12646,7 +12646,7 @@ window.QUIZ_DATA = {
                 "E": "Eighty to ninety-five percent"
               },
               "correct": "D",
-              "explanation": "Inherited germline mutations in BRCA1 or BRCA2 confer a twenty to sixty percent risk of ovarian cancer by age 70, and BRCA1 mutations also raise the risk of serous carcinoma arising in the ovary and fallopian tube. Less than one percent understates the risk carried by BRCA mutation carriers. One to five percent is closer to the share of ovarian cancer patients younger than 70 who carry BRCA1 mutations, not the carrier lifetime risk. Five to ten percent still falls below the stated range for BRCA carriers. Eighty to ninety-five percent exceeds the stated range for ovarian cancer risk in BRCA carriers. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
+              "explanation": "Inherited germline mutations in BRCA1 or BRCA2 confer a twenty to sixty percent risk of ovarian cancer by age 70. Less than one percent understates the risk carried by BRCA mutation carriers. One to five percent is closer to the share of ovarian cancer patients younger than 70 who carry BRCA1 mutations, not the carrier lifetime risk. Five to ten percent still falls below the stated range for BRCA carriers. Eighty to ninety-five percent exceeds the stated range for ovarian cancer risk in BRCA carriers. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
               "boardPrep": "Step 1: BRCA1/BRCA2 mutations are a genetic predisposition that raises ovarian cancer risk (First Aid 2025, p.664). COMLEX: BRCA1/2 carriers face roughly a 20% to 60% lifetime ovarian cancer risk by age 70.",
               "crossRef": "📎 SDL 15 → Obj 3 — ovarian tumor classification and histologic subtypes",
               "isHighYield": true,
@@ -12714,19 +12714,19 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which microscopic finding is characteristic of high-grade serous ovarian carcinoma?",
               "choices": {
-                "A": "Call-Exner bodies formed by granulosa cells",
+                "A": "Call-Exner bodies scattered among neoplastic epithelial cells",
                 "B": "Psammoma bodies with stromal invasion",
                 "C": "Schiller-Duval bodies resembling glomeruli",
                 "D": "Nests of transitional epithelium in fibrous stroma",
                 "E": "Signet-ring cells with mucin-filled cytoplasm"
               },
               "correct": "B",
-              "explanation": "High-grade serous carcinoma shows psammoma bodies with stromal invasion, including pleomorphism, multinucleation, and more than 12 mitoses per 10 high-power fields. Call-Exner bodies formed by granulosa cells are small follicle-like spaces filled with eosinophilic material. Schiller-Duval bodies resembling glomeruli are characteristic of yolk sac tumor. Nests of transitional epithelium in fibrous stroma describe Brenner tumor. Signet-ring cells with mucin-filled cytoplasm are characteristic of metastatic Krukenberg tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
+              "explanation": "High-grade serous carcinoma shows psammoma bodies with stromal invasion, including pleomorphism, multinucleation, and more than 12 mitoses per 10 high-power fields. Call-Exner bodies scattered among neoplastic epithelial cells are not the invasive pattern of high-grade serous carcinoma. Schiller-Duval bodies resembling glomeruli are characteristic of yolk sac tumor. Nests of transitional epithelium in fibrous stroma describe Brenner tumor. Signet-ring cells with mucin-filled cytoplasm are characteristic of metastatic Krukenberg tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
               "boardPrep": "Step 1: serous carcinoma is the most common malignant ovarian neoplasm and shows psammoma bodies (First Aid 2025, p.664). COMLEX: high-grade serous carcinoma shows invasion, marked atypia, and concentric calcifications.",
-              "crossRef": "📎 SDL 13 → Obj 3 — pathologic estrogen production and postmenopausal bleeding",
+              "crossRef": "📎 SDL 16 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Call-Exner bodies formed by granulosa cells are small follicle-like spaces filled with eosinophilic material.",
+                "A": "Call-Exner bodies scattered among neoplastic epithelial cells are not the invasive pattern of high-grade serous carcinoma.",
                 "C": "Schiller-Duval bodies resembling glomeruli are characteristic of yolk sac tumor.",
                 "D": "Nests of transitional epithelium in fibrous stroma describe Brenner tumor.",
                 "E": "Signet-ring cells with mucin-filled cytoplasm are characteristic of metastatic Krukenberg tumor."
@@ -12746,13 +12746,13 @@ window.QUIZ_DATA = {
                 "E": "Hobnail cells lining cystic spaces"
               },
               "correct": "A",
-              "explanation": "Granulosa cell tumors are made up of small cuboidal to polygonal cells arranged in cords or sheets that form Call-Exner bodies with follicle-like spaces filled with acidophilic material. Schiller-Duval bodies with a central vessel are the hallmark of yolk sac tumor. Psammoma bodies showing concentric calcification are seen in high-grade serous carcinoma. Reinke crystals within large eosinophilic cells are found in the Leydig cells of Sertoli-Leydig cell tumors. Hobnail cells lining cystic spaces are not the described feature of this tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: granulosa cell tumor histology shows Call-Exner bodies resembling primordial follicles (First Aid 2025, p.665). COMLEX: Call-Exner bodies are follicle-like spaces in an estrogen-secreting sex cord-stromal tumor.",
+              "explanation": "Small cuboidal to polygonal cells arranged in cords or sheets form Call-Exner bodies with follicle-like spaces filled with acidophilic material. Schiller-Duval bodies with a central vessel are the hallmark of yolk sac tumor. Psammoma bodies showing concentric calcification is not the histologic structure formed by this estrogen-secreting tumor. Reinke crystals within large eosinophilic cells are found in the Leydig cells of Sertoli-Leydig cell tumors. Hobnail cells lining cystic spaces are not the described feature of this tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: Call-Exner bodies contain collections of eosinophilic fluid (First Aid 2025, p.665). COMLEX: Call-Exner bodies are follicle-like spaces in an estrogen-secreting sex cord-stromal tumor.",
               "crossRef": "📎 SDL 13 → Obj 3 — pathologic estrogen production and postmenopausal bleeding",
               "isHighYield": true,
               "whyNot": {
                 "B": "Schiller-Duval bodies with a central vessel are the hallmark of yolk sac tumor.",
-                "C": "Psammoma bodies showing concentric calcification are seen in high-grade serous carcinoma.",
+                "C": "Psammoma bodies showing concentric calcification is not the histologic structure formed by this estrogen-secreting tumor.",
                 "D": "Reinke crystals within large eosinophilic cells are found in the Leydig cells of Sertoli-Leydig cell tumors.",
                 "E": "Hobnail cells lining cystic spaces are not the described feature of this tumor."
               }
@@ -12771,12 +12771,12 @@ window.QUIZ_DATA = {
                 "E": "Small hemorrhagic mass mimicking placental tissue"
               },
               "correct": "C",
-              "explanation": "A mature cystic teratoma, which accounts for 96% of teratomas, is a unilocular cyst containing hair and teeth, often with calcification. Bulky solid mass with hemorrhage and necrosis describes an immature teratoma rather than a mature one. Multiloculated mass filled with sticky gelatinous mucin describes a mucinous cystadenoma. Hard gray-white solid mass of spindle fibroblasts describes an ovarian fibroma. Small hemorrhagic mass mimicking placental tissue describes nongestational choriocarcinoma. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: mature cystic teratoma (dermoid cyst) is a cystic mass with elements such as teeth, hair, and sebum (First Aid 2025, p.664). COMLEX: a dermoid cyst is benign and unilocular, unlike the solid immature teratoma.",
-              "crossRef": "📎 SDL 13 → Obj 3 — pathologic estrogen production and postmenopausal bleeding",
+              "explanation": "A mature cystic teratoma, which accounts for 96% of teratomas, is a unilocular cyst containing hair and teeth, often with calcification. Bulky solid mass with hemorrhage and necrosis is not the appearance of a mature cystic teratoma. Multiloculated mass filled with sticky gelatinous mucin describes a mucinous cystadenoma. Hard gray-white solid mass of spindle fibroblasts describes an ovarian fibroma. Small hemorrhagic mass mimicking placental tissue describes nongestational choriocarcinoma. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: mature cystic teratoma (dermoid cyst) is a cystic mass with elements such as teeth, hair, and sebum (First Aid 2025, p.664). COMLEX: a dermoid cyst is benign and unilocular.",
+              "crossRef": "📎 SDL 16 → Obj 5",
               "isHighYield": true,
               "whyNot": {
-                "A": "Bulky solid mass with hemorrhage and necrosis describes an immature teratoma rather than a mature one.",
+                "A": "Bulky solid mass with hemorrhage and necrosis is not the appearance of a mature cystic teratoma.",
                 "B": "Multiloculated mass filled with sticky gelatinous mucin describes a mucinous cystadenoma.",
                 "D": "Hard gray-white solid mass of spindle fibroblasts describes an ovarian fibroma.",
                 "E": "Small hemorrhagic mass mimicking placental tissue describes nongestational choriocarcinoma."
@@ -12871,15 +12871,15 @@ window.QUIZ_DATA = {
                 "E": "Urinary serotonin metabolite"
               },
               "correct": "D",
-              "explanation": "Granulosa cell tumor shows strong inhibin expression on immunohistochemistry, and the serum inhibin level is used to monitor treatment response. Serum alpha-fetoprotein is the marker of yolk sac tumor. Serum beta-hCG is the marker of choriocarcinoma. Lactate dehydrogenase is the marker of dysgerminoma. Urinary serotonin metabolite reflects secretion by ovarian carcinoid. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
+              "explanation": "Granulosa cell tumor shows strong inhibin expression on immunohistochemistry, and the serum inhibin level is used to monitor treatment response. Serum alpha-fetoprotein is not the marker used to monitor this tumor. Serum beta-hCG is not the marker used to monitor this tumor. Lactate dehydrogenase is not the marker used to monitor this tumor. Urinary serotonin metabolite is not the marker used to monitor this tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
               "boardPrep": "Step 1: the tumor marker for granulosa cell tumor is inhibin (First Aid 2025, p.665). COMLEX: follow granulosa cell tumor after treatment with serum inhibin.",
               "crossRef": "📎 SDL 16 → Obj 4 — ovarian tumor markers document",
               "isHighYield": true,
               "whyNot": {
-                "A": "Serum alpha-fetoprotein is the marker of yolk sac tumor.",
-                "B": "Serum beta-hCG is the marker of choriocarcinoma.",
-                "C": "Lactate dehydrogenase is the marker of dysgerminoma.",
-                "E": "Urinary serotonin metabolite reflects secretion by ovarian carcinoid."
+                "A": "Serum alpha-fetoprotein is not the marker used to monitor this tumor.",
+                "B": "Serum beta-hCG is not the marker used to monitor this tumor.",
+                "C": "Lactate dehydrogenase is not the marker used to monitor this tumor.",
+                "E": "Urinary serotonin metabolite is not the marker used to monitor this tumor."
               }
             },
             {
@@ -12889,22 +12889,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which serum tumor marker is elevated in a yolk sac (endodermal sinus) tumor of the ovary?",
               "choices": {
-                "A": "Beta-hCG produced by syncytiotrophoblastic cells",
+                "A": "Carcinoembryonic antigen from gastrointestinal epithelium",
                 "B": "Alpha-fetoprotein from extraembryonic tissue",
-                "C": "Inhibin produced by sex cord-stromal cells",
-                "D": "Testosterone produced by Leydig-type cells",
-                "E": "Serotonin produced by neuroendocrine cells"
+                "C": "Inhibin from adrenal cortical endocrine tissue",
+                "D": "Testosterone from interstitial Leydig-type cells",
+                "E": "Serotonin from intestinal neuroendocrine tissue"
               },
               "correct": "B",
-              "explanation": "Yolk sac tumor differentiates along the extraembryonic yolk sac lineage and shows AFP-positive hyaline droplets, so the elevated marker is alpha-fetoprotein from extraembryonic tissue. Beta-hCG produced by syncytiotrophoblastic cells is the marker of choriocarcinoma. Inhibin produced by sex cord-stromal cells is the marker of granulosa cell tumor. Testosterone produced by Leydig-type cells is elevated in Sertoli-Leydig cell tumor. Serotonin produced by neuroendocrine cells is secreted by ovarian carcinoid. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
+              "explanation": "Yolk sac tumor differentiates along the extraembryonic yolk sac lineage and shows AFP-positive hyaline droplets, so the elevated marker is alpha-fetoprotein from extraembryonic tissue. Carcinoembryonic antigen from gastrointestinal epithelium is not characteristically elevated in yolk sac tumor. Inhibin from adrenal cortical endocrine tissue is not characteristically elevated in yolk sac tumor. Testosterone from interstitial Leydig-type cells is not characteristically elevated in yolk sac tumor. Serotonin from intestinal neuroendocrine tissue is not characteristically elevated in yolk sac tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
               "boardPrep": "Step 1: yolk sac (endodermal sinus) tumor has AFP as its tumor marker (First Aid 2025, p.664). COMLEX: a rapidly growing ovarian mass in a child with a high AFP suggests yolk sac tumor.",
               "crossRef": "📎 SDL 16 → Obj 4 — ovarian tumor markers document",
               "isHighYield": true,
               "whyNot": {
-                "A": "Beta-hCG produced by syncytiotrophoblastic cells is the marker of choriocarcinoma.",
-                "C": "Inhibin produced by sex cord-stromal cells is the marker of granulosa cell tumor.",
-                "D": "Testosterone produced by Leydig-type cells is elevated in Sertoli-Leydig cell tumor.",
-                "E": "Serotonin produced by neuroendocrine cells is secreted by ovarian carcinoid."
+                "A": "Carcinoembryonic antigen from gastrointestinal epithelium is not characteristically elevated in yolk sac tumor.",
+                "C": "Inhibin from adrenal cortical endocrine tissue is not characteristically elevated in yolk sac tumor.",
+                "D": "Testosterone from interstitial Leydig-type cells is not characteristically elevated in yolk sac tumor.",
+                "E": "Serotonin from intestinal neuroendocrine tissue is not characteristically elevated in yolk sac tumor."
               }
             },
             {
@@ -12914,22 +12914,22 @@ window.QUIZ_DATA = {
               "batch": 1,
               "stem": "Which serum tumor marker is characteristically high in nongestational ovarian choriocarcinoma?",
               "choices": {
-                "A": "Alpha-fetoprotein from yolk sac elements",
-                "B": "Inhibin from granulosa-type cells",
+                "A": "CA-125 from surface epithelial cells",
+                "B": "Serotonin from neuroendocrine tissue",
                 "C": "Beta-hCG from malignant trophoblastic cells",
-                "D": "CA-125 from surface epithelial cells",
-                "E": "Lactate dehydrogenase released by dysgerminoma cells"
+                "D": "Testosterone from Leydig-type cells",
+                "E": "Thyroid hormone from follicular epithelial cells"
               },
               "correct": "C",
-              "explanation": "Nongestational ovarian choriocarcinoma is composed of malignant cytotrophoblasts and syncytiotrophoblasts and produces high beta-hCG from malignant trophoblastic cells, which may induce ovarian theca lutein cysts. Alpha-fetoprotein from yolk sac elements is the marker of yolk sac tumor. Inhibin from granulosa-type cells is the marker of granulosa cell tumor. CA-125 from surface epithelial cells is the marker used for surface epithelial carcinomas. Lactate dehydrogenase released by dysgerminoma cells is the marker of dysgerminoma. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
+              "explanation": "Nongestational ovarian choriocarcinoma is composed of malignant cytotrophoblasts and syncytiotrophoblasts and produces high beta-hCG from malignant trophoblastic cells, which may induce ovarian theca lutein cysts. CA-125 from surface epithelial cells is not the characteristic marker of this tumor. Serotonin from neuroendocrine tissue is not the characteristic marker of this tumor. Testosterone from Leydig-type cells is not the characteristic marker of this tumor. Thyroid hormone from follicular epithelial cells is not the characteristic marker of this tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: nongestational ovarian choriocarcinoma secretes high beta-hCG, spreads early by blood to lungs and liver, and responds poorly to chemotherapy.",
               "crossRef": "📎 SDL 16 → Obj 4 — ovarian tumor markers document",
               "isHighYield": true,
               "whyNot": {
-                "A": "Alpha-fetoprotein from yolk sac elements is the marker of yolk sac tumor.",
-                "B": "Inhibin from granulosa-type cells is the marker of granulosa cell tumor.",
-                "D": "CA-125 from surface epithelial cells is the marker used for surface epithelial carcinomas.",
-                "E": "Lactate dehydrogenase released by dysgerminoma cells is the marker of dysgerminoma."
+                "A": "CA-125 from surface epithelial cells is not the characteristic marker of this tumor.",
+                "B": "Serotonin from neuroendocrine tissue is not the characteristic marker of this tumor.",
+                "D": "Testosterone from Leydig-type cells is not the characteristic marker of this tumor.",
+                "E": "Thyroid hormone from follicular epithelial cells is not the characteristic marker of this tumor."
               }
             },
             {
@@ -12941,18 +12941,18 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Endometrioma formed by cyclic bleeding into implants",
                 "B": "Functional follicle cyst arising from an unruptured follicle",
-                "C": "Mature cystic teratoma containing hair and sebaceous material",
+                "C": "Mature cystic teratoma developing within the ovary",
                 "D": "Hydrosalpinx from chronic tubal inflammation and obstruction",
                 "E": "Paratubal cyst arising beside the fallopian tube"
               },
               "correct": "A",
-              "explanation": "Infertility with cyclic bowel pain and a unilocular ovarian cyst with diffuse low-level internal echoes indicate an endometrioma formed by cyclic bleeding into implants, often called a chocolate cyst. Functional follicle cyst arising from an unruptured follicle is typically a simple thin-walled cyst without infertility or cyclic bowel pain. Mature cystic teratoma containing hair and sebaceous material usually shows echogenic sebaceous material, calcification, or a Rokitansky nodule rather than homogeneous low-level echoes. Hydrosalpinx from chronic tubal inflammation and obstruction appears as a tubular fluid-filled structure separate from the ovary. Paratubal cyst arising beside the fallopian tube is a simple cyst adjacent to, rather than within, the ovary. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
+              "explanation": "Infertility with cyclic bowel pain and a unilocular ovarian cyst with diffuse low-level internal echoes indicate an endometrioma formed by cyclic bleeding into implants, often called a chocolate cyst. Functional follicle cyst arising from an unruptured follicle is typically a simple thin-walled cyst without infertility or cyclic bowel pain. Mature cystic teratoma developing within the ovary often shows calcification or echogenic material on ultrasound rather than homogeneous low-level echoes. Hydrosalpinx from chronic tubal inflammation and obstruction appears as a tubular fluid-filled structure separate from the ovary. Paratubal cyst arising beside the fallopian tube is a simple cyst adjacent to, rather than within, the ovary. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: cyclic pelvic pain, dyspareunia, and an ovarian cyst with homogeneous low-level echoes suggest an endometrioma, a chocolate cyst in the adnexal mass differential.",
               "crossRef": "📎 SDL 8 → Obj 4 — pelvic inflammatory disease, including tubo-ovarian abscess",
               "isHighYield": true,
               "whyNot": {
                 "B": "Functional follicle cyst arising from an unruptured follicle is typically a simple thin-walled cyst without infertility or cyclic bowel pain.",
-                "C": "Mature cystic teratoma containing hair and sebaceous material usually shows echogenic sebaceous material, calcification, or a Rokitansky nodule rather than homogeneous low-level echoes.",
+                "C": "Mature cystic teratoma developing within the ovary often shows calcification or echogenic material on ultrasound rather than homogeneous low-level echoes.",
                 "D": "Hydrosalpinx from chronic tubal inflammation and obstruction appears as a tubular fluid-filled structure separate from the ovary.",
                 "E": "Paratubal cyst arising beside the fallopian tube is a simple cyst adjacent to, rather than within, the ovary."
               }
@@ -12971,14 +12971,14 @@ window.QUIZ_DATA = {
                 "E": "Serous cystadenocarcinoma of the ovary"
               },
               "correct": "D",
-              "explanation": "A corpus luteum cyst can fill with blood or rupture, producing sudden one-sided pelvic pain and free pelvic fluid, so sudden pain in the luteal phase with a cyst containing lace-like echoes and a negative pregnancy test indicates a hemorrhagic corpus luteum cyst. Ectopic pregnancy in the left fallopian tube is excluded by the negative urine pregnancy test. Tubo-ovarian abscess from pelvic infection usually presents with fever, discharge, and cervical motion tenderness. Ovarian endometrioma from ectopic implants presents with chronic cyclic pain rather than sudden pain during intercourse. Serous cystadenocarcinoma of the ovary presents with progressive distention and complex solid components rather than acute pain. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
+              "explanation": "A corpus luteum cyst can fill with blood or rupture, producing sudden one-sided pelvic pain and free pelvic fluid, so sudden pain in the luteal phase with a cyst containing lace-like echoes and a negative pregnancy test indicates a hemorrhagic corpus luteum cyst. Ectopic pregnancy in the left fallopian tube is unlikely because ultrasound shows that the cyst is within the ovary. Tubo-ovarian abscess from pelvic infection usually presents with fever, discharge, and cervical motion tenderness. Ovarian endometrioma from ectopic implants does not typically cause sudden pain during intercourse with a cyst containing lace-like echoes. Serous cystadenocarcinoma of the ovary presents with progressive distention and complex solid components rather than acute pain. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
               "boardPrep": "COMLEX: sudden unilateral pelvic pain with a luteal-phase ovarian cyst showing lace-like internal echoes and free pelvic fluid suggests a hemorrhagic or ruptured corpus luteum cyst.",
               "crossRef": "📎 SDL 8 → Obj 4 — pelvic inflammatory disease, including tubo-ovarian abscess",
               "isHighYield": true,
               "whyNot": {
-                "A": "Ectopic pregnancy in the left fallopian tube is excluded by the negative urine pregnancy test.",
+                "A": "Ectopic pregnancy in the left fallopian tube is unlikely because ultrasound shows that the cyst is within the ovary.",
                 "B": "Tubo-ovarian abscess from pelvic infection usually presents with fever, discharge, and cervical motion tenderness.",
-                "C": "Ovarian endometrioma from ectopic implants presents with chronic cyclic pain rather than sudden pain during intercourse.",
+                "C": "Ovarian endometrioma from ectopic implants does not typically cause sudden pain during intercourse with a cyst containing lace-like echoes.",
                 "E": "Serous cystadenocarcinoma of the ovary presents with progressive distention and complex solid components rather than acute pain."
               }
             },
@@ -12990,18 +12990,18 @@ window.QUIZ_DATA = {
               "stem": "A 34-year-old woman presents with sudden severe right-sided pelvic pain and vomiting that began abruptly during exercise 4 hours ago. She has had intermittent dull pelvic ache for several weeks but no fever or vaginal discharge. Pelvic examination shows a tender right adnexal mass, and urine pregnancy test is negative. Pelvic ultrasound shows a 7-cm complex right adnexal mass with absent Doppler flow to the right ovary and a small amount of free pelvic fluid. Which diagnosis best explains her acute presentation?",
               "choices": {
                 "A": "Ruptured ectopic pregnancy with hemoperitoneum",
-                "B": "Ovarian torsion caused by a benign pelvic mass",
+                "B": "Ovarian torsion with interrupted blood flow",
                 "C": "Tubo-ovarian abscess from ascending pelvic infection",
                 "D": "Advanced epithelial ovarian carcinoma with ascites",
                 "E": "Ureterolithiasis with referred right flank pain"
               },
               "correct": "B",
-              "explanation": "Ovarian torsion is most commonly associated with an ovarian mass or cyst, often 5 cm or larger, such as a functional cyst, mature cystic teratoma, or benign cystadenoma, so ovarian torsion caused by a benign pelvic mass explains sudden severe pain, vomiting, a 7-cm mass, and absent Doppler flow. Ruptured ectopic pregnancy with hemoperitoneum is excluded by the negative pregnancy test. Tubo-ovarian abscess from ascending pelvic infection usually presents with fever and vaginal discharge, which she lacks. Advanced epithelial ovarian carcinoma with ascites typically presents with progressive distention rather than abrupt pain with absent ovarian flow. Ureterolithiasis with referred right flank pain would not produce a 7-cm adnexal mass with absent ovarian Doppler flow. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
+              "explanation": "Ovarian torsion is most commonly associated with an ovarian mass or cyst, often 5 cm or larger, such as a functional cyst, mature cystic teratoma, or benign cystadenoma, so ovarian torsion with interrupted blood flow explains sudden severe pain, vomiting, a 7-cm mass, and absent Doppler flow. Ruptured ectopic pregnancy with hemoperitoneum is unlikely because the mass is associated with the ovary. Tubo-ovarian abscess from ascending pelvic infection usually presents with fever and vaginal discharge, which she lacks. Advanced epithelial ovarian carcinoma with ascites typically presents with progressive distention rather than abrupt pain with absent ovarian flow. Ureterolithiasis with referred right flank pain would not produce a 7-cm adnexal mass with absent ovarian Doppler flow. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 1).",
               "boardPrep": "Step 1: mature cystic teratoma may be painful because of ovarian enlargement or torsion (First Aid 2025, p.664). COMLEX: sudden severe pelvic pain with an ovarian mass or cyst, often 5 cm or more, and reduced ovarian Doppler flow suggests torsion.",
               "crossRef": "📎 SDL 8 → Obj 4 — pelvic inflammatory disease, including tubo-ovarian abscess",
               "isHighYield": true,
               "whyNot": {
-                "A": "Ruptured ectopic pregnancy with hemoperitoneum is excluded by the negative pregnancy test.",
+                "A": "Ruptured ectopic pregnancy with hemoperitoneum is unlikely because the mass is associated with the ovary.",
                 "C": "Tubo-ovarian abscess from ascending pelvic infection usually presents with fever and vaginal discharge, which she lacks.",
                 "D": "Advanced epithelial ovarian carcinoma with ascites typically presents with progressive distention rather than abrupt pain with absent ovarian flow.",
                 "E": "Ureterolithiasis with referred right flank pain would not produce a 7-cm adnexal mass with absent ovarian Doppler flow."
@@ -13014,21 +13014,21 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 45-year-old woman requests counseling about her ovarian cancer risk after her mother was diagnosed with high-grade serous ovarian carcinoma at age 58. She has had no pregnancies, has regular cycles, and has no history of endometriosis. She has not used hormonal contraception. Genetic testing is negative for BRCA1 and BRCA2 mutations. Which factor in her history increases her risk of ovarian cancer?",
               "choices": {
-                "A": "Negative BRCA1 and BRCA2 testing",
-                "B": "Regular monthly menstrual cycles",
+                "A": "Negative BRCA1 and BRCA2 genetic testing",
+                "B": "Regular monthly menstrual cycles since adolescence",
                 "C": "No history of endometriosis",
                 "D": "Prior tubal ligation",
-                "E": "Nulliparity with low parity"
+                "E": "Nulliparous reproductive history"
               },
               "correct": "E",
-              "explanation": "Women who have had few or no pregnancies develop ovarian carcinoma more often, so nulliparity with low parity increases her risk. Negative BRCA1 and BRCA2 testing removes a major hereditary risk rather than increasing risk. Regular monthly menstrual cycles are not listed as a risk factor for ovarian cancer. No history of endometriosis means she lacks a factor that raises risk about threefold. Prior tubal ligation reduces rather than increases the risk of ovarian cancer. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
+              "explanation": "Women who have had few or no pregnancies develop ovarian carcinoma more often, so a nulliparous reproductive history increases her risk. Negative BRCA1 and BRCA2 genetic testing removes a major hereditary risk rather than increasing risk. Regular monthly menstrual cycles since adolescence are not listed as a risk factor for ovarian cancer. No history of endometriosis means she lacks a factor associated with increased risk. Prior tubal ligation reduces rather than increases the risk of ovarian cancer. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
               "boardPrep": "Step 1: nulliparity is listed among factors that raise ovarian cancer risk (First Aid 2025, p.664). COMLEX: women who have had no pregnancies have a higher frequency of ovarian carcinoma.",
-              "crossRef": "📎 SDL 12 → Obj 6 — evaluation of androgen-secreting ovarian tumors",
+              "crossRef": "📎 SDL 15 → Obj 3",
               "isHighYield": true,
               "whyNot": {
-                "A": "Negative BRCA1 and BRCA2 testing removes a major hereditary risk rather than increasing risk.",
-                "B": "Regular monthly menstrual cycles are not listed as a risk factor for ovarian cancer.",
-                "C": "No history of endometriosis means she lacks a factor that raises risk about threefold.",
+                "A": "Negative BRCA1 and BRCA2 genetic testing removes a major hereditary risk rather than increasing risk.",
+                "B": "Regular monthly menstrual cycles since adolescence are not listed as a risk factor for ovarian cancer.",
+                "C": "No history of endometriosis means she lacks a factor associated with increased risk.",
                 "D": "Prior tubal ligation reduces rather than increases the risk of ovarian cancer."
               }
             },
@@ -13039,21 +13039,21 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 39-year-old woman is referred for genetic counseling after her mother and maternal aunt were both diagnosed with ovarian cancer before age 60. She has had two term pregnancies, has no history of endometriosis, and has regular cycles. Panel testing identifies a pathogenic germline BRCA1 mutation, and she asks which histologic type of ovarian carcinoma this mutation specifically predisposes her to develop. Pelvic ultrasound shows normal ovaries, and serum CA-125 is 16 U/mL (normal, <35 U/mL). Which ovarian carcinoma subtype is specifically associated with BRCA1 mutations?",
               "choices": {
-                "A": "Clear cell carcinoma linked to endometriosis",
+                "A": "Clear cell carcinoma with glycogen-rich cytoplasm",
                 "B": "Mucinous carcinoma with gelatinous cysts",
                 "C": "Serous carcinoma arising in the ovary or tube",
                 "D": "Endometrioid carcinoma resembling uterine glands",
                 "E": "Transitional cell Brenner tumor, usually benign"
               },
               "correct": "C",
-              "explanation": "About 5% of patients under 70 with ovarian cancer carry BRCA1 mutations, which specifically increase the chance of serous carcinoma of the ovary or fallopian tube. Clear cell carcinoma linked to endometriosis is associated with endometriosis rather than specifically with BRCA1. Mucinous carcinoma with gelatinous cysts is not the subtype specifically linked to BRCA1 mutations. Endometrioid carcinoma resembling uterine glands is also associated with endometriosis rather than specifically with BRCA1. Transitional cell Brenner tumor, usually benign, is not specifically linked to BRCA1 mutations. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
+              "explanation": "About 5% of patients under 70 with ovarian cancer carry BRCA1 mutations, which specifically increase the chance of serous carcinoma of the ovary or fallopian tube. Clear cell carcinoma with glycogen-rich cytoplasm is not the subtype specifically linked to BRCA1 mutations. Mucinous carcinoma with gelatinous cysts is not the subtype specifically linked to BRCA1 mutations. Endometrioid carcinoma resembling uterine glands is not the subtype specifically linked to BRCA1 mutations. Transitional cell Brenner tumor, usually benign, is not specifically linked to BRCA1 mutations. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
               "boardPrep": "COMLEX: BRCA1 carriers are specifically predisposed to serous carcinoma arising in the ovary or fallopian tube.",
-              "crossRef": "📎 SDL 12 → Obj 6 — evaluation of androgen-secreting ovarian tumors",
+              "crossRef": "📎 SDL 16 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Clear cell carcinoma linked to endometriosis is associated with endometriosis rather than specifically with BRCA1.",
+                "A": "Clear cell carcinoma with glycogen-rich cytoplasm is not the subtype specifically linked to BRCA1 mutations.",
                 "B": "Mucinous carcinoma with gelatinous cysts is not the subtype specifically linked to BRCA1 mutations.",
-                "D": "Endometrioid carcinoma resembling uterine glands is also associated with endometriosis rather than specifically with BRCA1.",
+                "D": "Endometrioid carcinoma resembling uterine glands is not the subtype specifically linked to BRCA1 mutations.",
                 "E": "Transitional cell Brenner tumor, usually benign, is not specifically linked to BRCA1 mutations."
               }
             },
@@ -13071,9 +13071,9 @@ window.QUIZ_DATA = {
                 "E": "Most high-grade serous carcinomas arise from peritoneal mesothelium"
               },
               "correct": "D",
-              "explanation": "Risk-reducing surgery for BRCA1/2 carriers includes removal of the fallopian tubes because most high-grade serous carcinomas arise from tubal epithelium, often from serous tubal intraepithelial carcinoma in the fimbriae. Most high-grade serous carcinomas arise from cervical epithelium is incorrect because the cervix is not the source of these tumors. Most high-grade serous carcinomas arise from endometrial stroma is wrong because the origin is epithelial rather than stromal. Most high-grade serous carcinomas arise from ovarian germ cells is incorrect because germ cells give rise to germ cell tumors. Most high-grade serous carcinomas arise from peritoneal mesothelium is not the origin described for these carcinomas. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
-              "boardPrep": "COMLEX: because most high-grade serous carcinomas begin in fallopian tube epithelium, risk-reducing surgery for BRCA carriers removes the tubes rather than the ovaries alone.",
-              "crossRef": "📎 SDL 12 → Obj 6 — evaluation of androgen-secreting ovarian tumors",
+              "explanation": "Most high-grade serous carcinomas arise from tubal epithelium, often from serous tubal intraepithelial carcinoma in the fimbriae. Most high-grade serous carcinomas arise from cervical epithelium is incorrect because the cervix is not the source of these tumors. Most high-grade serous carcinomas arise from endometrial stroma is wrong because the origin is epithelial rather than stromal. Most high-grade serous carcinomas arise from ovarian germ cells is incorrect because germ cells give rise to germ cell tumors. Most high-grade serous carcinomas arise from peritoneal mesothelium is not the origin described for these carcinomas. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: because most high-grade serous carcinomas begin in fallopian tube epithelium, risk-reducing surgery removes the tubes rather than the ovaries alone.",
+              "crossRef": "📎 SDL 15 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "A": "Most high-grade serous carcinomas arise from cervical epithelium is incorrect because the cervix is not the source of these tumors.",
@@ -13122,7 +13122,7 @@ window.QUIZ_DATA = {
               },
               "correct": "B",
               "explanation": "A solid and cystic ovarian mass with a yellow cut surface from intracellular lipids, whose cuboidal cells form follicle-like spaces, indicates a granulosa cell tumor of the ovary, a sex cord-stromal tumor. Ovarian fibroma with Meigs syndrome is a spindle-cell stromal tumor and has a firm white cut surface rather than follicle-like spaces. Sertoli-Leydig cell tumor of the ovary is an androgen-secreting tumor with Sertoli tubules and Leydig cells and typically secretes androgens rather than forming follicle-like spaces. Brenner tumor of the ovary shows transitional epithelial nests embedded in fibrous stroma. Mucinous cystadenoma of the ovary is a benign cystic tumor lined by mucinous columnar epithelium. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
-              "boardPrep": "Step 1: granulosa cell tumor shows Call-Exner bodies (First Aid 2025, p.665). COMLEX: a solid and cystic ovarian mass with a yellow, lipid-rich cut surface and follicle-like spaces suggests granulosa cell tumor.",
+              "boardPrep": "Step 1: granulosa cell tumor can present with postmenopausal bleeding (First Aid 2025, p.665). COMLEX: a solid and cystic ovarian mass with a yellow, lipid-rich cut surface and follicle-like spaces suggests granulosa cell tumor.",
               "crossRef": "📎 SDL 16 → Obj 2 — signet-ring cells and fried-egg cells on pathology images",
               "isHighYield": true,
               "whyNot": {
@@ -13146,14 +13146,14 @@ window.QUIZ_DATA = {
                 "E": "Brenner tumor of the ovary"
               },
               "correct": "A",
-              "explanation": "A bulky, predominantly solid ovarian mass with hemorrhage and necrosis in a young woman, containing immature embryonal tissue and primitive neuroepithelium, is an immature teratoma of the ovary, which has a mean age of 18 years. Mature cystic teratoma of the ovary is a unilocular cyst containing mature tissues such as hair, sebum, and teeth. Dysgerminoma of the ovary shows uniform large clear cells with central nuclei and often elevates LDH. Yolk sac tumor of the ovary shows Schiller-Duval bodies and elevates alpha-fetoprotein, which is normal here. Brenner tumor of the ovary contains nests of transitional epithelium and is usually benign and incidental. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
+              "explanation": "A bulky, predominantly solid ovarian mass with hemorrhage and necrosis in a young woman, containing immature embryonal tissue and primitive neuroepithelium, is an immature teratoma of the ovary, which has a mean age of 18 years. Mature cystic teratoma of the ovary consists of mature tissues and does not contain primitive neuroepithelium. Dysgerminoma of the ovary does not contain primitive neuroepithelium. Yolk sac tumor of the ovary does not contain primitive neuroepithelium. Brenner tumor of the ovary contains nests of transitional epithelium and is usually benign and incidental. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 3).",
               "boardPrep": "Step 1: immature teratoma is malignant and contains fetal tissue, often neuroectoderm, commonly before age 20 (First Aid 2025, p.664). COMLEX: a solid ovarian mass with primitive neuroepithelium in a teenager is an immature teratoma.",
-              "crossRef": "📎 SDL 16 → Obj 2 — signet-ring cells and fried-egg cells on pathology images",
+              "crossRef": "📎 SDL 16 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "B": "Mature cystic teratoma of the ovary is a unilocular cyst containing mature tissues such as hair, sebum, and teeth.",
-                "C": "Dysgerminoma of the ovary shows uniform large clear cells with central nuclei and often elevates LDH.",
-                "D": "Yolk sac tumor of the ovary shows Schiller-Duval bodies and elevates alpha-fetoprotein, which is normal here.",
+                "B": "Mature cystic teratoma of the ovary consists of mature tissues and does not contain primitive neuroepithelium.",
+                "C": "Dysgerminoma of the ovary does not contain primitive neuroepithelium.",
+                "D": "Yolk sac tumor of the ovary does not contain primitive neuroepithelium.",
                 "E": "Brenner tumor of the ovary contains nests of transitional epithelium and is usually benign and incidental."
               }
             },
@@ -13162,24 +13162,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Contrast primary ovarian specialized teratomas with extra-ovarian metastatic GI neoplasms by origin, histology, and clinical presentation: a) Struma ovarii: Primary ovarian germ cell origin, contains thyroid follicles, can cause hyperthyroidism; b) Ovarian carcinoid: Primary ovarian germ cell origin, can secrete serotonin and cause carcinoid syndrome; c) Krukenberg tumor: Metastatic appendix or other GI origin; d) Pseudomyxoma peritonei: Metastatic GI origin, causes mucinous ascites.",
               "batch": 2,
-              "stem": "A 48-year-old woman presents with palpitations, heat intolerance, unintentional weight loss, and a gradually enlarging lower abdominal mass. She has no history of thyroid disease, and her neck is not enlarged. Serum TSH is 0.01 mIU/L (normal, 0.4–4.0 mIU/L), and free T4 is 3.1 ng/dL (normal, 0.8–1.8 ng/dL). Pelvic ultrasound shows a 6-cm solid-cystic left ovarian mass, and the resected mass is composed of mature thyroid follicles. Which diagnosis best explains her presentation?",
+              "stem": "A 48-year-old woman presents with palpitations, heat intolerance, unintentional weight loss, and a gradually enlarging lower abdominal mass. She has no history of thyroid disease, and her neck is not enlarged. Serum TSH is 0.01 mIU/L (normal, 0.4–4.0 mIU/L), and free T4 is 3.1 ng/dL (normal, 0.8–1.8 ng/dL). Pelvic ultrasound shows a 6-cm solid-cystic left ovarian mass, and the resected mass is composed of mature thyroid follicles. From which cell lineage did her ovarian tumor arise?",
               "choices": {
-                "A": "Ovarian carcinoid, a monodermal teratoma",
-                "B": "Metastatic gastric signet-ring carcinoma",
-                "C": "Pseudomyxoma peritonei of appendiceal origin",
-                "D": "Graves disease with an incidental ovarian cyst",
-                "E": "Struma ovarii, a monodermal ovarian teratoma"
+                "A": "Surface müllerian epithelium of the ovary",
+                "B": "Embryonic sex cord stroma of the ovary",
+                "C": "Metastatic epithelial cells from the stomach",
+                "D": "Migrating follicular cells from the thyroid",
+                "E": "Primordial germ cells of the ovary"
               },
               "correct": "E",
-              "explanation": "An ovarian mass composed of mature thyroid follicles that produces hyperthyroidism is struma ovarii, a monodermal ovarian teratoma of primary germ cell origin. Ovarian carcinoid, a monodermal teratoma arises from intestinal tissue and secretes serotonin rather than thyroid hormone. Metastatic gastric signet-ring carcinoma describes Krukenberg tumor, which does not contain thyroid follicles. Pseudomyxoma peritonei of appendiceal origin produces mucinous ascites rather than hyperthyroidism. Graves disease with an incidental ovarian cyst is unlikely because the ovarian mass itself contains thyroid tissue and the neck is not enlarged. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 4).",
-              "boardPrep": "Step 1: struma ovarii is thyroid tissue within a monodermal teratoma and can present with thyrotoxicosis (First Aid 2025, p.664). COMLEX: thyrotoxicosis with an ovarian mass containing thyroid follicles indicates struma ovarii.",
-              "crossRef": "📎 SDL 16 → Obj 1 — Meigs syndrome triad and its associated neoplasm",
+              "explanation": "Her findings indicate a monodermal teratoma arising from primordial germ cells of the ovary. Surface müllerian epithelium of the ovary is false because this monodermal teratoma is not an epithelial tumor. Embryonic sex cord stroma of the ovary is false because this monodermal teratoma does not arise from sex cord stroma. Metastatic epithelial cells from the stomach are false because this tumor is a primary ovarian neoplasm. Migrating follicular cells from the thyroid are false because this tumor is a monodermal teratoma of ovarian origin. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: struma ovarii can present with thyrotoxicosis (First Aid 2025, p.664). COMLEX: struma ovarii is a primary ovarian germ cell tumor.",
+              "crossRef": "📎 SDL 16 → Obj 2",
               "isHighYield": true,
               "whyNot": {
-                "A": "Ovarian carcinoid, a monodermal teratoma arises from intestinal tissue and secretes serotonin rather than thyroid hormone.",
-                "B": "Metastatic gastric signet-ring carcinoma describes Krukenberg tumor, which does not contain thyroid follicles.",
-                "C": "Pseudomyxoma peritonei of appendiceal origin produces mucinous ascites rather than hyperthyroidism.",
-                "D": "Graves disease with an incidental ovarian cyst is unlikely because the ovarian mass itself contains thyroid tissue and the neck is not enlarged."
+                "A": "Surface müllerian epithelium of the ovary is false because this monodermal teratoma is not an epithelial tumor.",
+                "B": "Embryonic sex cord stroma of the ovary is false because this monodermal teratoma does not arise from sex cord stroma.",
+                "C": "Metastatic epithelial cells from the stomach are false because this tumor is a primary ovarian neoplasm.",
+                "D": "Migrating follicular cells from the thyroid are false because this tumor is a monodermal teratoma of ovarian origin."
               }
             },
             {
@@ -13198,7 +13198,7 @@ window.QUIZ_DATA = {
               "correct": "D",
               "explanation": "Primary ovarian carcinoid is a monodermal teratoma that is unilateral, whereas metastatic intestinal carcinoid is nearly uniformly bilateral, so primary ovarian carcinoid is unilateral, whereas metastatic intestinal carcinoid is bilateral. Primary ovarian carcinoid is bilateral, whereas metastatic intestinal carcinoid is unilateral reverses the laterality pattern. Primary ovarian carcinoid and metastatic intestinal carcinoid are both unilateral is wrong because metastatic intestinal carcinoid is nearly uniformly bilateral. Primary ovarian carcinoid arises in the left ovary, whereas metastatic carcinoid arises in the right invents a side preference that does not exist. Primary ovarian carcinoid spreads to the opposite ovary before it can cause flushing is false because the primary tumor remains unilateral. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: primary ovarian carcinoid is a unilateral monodermal teratoma, while metastatic intestinal carcinoid involving the ovaries is nearly uniformly bilateral.",
-              "crossRef": "📎 SDL 16 → Obj 1 — Meigs syndrome triad and its associated neoplasm",
+              "crossRef": "📎 SDL 15 → Obj 5",
               "isHighYield": true,
               "whyNot": {
                 "A": "Primary ovarian carcinoid is bilateral, whereas metastatic intestinal carcinoid is unilateral reverses the laterality pattern.",
@@ -13212,24 +13212,24 @@ window.QUIZ_DATA = {
               "objective": 4,
               "objectiveLabel": "Objective 4 — Contrast primary ovarian specialized teratomas with extra-ovarian metastatic GI neoplasms by origin, histology, and clinical presentation: a) Struma ovarii: Primary ovarian germ cell origin, contains thyroid follicles, can cause hyperthyroidism; b) Ovarian carcinoid: Primary ovarian germ cell origin, can secrete serotonin and cause carcinoid syndrome; c) Krukenberg tumor: Metastatic appendix or other GI origin; d) Pseudomyxoma peritonei: Metastatic GI origin, causes mucinous ascites.",
               "batch": 2,
-              "stem": "A 51-year-old woman presents with progressive abdominal distention and early satiety over 3 months, along with vague epigastric discomfort. She has lost 6 kg unintentionally. CT shows bilateral solid ovarian masses and marked gastric wall thickening, and upper endoscopy reveals an ulcerated gastric lesion. Biopsy of the ovarian masses shows mucin-producing adenocarcinoma cells with a signet-ring appearance. Which feature most helps distinguish her ovarian tumors from primary ovarian mucinous carcinoma?",
+              "stem": "A 51-year-old woman presents with progressive abdominal distention and early satiety over 3 months, along with vague epigastric discomfort. She has lost 6 kg unintentionally. CT shows solid ovarian tumor tissue and marked gastric wall thickening, and upper endoscopy reveals an ulcerated gastric lesion. Biopsy of the ovarian tumor tissue shows mucin-producing adenocarcinoma cells with a signet-ring appearance. Which feature most helps distinguish her type of ovarian tumor from primary ovarian mucinous carcinoma?",
               "choices": {
                 "A": "Unilateral ovarian involvement by primary mucinous cells",
                 "B": "Involvement of both ovaries by metastatic mucinous cells",
-                "C": "Thyroid follicles within a unilateral ovarian mass",
-                "D": "Neuroendocrine nests secreting serotonin unilaterally",
-                "E": "Mature squamous epithelium with hair and sebaceous glands"
+                "C": "Multiloculated cystic masses filled with gelatinous mucin",
+                "D": "Tall columnar epithelial cells containing apical mucin",
+                "E": "Confluent epithelial glands invading the ovarian stroma"
               },
               "correct": "B",
-              "explanation": "Krukenberg tumors are bilateral ovarian metastases of mucin-producing signet-ring cells, most commonly from diffuse-type gastric carcinoma, and involvement of both ovaries by metastatic mucinous cells helps distinguish them from primary ovarian mucinous carcinoma, which is usually unilateral. Unilateral ovarian involvement by primary mucinous cells describes primary ovarian mucinous carcinoma rather than the metastatic tumor. Thyroid follicles within a unilateral ovarian mass describe struma ovarii. Neuroendocrine nests secreting serotonin unilaterally describe ovarian carcinoid. Mature squamous epithelium with hair and sebaceous glands describes mature cystic teratoma. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 4).",
+              "explanation": "Krukenberg tumors are bilateral ovarian metastases of mucin-producing signet-ring cells, most commonly from diffuse-type gastric carcinoma, and involvement of both ovaries by metastatic mucinous cells helps distinguish them from primary ovarian mucinous carcinoma, which is usually unilateral. Unilateral ovarian involvement by primary mucinous cells describes primary ovarian mucinous carcinoma rather than the metastatic tumor. Multiloculated cystic masses filled with gelatinous mucin are a feature commonly seen in primary ovarian mucinous carcinoma. Tall columnar epithelial cells containing apical mucin are a histologic feature of primary ovarian mucinous carcinoma. Confluent epithelial glands invading the ovarian stroma is a finding that can occur in primary ovarian mucinous carcinoma. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 4).",
               "boardPrep": "COMLEX: bilateral ovarian signet-ring cell metastases, often from diffuse gastric cancer, point to Krukenberg tumor rather than unilateral primary mucinous carcinoma.",
-              "crossRef": "📎 SDL 16 → Obj 1 — Meigs syndrome triad and its associated neoplasm",
+              "crossRef": "📎 SDL 16 → Obj 2",
               "isHighYield": true,
               "whyNot": {
                 "A": "Unilateral ovarian involvement by primary mucinous cells describes primary ovarian mucinous carcinoma rather than the metastatic tumor.",
-                "C": "Thyroid follicles within a unilateral ovarian mass describe struma ovarii.",
-                "D": "Neuroendocrine nests secreting serotonin unilaterally describe ovarian carcinoid.",
-                "E": "Mature squamous epithelium with hair and sebaceous glands describes mature cystic teratoma."
+                "C": "Multiloculated cystic masses filled with gelatinous mucin are a feature commonly seen in primary ovarian mucinous carcinoma.",
+                "D": "Tall columnar epithelial cells containing apical mucin are a histologic feature of primary ovarian mucinous carcinoma.",
+                "E": "Confluent epithelial glands invading the ovarian stroma is a finding that can occur in primary ovarian mucinous carcinoma."
               }
             },
             {
@@ -13239,22 +13239,22 @@ window.QUIZ_DATA = {
               "batch": 2,
               "stem": "A 16-year-old girl presents with 2 months of progressive lower abdominal swelling and a palpable pelvic mass. She has regular menses and no abnormal bleeding. Pelvic ultrasound shows a 10-cm solid right ovarian mass. Serum alpha-fetoprotein is 3 ng/mL (normal, <10 ng/mL), and serum beta-hCG is <2 mIU/mL (normal, <5 mIU/mL). Microscopy shows sheets of uniform large cells with clear cytoplasm and central nuclei, and the tumor is resected with plans for adjuvant therapy. Which serum marker is most useful for monitoring this tumor?",
               "choices": {
-                "A": "Plasma inhibin from granulosa cells",
-                "B": "Serum CA-125 from epithelial tumors",
-                "C": "Urinary 5-HIAA from carcinoid tumors",
-                "D": "Serum testosterone from Leydig cells",
+                "A": "Elevated serum inhibin concentration",
+                "B": "Elevated serum CA-125 concentration",
+                "C": "Elevated urinary 5-HIAA concentration",
+                "D": "Elevated serum testosterone concentration",
                 "E": "Serum lactate dehydrogenase"
               },
               "correct": "E",
-              "explanation": "Sheets of uniform large cells with clear cytoplasm and central nuclei in an adolescent are characteristic of dysgerminoma, whose serum marker for monitoring is serum lactate dehydrogenase, with beta-hCG elevated in the minority containing syncytiotrophoblastic giant cells. Plasma inhibin from granulosa cells is the marker of granulosa cell tumor. Serum CA-125 from epithelial tumors is used for surface epithelial carcinomas. Urinary 5-HIAA from carcinoid tumors reflects secretion by ovarian carcinoid. Serum testosterone from Leydig cells is elevated in Sertoli-Leydig cell tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
+              "explanation": "Sheets of uniform large cells with clear cytoplasm and central nuclei in an adolescent are characteristic of dysgerminoma, whose serum marker for monitoring is serum lactate dehydrogenase, with beta-hCG elevated in the minority containing syncytiotrophoblastic giant cells. Elevated serum inhibin concentration is not the marker used to monitor dysgerminoma. Elevated serum CA-125 concentration is not the marker used to monitor dysgerminoma. Elevated urinary 5-HIAA concentration is not the marker used to monitor dysgerminoma. Elevated serum testosterone concentration is not the marker used to monitor dysgerminoma. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
               "boardPrep": "Step 1: dysgerminoma shows sheets of uniform fried-egg cells, and its tumor markers are hCG and LDH (First Aid 2025, p.664). COMLEX: with normal AFP and beta-hCG, LDH is the marker to follow in dysgerminoma.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
+              "crossRef": "📎 SDL 16 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Plasma inhibin from granulosa cells is the marker of granulosa cell tumor.",
-                "B": "Serum CA-125 from epithelial tumors is used for surface epithelial carcinomas.",
-                "C": "Urinary 5-HIAA from carcinoid tumors reflects secretion by ovarian carcinoid.",
-                "D": "Serum testosterone from Leydig cells is elevated in Sertoli-Leydig cell tumor."
+                "A": "Elevated serum inhibin concentration is not the marker used to monitor dysgerminoma.",
+                "B": "Elevated serum CA-125 concentration is not the marker used to monitor dysgerminoma.",
+                "C": "Elevated urinary 5-HIAA concentration is not the marker used to monitor dysgerminoma.",
+                "D": "Elevated serum testosterone concentration is not the marker used to monitor dysgerminoma."
               }
             },
             {
@@ -13271,15 +13271,15 @@ window.QUIZ_DATA = {
                 "E": "Suppressed plasma inhibin level"
               },
               "correct": "A",
-              "explanation": "Sertoli-Leydig cell tumor secretes androgens, causing defeminization and virilization, and is marked by markedly elevated serum testosterone with suppressed serum FSH and LH levels. Elevated serum FSH and LH levels is the opposite of the expected gonadotropin suppression. Suppressed serum alpha-fetoprotein level is not the expected finding, since alpha-fetoprotein is elevated in yolk sac tumor. Elevated serum beta-hCG level is seen in choriocarcinoma. Suppressed plasma inhibin level is not expected, since inhibin is elevated in granulosa cell tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
+              "explanation": "Sertoli-Leydig cell tumor secretes androgens, causing defeminization and virilization, and is marked by markedly elevated serum testosterone with suppressed serum FSH and LH levels. Elevated serum FSH and LH levels is the opposite of the expected gonadotropin suppression. Suppressed serum alpha-fetoprotein level is not an expected finding in Sertoli-Leydig cell tumor. Elevated serum beta-hCG level is not an expected finding in Sertoli-Leydig cell tumor. Suppressed plasma inhibin level is not an expected finding in Sertoli-Leydig cell tumor. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
               "boardPrep": "Step 1: Sertoli-Leydig cell tumor may produce androgens and virilization (First Aid 2025, p.665). COMLEX: rapid virilization with high testosterone and low gonadotropins suggests a Sertoli-Leydig cell tumor.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
+              "crossRef": "📎 SDL 16 → Obj 3",
               "isHighYield": true,
               "whyNot": {
                 "B": "Elevated serum FSH and LH levels is the opposite of the expected gonadotropin suppression.",
-                "C": "Suppressed serum alpha-fetoprotein level is not the expected finding, since alpha-fetoprotein is elevated in yolk sac tumor.",
-                "D": "Elevated serum beta-hCG level is seen in choriocarcinoma.",
-                "E": "Suppressed plasma inhibin level is not expected, since inhibin is elevated in granulosa cell tumor."
+                "C": "Suppressed serum alpha-fetoprotein level is not an expected finding in Sertoli-Leydig cell tumor.",
+                "D": "Elevated serum beta-hCG level is not an expected finding in Sertoli-Leydig cell tumor.",
+                "E": "Suppressed plasma inhibin level is not an expected finding in Sertoli-Leydig cell tumor."
               }
             },
             {
@@ -13296,13 +13296,13 @@ window.QUIZ_DATA = {
                 "E": "Surface epithelial serous carcinoma"
               },
               "correct": "C",
-              "explanation": "Mixed germ cell tumors combine two or more malignant germ cell lineages, such as dysgerminoma, yolk sac tumor, and choriocarcinoma, so a mixed germ cell tumor with multiple components can elevate AFP, beta-hCG, and LDH together. Pure dysgerminoma without other germ cell elements elevates LDH and sometimes beta-hCG but not AFP. Pure yolk sac tumor without other germ cell elements elevates AFP but not beta-hCG. Mature cystic teratoma without malignant elements has no specific serum marker. Surface epithelial serous carcinoma is monitored with CA-125 rather than these germ cell markers. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
+              "explanation": "A mixed germ cell tumor with multiple components combines different malignant germ cell lineages and can elevate several markers together. Pure dysgerminoma without other germ cell elements is inconsistent with elevation of all three markers. Pure yolk sac tumor without other germ cell elements is inconsistent with elevation of all three markers. Mature cystic teratoma without malignant elements has no specific serum marker. Surface epithelial serous carcinoma is monitored with CA-125 rather than these germ cell markers. Sources: OB/GYN Exam 2 SDL 15 lecture notes (Obj 5).",
               "boardPrep": "COMLEX: simultaneous elevation of AFP, beta-hCG, and LDH in an adolescent with an ovarian mass suggests a mixed germ cell tumor.",
-              "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and endometrial hyperplasia",
+              "crossRef": "📎 SDL 16 → Obj 4",
               "isHighYield": true,
               "whyNot": {
-                "A": "Pure dysgerminoma without other germ cell elements elevates LDH and sometimes beta-hCG but not AFP.",
-                "B": "Pure yolk sac tumor without other germ cell elements elevates AFP but not beta-hCG.",
+                "A": "Pure dysgerminoma without other germ cell elements is inconsistent with elevation of all three markers.",
+                "B": "Pure yolk sac tumor without other germ cell elements is inconsistent with elevation of all three markers.",
                 "D": "Mature cystic teratoma without malignant elements has no specific serum marker.",
                 "E": "Surface epithelial serous carcinoma is monitored with CA-125 rather than these germ cell markers."
               }
