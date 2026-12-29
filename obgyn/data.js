@@ -11254,19 +11254,19 @@ window.QUIZ_DATA = {
               "choices": {
                 "A": "Tamoxifen acting as a uterine estrogen agonist",
                 "B": "Clomiphene acting as a hypothalamic estrogen antagonist",
-                "C": "Mifepristone acting as a competitive progesterone antagonist",
+                "C": "Danazol acting as an attenuated androgenic pituitary inhibitor",
                 "D": "Bazedoxifene acting as a uterine estrogen antagonist",
                 "E": "Letrozole acting as a nonsteroidal aromatase inhibitor"
               },
               "correct": "D",
-              "explanation": "For postmenopausal women with an intact uterus who prefer to avoid or do not tolerate progestins, conjugated equine estrogens can be combined with bazedoxifene acting as a uterine estrogen antagonist to prevent endometrial proliferation. Tamoxifen acting as a uterine estrogen agonist stimulates the endometrium and increases rather than prevents endometrial hyperplasia and cancer. Clomiphene acting as a hypothalamic estrogen antagonist is used for ovulation induction rather than menopausal uterine protection. Mifepristone acting as a competitive progesterone antagonist blocks progesterone signaling and is not used for endometrial protection during HRT. Letrozole acting as a nonsteroidal aromatase inhibitor suppresses estrogen synthesis and is used for breast cancer or ovulation induction. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
+              "explanation": "For postmenopausal women with an intact uterus who prefer to avoid or do not tolerate progestins, conjugated equine estrogens can be combined with bazedoxifene acting as a uterine estrogen antagonist to prevent endometrial proliferation. Tamoxifen acting as a uterine estrogen agonist stimulates the endometrium and increases rather than prevents endometrial hyperplasia and cancer. Clomiphene acting as a hypothalamic estrogen antagonist is used for ovulation induction rather than menopausal uterine protection. Danazol acting as an attenuated androgenic pituitary inhibitor is used for endometriosis rather than endometrial protection during menopausal hormone therapy. Letrozole acting as a nonsteroidal aromatase inhibitor suppresses estrogen synthesis and is used for breast cancer or ovulation induction. Sources: OB/GYN Exam 2 SDL 13 lecture notes (Obj 7).",
               "boardPrep": "COMLEX: conjugated equine estrogens paired with the SERM bazedoxifene offers a progestin-free option that antagonizes estrogen in the uterus.",
               "crossRef": "📎 SDL 5 → Obj 2 — unopposed estrogen and progression to endometrial hyperplasia",
               "isHighYield": true,
               "whyNot": {
                 "A": "Tamoxifen acting as a uterine estrogen agonist stimulates the endometrium and increases rather than prevents endometrial hyperplasia and cancer.",
                 "B": "Clomiphene acting as a hypothalamic estrogen antagonist is used for ovulation induction rather than menopausal uterine protection.",
-                "C": "Mifepristone acting as a competitive progesterone antagonist blocks progesterone signaling and is not used for endometrial protection during HRT.",
+                "C": "Danazol acting as an attenuated androgenic pituitary inhibitor is used for endometriosis rather than endometrial protection during menopausal hormone therapy.",
                 "E": "Letrozole acting as a nonsteroidal aromatase inhibitor suppresses estrogen synthesis and is used for breast cancer or ovulation induction."
               }
             },
@@ -11931,7 +11931,7 @@ window.QUIZ_DATA = {
               "objective": 2,
               "objectiveLabel": "Objective 2 — Explain the medication class, mechanism of action, clinical indications, adverse effects, contraindications, and pregnancy safety for estrogens, clomiphene, danazol, progestins (progesterones), mifepristone, norethindrone, medroxyprogesterone acetate",
               "batch": 1,
-              "stem": "By what primary receptor mechanism does mifepristone disrupt early intrauterine pregnancy when paired with misoprostol?",
+              "stem": "By what primary receptor mechanism does mifepristone disrupt early intrauterine pregnancy?",
               "choices": {
                 "A": "Irreversible inhibition of placental syncytiotrophoblast aromatase",
                 "B": "Direct agonism at pituitary GnRH receptors causing receptor loss",
@@ -11940,14 +11940,14 @@ window.QUIZ_DATA = {
                 "E": "Competitive inhibition of ovarian theca cholesterol transport"
               },
               "correct": "C",
-              "explanation": "Mifepristone is a 19-norsteroid derivative that works via competitive antagonism at intracellular progesterone receptors—producing luteolysis and myometrial contractions that terminate early pregnancy when combined with misoprostol—and also antagonizes glucocorticoid receptors at high doses. Irreversible inhibition of placental syncytiotrophoblast aromatase does not describe mifepristone. Direct agonism at pituitary GnRH receptors causing receptor loss describes leuprolide rather than mifepristone. Selective blockade of uterine prostaglandin E1 receptors would oppose rather than complement misoprostol. Competitive inhibition of ovarian theca cholesterol transport is not the mechanism of mifepristone. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
-              "boardPrep": "Step 1: mifepristone is a competitive progesterone receptor antagonist paired with misoprostol for medical termination of pregnancy (First Aid 2025, p.675). COMLEX: high doses also antagonize glucocorticoid receptors.",
+              "explanation": "Mifepristone is a 19-norsteroid derivative that works via competitive antagonism at intracellular progesterone receptors—producing luteolysis and myometrial contractions that terminate early pregnancy—and also antagonizes glucocorticoid receptors at high doses. Irreversible inhibition of placental syncytiotrophoblast aromatase does not describe mifepristone. Direct agonism at pituitary GnRH receptors causing receptor loss describes leuprolide rather than mifepristone. Selective blockade of uterine prostaglandin E1 receptors does not describe the receptor mechanism of mifepristone. Competitive inhibition of ovarian theca cholesterol transport is not the mechanism of mifepristone. Sources: OB/GYN Exam 2 SDL 14 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: mifepristone is a competitive progesterone receptor antagonist used for medical termination of pregnancy (First Aid 2025, p.675). COMLEX: high doses also antagonize glucocorticoid receptors.",
               "crossRef": "📎 SDL 13 → Obj 7 — progestin endometrial protection during systemic hormone therapy",
               "isHighYield": true,
               "whyNot": {
                 "A": "Irreversible inhibition of placental syncytiotrophoblast aromatase does not describe mifepristone.",
                 "B": "Direct agonism at pituitary GnRH receptors causing receptor loss describes leuprolide rather than mifepristone.",
-                "D": "Selective blockade of uterine prostaglandin E1 receptors would oppose rather than complement misoprostol.",
+                "D": "Selective blockade of uterine prostaglandin E1 receptors does not describe the receptor mechanism of mifepristone.",
                 "E": "Competitive inhibition of ovarian theca cholesterol transport is not the mechanism of mifepristone."
               }
             },
@@ -13317,22 +13317,3776 @@ window.QUIZ_DATA = {
         {
           "sdlNumber": 17,
           "title": "SDL 17 — Cervical Dysplasia and Cancer 1",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl17_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Identify the cell types and histological architecture of the ectocervix (stratified squamous epithelium), endocervix (simple columnar epithelium and branched mucous glands), squamocolumnar junction (SCJ, the histological border line), and transformation zone (the surrounding area).",
+              "batch": 1,
+              "stem": "Which epithelium lines the ectocervix, the portion of the cervix visible on vaginal examination?",
+              "choices": {
+                "A": "Simple columnar epithelium with apical mucin",
+                "B": "Keratinizing stratified squamous epithelium",
+                "C": "Pseudostratified ciliated columnar epithelium of the airway",
+                "D": "Nonkeratinizing stratified squamous epithelium",
+                "E": "Transitional urothelial epithelium of the bladder"
+              },
+              "correct": "D",
+              "explanation": "The ectocervix is the external vaginal portion of the cervix, and it is lined by nonkeratinizing stratified squamous epithelium that is continuous with the vaginal wall. Simple columnar epithelium with apical mucin lines the endocervical canal rather than the ectocervix. Keratinizing stratified squamous epithelium covers skin and is not the normal ectocervical lining, which is nonkeratinizing. Pseudostratified ciliated columnar epithelium of the airway lines the respiratory tract rather than the cervix. Transitional urothelial epithelium of the bladder lines the urinary tract rather than the ectocervix. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the ectocervix is lined by nonkeratinized stratified squamous epithelium (First Aid 2025, p.644). COMLEX: the ectocervical squamous lining is continuous with the vaginal wall and overlies fibrous connective tissue.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of cervical carcinoma in situ and invasive carcinoma",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Simple columnar epithelium with apical mucin lines the endocervical canal rather than the ectocervix.",
+                "B": "Keratinizing stratified squamous epithelium covers skin and is not the normal ectocervical lining, which is nonkeratinizing.",
+                "C": "Pseudostratified ciliated columnar epithelium of the airway lines the respiratory tract rather than the cervix.",
+                "E": "Transitional urothelial epithelium of the bladder lines the urinary tract rather than the ectocervix."
+              }
+            },
+            {
+              "id": "sdl17_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Identify the cell types and histological architecture of the ectocervix (stratified squamous epithelium), endocervix (simple columnar epithelium and branched mucous glands), squamocolumnar junction (SCJ, the histological border line), and transformation zone (the surrounding area).",
+              "batch": 1,
+              "stem": "Which epithelium lines the endocervical canal and forms the branched mucous glands of the cervix?",
+              "choices": {
+                "A": "Simple columnar mucus-secreting epithelium",
+                "B": "Stratified squamous epithelium without keratin",
+                "C": "Stratified cuboidal ductal epithelium",
+                "D": "Simple cuboidal germinal epithelium",
+                "E": "Pseudostratified columnar respiratory epithelium"
+              },
+              "correct": "A",
+              "explanation": "The endocervix is lined by simple columnar mucus-secreting epithelium, and its lining folds inward to form simple branched tubular glands that secrete mucus. Stratified squamous epithelium without keratin is a different type of tissue from the glandular lining of the endocervical canal. Stratified cuboidal ductal epithelium lines sweat gland ducts rather than the cervix. Simple cuboidal germinal epithelium covers the outer surface of the ovary. Pseudostratified columnar respiratory epithelium lines the airways rather than the endocervix. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the endocervix is lined by simple columnar epithelium (First Aid 2025, p.644). COMLEX: endocervical glands are branched tubular invaginations of the mucus-secreting columnar lining.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of cervical carcinoma in situ and invasive carcinoma",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Stratified squamous epithelium without keratin is a different type of tissue from the glandular lining of the endocervical canal.",
+                "C": "Stratified cuboidal ductal epithelium lines sweat gland ducts rather than the cervix.",
+                "D": "Simple cuboidal germinal epithelium covers the outer surface of the ovary.",
+                "E": "Pseudostratified columnar respiratory epithelium lines the airways rather than the endocervix."
+              }
+            },
+            {
+              "id": "sdl17_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Identify the cell types and histological architecture of the ectocervix (stratified squamous epithelium), endocervix (simple columnar epithelium and branched mucous glands), squamocolumnar junction (SCJ, the histological border line), and transformation zone (the surrounding area).",
+              "batch": 1,
+              "stem": "What is the squamocolumnar junction of the cervix?",
+              "choices": {
+                "A": "Broad zone where columnar epithelium is replaced by metaplastic squamous epithelium",
+                "B": "Opening of the endocervical canal into the uterine cavity at the internal os",
+                "C": "Junction between the cervical stroma and the underlying myometrium of the uterus",
+                "D": "Line where vaginal squamous epithelium meets vulvar skin",
+                "E": "Sharp border between ectocervical squamous and endocervical columnar epithelium"
+              },
+              "correct": "E",
+              "explanation": "The squamocolumnar junction is the sharp border between ectocervical squamous and endocervical columnar epithelium, and its position shifts with age and hormonal status. Broad zone where columnar epithelium is replaced by metaplastic squamous epithelium describes the transformation zone, which surrounds the junction. Opening of the endocervical canal into the uterine cavity at the internal os is the internal os rather than the squamocolumnar junction. Junction between the cervical stroma and the underlying myometrium of the uterus is not an epithelial border. Line where vaginal squamous epithelium meets vulvar skin is not a cervical landmark. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: the squamocolumnar junction is the most common area for cervical cancer and is sampled in the Pap test (First Aid 2025, p.644). COMLEX: the junction is a sharp histologic border, whereas the transformation zone is the surrounding area of metaplasia.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of cervical carcinoma in situ and invasive carcinoma",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Broad zone where columnar epithelium is replaced by metaplastic squamous epithelium describes the transformation zone, which surrounds the junction.",
+                "B": "Opening of the endocervical canal into the uterine cavity at the internal os is the internal os rather than the squamocolumnar junction.",
+                "C": "Junction between the cervical stroma and the underlying myometrium of the uterus is not an epithelial border.",
+                "D": "Line where vaginal squamous epithelium meets vulvar skin is not a cervical landmark."
+              }
+            },
+            {
+              "id": "sdl17_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe risk factors and symptoms for cervical cancer.",
+              "batch": 1,
+              "stem": "Which factor is the primary risk factor for cervical precursor lesions and cervical carcinoma?",
+              "choices": {
+                "A": "Persistent infection with high-risk HPV",
+                "B": "Chronic infection with Chlamydia trachomatis",
+                "C": "Long-term exposure to unopposed estrogen",
+                "D": "Inherited BRCA1 or BRCA2 mutation",
+                "E": "Prior pelvic radiation therapy"
+              },
+              "correct": "A",
+              "explanation": "Nearly all cervical precursors and carcinomas result from sexually transmitted high-risk HPV, most often HPV-16, so persistent infection with high-risk HPV is the primary risk factor. Chronic infection with Chlamydia trachomatis causes cervicitis and pelvic inflammatory disease rather than cervical carcinoma. Long-term exposure to unopposed estrogen is a risk factor for endometrial hyperplasia and endometrioid carcinoma rather than cervical cancer. Inherited BRCA1 or BRCA2 mutation raises the risk of ovarian and breast cancer rather than cervical cancer. Prior pelvic radiation therapy is not listed as a risk factor for cervical cancer. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: cervical dysplasia is associated with HPV-16 and HPV-18 (First Aid 2025, p.663). COMLEX: persistent high-risk HPV infection, most often HPV-16, underlies almost all cervical precursor lesions and carcinomas.",
+              "crossRef": "📎 SDL 18 → Obj 2 — direct extension of cervical cancer and common causes of death",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Chronic infection with Chlamydia trachomatis causes cervicitis and pelvic inflammatory disease rather than cervical carcinoma.",
+                "C": "Long-term exposure to unopposed estrogen is a risk factor for endometrial hyperplasia and endometrioid carcinoma rather than cervical cancer.",
+                "D": "Inherited BRCA1 or BRCA2 mutation raises the risk of ovarian and breast cancer rather than cervical cancer.",
+                "E": "Prior pelvic radiation therapy is not listed as a risk factor for cervical cancer."
+              }
+            },
+            {
+              "id": "sdl17_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe risk factors and symptoms for cervical cancer.",
+              "batch": 1,
+              "stem": "Which bleeding pattern is the most typical presenting symptom of symptomatic invasive cervical carcinoma?",
+              "choices": {
+                "A": "Heavy bleeding during menstrual periods",
+                "B": "Bleeding that begins years after menopause without intercourse",
+                "C": "Bleeding after sexual intercourse",
+                "D": "Bleeding confined to midcycle ovulation",
+                "E": "Bleeding that occurs with urination"
+              },
+              "correct": "C",
+              "explanation": "When invasive cervical carcinoma becomes symptomatic, patients typically present with abnormal vaginal bleeding, especially bleeding after sexual intercourse. Heavy bleeding during menstrual periods suggests a structural uterine cause such as a leiomyoma rather than cervical carcinoma. Bleeding that begins years after menopause without intercourse is more characteristic of endometrial carcinoma. Bleeding confined to midcycle ovulation is physiologic ovulatory bleeding. Bleeding that occurs with urination suggests a urinary tract source such as bladder invasion, which is a sign of advanced local disease rather than the typical early presentation. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: cervical carcinoma may present as abnormal vaginal bleeding, often postcoital (First Aid 2025, p.663). COMLEX: postcoital bleeding in a middle-aged woman should prompt evaluation of the cervix.",
+              "crossRef": "📎 SDL 18 → Obj 2 — direct extension of cervical cancer and common causes of death",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Heavy bleeding during menstrual periods suggests a structural uterine cause such as a leiomyoma rather than cervical carcinoma.",
+                "B": "Bleeding that begins years after menopause without intercourse is more characteristic of endometrial carcinoma.",
+                "D": "Bleeding confined to midcycle ovulation is physiologic ovulatory bleeding.",
+                "E": "Bleeding that occurs with urination suggests a urinary tract source such as bladder invasion, which is a sign of advanced local disease rather than the typical early presentation."
+              }
+            },
+            {
+              "id": "sdl17_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe risk factors and symptoms for cervical cancer.",
+              "batch": 1,
+              "stem": "Which complication of advanced cervical carcinoma is a common cause of death?",
+              "choices": {
+                "A": "Massive hemorrhage from cervical ulceration",
+                "B": "Postrenal failure from ureteral obstruction",
+                "C": "Pulmonary embolism from pelvic vein thrombosis",
+                "D": "Bowel perforation from rectal invasion",
+                "E": "Sepsis from ascending uterine infection"
+              },
+              "correct": "B",
+              "explanation": "Invasion and obstruction of the ureters leads to hydronephrosis and postrenal failure from ureteral obstruction, a frequent cause of death when cervical carcinoma is advanced. Massive hemorrhage from cervical ulceration can occur but is not the common cause of death described for advanced disease. Pulmonary embolism from pelvic vein thrombosis is not the common cause of death in cervical carcinoma. Bowel perforation from rectal invasion is not the typical fatal complication, although posterior spread can cause constipation. Sepsis from ascending uterine infection is not the common cause of death in advanced cervical carcinoma. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: lateral invasion by cervical carcinoma can block the ureters and cause hydronephrosis and renal failure (First Aid 2025, p.663). COMLEX: flank pain radiating to the groin can signal ureteral obstruction by advanced cervical cancer.",
+              "crossRef": "📎 SDL 18 → Obj 2 — direct extension of cervical cancer and common causes of death",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Massive hemorrhage from cervical ulceration can occur but is not the common cause of death described for advanced disease.",
+                "C": "Pulmonary embolism from pelvic vein thrombosis is not the common cause of death in cervical carcinoma.",
+                "D": "Bowel perforation from rectal invasion is not the typical fatal complication, although posterior spread can cause constipation.",
+                "E": "Sepsis from ascending uterine infection is not the common cause of death in advanced cervical carcinoma."
+              }
+            },
+            {
+              "id": "sdl17_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain why the transformation zone is susceptible to HPV infection.",
+              "batch": 1,
+              "stem": "Which feature of the cervical transformation zone makes it particularly vulnerable to HPV infection?",
+              "choices": {
+                "A": "Thick keratin layer covering mature squamous cells",
+                "B": "Dense smooth muscle beneath the epithelial surface of the cervix",
+                "C": "Abundant mucin secreted by mature ectocervical cells",
+                "D": "Actively proliferating immature metaplastic squamous cells",
+                "E": "Low cell turnover in resting basal epithelium of the ectocervix"
+              },
+              "correct": "D",
+              "explanation": "The transformation zone is vulnerable to HPV because it contains actively proliferating immature metaplastic squamous cells, which HPV specifically targets. Thick keratin layer covering mature squamous cells is not present on the cervix, which is nonkeratinizing, and this layer does not explain viral entry. Dense smooth muscle beneath the epithelial surface of the cervix is not a feature that determines HPV susceptibility. Abundant mucin secreted by mature ectocervical cells does not explain viral entry into immature cells. Low cell turnover in resting basal epithelium of the ectocervix does not describe the cells HPV targets in the transformation zone. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: HPV targets immature squamous cells, so the metaplastic transformation zone is especially vulnerable to HPV entry and persistence.",
+              "crossRef": "📎 SDL 18 → Obj 4 — HPV vaccination and cervical screening for prevention and early detection",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Thick keratin layer covering mature squamous cells is not present on the cervix, which is nonkeratinizing, and this layer does not explain viral entry.",
+                "B": "Dense smooth muscle beneath the epithelial surface of the cervix is not a feature that determines HPV susceptibility.",
+                "C": "Abundant mucin secreted by mature ectocervical cells does not explain viral entry into immature cells.",
+                "E": "Low cell turnover in resting basal epithelium of the ectocervix does not describe the cells HPV targets in the transformation zone."
+              }
+            },
+            {
+              "id": "sdl17_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain why the transformation zone is susceptible to HPV infection.",
+              "batch": 1,
+              "stem": "Why do the mature, intact linings of the ectocervix and vagina normally resist HPV infection?",
+              "choices": {
+                "A": "Mature squamous cells lack the receptors used for viral replication",
+                "B": "Keratin on the cervical surface neutralizes viral particles",
+                "C": "Mature squamous epithelium acts as a barrier to viral entry",
+                "D": "Resident lactobacilli destroy HPV before it reaches basal cells",
+                "E": "Mature squamous cells rapidly shed before viral DNA integrates"
+              },
+              "correct": "C",
+              "explanation": "Mature squamous epithelium acts as a barrier to viral entry, which is why intact ectocervical and vaginal linings normally resist HPV. Mature squamous cells lack the receptors used for viral replication is not the explanation given; the barrier function of mature epithelium is. Keratin on the cervical surface neutralizes viral particles is incorrect because the ectocervix is nonkeratinizing. Resident lactobacilli destroy HPV before it reaches basal cells is not the mechanism of resistance. Mature squamous cells rapidly shed before viral DNA integrates does not explain why intact mature epithelium resists infection. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: mature, intact squamous epithelium of the ectocervix, vagina, and vulva resists HPV.",
+              "crossRef": "📎 SDL 18 → Obj 4 — HPV vaccination and cervical screening for prevention and early detection",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mature squamous cells lack the receptors used for viral replication is not the explanation given; the barrier function of mature epithelium is.",
+                "B": "Keratin on the cervical surface neutralizes viral particles is incorrect because the ectocervix is nonkeratinizing.",
+                "D": "Resident lactobacilli destroy HPV before it reaches basal cells is not the mechanism of resistance.",
+                "E": "Mature squamous cells rapidly shed before viral DNA integrates does not explain why intact mature epithelium resists infection."
+              }
+            },
+            {
+              "id": "sdl17_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain why the transformation zone is susceptible to HPV infection.",
+              "batch": 1,
+              "stem": "Which cells must HPV enter to establish a productive, persistent infection?",
+              "choices": {
+                "A": "Mature superficial squamous cells",
+                "B": "Basal-layer cells of the squamous epithelium",
+                "C": "Mucin-secreting goblet cells of glandular epithelium",
+                "D": "Subepithelial fibroblasts in the cervical stroma",
+                "E": "Endothelial cells lining stromal blood vessels"
+              },
+              "correct": "B",
+              "explanation": "Productive, persistent HPV infection requires viral entry into basal-layer cells of the squamous epithelium. Mature superficial squamous cells are located above the level where HPV establishes infection. Mucin-secreting goblet cells of glandular epithelium are not the target cells for productive HPV infection of the cervix. Subepithelial fibroblasts in the cervical stroma are not epithelial cells and are not the site of productive HPV infection. Endothelial cells lining stromal blood vessels are not the cells HPV must enter to establish infection. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: HPV establishes productive infection by entering immature basal epithelial cells, which are exposed or replaced by immature metaplastic cells in the transformation zone.",
+              "crossRef": "📎 SDL 18 → Obj 4 — HPV vaccination and cervical screening for prevention and early detection",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mature superficial squamous cells are located above the level where HPV establishes infection.",
+                "C": "Mucin-secreting goblet cells of glandular epithelium are not the target cells for productive HPV infection of the cervix.",
+                "D": "Subepithelial fibroblasts in the cervical stroma are not epithelial cells and are not the site of productive HPV infection.",
+                "E": "Endothelial cells lining stromal blood vessels are not the cells HPV must enter to establish infection."
+              }
+            },
+            {
+              "id": "sdl17_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the morphology (benign exophytic growths or masses in the endocervical canal) and clinical manifestations of endocervical polyps.",
+              "batch": 1,
+              "stem": "What are endocervical polyps?",
+              "choices": {
+                "A": "Malignant glandular tumors arising from the endocervical glands",
+                "B": "Retention cysts formed by blocked openings of cervical glands",
+                "C": "Prolapsed fragments of endometrial tissue from the uterus",
+                "D": "Squamous papillomas of the cervix caused by low-risk HPV",
+                "E": "Benign exophytic growths arising within the endocervical canal"
+              },
+              "correct": "E",
+              "explanation": "Endocervical polyps are common benign outgrowths that arise inside the endocervical canal. Malignant glandular tumors arising from the endocervical glands are adenocarcinomas rather than polyps, although polyps are excised to exclude malignancy. Retention cysts formed by blocked openings of cervical glands are nabothian cysts rather than polyps. Prolapsed fragments of endometrial tissue from the uterus describe endometrial polyps that extend through the os rather than endocervical polyps. Squamous papillomas of the cervix caused by low-risk HPV are condylomas rather than endocervical polyps. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: endocervical polyps are common benign exophytic growths of the endocervical canal that may protrude through the external os.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Malignant glandular tumors arising from the endocervical glands are adenocarcinomas rather than polyps, although polyps are excised to exclude malignancy.",
+                "B": "Retention cysts formed by blocked openings of cervical glands are nabothian cysts rather than polyps.",
+                "C": "Prolapsed fragments of endometrial tissue from the uterus describe endometrial polyps that extend through the os rather than endocervical polyps.",
+                "D": "Squamous papillomas of the cervix caused by low-risk HPV are condylomas rather than endocervical polyps."
+              }
+            },
+            {
+              "id": "sdl17_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the morphology (benign exophytic growths or masses in the endocervical canal) and clinical manifestations of endocervical polyps.",
+              "batch": 1,
+              "stem": "Which histologic composition is typical of an endocervical polyp?",
+              "choices": {
+                "A": "Dense fibrous stroma covered by mucus-secreting columnar epithelium",
+                "B": "Loose myxoid stroma covered by keratinizing stratified squamous epithelium",
+                "C": "Smooth muscle bundles covered by endometrial glands and stroma",
+                "D": "Adipose tissue covered by transitional epithelium of the bladder",
+                "E": "Lymphoid aggregates covered by ciliated tubal epithelium"
+              },
+              "correct": "A",
+              "explanation": "Histologically, endocervical polyps have a dense fibrous stromal core with a glandular surface, frequently accompanied by inflammation. Loose myxoid stroma covered by keratinizing stratified squamous epithelium does not describe these polyps, whose surface is columnar and whose stroma is fibrous. Smooth muscle bundles covered by endometrial glands and stroma describe a leiomyoma or adenomyomatous polyp rather than an endocervical polyp. Adipose tissue covered by transitional epithelium of the bladder is not the composition of an endocervical polyp. Lymphoid aggregates covered by ciliated tubal epithelium describe tubal mucosa rather than an endocervical polyp. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: an endocervical polyp has dense fibrous stroma lined by mucus-producing endocervical columnar cells and glands, often with inflammation.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Loose myxoid stroma covered by keratinizing stratified squamous epithelium does not describe these polyps, whose surface is columnar and whose stroma is fibrous.",
+                "C": "Smooth muscle bundles covered by endometrial glands and stroma describe a leiomyoma or adenomyomatous polyp rather than an endocervical polyp.",
+                "D": "Adipose tissue covered by transitional epithelium of the bladder is not the composition of an endocervical polyp.",
+                "E": "Lymphoid aggregates covered by ciliated tubal epithelium describe tubal mucosa rather than an endocervical polyp."
+              }
+            },
+            {
+              "id": "sdl17_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the morphology (benign exophytic growths or masses in the endocervical canal) and clinical manifestations of endocervical polyps.",
+              "batch": 1,
+              "stem": "What is the primary clinical significance of endocervical polyps?",
+              "choices": {
+                "A": "Progression of the polyp to invasive cervical carcinoma",
+                "B": "Obstruction of the ureters with hydronephrosis",
+                "C": "Irregular vaginal spotting that mimics more serious lesions",
+                "D": "Ascending infection from the polyp leading to pelvic abscess",
+                "E": "Infertility from complete blockage of the cervical canal"
+              },
+              "correct": "C",
+              "explanation": "The primary clinical significance of endocervical polyps is irregular vaginal spotting that mimics more serious lesions, including postcoital or intermenstrual bleeding. Progression of the polyp to invasive cervical carcinoma is not the primary significance, although excision allows histology to exclude hyperplasia or malignancy. Obstruction of the ureters with hydronephrosis is a complication that occurs in advanced cervical carcinoma rather than with polyps. Ascending infection from the polyp leading to pelvic abscess is not the primary clinical significance of endocervical polyps. Infertility from complete blockage of the cervical canal is not the main clinical concern with these polyps. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: endocervical polyps matter mainly because they cause irregular spotting or bleeding that can mimic cervical or endometrial malignancy.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Progression of the polyp to invasive cervical carcinoma is not the primary significance, although excision allows histology to exclude hyperplasia or malignancy.",
+                "B": "Obstruction of the ureters with hydronephrosis is a complication that occurs in advanced cervical carcinoma rather than with polyps.",
+                "D": "Ascending infection from the polyp leading to pelvic abscess is not the primary clinical significance of endocervical polyps.",
+                "E": "Infertility from complete blockage of the cervical canal is not the main clinical concern with these polyps."
+              }
+            },
+            {
+              "id": "sdl17_q13",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathogenesis of cervical malignancies involving high-risk HPV and the viral proteins E6 and E7 (and their effects on p53 and Rb).",
+              "batch": 1,
+              "stem": "Which tumor suppressor is bound by high-risk HPV E6 and targeted for proteasomal degradation?",
+              "choices": {
+                "A": "Retinoblastoma tumor suppressor protein",
+                "B": "p21 cyclin-dependent kinase inhibitor",
+                "C": "p16 cyclin-dependent kinase inhibitor",
+                "D": "BRCA1 DNA repair protein",
+                "E": "p53 tumor suppressor protein"
+              },
+              "correct": "E",
+              "explanation": "High-risk HPV E6 binds the p53 tumor suppressor protein, the guardian of the genome, and promotes its proteasomal degradation, which prevents G1/S arrest, DNA repair, senescence, and apoptosis. Retinoblastoma tumor suppressor protein is bound by high-risk E7 rather than E6. p21 cyclin-dependent kinase inhibitor acts downstream in cell-cycle control and is not the protein bound by E6 for degradation. p16 cyclin-dependent kinase inhibitor is overexpressed in HPV-related lesions and is used as an immunohistochemical marker. BRCA1 DNA repair protein is not the target of E6. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: HPV E6 inhibits TP53, and E7 inhibits pRb (First Aid 2025, p.663). COMLEX: loss of p53 removes G1/S arrest and apoptosis in response to DNA injury.",
+              "crossRef": "📎 SDL 18 → Obj 1 — spontaneous regression versus progression to malignancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Retinoblastoma tumor suppressor protein is bound by high-risk E7 rather than E6.",
+                "B": "p21 cyclin-dependent kinase inhibitor acts downstream in cell-cycle control and is not the protein bound by E6 for degradation.",
+                "C": "p16 cyclin-dependent kinase inhibitor is overexpressed in HPV-related lesions and is used as an immunohistochemical marker.",
+                "D": "BRCA1 DNA repair protein is not the target of E6."
+              }
+            },
+            {
+              "id": "sdl17_q14",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathogenesis of cervical malignancies involving high-risk HPV and the viral proteins E6 and E7 (and their effects on p53 and Rb).",
+              "batch": 1,
+              "stem": "Which tumor suppressor is bound with high affinity by high-risk HPV E7 and targeted for degradation?",
+              "choices": {
+                "A": "BRCA2 protein involved in homologous recombination",
+                "B": "PTEN phosphatase that opposes PI3K signaling",
+                "C": "Retinoblastoma protein that restrains G1 progression",
+                "D": "APC protein that regulates the Wnt signaling pathway",
+                "E": "WT1 transcription factor that regulates development"
+              },
+              "correct": "C",
+              "explanation": "High-risk HPV E7 binds the retinoblastoma protein that restrains G1 progression with high affinity and promotes its proteasomal degradation, forcing cells to progress through the cell cycle. BRCA2 protein involved in homologous recombination is a DNA repair protein and is not the target of high-risk E7. PTEN phosphatase that opposes PI3K signaling is a tumor suppressor that is not the target of E7. APC protein that regulates the Wnt signaling pathway is a tumor suppressor that is not targeted by E7. WT1 transcription factor that regulates development is a tumor suppressor that is not the target of E7. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: the HPV E7 gene product inhibits pRb, remembered as 6 before 7 and P before R (First Aid 2025, p.663). COMLEX: Rb normally keeps maturing squamous cells arrested in G1.",
+              "crossRef": "📎 SDL 18 → Obj 1 — spontaneous regression versus progression to malignancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "BRCA2 protein involved in homologous recombination is a DNA repair protein and is not the target of high-risk E7.",
+                "B": "PTEN phosphatase that opposes PI3K signaling is a tumor suppressor that is not the target of E7.",
+                "D": "APC protein that regulates the Wnt signaling pathway is a tumor suppressor that is not targeted by E7.",
+                "E": "WT1 transcription factor that regulates development is a tumor suppressor that is not the target of E7."
+              }
+            },
+            {
+              "id": "sdl17_q15",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathogenesis of cervical malignancies involving high-risk HPV and the viral proteins E6 and E7 (and their effects on p53 and Rb).",
+              "batch": 1,
+              "stem": "Which change in high-risk HPV DNA markedly increases expression of the viral oncoproteins E6 and E7 in most cervical cancers?",
+              "choices": {
+                "A": "Persistence of viral DNA as an episome",
+                "B": "Integration of viral DNA into the host genome",
+                "C": "Methylation of the viral E6 and E7 promoters",
+                "D": "Deletion of the viral E2 regulatory region by host nucleases",
+                "E": "Packaging of viral DNA into host nucleosomes without integration"
+              },
+              "correct": "B",
+              "explanation": "In most cancers, high-risk HPV DNA becomes integrated into the host genome, and integration of viral DNA into the host genome markedly increases expression of E6 and E7. Persistence of viral DNA as an episome is characteristic of low-risk HPV types that cause benign condylomas. Methylation of the viral E6 and E7 promoters would reduce rather than increase their expression. Deletion of the viral E2 regulatory region by host nucleases is not the mechanism described for increased E6 and E7 expression. Packaging of viral DNA into host nucleosomes without integration does not account for the increased oncoprotein expression seen after integration. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: low-risk HPV types 6 and 11 remain episomal, whereas high-risk HPV DNA usually integrates and drives E6 and E7 expression.",
+              "crossRef": "📎 SDL 18 → Obj 1 — spontaneous regression versus progression to malignancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Persistence of viral DNA as an episome is characteristic of low-risk HPV types that cause benign condylomas.",
+                "C": "Methylation of the viral E6 and E7 promoters would reduce rather than increase their expression.",
+                "D": "Deletion of the viral E2 regulatory region by host nucleases is not the mechanism described for increased E6 and E7 expression.",
+                "E": "Packaging of viral DNA into host nucleosomes without integration does not account for the increased oncoprotein expression seen after integration."
+              }
+            },
+            {
+              "id": "sdl17_q16",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Identify histological images of normal epithelium, koilocytic atypia, CIN1, CIN2, and CIN3, and differentiate LSIL (CIN 1) from HSIL (CIN 2-3).",
+              "batch": 1,
+              "stem": "Which cytopathic feature is the hallmark of HPV infection in cervical epithelial cells?",
+              "choices": {
+                "A": "Cytoplasmic keratin pearls with central necrosis",
+                "B": "Intranuclear viral inclusions with chromatin margination",
+                "C": "Multinucleated giant cells with ground-glass nuclei",
+                "D": "Nuclear atypia surrounded by a perinuclear halo",
+                "E": "Cytoplasmic mucin vacuoles displacing the nucleus"
+              },
+              "correct": "D",
+              "explanation": "Koilocytic atypia is the hallmark cytopathic feature of HPV infection, seen as atypical nuclei surrounded by a clear perinuclear halo. Cytoplasmic keratin pearls with central necrosis are a feature of squamous cell carcinoma rather than HPV cytopathic effect. Intranuclear viral inclusions with chromatin margination suggest herpesvirus infection rather than HPV. Multinucleated giant cells with ground-glass nuclei are also associated with herpesvirus rather than koilocytes. Cytoplasmic mucin vacuoles displacing the nucleus describe signet-ring cells rather than koilocytes. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: koilocytes, cells with a wrinkled raisinoid nucleus and a perinuclear halo, are pathognomonic of HPV infection (First Aid 2025, p.663). COMLEX: the halo reflects perinuclear vacuoles that the HPV E5 protein helps induce.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of carcinoma in situ and adenocarcinoma in situ",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Cytoplasmic keratin pearls with central necrosis are a feature of squamous cell carcinoma rather than HPV cytopathic effect.",
+                "B": "Intranuclear viral inclusions with chromatin margination suggest herpesvirus infection rather than HPV.",
+                "C": "Multinucleated giant cells with ground-glass nuclei are also associated with herpesvirus rather than koilocytes.",
+                "E": "Cytoplasmic mucin vacuoles displacing the nucleus describe signet-ring cells rather than koilocytes."
+              }
+            },
+            {
+              "id": "sdl17_q17",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Identify histological images of normal epithelium, koilocytic atypia, CIN1, CIN2, and CIN3, and differentiate LSIL (CIN 1) from HSIL (CIN 2-3).",
+              "batch": 1,
+              "stem": "In CIN 1, also called LSIL, how far do immature atypical basaloid cells extend into the cervical epithelium?",
+              "choices": {
+                "A": "Extended into the lower two-thirds of the epithelium",
+                "B": "Confined to the lower one-third of the epithelium",
+                "C": "Extended through nearly the full epithelial thickness",
+                "D": "Extended through the basement membrane into the stroma",
+                "E": "Confined to the superficial one-third of the epithelium"
+              },
+              "correct": "B",
+              "explanation": "In CIN 1, immature atypical basaloid cells occupy the lower third of the epithelium, with prominent koilocytic atypia in the maturing upper layers. Extended into the lower two-thirds of the epithelium describes a greater extent of dysplasia than CIN 1. Extended through nearly the full epithelial thickness describes CIN 3. Extended through the basement membrane into the stroma indicates invasive carcinoma rather than CIN. Confined to the superficial one-third of the epithelium reverses the distribution, because the dysplastic basaloid cells occupy the lower layers. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: cervical dysplasia begins at the basal layer of the transformation zone and is graded by how much of the epithelial thickness is dysplastic (First Aid 2025, p.663). COMLEX: LSIL shows surface maturation with koilocytic atypia above the basal dysplastic cells.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of carcinoma in situ and adenocarcinoma in situ",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Extended into the lower two-thirds of the epithelium describes a greater extent of dysplasia than CIN 1.",
+                "C": "Extended through nearly the full epithelial thickness describes CIN 3.",
+                "D": "Extended through the basement membrane into the stroma indicates invasive carcinoma rather than CIN.",
+                "E": "Confined to the superficial one-third of the epithelium reverses the distribution, because the dysplastic basaloid cells occupy the lower layers."
+              }
+            },
+            {
+              "id": "sdl17_q18",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Identify histological images of normal epithelium, koilocytic atypia, CIN1, CIN2, and CIN3, and differentiate LSIL (CIN 1) from HSIL (CIN 2-3).",
+              "batch": 1,
+              "stem": "Which histologic finding distinguishes CIN 3, or carcinoma in situ, from invasive cervical carcinoma?",
+              "choices": {
+                "A": "Basement membrane remains intact without stromal invasion",
+                "B": "Immature basaloid cells remain in the lower one-third",
+                "C": "Koilocytic atypia is prominent in the upper layers",
+                "D": "Orderly squamous maturation is preserved to the surface",
+                "E": "Mitotic figures are absent from the upper layers of the epithelium"
+              },
+              "correct": "A",
+              "explanation": "In CIN 3, immature basaloid cells occupy nearly the whole epithelial thickness while the basement membrane stays intact without stromal invasion. Immature basaloid cells remain in the lower one-third describes CIN 1 rather than CIN 3. Koilocytic atypia is prominent in the upper layers describes LSIL rather than CIN 3. Orderly squamous maturation is preserved to the surface describes normal epithelium or LSIL rather than CIN 3, which loses orderly maturation. Mitotic figures are absent from the upper layers of the epithelium is false for CIN 3, in which mitoses extend toward the surface. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 6).",
+              "boardPrep": "Step 1: CIN 3 is severe dysplasia or carcinoma in situ (First Aid 2025, p.663). COMLEX: full-thickness dysplasia with an intact basement membrane is carcinoma in situ, not invasive carcinoma.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of carcinoma in situ and adenocarcinoma in situ",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Immature basaloid cells remain in the lower one-third describes CIN 1 rather than CIN 3.",
+                "C": "Koilocytic atypia is prominent in the upper layers describes LSIL rather than CIN 3.",
+                "D": "Orderly squamous maturation is preserved to the surface describes normal epithelium or LSIL rather than CIN 3, which loses orderly maturation.",
+                "E": "Mitotic figures are absent from the upper layers of the epithelium is false for CIN 3, in which mitoses extend toward the surface."
+              }
+            },
+            {
+              "id": "sdl17_q19",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Identify the cell types and histological architecture of the ectocervix (stratified squamous epithelium), endocervix (simple columnar epithelium and branched mucous glands), squamocolumnar junction (SCJ, the histological border line), and transformation zone (the surrounding area).",
+              "batch": 2,
+              "stem": "A 34-year-old woman comes to the clinic for a routine well-woman visit and has no pelvic pain or abnormal bleeding. She has had two vaginal deliveries and uses no hormonal contraception. Speculum examination shows several smooth, translucent, bluish-white bumps on the cervix near the external os. Colposcopy confirms small cystic structures filled with clear fluid, and a Pap smear shows normal squamous and glandular cells. Which process most likely produced these bumps?",
+              "choices": {
+                "A": "Blockage of endocervical gland openings with mucus retention",
+                "B": "Hyperplasia of smooth muscle within the ectocervical stroma",
+                "C": "Prolapse of endometrial glands downward through the cervical canal",
+                "D": "HPV infection producing koilocytic change in squamous cells",
+                "E": "Chronic cervicitis causing dilation of the Nabothian ducts"
+              },
+              "correct": "A",
+              "explanation": "When the openings of endocervical glands become blocked, retained mucus dilates them into nabothian cysts, which appear as smooth translucent bumps on the cervix. Hyperplasia of smooth muscle within the ectocervical stroma does not produce mucus-filled cysts, because the ectocervical stroma contains relatively little smooth muscle and the cysts arise from blocked glands. Prolapse of endometrial glands downward through the cervical canal describes an endometrial polyp rather than nabothian cysts. HPV infection producing koilocytic change in squamous cells causes dysplasia rather than mucus retention cysts. Chronic cervicitis causing dilation of the Nabothian ducts misstates the mechanism, because the cysts form when gland openings are blocked. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: nabothian cysts are dilated mucous glands formed when the openings of endocervical glands are blocked and mucus is retained.",
+              "crossRef": "📎 SDL 17 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Hyperplasia of smooth muscle within the ectocervical stroma does not produce mucus-filled cysts, because the ectocervical stroma contains relatively little smooth muscle and the cysts arise from blocked glands.",
+                "C": "Prolapse of endometrial glands downward through the cervical canal describes an endometrial polyp rather than nabothian cysts.",
+                "D": "HPV infection producing koilocytic change in squamous cells causes dysplasia rather than mucus retention cysts.",
+                "E": "Chronic cervicitis causing dilation of the Nabothian ducts misstates the mechanism, because the cysts form when gland openings are blocked."
+              }
+            },
+            {
+              "id": "sdl17_q20",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Identify the cell types and histological architecture of the ectocervix (stratified squamous epithelium), endocervix (simple columnar epithelium and branched mucous glands), squamocolumnar junction (SCJ, the histological border line), and transformation zone (the surrounding area).",
+              "batch": 2,
+              "stem": "A 63-year-old woman comes for a routine examination 12 years after her final menstrual period. She takes no hormone therapy and has no vaginal bleeding or discharge. Speculum examination shows a pale, smooth cervix, and the squamocolumnar junction is not visible on the ectocervix. A cytobrush sample from inside the cervix contains glandular cells, and a Pap smear is otherwise unremarkable. Where is her squamocolumnar junction most likely located?",
+              "choices": {
+                "A": "On the ectocervix just outside the external os",
+                "B": "At the junction of the vagina and the vulva",
+                "C": "At the internal os facing the uterine cavity",
+                "D": "Upward within the endocervical canal",
+                "E": "On the lateral vaginal wall beside the cervix"
+              },
+              "correct": "D",
+              "explanation": "The squamocolumnar junction moves up into the endocervical canal before puberty and after menopause, so in this postmenopausal woman it is most likely located upward within the endocervical canal. On the ectocervix just outside the external os is the usual position during the reproductive years rather than after menopause. At the junction of the vagina and the vulva is not a location of the cervical squamocolumnar junction. At the internal os facing the uterine cavity is above the endocervical canal and is not where the junction moves. On the lateral vaginal wall beside the cervix is not the site of the squamocolumnar junction. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: the squamocolumnar junction lies just outside the external os during reproductive age and shifts up into the endocervical canal before puberty and after menopause.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of cervical carcinoma in situ and invasive carcinoma",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "On the ectocervix just outside the external os is the usual position during the reproductive years rather than after menopause.",
+                "B": "At the junction of the vagina and the vulva is not a location of the cervical squamocolumnar junction.",
+                "C": "At the internal os facing the uterine cavity is above the endocervical canal and is not where the junction moves.",
+                "E": "On the lateral vaginal wall beside the cervix is not the site of the squamocolumnar junction."
+              }
+            },
+            {
+              "id": "sdl17_q21",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Identify the cell types and histological architecture of the ectocervix (stratified squamous epithelium), endocervix (simple columnar epithelium and branched mucous glands), squamocolumnar junction (SCJ, the histological border line), and transformation zone (the surrounding area).",
+              "batch": 2,
+              "stem": "A 25-year-old woman has HPV detected on cervical screening. She has no symptoms and uses condoms inconsistently. Colposcopy focuses on the squamocolumnar junction. Biopsy of this area shows HPV cytopathic change in immature squamous epithelium that has replaced native columnar epithelium. Which process produced the epithelium infected in this area?",
+              "choices": {
+                "A": "Fibrotic conversion of epithelial cells into stromal fibroblasts",
+                "B": "Migration of mature squamous cells from the vulvar skin",
+                "C": "Reprogramming of epithelial stem cells into squamous cells",
+                "D": "Proliferation of smooth muscle cells beneath the epithelium",
+                "E": "Neoplastic invasion of glandular cells into cervical stroma"
+              },
+              "correct": "C",
+              "explanation": "Cervical squamous metaplasia occurs through reprogramming of epithelial stem cells into squamous cells. This reversible process replaces columnar epithelium with immature squamous cells, which may later mature. Fibrotic conversion of epithelial cells into stromal fibroblasts substitutes connective tissue for epithelium and does not produce squamous epithelium. Migration of mature squamous cells from the vulvar skin is not the origin of the squamous epithelium that replaces columnar epithelium on the cervix. Proliferation of smooth muscle cells beneath the epithelium increases stromal muscle rather than forming new squamous epithelium. Neoplastic invasion of glandular cells into cervical stroma describes invasive adenocarcinoma rather than the benign replacement of cervical columnar epithelium. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: cervical squamous metaplasia is a reversible change in which epithelial stem cells switch from producing columnar epithelium to producing squamous epithelium.",
+              "crossRef": "📎 SDL 18 → Obj 3 — histology of cervical carcinoma in situ and invasive carcinoma",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Fibrotic conversion of epithelial cells into stromal fibroblasts substitutes connective tissue for epithelium and does not produce squamous epithelium.",
+                "B": "Migration of mature squamous cells from the vulvar skin is not the origin of the squamous epithelium that replaces columnar epithelium on the cervix.",
+                "D": "Proliferation of smooth muscle cells beneath the epithelium increases stromal muscle rather than forming new squamous epithelium.",
+                "E": "Neoplastic invasion of glandular cells into cervical stroma describes invasive adenocarcinoma rather than the benign replacement of cervical columnar epithelium."
+              }
+            },
+            {
+              "id": "sdl17_q22",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe risk factors and symptoms for cervical cancer.",
+              "batch": 2,
+              "stem": "A 38-year-old woman with HIV infection comes for follow-up of cervical dysplasia. She has smoked one pack of cigarettes daily for 18 years and has had several sexual partners. She takes antiretroviral therapy, and her last CD4 count was 280 cells/µL. Pelvic examination shows no visible cervical mass, and a recent Pap smear showed a high-grade squamous intraepithelial lesion. Which cofactor pair in her history is associated with increased risk of cervical cancer?",
+              "choices": {
+                "A": "Multiparity and late age at first intercourse",
+                "B": "Cigarette smoking and immunosuppression",
+                "C": "Consistent condom use and HPV vaccination",
+                "D": "High socioeconomic status and regular Pap screening",
+                "E": "Obesity and unopposed estrogen exposure"
+              },
+              "correct": "B",
+              "explanation": "Co-factors for cervical cancer include smoking and immunodeficiency or immunosuppression such as HIV infection, so cigarette smoking and immunosuppression are associated with increased risk. Multiparity and late age at first intercourse are not the behavioral risk factors listed, which include early age at first intercourse. Consistent condom use and HPV vaccination reduce rather than increase HPV exposure and risk. High socioeconomic status and regular Pap screening are protective rather than risk factors, since low socioeconomic status and lack of screening raise risk. Obesity and unopposed estrogen exposure are risk factors for endometrial carcinoma rather than cervical cancer. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: risk factors for cervical dysplasia include smoking and immunocompromise such as HIV or transplant (First Aid 2025, p.663). COMLEX: cervical carcinoma is an AIDS-defining illness.",
+              "crossRef": "📎 SDL 19 → Obj 6 — oral contraceptive use and cervical cancer risk",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Multiparity and late age at first intercourse are not the behavioral risk factors listed, which include early age at first intercourse.",
+                "C": "Consistent condom use and HPV vaccination reduce rather than increase HPV exposure and risk.",
+                "D": "High socioeconomic status and regular Pap screening are protective rather than risk factors, since low socioeconomic status and lack of screening raise risk.",
+                "E": "Obesity and unopposed estrogen exposure are risk factors for endometrial carcinoma rather than cervical cancer."
+              }
+            },
+            {
+              "id": "sdl17_q23",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe risk factors and symptoms for cervical cancer.",
+              "batch": 2,
+              "stem": "A 46-year-old woman comes to the clinic because of 4 months of vaginal discharge and discomfort in the vaginal area. She has not had a Pap smear in 12 years. She has no fever, and her last menstrual period was 3 weeks ago. Speculum examination shows a friable, irregular lesion on the cervix that bleeds on contact. Biopsy confirms invasive cervical carcinoma. Which description of her vaginal discharge is typical of symptomatic invasive cervical cancer?",
+              "choices": {
+                "A": "Thin gray discharge with fishy odor",
+                "B": "Thick white discharge with itching",
+                "C": "Frothy yellow-green discharge",
+                "D": "Foul-smelling discharge",
+                "E": "Clear midcycle mucoid discharge"
+              },
+              "correct": "D",
+              "explanation": "Symptomatic invasive cervical carcinoma typically causes foul-smelling discharge. Thin gray discharge with fishy odor describes bacterial vaginosis rather than cervical carcinoma. Thick white discharge with itching describes candidiasis rather than cervical carcinoma. Frothy yellow-green discharge describes trichomoniasis rather than cervical carcinoma. Clear midcycle mucoid discharge is physiologic estrogenic mucus rather than a sign of invasive cancer. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: symptomatic invasive cervical cancer often presents in middle age with foul-smelling vaginal discharge and vaginal discomfort.",
+              "crossRef": "📎 SDL 19 → Obj 6 — oral contraceptive use and cervical cancer risk",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Thin gray discharge with fishy odor describes bacterial vaginosis rather than cervical carcinoma.",
+                "B": "Thick white discharge with itching describes candidiasis rather than cervical carcinoma.",
+                "C": "Frothy yellow-green discharge describes trichomoniasis rather than cervical carcinoma.",
+                "E": "Clear midcycle mucoid discharge is physiologic estrogenic mucus rather than a sign of invasive cancer."
+              }
+            },
+            {
+              "id": "sdl17_q24",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe risk factors and symptoms for cervical cancer.",
+              "batch": 2,
+              "stem": "A 41-year-old woman is evaluated for an abnormal cervical biopsy showing invasive squamous cell carcinoma. She reports first intercourse at age 15 and a history of several partners, and she rarely uses condoms. She does not smoke and has no known immunodeficiency. She has not had cervical screening for 10 years. Which history factor most directly increased her exposure to the virus that causes cervical cancer?",
+              "choices": {
+                "A": "Early coitarche and multiple sexual contacts",
+                "B": "Late first intercourse and a single lifetime partner",
+                "C": "Consistent condom use with each partner",
+                "D": "Prior treatment of bacterial vaginosis",
+                "E": "Use of a copper intrauterine device"
+              },
+              "correct": "A",
+              "explanation": "Multiple sexual partners, lack of condom use, and an early age at first intercourse increase HPV exposure, so early coitarche and multiple sexual contacts most directly increased her exposure. Late first intercourse and a single lifetime partner would reduce rather than increase HPV exposure. Consistent condom use with each partner reduces HPV exposure. Prior treatment of bacterial vaginosis does not increase exposure to high-risk HPV. Use of a copper intrauterine device is not a sexual history factor that increases HPV exposure. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: cervical dysplasia risk factors include multiple sexual partners and early coitarche (First Aid 2025, p.663). COMLEX: behavioral factors raise cervical cancer risk by increasing exposure to high-risk HPV.",
+              "crossRef": "📎 SDL 19 → Obj 6 — oral contraceptive use and cervical cancer risk",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Late first intercourse and a single lifetime partner would reduce rather than increase HPV exposure.",
+                "C": "Consistent condom use with each partner reduces HPV exposure.",
+                "D": "Prior treatment of bacterial vaginosis does not increase exposure to high-risk HPV.",
+                "E": "Use of a copper intrauterine device is not a sexual history factor that increases HPV exposure."
+              }
+            },
+            {
+              "id": "sdl17_q25",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain why the transformation zone is susceptible to HPV infection.",
+              "batch": 2,
+              "stem": "A 22-year-old woman has a cervical biopsy after high-risk HPV was detected on screening. She has no symptoms and began sexual activity at age 18. Colposcopy shows acetowhite epithelium in the transformation zone, while the native ectocervix appears normal. Biopsy of the transformation zone shows squamous metaplasia with HPV cytopathic change. Which turnover pattern characterizes the epithelium of this zone?",
+              "choices": {
+                "A": "Low cell turnover of resting squamous cells on the ectocervix",
+                "B": "Absent turnover of keratinized squamous cells on the surface",
+                "C": "Turnover limited to stromal fibroblasts beneath the epithelium",
+                "D": "Turnover confined to glandular cells deeper in the canal",
+                "E": "High cell turnover of the dividing epithelial cells"
+              },
+              "correct": "E",
+              "explanation": "The squamous epithelium of the transformation zone undergoes high cell turnover, because its cells divide frequently. Low cell turnover of resting squamous cells on the ectocervix describes the mature ectocervix rather than this zone. Absent turnover of keratinized squamous cells on the surface is incorrect because cervical squamous epithelium is nonkeratinizing and the cells of this zone divide actively. Turnover limited to stromal fibroblasts beneath the epithelium is incorrect because the high turnover is epithelial. Turnover confined to glandular cells deeper in the canal does not describe the epithelium of the transformation zone. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: cervical epithelial cells in the transformation zone undergo high cell turnover.",
+              "crossRef": "📎 SDL 18 → Obj 4 — Pap cytology and high-risk HPV testing",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Low cell turnover of resting squamous cells on the ectocervix describes the mature ectocervix rather than this zone.",
+                "B": "Absent turnover of keratinized squamous cells on the surface is incorrect because cervical squamous epithelium is nonkeratinizing and the cells of this zone divide actively.",
+                "C": "Turnover limited to stromal fibroblasts beneath the epithelium is incorrect because the high turnover is epithelial.",
+                "D": "Turnover confined to glandular cells deeper in the canal does not describe the epithelium of the transformation zone."
+              }
+            },
+            {
+              "id": "sdl17_q26",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain why the transformation zone is susceptible to HPV infection.",
+              "batch": 2,
+              "stem": "A 30-year-old woman has an HPV infection. She noticed soreness of the vagina after intercourse. She has no vaginal discharge or bleeding. Examination shows minor abrasions of the vaginal wall, and a biopsy from an abraded site shows HPV cytopathic change. Which circumstance best explains how HPV infected her vaginal wall?",
+              "choices": {
+                "A": "Keratinization that traps viral particles on the surface",
+                "B": "Disruption of the surface by trauma",
+                "C": "Replacement of squamous cells by columnar epithelium",
+                "D": "Secretion of mucus that carries the virus inward",
+                "E": "Loss of smooth muscle beneath the vaginal lining"
+              },
+              "correct": "B",
+              "explanation": "HPV can infect the vaginal wall through disruption of the surface by trauma, as occurred with the abrasions in this patient. Keratinization that traps viral particles on the surface is incorrect because the vagina and cervix are nonkeratinizing. Replacement of squamous cells by columnar epithelium is not the condition that lets HPV infect these surfaces. Secretion of mucus that carries the virus inward is not the route described for HPV infection of the vaginal wall. Loss of smooth muscle beneath the vaginal lining does not explain viral entry into epithelial cells. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: microabrasions during intercourse can let HPV infect squamous epithelium of the vagina.",
+              "crossRef": "📎 SDL 18 → Obj 4 — Pap cytology and high-risk HPV testing",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Keratinization that traps viral particles on the surface is incorrect because the vagina and cervix are nonkeratinizing.",
+                "C": "Replacement of squamous cells by columnar epithelium is not the condition that lets HPV infect these surfaces.",
+                "D": "Secretion of mucus that carries the virus inward is not the route described for HPV infection of the vaginal wall.",
+                "E": "Loss of smooth muscle beneath the vaginal lining does not explain viral entry into epithelial cells."
+              }
+            },
+            {
+              "id": "sdl17_q27",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Explain why the transformation zone is susceptible to HPV infection.",
+              "batch": 2,
+              "stem": "A 27-year-old sexually active woman acquires high-risk HPV-16 during intercourse. She has no external genital lesions, no vaginal ulceration, and no vulvar or vaginal skin lesions. Two years later, colposcopy shows early cervical dysplasia in the region between the endocervix and ectocervix, while her vulvar and vaginal mucosae remain unaffected. Besides the immature metaplastic squamous cells, which other epithelial cell populations in this area are susceptible to HPV?",
+              "choices": {
+                "A": "Keratinized superficial cells and submucosal fibroblasts",
+                "B": "Adipocytes and skeletal muscle fibers of the cervical wall",
+                "C": "Exposed basal-level cells and endocervical glandular cells",
+                "D": "Transitional epithelial cells and umbrella cells of the bladder",
+                "E": "Goblet cells and neuroendocrine cells of the canal lining"
+              },
+              "correct": "C",
+              "explanation": "Besides the immature metaplastic squamous cells, the other epithelial cell populations in this area that are susceptible to HPV are exposed basal-level cells and endocervical glandular cells. Keratinized superficial cells and submucosal fibroblasts are not among the cell populations described there, and cervical squamous epithelium is nonkeratinizing. Adipocytes and skeletal muscle fibers of the cervical wall are not epithelial cells and are not among the populations susceptible to HPV. Transitional epithelial cells and umbrella cells of the bladder line the urinary tract and are absent from the cervix. Goblet cells and neuroendocrine cells of the canal lining are not described among the cell populations of this area. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 3).",
+              "boardPrep": "Robbins Ch. 22 (p. 23): the superficial, mature squamous epithelial cells are not susceptible to HPV infection, and the HPV-susceptible cells include immature basal squamous cells and endocervical glandular cells.",
+              "crossRef": "📎 SDL 18 → Obj 4 — Pap cytology and high-risk HPV testing",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Keratinized superficial cells and submucosal fibroblasts are not among the cell populations described there, and cervical squamous epithelium is nonkeratinizing.",
+                "B": "Adipocytes and skeletal muscle fibers of the cervical wall are not epithelial cells and are not among the populations susceptible to HPV.",
+                "D": "Transitional epithelial cells and umbrella cells of the bladder line the urinary tract and are absent from the cervix.",
+                "E": "Goblet cells and neuroendocrine cells of the canal lining are not described among the cell populations of this area."
+              }
+            },
+            {
+              "id": "sdl17_q28",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the morphology (benign exophytic growths or masses in the endocervical canal) and clinical manifestations of endocervical polyps.",
+              "batch": 2,
+              "stem": "A 43-year-old woman comes to the office because of spotting between periods and light bleeding after intercourse for 2 months. She has regular cycles and no pelvic pain or fever. Speculum examination shows a soft, smooth, reddish mass protruding through the external cervical os. The uterus is normal in size, and a pregnancy test is negative. The mass is removed by polypectomy and sent for histology. Which statement best describes the role of this excision?",
+              "choices": {
+                "A": "It is diagnostic but requires later hysterectomy",
+                "B": "It is curative but does not allow malignancy to be excluded",
+                "C": "It is palliative and leaves the polyp in place",
+                "D": "It is used to stage invasive cervical carcinoma",
+                "E": "It is both diagnostic and curative"
+              },
+              "correct": "E",
+              "explanation": "Simple curettage or surgical excision of an endocervical polyp is both diagnostic and curative, because histology excludes hyperplasia or malignancy and removal treats the bleeding. It is diagnostic but requires later hysterectomy is incorrect because polypectomy itself is curative for a benign polyp. It is curative but does not allow malignancy to be excluded is incorrect because the excised tissue is examined histologically. It is palliative and leaves the polyp in place is incorrect because excision removes the polyp. It is used to stage invasive cervical carcinoma is not the role of polypectomy for a benign endocervical polyp. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: polypectomy of an endocervical polyp is diagnostic, because histology excludes hyperplasia or malignancy, and curative.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "It is diagnostic but requires later hysterectomy is incorrect because polypectomy itself is curative for a benign polyp.",
+                "B": "It is curative but does not allow malignancy to be excluded is incorrect because the excised tissue is examined histologically.",
+                "C": "It is palliative and leaves the polyp in place is incorrect because excision removes the polyp.",
+                "D": "It is used to stage invasive cervical carcinoma is not the role of polypectomy for a benign endocervical polyp."
+              }
+            },
+            {
+              "id": "sdl17_q29",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the morphology (benign exophytic growths or masses in the endocervical canal) and clinical manifestations of endocervical polyps.",
+              "batch": 2,
+              "stem": "A 36-year-old woman reports intermenstrual spotting for 6 weeks. She has no postcoital pain, fever, or abnormal discharge. Speculum examination shows a soft polypoid mass protruding from the cervical os, and the cervix is otherwise smooth. Pelvic ultrasound shows a normal endometrial stripe, and hemoglobin is 12.9 g/dL (reference range: 12.0–16.0 g/dL). The mass is soft and mobile. Which lesion is most likely?",
+              "choices": {
+                "A": "Nabothian cyst with a fluid-filled cavity",
+                "B": "Cervical squamous cell carcinoma with stromal invasion",
+                "C": "Endometrial polyp prolapsing through the os",
+                "D": "Benign endocervical polyp with a stromal core",
+                "E": "Prolapsed submucosal leiomyoma"
+              },
+              "correct": "D",
+              "explanation": "A soft polypoid mass protruding from the cervical os is a benign endocervical polyp with a stromal core. Nabothian cyst with a fluid-filled cavity is a cystic lesion rather than an exophytic polypoid mass. Cervical squamous cell carcinoma with stromal invasion is a firm, friable, irregular lesion rather than a soft polypoid mass. Endometrial polyp prolapsing through the os arises from the endometrium, and ultrasound shows a normal endometrial stripe. Prolapsed submucosal leiomyoma is a firm smooth-muscle mass rather than a soft polypoid mass. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: a soft polypoid mass at the cervical os with a fibrous core and mucus-secreting epithelium is an endocervical polyp.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Nabothian cyst with a fluid-filled cavity is a cystic lesion rather than an exophytic polypoid mass.",
+                "B": "Cervical squamous cell carcinoma with stromal invasion is a firm, friable, irregular lesion rather than a soft polypoid mass.",
+                "C": "Endometrial polyp prolapsing through the os arises from the endometrium, and ultrasound shows a normal endometrial stripe.",
+                "E": "Prolapsed submucosal leiomyoma is a firm smooth-muscle mass rather than a soft polypoid mass."
+              }
+            },
+            {
+              "id": "sdl17_q30",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the morphology (benign exophytic growths or masses in the endocervical canal) and clinical manifestations of endocervical polyps.",
+              "batch": 2,
+              "stem": "A 50-year-old woman comes to the clinic because of irregular spotting for 3 months. She is perimenopausal, with cycles that have become irregular, and she has no pelvic pain. Speculum examination shows a soft growth arising from the endocervical canal and visible at the os. Her hemoglobin concentration is 13.2 g/dL (reference range: 12.0–16.0 g/dL), and sampling of the uterine lining shows benign tissue. Which gross range describes endocervical polyps?",
+              "choices": {
+                "A": "From a small sessile bump to a mass protruding through the os",
+                "B": "From a flat ulcer on the ectocervix to a deep cervical crater",
+                "C": "From a firm cervical nodule to a fixed pelvic mass",
+                "D": "From a cystic bump on the ectocervix to a multiloculated cyst",
+                "E": "From a papillary frond in the vagina to a vaginal wall plaque"
+              },
+              "correct": "A",
+              "explanation": "Grossly, these polyps span small sessile bumps and bulky soft masses that may protrude through the external os. From a flat ulcer on the ectocervix to a deep cervical crater describes ulcerated invasive carcinoma rather than a polyp. From a firm cervical nodule to a fixed pelvic mass describes invasive tumor rather than a soft polyp. From a cystic bump on the ectocervix to a multiloculated cyst describes cystic lesions rather than polyps. From a papillary frond in the vagina to a vaginal wall plaque does not describe endocervical polyps, which arise in the endocervical canal. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the gross appearance of an endocervical polyp ranges from a small sessile bump to a large soft mass that may protrude through the external os.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "From a flat ulcer on the ectocervix to a deep cervical crater describes ulcerated invasive carcinoma rather than a polyp.",
+                "C": "From a firm cervical nodule to a fixed pelvic mass describes invasive tumor rather than a soft polyp.",
+                "D": "From a cystic bump on the ectocervix to a multiloculated cyst describes cystic lesions rather than polyps.",
+                "E": "From a papillary frond in the vagina to a vaginal wall plaque does not describe endocervical polyps, which arise in the endocervical canal."
+              }
+            },
+            {
+              "id": "sdl17_q31",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathogenesis of cervical malignancies involving high-risk HPV and the viral proteins E6 and E7 (and their effects on p53 and Rb).",
+              "batch": 2,
+              "stem": "A 33-year-old woman has a cone biopsy showing high-grade squamous intraepithelial lesion. She had an abnormal Pap smear 3 months ago. She has no symptoms and no visible cervical mass. The lesion contains high-risk HPV-16. Which effect of high-risk HPV E6 promotes cellular immortalization?",
+              "choices": {
+                "A": "Inhibition of telomerase",
+                "B": "Degradation of the retinoblastoma protein",
+                "C": "Upregulation of telomerase",
+                "D": "Activation of p21",
+                "E": "Stabilization of the p53 protein"
+              },
+              "correct": "C",
+              "explanation": "E6 upregulates telomerase, and this promotes cellular immortalization. Inhibition of telomerase is the opposite of the E6 effect. Degradation of the retinoblastoma protein is an effect of E7 rather than E6. Activation of p21 is the opposite of the loss of p21 induction that follows p53 degradation. Stabilization of the p53 protein is not an effect of E6. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: high-risk HPV E6 upregulates telomerase, which promotes immortalization of infected cells.",
+              "crossRef": "📎 SDL 18 → Obj 1 — risk of progression from dysplasia to malignancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Inhibition of telomerase is the opposite of the E6 effect.",
+                "B": "Degradation of the retinoblastoma protein is an effect of E7 rather than E6.",
+                "D": "Activation of p21 is the opposite of the loss of p21 induction that follows p53 degradation.",
+                "E": "Stabilization of the p53 protein is not an effect of E6."
+              }
+            },
+            {
+              "id": "sdl17_q32",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathogenesis of cervical malignancies involving high-risk HPV and the viral proteins E6 and E7 (and their effects on p53 and Rb).",
+              "batch": 2,
+              "stem": "A 29-year-old woman has an HPV-positive cervical biopsy showing dysplasia. She has no symptoms. Immunohistochemistry shows strong p16 overexpression. Molecular analysis shows high-risk E7 bound to a cell-cycle regulator, allowing progression through the cell cycle. Which additional proteins are bound and inhibited by high-risk E7?",
+              "choices": {
+                "A": "Checkpoint kinase proteins ATM and ATR in DNA damage signaling",
+                "B": "Cyclin-dependent kinase inhibitors p21 and p27",
+                "C": "DNA repair proteins BRCA1 and BRCA2 in homologous recombination",
+                "D": "Apoptosis regulators BCL2 and BAX in the mitochondria",
+                "E": "Growth factor receptors EGFR and HER2"
+              },
+              "correct": "B",
+              "explanation": "High-risk E7 binds and inhibits the cyclin-dependent kinase inhibitors p21 and p27. Checkpoint kinase proteins ATM and ATR in DNA damage signaling are not the additional proteins bound by E7. DNA repair proteins BRCA1 and BRCA2 in homologous recombination are not the proteins inhibited by E7. Apoptosis regulators BCL2 and BAX in the mitochondria are not the additional targets of E7. Growth factor receptors EGFR and HER2 are not bound and inhibited by E7. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: high-risk E7 inhibits the cyclin-dependent kinase inhibitors p21 and p27, driving cell-cycle progression.",
+              "crossRef": "📎 SDL 18 → Obj 1 — risk of progression from dysplasia to malignancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Checkpoint kinase proteins ATM and ATR in DNA damage signaling are not the additional proteins bound by E7.",
+                "C": "DNA repair proteins BRCA1 and BRCA2 in homologous recombination are not the proteins inhibited by E7.",
+                "D": "Apoptosis regulators BCL2 and BAX in the mitochondria are not the additional targets of E7.",
+                "E": "Growth factor receptors EGFR and HER2 are not bound and inhibited by E7."
+              }
+            },
+            {
+              "id": "sdl17_q33",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the pathogenesis of cervical malignancies involving high-risk HPV and the viral proteins E6 and E7 (and their effects on p53 and Rb).",
+              "batch": 2,
+              "stem": "A 24-year-old woman has several soft, raised lesions on the vulva that are diagnosed as condyloma acuminatum. She has no cervical dysplasia on a recent Pap smear. HPV typing of a lesion detects HPV-6. She asks how this infection differs from infection by high-risk HPV types that cause cervical cancer. Which feature is characteristic of this low-risk HPV infection?",
+              "choices": {
+                "A": "Viral DNA integrates and increases E6 and E7 expression",
+                "B": "Viral capsid proteins stimulate malignant transformation of host cells",
+                "C": "E7 binds the retinoblastoma protein with high affinity",
+                "D": "Infected cells progress to invasive carcinoma over decades",
+                "E": "Viral DNA remains extrachromosomal as an episome"
+              },
+              "correct": "E",
+              "explanation": "Low-risk HPV types 6 and 11 produce benign condylomas and stay extrachromosomal as an episome, so viral DNA remains extrachromosomal as an episome. Viral DNA integrates and increases E6 and E7 expression describes high-risk HPV in most cervical cancers. Viral capsid proteins stimulate malignant transformation of host cells does not occur in condyloma acuminatum, which is a benign lesion. E7 binds the retinoblastoma protein with high affinity describes high-risk E7, whereas low-risk E7 binds it with much lower affinity. Infected cells progress to invasive carcinoma over decades describes high-risk HPV rather than low-risk condyloma. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: low-risk HPV types 6 and 11 produce benign condylomas and stay episomal, unlike high-risk types that integrate and drive dysplasia.",
+              "crossRef": "📎 SDL 18 → Obj 1 — risk of progression from dysplasia to malignancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Viral DNA integrates and increases E6 and E7 expression describes high-risk HPV in most cervical cancers.",
+                "B": "Viral capsid proteins stimulate malignant transformation of host cells does not occur in condyloma acuminatum, which is a benign lesion.",
+                "C": "E7 binds the retinoblastoma protein with high affinity describes high-risk E7, whereas low-risk E7 binds it with much lower affinity.",
+                "D": "Infected cells progress to invasive carcinoma over decades describes high-risk HPV rather than low-risk condyloma."
+              }
+            },
+            {
+              "id": "sdl17_q34",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Identify histological images of normal epithelium, koilocytic atypia, CIN1, CIN2, and CIN3, and differentiate LSIL (CIN 1) from HSIL (CIN 2-3).",
+              "batch": 2,
+              "stem": "A 31-year-old woman undergoes cervical biopsy after a high-grade squamous intraepithelial lesion on cytology. She has no symptoms and no visible cervical mass. Histology shows progressive nuclear atypia with immature basaloid cells extending into the lower two-thirds of the epithelial thickness. The basement membrane is intact. Which diagnosis best matches this extent of dysplasia?",
+              "choices": {
+                "A": "Mild dysplasia, CIN 1",
+                "B": "Severe dysplasia, CIN 3",
+                "C": "Moderate dysplasia, CIN 2",
+                "D": "Invasive squamous cell carcinoma",
+                "E": "Normal cervical epithelium"
+              },
+              "correct": "C",
+              "explanation": "CIN 2 shows progressive nuclear atypia with immature basaloid cells expanding into the lower two-thirds of the epithelium, so this biopsy is moderate dysplasia, CIN 2. Mild dysplasia, CIN 1 has a more limited extent of immature atypical basaloid cells. Severe dysplasia, CIN 3 has immature basaloid cells involving nearly the full epithelial thickness. Invasive squamous cell carcinoma breaches the basement membrane and invades the stroma. Normal cervical epithelium shows orderly maturation without expansion of atypical basaloid cells. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: CIN 2, a form of HSIL, shows immature basaloid cells expanding into the lower two-thirds of the cervical epithelium.",
+              "crossRef": "📎 SDL 18 → Obj 1 — natural history of regression versus progression",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mild dysplasia, CIN 1 has a more limited extent of immature atypical basaloid cells.",
+                "B": "Severe dysplasia, CIN 3 has immature basaloid cells involving nearly the full epithelial thickness.",
+                "D": "Invasive squamous cell carcinoma breaches the basement membrane and invades the stroma.",
+                "E": "Normal cervical epithelium shows orderly maturation without expansion of atypical basaloid cells."
+              }
+            },
+            {
+              "id": "sdl17_q35",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Identify histological images of normal epithelium, koilocytic atypia, CIN1, CIN2, and CIN3, and differentiate LSIL (CIN 1) from HSIL (CIN 2-3).",
+              "batch": 2,
+              "stem": "A 37-year-old woman has a Pap smear reported as high-grade squamous intraepithelial lesion. She has no bleeding or discharge. Colposcopic biopsy confirms CIN 3 with loss of orderly maturation and mitotic figures near the surface. The cytology slide shows dysplastic cells with hyperchromatic nuclei. Which cytologic feature of these HSIL cells is expected?",
+              "choices": {
+                "A": "Reduced cytoplasm with a high nuclear-to-cytoplasmic ratio",
+                "B": "Abundant pink or blue cytoplasm with small regular nuclei",
+                "C": "Prominent perinuclear halos with preserved cytoplasm",
+                "D": "Cytoplasmic keratinization with low nuclear-to-cytoplasmic ratio",
+                "E": "Large cytoplasmic mucin vacuoles with bland nuclei"
+              },
+              "correct": "A",
+              "explanation": "On Pap smear, HSIL cells show reduced cytoplasm with a high nuclear-to-cytoplasmic ratio and hyperchromatic nuclei. Abundant pink or blue cytoplasm with small regular nuclei describes normal superficial squamous cells. Prominent perinuclear halos with preserved cytoplasm describe koilocytes of HPV infection and LSIL rather than HSIL. Cytoplasmic keratinization with low nuclear-to-cytoplasmic ratio is not the cytologic pattern of HSIL, which has reduced cytoplasm. Large cytoplasmic mucin vacuoles with bland nuclei describe mucinous glandular cells rather than HSIL. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: HSIL cytology shows reduced cytoplasm, hyperchromatic nuclei, and a high nuclear-to-cytoplasmic ratio.",
+              "crossRef": "📎 SDL 18 → Obj 1 — natural history of regression versus progression",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Abundant pink or blue cytoplasm with small regular nuclei describes normal superficial squamous cells.",
+                "C": "Prominent perinuclear halos with preserved cytoplasm describe koilocytes of HPV infection and LSIL rather than HSIL.",
+                "D": "Cytoplasmic keratinization with low nuclear-to-cytoplasmic ratio is not the cytologic pattern of HSIL, which has reduced cytoplasm.",
+                "E": "Large cytoplasmic mucin vacuoles with bland nuclei describe mucinous glandular cells rather than HSIL."
+              }
+            },
+            {
+              "id": "sdl17_q36",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Identify histological images of normal epithelium, koilocytic atypia, CIN1, CIN2, and CIN3, and differentiate LSIL (CIN 1) from HSIL (CIN 2-3).",
+              "batch": 2,
+              "stem": "A 26-year-old woman has a cervical biopsy after low-grade cytology. She feels well and has no bleeding or discharge. Colposcopic biopsy confirms CIN 1. Which maturation pattern is expected in this LSIL biopsy?",
+              "choices": {
+                "A": "Progressive loss of epithelial maturation",
+                "B": "Preserved superficial maturation",
+                "C": "Loss of maturation through the full thickness",
+                "D": "Maturation replaced by surface mitotic figures",
+                "E": "Maturation lost with a high nuclear-to-cytoplasmic ratio"
+              },
+              "correct": "B",
+              "explanation": "In LSIL, superficial maturation persists, so preserved superficial maturation is expected. Progressive loss of epithelial maturation is a feature of HSIL rather than LSIL. Loss of maturation through the full thickness describes CIN 3 rather than CIN 1. Maturation replaced by surface mitotic figures is a feature of HSIL rather than LSIL. Maturation lost with a high nuclear-to-cytoplasmic ratio describes HSIL cytology rather than LSIL. Sources: OB/GYN Exam 2 SDL 17 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: LSIL, or CIN 1, keeps superficial maturation, whereas HSIL shows progressive loss of maturation.",
+              "crossRef": "📎 SDL 18 → Obj 1 — natural history of regression versus progression",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Progressive loss of epithelial maturation is a feature of HSIL rather than LSIL.",
+                "C": "Loss of maturation through the full thickness describes CIN 3 rather than CIN 1.",
+                "D": "Maturation replaced by surface mitotic figures is a feature of HSIL rather than LSIL.",
+                "E": "Maturation lost with a high nuclear-to-cytoplasmic ratio describes HSIL cytology rather than LSIL."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 18,
           "title": "SDL 18 — Cervical Dysplasia and Cancer 2",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl18_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate risks of spontaneous resolution vs progression to malignancy.",
+              "batch": 1,
+              "stem": "What happens to most HPV infections acquired by young women during their reproductive years?",
+              "choices": {
+                "A": "They persist and progress to invasive carcinoma",
+                "B": "They resolve spontaneously without persistence",
+                "C": "They persist as lifelong latent infections",
+                "D": "They progress to high-grade dysplasia within two years",
+                "E": "They spread to distant organs through the bloodstream"
+              },
+              "correct": "B",
+              "explanation": "Although many young women acquire HPV, most infections resolve spontaneously without persistence, and persistent infection develops in a small minority. They persist and progress to invasive carcinoma is incorrect because progression is not inevitable and most infections clear. They persist as lifelong latent infections is incorrect because most infections resolve rather than persist. They progress to high-grade dysplasia within two years is incorrect because progression is uncommon and slow. They spread to distant organs through the bloodstream does not describe HPV infection of the cervix. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: most HPV infections in young women clear spontaneously; persistence is the step that leads toward dysplasia.",
+              "crossRef": "📎 SDL 17 → Obj 6 — histologic features of LSIL and HSIL",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "They persist and progress to invasive carcinoma is incorrect because progression is not inevitable and most infections clear.",
+                "C": "They persist as lifelong latent infections is incorrect because most infections resolve rather than persist.",
+                "D": "They progress to high-grade dysplasia within two years is incorrect because progression is uncommon and slow.",
+                "E": "They spread to distant organs through the bloodstream does not describe HPV infection of the cervix."
+              }
+            },
+            {
+              "id": "sdl18_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate risks of spontaneous resolution vs progression to malignancy.",
+              "batch": 1,
+              "stem": "How does the grade of cervical dysplasia relate to the likelihood of progression to invasive carcinoma?",
+              "choices": {
+                "A": "Higher-grade dysplasia is more likely to progress and less likely to regress",
+                "B": "Higher-grade dysplasia regresses more readily than lower-grade dysplasia",
+                "C": "The grade of dysplasia has no relationship to progression or regression",
+                "D": "Lower-grade dysplasia progresses to invasion faster than higher-grade dysplasia",
+                "E": "Higher-grade dysplasia regresses and progresses at equal rates"
+              },
+              "correct": "A",
+              "explanation": "As a rule, higher grades of dysplasia carry a greater chance of progression to invasive carcinoma and a smaller chance of spontaneous regression, so higher-grade dysplasia is more likely to progress and less likely to regress. Higher-grade dysplasia regresses more readily than lower-grade dysplasia reverses the relationship between grade and regression. The grade of dysplasia has no relationship to progression or regression is incorrect because grade predicts both outcomes. Lower-grade dysplasia progresses to invasion faster than higher-grade dysplasia reverses the relationship. Higher-grade dysplasia regresses and progresses at equal rates does not match the greater tendency of high-grade lesions to persist or progress. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: risk of progression rises, and chance of regression falls, as cervical dysplasia grade increases.",
+              "crossRef": "📎 SDL 17 → Obj 6 — histologic features of LSIL and HSIL",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Higher-grade dysplasia regresses more readily than lower-grade dysplasia reverses the relationship between grade and regression.",
+                "C": "The grade of dysplasia has no relationship to progression or regression is incorrect because grade predicts both outcomes.",
+                "D": "Lower-grade dysplasia progresses to invasion faster than higher-grade dysplasia reverses the relationship.",
+                "E": "Higher-grade dysplasia regresses and progresses at equal rates does not match the greater tendency of high-grade lesions to persist or progress."
+              }
+            },
+            {
+              "id": "sdl18_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate risks of spontaneous resolution vs progression to malignancy.",
+              "batch": 1,
+              "stem": "Which statement correctly compares LSIL with HSIL?",
+              "choices": {
+                "A": "HSIL is about ten times more common than LSIL",
+                "B": "LSIL and HSIL occur with equal frequency",
+                "C": "LSIL shows lower viral replication than HSIL",
+                "D": "LSIL is about ten times more common than HSIL",
+                "E": "LSIL shows greater cell-cycle deregulation than HSIL"
+              },
+              "correct": "D",
+              "explanation": "LSIL represents a productive HPV infection and is approximately 10 times more common than HSIL. HSIL is about ten times more common than LSIL reverses the relative frequency. LSIL and HSIL occur with equal frequency is incorrect because LSIL is much more common. LSIL shows lower viral replication than HSIL reverses the biology, because LSIL has high viral replication and HSIL has lower viral replication. LSIL shows greater cell-cycle deregulation than HSIL is incorrect because progressive cell-cycle deregulation characterizes HSIL. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: LSIL is a productive infection with high viral replication and is far more common than HSIL, which shows cell-cycle deregulation and lower viral replication.",
+              "crossRef": "📎 SDL 17 → Obj 6 — histologic features of LSIL and HSIL",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "HSIL is about ten times more common than LSIL reverses the relative frequency.",
+                "B": "LSIL and HSIL occur with equal frequency is incorrect because LSIL is much more common.",
+                "C": "LSIL shows lower viral replication than HSIL reverses the biology, because LSIL has high viral replication and HSIL has lower viral replication.",
+                "E": "LSIL shows greater cell-cycle deregulation than HSIL is incorrect because progressive cell-cycle deregulation characterizes HSIL."
+              }
+            },
+            {
+              "id": "sdl18_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe how cervical cancer spreads (direct extension), and the common organs it metastasizes to and common causes of death.",
+              "batch": 1,
+              "stem": "By which route does advanced cervical carcinoma primarily spread?",
+              "choices": {
+                "A": "Hematogenous seeding of distant organs as the earliest route",
+                "B": "Peritoneal implantation across the abdominal cavity",
+                "C": "Direct invasion into contiguous pelvic structures",
+                "D": "Spread along nerves to the spinal cord",
+                "E": "Retrograde flow through lymphatic channels to the ovaries"
+              },
+              "correct": "C",
+              "explanation": "Advanced cervical carcinoma spreads mainly by direct invasion into contiguous pelvic structures. Hematogenous seeding of distant organs as the earliest route is incorrect because local invasion is the primary route and distant spread is less common. Peritoneal implantation across the abdominal cavity is a pattern of ovarian cancer rather than the primary spread of cervical carcinoma. Spread along nerves to the spinal cord is not the primary route of cervical cancer spread. Retrograde flow through lymphatic channels to the ovaries is not the primary route described for cervical carcinoma. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: cervical carcinoma spreads mainly by direct extension into nearby pelvic structures.",
+              "crossRef": "📎 SDL 17 → Obj 2 — risk factors and symptoms of cervical cancer",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hematogenous seeding of distant organs as the earliest route is incorrect because local invasion is the primary route and distant spread is less common.",
+                "B": "Peritoneal implantation across the abdominal cavity is a pattern of ovarian cancer rather than the primary spread of cervical carcinoma.",
+                "D": "Spread along nerves to the spinal cord is not the primary route of cervical cancer spread.",
+                "E": "Retrograde flow through lymphatic channels to the ovaries is not the primary route described for cervical carcinoma."
+              }
+            },
+            {
+              "id": "sdl18_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe how cervical cancer spreads (direct extension), and the common organs it metastasizes to and common causes of death.",
+              "batch": 1,
+              "stem": "Why do the majority of vaginal cancers represent spread from another site?",
+              "choices": {
+                "A": "Vaginal cancers usually arise from spread of endometrial carcinoma",
+                "B": "Extension of cervical carcinoma into the vagina is common",
+                "C": "Vaginal cancers usually arise from spread of ovarian carcinoma",
+                "D": "Primary vaginal carcinoma commonly invades the cervix",
+                "E": "Vaginal cancers usually arise from spread of vulvar carcinoma"
+              },
+              "correct": "B",
+              "explanation": "Extension of cervical carcinoma into the vagina is common, so most vaginal cancers represent spread from the cervix. Vaginal cancers usually arise from spread of endometrial carcinoma is incorrect because the cervix is the usual source. Vaginal cancers usually arise from spread of ovarian carcinoma is incorrect for the same reason. Primary vaginal carcinoma commonly invades the cervix reverses the usual direction of spread. Vaginal cancers usually arise from spread of vulvar carcinoma is incorrect because the cervix is the usual source. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: because cervical carcinoma commonly extends into the vagina, most vaginal cancers are secondary to cervical cancer.",
+              "crossRef": "📎 SDL 17 → Obj 2 — risk factors and symptoms of cervical cancer",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Vaginal cancers usually arise from spread of endometrial carcinoma is incorrect because the cervix is the usual source.",
+                "C": "Vaginal cancers usually arise from spread of ovarian carcinoma is incorrect for the same reason.",
+                "D": "Primary vaginal carcinoma commonly invades the cervix reverses the usual direction of spread.",
+                "E": "Vaginal cancers usually arise from spread of vulvar carcinoma is incorrect because the cervix is the usual source."
+              }
+            },
+            {
+              "id": "sdl18_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe how cervical cancer spreads (direct extension), and the common organs it metastasizes to and common causes of death.",
+              "batch": 1,
+              "stem": "To which sites does distant hematogenous dissemination of cervical carcinoma most commonly occur?",
+              "choices": {
+                "A": "Liver, lungs, and bone marrow",
+                "B": "Brain, spleen, and adrenal glands",
+                "C": "Skin, thyroid, and pancreas",
+                "D": "Kidneys, stomach, and heart",
+                "E": "Ovaries, breast, and pituitary gland"
+              },
+              "correct": "A",
+              "explanation": "Distant hematogenous dissemination of cervical carcinoma most often reaches the liver, lungs, and marrow, as well as other organs. Brain, spleen, and adrenal glands are not the most common sites of hematogenous spread. Skin, thyroid, and pancreas are not the most common sites. Kidneys, stomach, and heart are not the most common sites. Ovaries, breast, and pituitary gland are not the most common sites of distant spread. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: when cervical carcinoma spreads through the blood, the liver, lungs, and bone marrow are the most common distant sites.",
+              "crossRef": "📎 SDL 17 → Obj 2 — risk factors and symptoms of cervical cancer",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Brain, spleen, and adrenal glands are not the most common sites of hematogenous spread.",
+                "C": "Skin, thyroid, and pancreas are not the most common sites.",
+                "D": "Kidneys, stomach, and heart are not the most common sites.",
+                "E": "Ovaries, breast, and pituitary gland are not the most common sites of distant spread."
+              }
+            },
+            {
+              "id": "sdl18_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Identify histological images of CIS, adenocarcinoma in situ, SCC and adenocarcinoma of the cervix.",
+              "batch": 1,
+              "stem": "Which histologic description fits a cervical squamous lesion classified as CIN 3?",
+              "choices": {
+                "A": "Atypical basaloid cells limited to the lower third of the cervical squamous lining",
+                "B": "Nests and tongues of malignant squamous epithelium infiltrating cervical stroma",
+                "C": "Crowded endocervical glands lined by atypical pseudostratified columnar epithelium",
+                "D": "Orderly maturation from basal cells to glycogen-rich superficial squamous cells",
+                "E": "Full-thickness replacement by atypical basaloid cells with mitoses at the surface"
+              },
+              "correct": "E",
+              "explanation": "In carcinoma in situ, the squamous epithelium is replaced through its full thickness by immature atypical basaloid cells, with loss of orderly differentiation and mitotic figures extending to the surface, so the description is full-thickness replacement by atypical basaloid cells with mitoses at the surface. Atypical basaloid cells limited to the lower third of the cervical squamous lining describes CIN 1 rather than carcinoma in situ. Nests and tongues of malignant squamous epithelium infiltrating cervical stroma describes established invasive squamous cell carcinoma. Crowded endocervical glands lined by atypical pseudostratified columnar epithelium describes adenocarcinoma in situ. Orderly maturation from basal cells to glycogen-rich superficial squamous cells describes normal cervical epithelium. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: CIN is classified as CIN 1, CIN 2, or CIN 3, and CIN 3 includes severe dysplasia (First Aid 2025, p.663). COMLEX: carcinoma in situ replaces the full thickness of the squamous epithelium with atypical basaloid cells, with loss of maturation and mitoses reaching the surface.",
+              "crossRef": "📎 SDL 17 → Obj 6 — koilocytic atypia and CIN grades on histology",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Atypical basaloid cells limited to the lower third of the cervical squamous lining describes CIN 1 rather than carcinoma in situ.",
+                "B": "Nests and tongues of malignant squamous epithelium infiltrating cervical stroma describes established invasive squamous cell carcinoma.",
+                "C": "Crowded endocervical glands lined by atypical pseudostratified columnar epithelium describes adenocarcinoma in situ.",
+                "D": "Orderly maturation from basal cells to glycogen-rich superficial squamous cells describes normal cervical epithelium."
+              }
+            },
+            {
+              "id": "sdl18_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Identify histological images of CIS, adenocarcinoma in situ, SCC and adenocarcinoma of the cervix.",
+              "batch": 1,
+              "stem": "Which histologic finding characterizes adenocarcinoma in situ of the cervix?",
+              "choices": {
+                "A": "Full-thickness squamous dysplasia with surface mitoses and loss of maturation",
+                "B": "Keratin pearls within nests of invasive squamous cells",
+                "C": "Crowded infiltrating glands deep within the cervical stroma",
+                "D": "Dark glands lined by malignant columnar cells beside pale normal glands",
+                "E": "Koilocytes with perinuclear clearing in the upper epithelial layers"
+              },
+              "correct": "D",
+              "explanation": "Adenocarcinoma in situ shows dark endocervical glands lined by malignant columnar cells with mucin-depleted cytoplasm, appearing as dark glands lined by malignant columnar cells beside pale normal glands. Full-thickness squamous dysplasia with surface mitoses and loss of maturation describes squamous carcinoma in situ. Keratin pearls within nests of invasive squamous cells describe a squamous malignancy rather than adenocarcinoma in situ. Crowded infiltrating glands deep within the cervical stroma describe invasive adenocarcinoma rather than adenocarcinoma in situ. Koilocytes with perinuclear clearing in the upper epithelial layers are a feature of HPV infection and LSIL. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: adenocarcinoma in situ shows dark, mucin-depleted malignant endocervical glands standing beside pale, mucin-rich normal glands.",
+              "crossRef": "📎 SDL 17 → Obj 6 — koilocytic atypia and CIN grades on histology",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Full-thickness squamous dysplasia with surface mitoses and loss of maturation describes squamous carcinoma in situ.",
+                "B": "Keratin pearls within nests of invasive squamous cells describe a squamous malignancy rather than adenocarcinoma in situ.",
+                "C": "Crowded infiltrating glands deep within the cervical stroma describe invasive adenocarcinoma rather than adenocarcinoma in situ.",
+                "E": "Koilocytes with perinuclear clearing in the upper epithelial layers are a feature of HPV infection and LSIL."
+              }
+            },
+            {
+              "id": "sdl18_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Identify histological images of CIS, adenocarcinoma in situ, SCC and adenocarcinoma of the cervix.",
+              "batch": 1,
+              "stem": "Which histologic description fits nonkeratinizing invasive squamous cell carcinoma of the cervix?",
+              "choices": {
+                "A": "Nests and tongues of malignant squamous epithelium lacking keratin pearls",
+                "B": "Nests of malignant squamous epithelium containing central pink keratin pearls",
+                "C": "Full-thickness squamous dysplasia with mitoses extending to the surface",
+                "D": "Crowded glandular profiles lined by atypical pseudostratified columnar cells",
+                "E": "Atypical basaloid cells confined to the lower third of the cervical epithelium"
+              },
+              "correct": "A",
+              "explanation": "Invasive squamous carcinoma of the cervix grows as nests and tongues of malignant squamous cells in the stroma, and when those nests lack keratin pearls the tumor is nonkeratinizing, so this is nests and tongues of malignant squamous epithelium lacking keratin pearls. Nests of malignant squamous epithelium containing central pink keratin pearls describes a different form of squamous tumor. Full-thickness squamous dysplasia with mitoses extending to the surface describes carcinoma in situ rather than invasive carcinoma. Crowded glandular profiles lined by atypical pseudostratified columnar cells describe adenocarcinoma in situ. Atypical basaloid cells confined to the lower third of the cervical epithelium describe a low-grade preinvasive lesion. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: cervical dysplasia may progress to invasive carcinoma, which is often squamous cell carcinoma (First Aid 2025, p.663). COMLEX: this subtype of cervical squamous carcinoma invades the stroma as nests and tongues without keratin pearls.",
+              "crossRef": "📎 SDL 17 → Obj 6 — koilocytic atypia and CIN grades on histology",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Nests of malignant squamous epithelium containing central pink keratin pearls describes a different form of squamous tumor.",
+                "C": "Full-thickness squamous dysplasia with mitoses extending to the surface describes carcinoma in situ rather than invasive carcinoma.",
+                "D": "Crowded glandular profiles lined by atypical pseudostratified columnar cells describe adenocarcinoma in situ.",
+                "E": "Atypical basaloid cells confined to the lower third of the cervical epithelium describe a low-grade preinvasive lesion."
+              }
+            },
+            {
+              "id": "sdl18_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the basic strategies for cervical cancer prevention and early detection, including primary prevention via the HPV vaccine and secondary screening via Pap cytology and high-risk HPV testing.",
+              "batch": 1,
+              "stem": "Which HPV types are targeted by the 9-valent HPV vaccine used in the United States?",
+              "choices": {
+                "A": "Low-risk types 6 and 11 plus high-risk types 16 and 18",
+                "B": "High-risk types 16 and 18 plus low-risk types 1 and 2",
+                "C": "Seven high-risk types plus low-risk types 6 and 11",
+                "D": "Seven low-risk types plus high-risk types 16 and 18",
+                "E": "High-risk types 31, 33, and 45 plus low-risk type 6"
+              },
+              "correct": "C",
+              "explanation": "The 9-valent HPV vaccine targets seven high-risk types plus low-risk types 6 and 11, protecting against cervical neoplasia and condylomas. Low-risk types 6 and 11 plus high-risk types 16 and 18 describes the earlier quadrivalent vaccine. High-risk types 16 and 18 plus low-risk types 1 and 2 is incorrect because types 1 and 2 cause skin warts and are not vaccine targets. Seven low-risk types plus high-risk types 16 and 18 reverses the composition of the vaccine. High-risk types 31, 33, and 45 plus low-risk type 6 omits several types covered by the 9-valent vaccine. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: Gardasil 9 covers high-risk HPV types 16, 18, 31, 33, 45, 52, and 58 plus low-risk types 6 and 11; the older quadrivalent vaccine covered 6, 11, 16, and 18.",
+              "crossRef": "📎 SDL 17 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Low-risk types 6 and 11 plus high-risk types 16 and 18 describes the earlier quadrivalent vaccine.",
+                "B": "High-risk types 16 and 18 plus low-risk types 1 and 2 is incorrect because types 1 and 2 cause skin warts and are not vaccine targets.",
+                "D": "Seven low-risk types plus high-risk types 16 and 18 reverses the composition of the vaccine.",
+                "E": "High-risk types 31, 33, and 45 plus low-risk type 6 omits several types covered by the 9-valent vaccine."
+              }
+            },
+            {
+              "id": "sdl18_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the basic strategies for cervical cancer prevention and early detection, including primary prevention via the HPV vaccine and secondary screening via Pap cytology and high-risk HPV testing.",
+              "batch": 1,
+              "stem": "Which strategy is the primary prevention of cervical cancer?",
+              "choices": {
+                "A": "Pap cytology to detect precursor lesions",
+                "B": "HPV vaccination before exposure to the virus",
+                "C": "High-risk HPV testing to detect infection",
+                "D": "Colposcopy with directed biopsy of abnormal areas",
+                "E": "Excision of high-grade precursor lesions"
+              },
+              "correct": "B",
+              "explanation": "Primary prevention of cervical cancer is HPV vaccination before exposure to the virus, which prevents infection by the covered types. Pap cytology to detect precursor lesions is secondary prevention through early detection. High-risk HPV testing to detect infection is also secondary prevention. Colposcopy with directed biopsy of abnormal areas is diagnostic follow-up rather than primary prevention. Excision of high-grade precursor lesions treats established precursors rather than preventing infection. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: HPV vaccination is primary prevention, while Pap cytology and high-risk HPV testing are secondary prevention by early detection.",
+              "crossRef": "📎 SDL 17 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Pap cytology to detect precursor lesions is secondary prevention through early detection.",
+                "C": "High-risk HPV testing to detect infection is also secondary prevention.",
+                "D": "Colposcopy with directed biopsy of abnormal areas is diagnostic follow-up rather than primary prevention.",
+                "E": "Excision of high-grade precursor lesions treats established precursors rather than preventing infection."
+              }
+            },
+            {
+              "id": "sdl18_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the basic strategies for cervical cancer prevention and early detection, including primary prevention via the HPV vaccine and secondary screening via Pap cytology and high-risk HPV testing.",
+              "batch": 1,
+              "stem": "Which limitation applies to Pap smear cytology?",
+              "choices": {
+                "A": "Inability to distinguish squamous lesions from glandular lesions",
+                "B": "Failure to detect squamous lesions before they become invasive",
+                "C": "Requirement for general anesthesia during collection of the specimen",
+                "D": "Inability to preserve sampled cervical cells in liquid medium",
+                "E": "False-negative results from inadequate transformation zone sampling"
+              },
+              "correct": "E",
+              "explanation": "Limitations of this test include false-negative results from inadequate transformation zone sampling, and reduced sensitivity for endocervical adenocarcinoma. Inability to distinguish squamous lesions from glandular lesions is incorrect because the Bethesda system distinguishes squamous from glandular lesions. Failure to detect squamous lesions before they become invasive is incorrect because Pap smears can detect dysplasia before invasion. Requirement for general anesthesia during collection of the specimen is incorrect because sampling is done during a speculum examination. Inability to preserve sampled cervical cells in liquid medium is incorrect because cells are preserved in liquid. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: Pap smear can detect cervical dysplasia before it progresses to invasive carcinoma (First Aid 2025, p.663). COMLEX: an adequate specimen from the transformation zone reduces the chance of a false-negative result, but a negative result does not exclude every lesion.",
+              "crossRef": "📎 SDL 17 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Inability to distinguish squamous lesions from glandular lesions is incorrect because the Bethesda system distinguishes squamous from glandular lesions.",
+                "B": "Failure to detect squamous lesions before they become invasive is incorrect because Pap smears can detect dysplasia before invasion.",
+                "C": "Requirement for general anesthesia during collection of the specimen is incorrect because sampling is done during a speculum examination.",
+                "D": "Inability to preserve sampled cervical cells in liquid medium is incorrect because cells are preserved in liquid."
+              }
+            },
+            {
+              "id": "sdl18_q13",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate risks of spontaneous resolution vs progression to malignancy.",
+              "batch": 2,
+              "stem": "A 23-year-old woman returns for follow-up after a Pap smear showed a low-grade squamous intraepithelial lesion 2 years ago. She has no bleeding, discharge, or pelvic pain, and she does not smoke. Pelvic examination shows a normal cervix, and repeat cytology is now negative for intraepithelial lesions. High-risk HPV testing is also negative. Which feature of the natural history of her earlier lesion best explains this course?",
+              "choices": {
+                "A": "Low-grade lesions progress to invasion within months",
+                "B": "Low-grade lesions persist in most patients",
+                "C": "Low-grade lesions regress less often than high-grade lesions",
+                "D": "Low-grade lesions often regress spontaneously over time",
+                "E": "Low-grade lesions clear by spreading to pelvic lymph nodes"
+              },
+              "correct": "D",
+              "explanation": "Low-grade lesions often regress spontaneously over time, which explains why her repeat cytology is now negative. Low-grade lesions progress to invasion within months is incorrect because progression is uncommon and slow. Low-grade lesions persist in most patients is incorrect because most regress. Low-grade lesions regress less often than high-grade lesions reverses the relationship between grade and regression. Low-grade lesions clear by spreading to pelvic lymph nodes is incorrect because regression is spontaneous resolution, not spread. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: LSIL often regresses spontaneously over time, which is why many low-grade lesions are no longer present on later cytology.",
+              "crossRef": "📎 SDL 17 → Obj 5 — high-risk HPV E6 and E7 in cervical carcinogenesis",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Low-grade lesions progress to invasion within months is incorrect because progression is uncommon and slow.",
+                "B": "Low-grade lesions persist in most patients is incorrect because most regress.",
+                "C": "Low-grade lesions regress less often than high-grade lesions reverses the relationship between grade and regression.",
+                "E": "Low-grade lesions clear by spreading to pelvic lymph nodes is incorrect because regression is spontaneous resolution, not spread."
+              }
+            },
+            {
+              "id": "sdl18_q14",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate risks of spontaneous resolution vs progression to malignancy.",
+              "batch": 2,
+              "stem": "A 42-year-old woman has high-risk HPV detected on two tests separated by 3 years. She has smoked half a pack of cigarettes daily for 20 years and has no abnormal bleeding. Pelvic examination shows a normal-appearing cervix. Cytology shows atypical squamous cells, and colposcopic biopsy shows CIN 1. Which factors in her history are associated with persistence of HPV infection?",
+              "choices": {
+                "A": "Younger age and nonsmoking status",
+                "B": "Older age and cigarette smoking",
+                "C": "Multiparity and late menopause",
+                "D": "Obesity and diabetes mellitus",
+                "E": "Early menarche and short menstrual cycles"
+              },
+              "correct": "B",
+              "explanation": "Risk factors for persistence of HPV infection include older age and smoking, so older age and cigarette smoking fit her history. Younger age and nonsmoking status are the opposite of the listed risk factors for persistence. Multiparity and late menopause are not listed as risk factors for HPV persistence. Obesity and diabetes mellitus are risk factors for endometrial carcinoma rather than HPV persistence. Early menarche and short menstrual cycles are not listed as risk factors for HPV persistence. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: persistent HPV infection is more likely with older age and smoking, and persistence is what allows progression toward dysplasia.",
+              "crossRef": "📎 SDL 17 → Obj 5 — high-risk HPV E6 and E7 in cervical carcinogenesis",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Younger age and nonsmoking status are the opposite of the listed risk factors for persistence.",
+                "C": "Multiparity and late menopause are not listed as risk factors for HPV persistence.",
+                "D": "Obesity and diabetes mellitus are risk factors for endometrial carcinoma rather than HPV persistence.",
+                "E": "Early menarche and short menstrual cycles are not listed as risk factors for HPV persistence."
+              }
+            },
+            {
+              "id": "sdl18_q15",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate risks of spontaneous resolution vs progression to malignancy.",
+              "batch": 2,
+              "stem": "A 35-year-old woman has a high-grade squamous intraepithelial lesion on cytology and CIN 3 on colposcopic biopsy. She has no symptoms and no visible cervical mass. Her prior Pap smears were normal, with no earlier low-grade lesion documented. She asks whether a high-grade lesion can appear without a preceding low-grade lesion. Which statement best answers her question?",
+              "choices": {
+                "A": "High-grade lesions can arise de novo without prior LSIL",
+                "B": "High-grade lesions require a preceding low-grade lesion",
+                "C": "High-grade lesions arise without prior LSIL in most cases",
+                "D": "High-grade lesions arise from low-grade lesions within weeks",
+                "E": "High-grade lesions arise from benign endocervical polyps"
+              },
+              "correct": "A",
+              "explanation": "Although most HSIL arises from preexisting LSIL, roughly 20% develops de novo, so high-grade lesions can arise de novo without prior LSIL. High-grade lesions require a preceding low-grade lesion is incorrect because roughly 20% of HSIL develops without a preceding low-grade lesion. High-grade lesions arise without prior LSIL in most cases is incorrect because most arise from preexisting LSIL. High-grade lesions arise from low-grade lesions within weeks is incorrect because progression typically takes years to decades. High-grade lesions arise from benign endocervical polyps is incorrect because polyps are benign growths. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: most HSIL follows LSIL, but roughly 20% of HSIL develops de novo without a prior low-grade lesion.",
+              "crossRef": "📎 SDL 17 → Obj 5 — high-risk HPV E6 and E7 in cervical carcinogenesis",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "High-grade lesions require a preceding low-grade lesion is incorrect because roughly 20% of HSIL develops without a preceding low-grade lesion.",
+                "C": "High-grade lesions arise without prior LSIL in most cases is incorrect because most arise from preexisting LSIL.",
+                "D": "High-grade lesions arise from low-grade lesions within weeks is incorrect because progression typically takes years to decades.",
+                "E": "High-grade lesions arise from benign endocervical polyps is incorrect because polyps are benign growths."
+              }
+            },
+            {
+              "id": "sdl18_q16",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe how cervical cancer spreads (direct extension), and the common organs it metastasizes to and common causes of death.",
+              "batch": 2,
+              "stem": "A 54-year-old woman with advanced cervical carcinoma is admitted because of worsening pelvic pain over 6 weeks. She has had vaginal bleeding for several months. Pelvic examination shows a bulky, fixed cervical mass. CT shows extensive spread through the parametrial tissues, with no lesions in the liver, lungs, or bones. Which statement best describes the usual cause of death in patients with advanced cervical carcinoma?",
+              "choices": {
+                "A": "Distant hematogenous spread to the liver and lungs",
+                "B": "Tumor emboli lodging in the pulmonary arteries and causing sudden death",
+                "C": "Isolated brain metastases causing increased intracranial pressure",
+                "D": "Complications arising from local tumor invasion",
+                "E": "Bone marrow replacement by distant metastatic tumor deposits"
+              },
+              "correct": "D",
+              "explanation": "Death in advanced cervical carcinoma is usually caused by complications arising from local tumor invasion, while distant metastases are a less common cause, so complications arising from local tumor invasion is the usual cause of death. Distant hematogenous spread to the liver and lungs can occur but is not the usual cause of death. Tumor emboli lodging in the pulmonary arteries and causing sudden death is not the usual cause of death in advanced cervical carcinoma. Isolated brain metastases causing increased intracranial pressure is not the usual cause of death. Bone marrow replacement by distant metastatic tumor deposits is not the usual cause of death, because distant spread is less often fatal than local invasion. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: most deaths from advanced cervical carcinoma result from complications of local tumor invasion rather than from distant metastases.",
+              "crossRef": "📎 SDL 17 → Obj 2 — symptoms of invasive cervical cancer",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Distant hematogenous spread to the liver and lungs can occur but is not the usual cause of death.",
+                "B": "Tumor emboli lodging in the pulmonary arteries and causing sudden death is not the usual cause of death in advanced cervical carcinoma.",
+                "C": "Isolated brain metastases causing increased intracranial pressure is not the usual cause of death.",
+                "E": "Bone marrow replacement by distant metastatic tumor deposits is not the usual cause of death, because distant spread is less often fatal than local invasion."
+              }
+            },
+            {
+              "id": "sdl18_q17",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe how cervical cancer spreads (direct extension), and the common organs it metastasizes to and common causes of death.",
+              "batch": 2,
+              "stem": "A 48-year-old woman with known invasive cervical carcinoma reports 2 months of urinary frequency, burning with urination, and intermittent blood in her urine. She has no fever, and urine culture shows no growth. Pelvic examination shows a firm, fixed cervical mass. Cystoscopy shows tumor invading the posterior bladder wall from the cervix. Which route of spread produced her urinary symptoms?",
+              "choices": {
+                "A": "Posterior direct extension from the cervix into the rectum",
+                "B": "Anterior direct extension from the cervix into the bladder",
+                "C": "Hematogenous spread from the cervix to the bladder",
+                "D": "Lymphatic spread from the cervix to para-aortic nodes",
+                "E": "Peritoneal seeding from the cervix onto the bladder dome"
+              },
+              "correct": "B",
+              "explanation": "Anterior invasion from the cervix into the bladder causes urinary frequency, dysuria, and hematuria, so anterior direct extension from the cervix into the bladder produced her symptoms. Posterior direct extension from the cervix into the rectum causes constipation rather than urinary symptoms. Hematogenous spread from the cervix to the bladder is not the route of local bladder involvement. Lymphatic spread from the cervix to para-aortic nodes can cause pelvic pain rather than direct bladder invasion. Peritoneal seeding from the cervix onto the bladder dome is not the described route of bladder involvement. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: anterior extension of cervical carcinoma into the bladder causes frequency, dysuria, and hematuria, while posterior spread to the rectum causes constipation.",
+              "crossRef": "📎 SDL 17 → Obj 2 — symptoms of invasive cervical cancer",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Posterior direct extension from the cervix into the rectum causes constipation rather than urinary symptoms.",
+                "C": "Hematogenous spread from the cervix to the bladder is not the route of local bladder involvement.",
+                "D": "Lymphatic spread from the cervix to para-aortic nodes can cause pelvic pain rather than direct bladder invasion.",
+                "E": "Peritoneal seeding from the cervix onto the bladder dome is not the described route of bladder involvement."
+              }
+            },
+            {
+              "id": "sdl18_q18",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Describe how cervical cancer spreads (direct extension), and the common organs it metastasizes to and common causes of death.",
+              "batch": 2,
+              "stem": "A 56-year-old woman with invasive cervical carcinoma undergoes staging imaging after several weeks of pelvic pain. She has no bone pain, cough, or jaundice. CT shows an enlarged cervix with extension into the parametrial tissue and enlarged pelvic and para-aortic lymph nodes. The liver, lungs, and bones show no lesions. Which route of spread best accounts for the nodal enlargement?",
+              "choices": {
+                "A": "Direct extension of tumor from the cervix into the lymph nodes",
+                "B": "Hematogenous spread through the arterial circulation to distant organs",
+                "C": "Perineural spread along the pelvic autonomic nerves",
+                "D": "Transcoelomic spread across the peritoneal cavity",
+                "E": "Lymphovascular invasion spreading to regional and distant nodes"
+              },
+              "correct": "E",
+              "explanation": "Lymphovascular invasion leads to metastases in local pelvic and distant para-aortic lymph nodes, so lymphovascular invasion spreading to regional and distant nodes accounts for the nodal enlargement. Direct extension of tumor from the cervix into the lymph nodes is not the route, because nodal spread occurs through lymphovascular invasion. Hematogenous spread through the arterial circulation to distant organs seeds distant organs rather than regional nodes. Perineural spread along the pelvic autonomic nerves is not the route of nodal metastasis. Transcoelomic spread across the peritoneal cavity is not the route of nodal metastasis in cervical carcinoma. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: lymphovascular invasion carries cervical carcinoma to pelvic and para-aortic lymph nodes, and nodal metastases can produce pelvic pain.",
+              "crossRef": "📎 SDL 17 → Obj 2 — symptoms of invasive cervical cancer",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Direct extension of tumor from the cervix into the lymph nodes is not the route, because nodal spread occurs through lymphovascular invasion.",
+                "B": "Hematogenous spread through the arterial circulation to distant organs seeds distant organs rather than regional nodes.",
+                "C": "Perineural spread along the pelvic autonomic nerves is not the route of nodal metastasis.",
+                "D": "Transcoelomic spread across the peritoneal cavity is not the route of nodal metastasis in cervical carcinoma."
+              }
+            },
+            {
+              "id": "sdl18_q19",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Identify histological images of CIS, adenocarcinoma in situ, SCC and adenocarcinoma of the cervix.",
+              "batch": 2,
+              "stem": "A 49-year-old woman undergoes biopsy of a cervical lesion detected after abnormal cytology. She has not had screening for 15 years. The biopsy shows nests and tongues of malignant squamous epithelium infiltrating the cervical stroma. Several nests contain central whorls of pink keratin. Which diagnosis best matches these findings?",
+              "choices": {
+                "A": "Squamous carcinoma in situ confined to the epithelial layer",
+                "B": "Nonkeratinizing invasive squamous cell carcinoma",
+                "C": "Keratinizing invasive squamous cell carcinoma",
+                "D": "Invasive glandular carcinoma of the cervix",
+                "E": "Adenocarcinoma in situ of the cervix"
+              },
+              "correct": "C",
+              "explanation": "The biopsy shows malignant squamous epithelium infiltrating the cervical stroma with pink keratin whorls, so this is keratinizing invasive squamous cell carcinoma. Squamous carcinoma in situ confined to the epithelial layer is a preinvasive lesion. Nonkeratinizing invasive squamous cell carcinoma does not contain the keratin whorls seen in this biopsy. Invasive glandular carcinoma of the cervix shows crowded infiltrating malignant glands rather than squamous nests. Adenocarcinoma in situ of the cervix shows malignant endocervical glands that stay within the glandular lining. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: keratin pearls in a cervical carcinoma that infiltrates the stroma identify the keratinizing form.",
+              "crossRef": "📎 SDL 17 → Obj 1 — cervical histology and the transformation zone",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Squamous carcinoma in situ confined to the epithelial layer is a preinvasive lesion.",
+                "B": "Nonkeratinizing invasive squamous cell carcinoma does not contain the keratin whorls seen in this biopsy.",
+                "D": "Invasive glandular carcinoma of the cervix shows crowded infiltrating malignant glands rather than squamous nests.",
+                "E": "Adenocarcinoma in situ of the cervix shows malignant endocervical glands that stay within the glandular lining."
+              }
+            },
+            {
+              "id": "sdl18_q20",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Identify histological images of CIS, adenocarcinoma in situ, SCC and adenocarcinoma of the cervix.",
+              "batch": 2,
+              "stem": "A 44-year-old woman has abnormal glandular cells on cervical cytology. She has intermenstrual spotting but no pelvic pain. Colposcopy is unsatisfactory, and a cone biopsy is performed. Histology shows crowded, infiltrating malignant glands of endocervical type, lined by columnar cells with large hyperchromatic nuclei that appear darker than normal endocervical epithelium. Which diagnosis best matches these findings?",
+              "choices": {
+                "A": "Adenocarcinoma in situ of the cervix",
+                "B": "Invasive adenocarcinoma of the cervix",
+                "C": "Invasive squamous cell carcinoma of the cervix",
+                "D": "Squamous CIS of the cervix",
+                "E": "Benign endocervical polyp"
+              },
+              "correct": "B",
+              "explanation": "Invasive adenocarcinoma displays crowded, infiltrating malignant endocervical glands with large hyperchromatic nuclei, so this is invasive adenocarcinoma of the cervix. Adenocarcinoma in situ of the cervix shows malignant glands that remain confined without stromal infiltration. Invasive squamous cell carcinoma of the cervix shows nests of malignant squamous cells rather than glands. Squamous CIS of the cervix is a squamous lesion without gland formation. Benign endocervical polyp lacks the infiltrating malignant glands seen in this specimen. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: invasive cervical adenocarcinoma shows crowded, infiltrating malignant glands that look darker than normal endocervical epithelium because of mucin depletion.",
+              "crossRef": "📎 SDL 17 → Obj 1 — cervical histology and the transformation zone",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Adenocarcinoma in situ of the cervix shows malignant glands that remain confined without stromal infiltration.",
+                "C": "Invasive squamous cell carcinoma of the cervix shows nests of malignant squamous cells rather than glands.",
+                "D": "Squamous CIS of the cervix is a squamous lesion without gland formation.",
+                "E": "Benign endocervical polyp lacks the infiltrating malignant glands seen in this specimen."
+              }
+            },
+            {
+              "id": "sdl18_q21",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Identify histological images of CIS, adenocarcinoma in situ, SCC and adenocarcinoma of the cervix.",
+              "batch": 2,
+              "stem": "A 39-year-old woman comes to the gynecology clinic after cervical cytology shows atypical glandular cells. She has had no abnormal bleeding, pelvic pain, or fever. Colposcopy shows no visible abnormality of the ectocervix, and a cone biopsy is performed. Histology confirms a glandular neoplasm of the endocervix, with neoplastic glands that appear much darker than adjacent normal endocervical glands. Which cytoplasmic change best explains this difference in appearance?",
+              "choices": {
+                "A": "Depletion of cytoplasmic mucin",
+                "B": "Depletion of cytoplasmic keratin",
+                "C": "Accumulation of cytoplasmic lipid",
+                "D": "Deposition of cytoplasmic calcium",
+                "E": "Accumulation of cytoplasmic mucin"
+              },
+              "correct": "A",
+              "explanation": "Normal endocervical glands are rich in mucin and look pale, whereas neoplastic endocervical glands show depletion of cytoplasmic mucin, which makes them look darker. Depletion of cytoplasmic keratin does not explain the change, because normal endocervical glands contain abundant mucin rather than keratin. Accumulation of cytoplasmic lipid is not the change that makes neoplastic endocervical glands darker than normal glands. Deposition of cytoplasmic calcium is not the cause of the darker appearance of neoplastic endocervical glands. Accumulation of cytoplasmic mucin describes pale normal endocervical glands rather than darker neoplastic glands. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: mucin depletion darkens neoplastic endocervical glands, in contrast to the pale cytoplasm of normal mucin-rich endocervical glands.",
+              "crossRef": "📎 SDL 17 → Obj 1 — cervical histology and the transformation zone",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Depletion of cytoplasmic keratin does not explain the change, because normal endocervical glands contain abundant mucin rather than keratin.",
+                "C": "Accumulation of cytoplasmic lipid is not the change that makes neoplastic endocervical glands darker than normal glands.",
+                "D": "Deposition of cytoplasmic calcium is not the cause of the darker appearance of neoplastic endocervical glands.",
+                "E": "Accumulation of cytoplasmic mucin describes pale normal endocervical glands rather than darker neoplastic glands."
+              }
+            },
+            {
+              "id": "sdl18_q22",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the basic strategies for cervical cancer prevention and early detection, including primary prevention via the HPV vaccine and secondary screening via Pap cytology and high-risk HPV testing.",
+              "batch": 2,
+              "stem": "A 28-year-old woman received the HPV vaccine series at age 12 and asks whether she still needs cervical cancer screening. She has no symptoms and no history of abnormal Pap smears. She is sexually active and uses condoms inconsistently. Pelvic examination shows a normal cervix. Which counseling point is most accurate?",
+              "choices": {
+                "A": "Screening can stop because the vaccine covers each oncogenic type",
+                "B": "Screening can stop because vaccination eliminates existing HPV infections",
+                "C": "Screening should continue because the vaccine misses some oncogenic types",
+                "D": "Screening should continue because the vaccine increases cancer risk",
+                "E": "Screening can stop because vaccinated women are protected from HPV"
+              },
+              "correct": "C",
+              "explanation": "Because the vaccine does not cover each oncogenic HPV genotype, routine cervical cancer screening should still continue in vaccinated individuals, so screening should continue because the vaccine misses some oncogenic types. Screening can stop because the vaccine covers each oncogenic type is incorrect because some oncogenic types are not covered. Screening can stop because vaccination eliminates existing HPV infections is incorrect because the vaccine is preventive rather than therapeutic. Screening should continue because the vaccine increases cancer risk is incorrect because vaccination reduces HPV infection and lesions. Screening can stop because vaccinated women are protected from HPV is incorrect because uncovered types can still infect them. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: HPV vaccination does not replace screening, because the vaccine does not cover each oncogenic HPV type.",
+              "crossRef": "📎 SDL 17 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Screening can stop because the vaccine covers each oncogenic type is incorrect because some oncogenic types are not covered.",
+                "B": "Screening can stop because vaccination eliminates existing HPV infections is incorrect because the vaccine is preventive rather than therapeutic.",
+                "D": "Screening should continue because the vaccine increases cancer risk is incorrect because vaccination reduces HPV infection and lesions.",
+                "E": "Screening can stop because vaccinated women are protected from HPV is incorrect because uncovered types can still infect them."
+              }
+            },
+            {
+              "id": "sdl18_q23",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the basic strategies for cervical cancer prevention and early detection, including primary prevention via the HPV vaccine and secondary screening via Pap cytology and high-risk HPV testing.",
+              "batch": 2,
+              "stem": "A 17-year-old boy comes with his mother for a routine adolescent visit and asks why he is offered the HPV vaccine. He has no symptoms and no history of genital warts. His examination is normal. His mother asks whether vaccinating boys has any benefit beyond protecting future female partners. Which statement best answers her question?",
+              "choices": {
+                "A": "Vaccinating males reduces HPV transmission and HPV-related cancers in males",
+                "B": "Vaccinating males has no benefit because HPV does not infect males",
+                "C": "Vaccinating males treats existing HPV infections in their partners",
+                "D": "Vaccinating males replaces the need for cervical screening in partners",
+                "E": "Vaccinating males protects against bacterial sexually transmitted infections"
+              },
+              "correct": "A",
+              "explanation": "Vaccinating males interrupts sexual transmission to females and lowers HPV-associated anal and oropharyngeal cancers in males, so vaccinating males reduces HPV transmission and HPV-related cancers in males. Vaccinating males has no benefit because HPV does not infect males is incorrect because HPV infects males and causes anal and oropharyngeal cancers. Vaccinating males treats existing HPV infections in their partners is incorrect because the vaccine is preventive. Vaccinating males replaces the need for cervical screening in partners is incorrect because screening is still needed. Vaccinating males protects against bacterial sexually transmitted infections is incorrect because the vaccine targets HPV. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: HPV vaccination is recommended for boys as well as girls; vaccinating males reduces transmission to females and lowers HPV-related anal and oropharyngeal cancer in males.",
+              "crossRef": "📎 SDL 17 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Vaccinating males has no benefit because HPV does not infect males is incorrect because HPV infects males and causes anal and oropharyngeal cancers.",
+                "C": "Vaccinating males treats existing HPV infections in their partners is incorrect because the vaccine is preventive.",
+                "D": "Vaccinating males replaces the need for cervical screening in partners is incorrect because screening is still needed.",
+                "E": "Vaccinating males protects against bacterial sexually transmitted infections is incorrect because the vaccine targets HPV."
+              }
+            },
+            {
+              "id": "sdl18_q24",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Identify the basic strategies for cervical cancer prevention and early detection, including primary prevention via the HPV vaccine and secondary screening via Pap cytology and high-risk HPV testing.",
+              "batch": 2,
+              "stem": "A 40-year-old woman comes for routine cervical screening and has no symptoms. She has had normal screening results in the past. Speculum examination shows a normal cervix. The clinician uses a spatula on the ectocervix and a cytobrush in the endocervical canal, and the sample is placed in liquid medium for microscopic evaluation. Which screening method is being performed?",
+              "choices": {
+                "A": "High-risk HPV testing of a blood sample",
+                "B": "Colposcopy with directed cervical biopsy",
+                "C": "Endometrial biopsy of the uterine lining",
+                "D": "Visual inspection of the cervix with acetic acid",
+                "E": "Pap cytology sampling the transformation zone"
+              },
+              "correct": "E",
+              "explanation": "During a Pap smear, a spatula scrapes the ectocervix and a cytobrush samples the canal and transformation zone, and cells are preserved in liquid, so this is Pap cytology sampling the transformation zone. High-risk HPV testing of a blood sample is incorrect because HPV testing uses a cervical sample rather than blood, and no cytology is described by that choice. Colposcopy with directed cervical biopsy is diagnostic follow-up of an abnormal result rather than routine cytology. Endometrial biopsy of the uterine lining samples the endometrium rather than the cervix. Visual inspection of the cervix with acetic acid is not the method described, which collects cells for microscopy. Sources: OB/GYN Exam 2 SDL 18 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: Pap cytology uses a spatula on the ectocervix and a cytobrush in the canal to sample the transformation zone, with cells preserved in liquid and read by the Bethesda system.",
+              "crossRef": "📎 SDL 17 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "High-risk HPV testing of a blood sample is incorrect because HPV testing uses a cervical sample rather than blood, and no cytology is described by that choice.",
+                "B": "Colposcopy with directed cervical biopsy is diagnostic follow-up of an abnormal result rather than routine cytology.",
+                "C": "Endometrial biopsy of the uterine lining samples the endometrium rather than the cervix.",
+                "D": "Visual inspection of the cervix with acetic acid is not the method described, which collects cells for microscopy."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 19,
           "title": "SDL 19 — Pharmacology of Contraceptives",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl19_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the contraindications to estrogen-containing contraceptives, and when oral combined contraceptives are contraindicated in a patient who smokes tobacco.",
+              "batch": 1,
+              "stem": "Which combination of patient age and tobacco use contraindicates combined oral contraceptives?",
+              "choices": {
+                "A": "Age under 30 years with tobacco smoking",
+                "B": "Age over 35 years with no tobacco use",
+                "C": "Age under 25 years with prior tobacco use",
+                "D": "Age over 35 years with tobacco smoking",
+                "E": "Age over 40 years with caffeine intake"
+              },
+              "correct": "D",
+              "explanation": "Estrogen-containing contraceptives are contraindicated in patients over age 35 who smoke tobacco, because myocardial infarction and severe vascular risk rise sharply in that group. Age under 30 years with tobacco smoking does not reach the contraindication threshold for combined oral contraceptives. Age over 35 years with no tobacco use is not a contraindication to combined oral contraceptives in healthy patients. Age under 25 years with prior tobacco use does not carry the same contraindication as active smoking over age 35. Age over 40 years with caffeine intake is not a contraindication to estrogen-containing contraceptives. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: ethinyl estradiol is contraindicated in people over 35 years old who smoke tobacco because of cardiovascular risk (First Aid 2025, p.674). COMLEX: myocardial infarction risk rises sharply when age over 35 is combined with tobacco smoking.",
+              "crossRef": "📎 SDL 14 → Obj 4 — thromboembolic contraindications of estrogen-modulating agents",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Age under 30 years with tobacco smoking does not reach the contraindication threshold for combined oral contraceptives.",
+                "B": "Age over 35 years with no tobacco use is not a contraindication to combined oral contraceptives in healthy patients.",
+                "C": "Age under 25 years with prior tobacco use does not carry the same contraindication as active smoking over age 35.",
+                "E": "Age over 40 years with caffeine intake is not a contraindication to estrogen-containing contraceptives."
+              }
+            },
+            {
+              "id": "sdl19_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the contraindications to estrogen-containing contraceptives, and when oral combined contraceptives are contraindicated in a patient who smokes tobacco.",
+              "batch": 1,
+              "stem": "Which headache disorder is a specific contraindication to estrogen-containing contraceptives?",
+              "choices": {
+                "A": "Primary tension-type headache",
+                "B": "Acute sinus pressure headache",
+                "C": "Migraine accompanied by aura",
+                "D": "Medication-overuse headache",
+                "E": "Cervicogenic neck headache"
+              },
+              "correct": "C",
+              "explanation": "Migraine accompanied by aura contraindicates estrogen-containing contraceptives because of cerebrovascular risk. Primary tension-type headache does not contraindicate combined hormonal contraception. Acute sinus pressure headache is not a vascular contraindication to estrogen therapy. Medication-overuse headache is not a specific contraindication to estrogen-containing methods. Cervicogenic neck headache does not raise stroke risk with estrogen. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: migraine, especially with aura, precludes ethinyl estradiol use (First Aid 2025, p.674). COMLEX: avoid combined hormonal methods in patients with migraine with aura.",
+              "crossRef": "📎 SDL 14 → Obj 4 — thromboembolic contraindications of estrogen-modulating agents",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Primary tension-type headache does not contraindicate combined hormonal contraception.",
+                "B": "Acute sinus pressure headache is not a vascular contraindication to estrogen therapy.",
+                "D": "Medication-overuse headache is not a specific contraindication to estrogen-containing methods.",
+                "E": "Cervicogenic neck headache does not raise stroke risk with estrogen."
+              }
+            },
+            {
+              "id": "sdl19_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the contraindications to estrogen-containing contraceptives, and when oral combined contraceptives are contraindicated in a patient who smokes tobacco.",
+              "batch": 1,
+              "stem": "Which neoplastic condition contraindicates estrogen-containing contraceptives?",
+              "choices": {
+                "A": "Breast carcinoma or endometrial neoplasm",
+                "B": "Benign fibroadenoma of the breast without atypia",
+                "C": "Prior localized basal cell carcinoma of the skin",
+                "D": "Uncomplicated simple ovarian follicular cyst",
+                "E": "Benign endocervical mucous polyp of the canal"
+              },
+              "correct": "A",
+              "explanation": "Breast carcinoma or endometrial neoplasm contraindicates estrogen-containing contraceptives. Benign fibroadenoma of the breast without atypia is not a malignancy that contraindicates combined hormonal contraception. Prior localized basal cell carcinoma of the skin is not an estrogen-dependent neoplasm. Uncomplicated simple ovarian follicular cyst is a benign functional cyst rather than an estrogen-dependent cancer. Benign endocervical mucous polyp of the canal is a benign growth and does not contraindicate estrogen therapy. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: breast cancer precludes ethinyl estradiol therapy (First Aid 2025, p.674). COMLEX: estrogen-dependent malignancies such as breast and endometrial cancer contraindicate combined hormonal contraception.",
+              "crossRef": "📎 SDL 14 → Obj 4 — thromboembolic contraindications of estrogen-modulating agents",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Benign fibroadenoma of the breast without atypia is not a malignancy that contraindicates combined hormonal contraception.",
+                "C": "Prior localized basal cell carcinoma of the skin is not an estrogen-dependent neoplasm.",
+                "D": "Uncomplicated simple ovarian follicular cyst is a benign functional cyst rather than an estrogen-dependent cancer.",
+                "E": "Benign endocervical mucous polyp of the canal is a benign growth and does not contraindicate estrogen therapy."
+              }
+            },
+            {
+              "id": "sdl19_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the risks of estrogen-containing contraceptives, including those that could be life-threatening.",
+              "batch": 1,
+              "stem": "How does exogenous estrogen in combined oral contraceptives induce a hypercoagulable state?",
+              "choices": {
+                "A": "Suppressing platelet aggregation while elevating prostacyclin",
+                "B": "Raising hepatic clotting factors while lowering antithrombin III",
+                "C": "Blocking vitamin K epoxide reductase in hepatic parenchymal cells",
+                "D": "Activating plasminogen directly to break down fibrin clots",
+                "E": "Destroying circulating platelets in the splenic red pulp"
+              },
+              "correct": "B",
+              "explanation": "Exogenous estrogen increases hepatic production of fibrinogen and clotting factors II, VII, VIII, IX, and X alongside lower antithrombin III, which creates a hypercoagulable state. Suppressing platelet aggregation while elevating prostacyclin would reduce clotting rather than induce hypercoagulability. Blocking vitamin K epoxide reductase in hepatic parenchymal cells is the mechanism of warfarin rather than estrogen. Activating plasminogen directly to break down fibrin clots describes fibrinolysis rather than hypercoagulability. Destroying circulating platelets in the splenic red pulp causes thrombocytopenia rather than thrombosis. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: estrogen raises hepatic synthesis of fibrinogen and clotting factors II, VII, VIII, IX, and X while lowering antithrombin III, which elevates venous thromboembolism risk.",
+              "crossRef": "📎 SDL 14 → Obj 2 — pharmacology and adverse effects of exogenous estrogens",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Suppressing platelet aggregation while elevating prostacyclin would reduce clotting rather than induce hypercoagulability.",
+                "C": "Blocking vitamin K epoxide reductase in hepatic parenchymal cells is the mechanism of warfarin rather than estrogen.",
+                "D": "Activating plasminogen directly to break down fibrin clots describes fibrinolysis rather than hypercoagulability.",
+                "E": "Destroying circulating platelets in the splenic red pulp causes thrombocytopenia rather than thrombosis."
+              }
+            },
+            {
+              "id": "sdl19_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the risks of estrogen-containing contraceptives, including those that could be life-threatening.",
+              "batch": 1,
+              "stem": "Which rare but serious neurologic vascular complication can occur with estrogen-containing contraceptives, especially in older smokers or patients with hypertension?",
+              "choices": {
+                "A": "Hypertensive brain hemorrhage",
+                "B": "Subarachnoid aneurysm rupture",
+                "C": "Cerebral venous air embolism",
+                "D": "Acute transverse myelitis",
+                "E": "Acute ischemic stroke"
+              },
+              "correct": "E",
+              "explanation": "Estrogen-containing contraceptives carry an uncommon but severe risk of acute ischemic stroke, especially in older smokers or patients with hypertension or migraine with aura. Hypertensive brain hemorrhage reflects arterial wall rupture from chronic hypertension rather than estrogen-mediated arterial thrombosis. Subarachnoid aneurysm rupture results from a saccular vascular defect rather than hormonal contraception. Cerebral venous air embolism follows iatrogenic air entry into circulation rather than oral contraceptive use. Acute transverse myelitis is an inflammatory demyelinating spinal disorder unrelated to estrogen therapy. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: ethinyl estradiol increases thrombus risk and is contraindicated in patients with a history of stroke (First Aid 2025, p.674). COMLEX: ischemic stroke risk with estrogen is highest in older smokers and patients with hypertension or migraine with aura.",
+              "crossRef": "📎 SDL 14 → Obj 2 — pharmacology and adverse effects of exogenous estrogens",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hypertensive brain hemorrhage reflects arterial wall rupture from chronic hypertension rather than estrogen-mediated arterial thrombosis.",
+                "B": "Subarachnoid aneurysm rupture results from a saccular vascular defect rather than hormonal contraception.",
+                "C": "Cerebral venous air embolism follows iatrogenic air entry into circulation rather than oral contraceptive use.",
+                "D": "Acute transverse myelitis is an inflammatory demyelinating spinal disorder unrelated to estrogen therapy."
+              }
+            },
+            {
+              "id": "sdl19_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the risks of estrogen-containing contraceptives, including those that could be life-threatening.",
+              "batch": 1,
+              "stem": "Which metabolic and hemostatic changes contribute to accelerated atherogenesis and heart attack risk with estrogen-containing contraceptives?",
+              "choices": {
+                "A": "Lower HDL, higher LDL, and increased platelet aggregation",
+                "B": "Improved insulin sensitivity with reduced coronary spasm",
+                "C": "Lower triglycerides, higher insulin sensitivity, and vasodilation",
+                "D": "Higher antithrombin III, lower fibrinogen, and fibrinolysis",
+                "E": "Lower cholesterol synthesis, lower blood pressure, and bradycardia"
+              },
+              "correct": "A",
+              "explanation": "Heart attack risk with oral contraceptives is driven by accelerated atherogenesis from decreased glucose tolerance, lower HDL, higher LDL, and increased platelet aggregation, along with possible coronary spasm. Improved insulin sensitivity with reduced coronary spasm would protect against rather than promote heart attack. Lower triglycerides, higher insulin sensitivity, and vasodilation are protective metabolic effects rather than drivers of heart attack. Higher antithrombin III, lower fibrinogen, and fibrinolysis would oppose thrombosis. Lower cholesterol synthesis, lower blood pressure, and bradycardia would reduce rather than elevate coronary risk. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: oral contraceptive heart attack risk reflects lower HDL, higher LDL, reduced glucose tolerance, increased platelet aggregation, and possible coronary spasm, concentrated in smokers and patients with vascular risk factors.",
+              "crossRef": "📎 SDL 14 → Obj 2 — pharmacology and adverse effects of exogenous estrogens",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Improved insulin sensitivity with reduced coronary spasm would protect against rather than promote heart attack.",
+                "C": "Lower triglycerides, higher insulin sensitivity, and vasodilation are protective metabolic effects rather than drivers of heart attack.",
+                "D": "Higher antithrombin III, lower fibrinogen, and fibrinolysis would oppose thrombosis.",
+                "E": "Lower cholesterol synthesis, lower blood pressure, and bradycardia would reduce rather than elevate coronary risk."
+              }
+            },
+            {
+              "id": "sdl19_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the mechanism of action, clinical uses, major side effects and contraindications of barrier methods, combined oral contraceptives, progestin only pill, levonorgestrel IUD, copper IUD, etonogestrel implant, vaginal ring, depo-provera, and contraceptive patch.",
+              "batch": 1,
+              "stem": "How does the progestin component of combined oral contraceptives prevent ovulation?",
+              "choices": {
+                "A": "Stimulating a midcycle LH surge from anterior pituitary cells",
+                "B": "Blunting the midcycle LH surge through pituitary inhibition",
+                "C": "Blocking ovarian estrogen receptors on developing follicles",
+                "D": "Destroying primordial follicles directly within the ovarian cortex",
+                "E": "Increasing pulsatile GnRH release from the arcuate nucleus"
+              },
+              "correct": "B",
+              "explanation": "In combined oral contraceptives, progestin inhibits LH and blunts the midcycle LH surge, which prevents ovulation. Stimulating a midcycle LH surge from anterior pituitary cells would trigger ovulation rather than prevent it. Blocking ovarian estrogen receptors on developing follicles is not how progestins suppress ovulation. Destroying primordial follicles directly within the ovarian cortex does not occur with hormonal contraception. Increasing pulsatile GnRH release from the arcuate nucleus would promote gonadotropin release rather than suppress ovulation. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: combined hormonal contraceptives suppress GnRH, LH, and FSH, preventing the midcycle LH surge and ovulation (First Aid 2025, p.675). COMLEX: estrogen suppresses FSH while progestin blunts the LH surge.",
+              "crossRef": "📎 SDL 2 → Obj 5 — estradiol and progesterone feedback on GnRH, FSH, and LH",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Stimulating a midcycle LH surge from anterior pituitary cells would trigger ovulation rather than prevent it.",
+                "C": "Blocking ovarian estrogen receptors on developing follicles is not how progestins suppress ovulation.",
+                "D": "Destroying primordial follicles directly within the ovarian cortex does not occur with hormonal contraception.",
+                "E": "Increasing pulsatile GnRH release from the arcuate nucleus would promote gonadotropin release rather than suppress ovulation."
+              }
+            },
+            {
+              "id": "sdl19_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the mechanism of action, clinical uses, major side effects and contraindications of barrier methods, combined oral contraceptives, progestin only pill, levonorgestrel IUD, copper IUD, etonogestrel implant, vaginal ring, depo-provera, and contraceptive patch.",
+              "batch": 1,
+              "stem": "Which primary mechanism and dosing feature characterize the progestin-only mini-pill?",
+              "choices": {
+                "A": "Suppressing ovulation reliably with flexible weekly dosing schedules",
+                "B": "Thinning cervical mucus with single monthly oral dosing schedules",
+                "C": "Thickening cervical mucus with strict daily dosing at the same time",
+                "D": "Blocking estrogen receptors with dosing limited to the luteal phase",
+                "E": "Inducing local uterine inflammation with five-year device placement"
+              },
+              "correct": "C",
+              "explanation": "The progestin-only pill works mainly by thickening cervical mucus to block sperm entry and requires strict daily dosing at the same time each day because ovulation suppression is inconsistent. Suppressing ovulation reliably with flexible weekly dosing schedules does not fit the mini-pill. Thinning cervical mucus with single monthly oral dosing schedules reverses the mucus effect and dosing interval. Blocking estrogen receptors with dosing limited to the luteal phase is not how the mini-pill works. Inducing local uterine inflammation with five-year device placement describes an IUD rather than an oral pill. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: progestins thicken cervical mucus to block sperm entry and thin the endometrium (First Aid 2025, p.675). COMLEX: mini-pills suppress ovulation inconsistently, so they must be taken at the same time every day.",
+              "crossRef": "📎 SDL 2 → Obj 5 — estradiol and progesterone feedback on GnRH, FSH, and LH",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Suppressing ovulation reliably with flexible weekly dosing schedules does not fit the mini-pill.",
+                "B": "Thinning cervical mucus with single monthly oral dosing schedules reverses the mucus effect and dosing interval.",
+                "D": "Blocking estrogen receptors with dosing limited to the luteal phase is not how the mini-pill works.",
+                "E": "Inducing local uterine inflammation with five-year device placement describes an IUD rather than an oral pill."
+              }
+            },
+            {
+              "id": "sdl19_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the mechanism of action, clinical uses, major side effects and contraindications of barrier methods, combined oral contraceptives, progestin only pill, levonorgestrel IUD, copper IUD, etonogestrel implant, vaginal ring, depo-provera, and contraceptive patch.",
+              "batch": 1,
+              "stem": "Which adverse effect is the most common reason patients discontinue the copper IUD?",
+              "choices": {
+                "A": "Complete amenorrhea during the initial year of placement",
+                "B": "Systemic estrogenic nausea with marked breast tenderness",
+                "C": "Marked weight gain with delayed return of fertility",
+                "D": "Heavier menstrual bleeding with worse cramping",
+                "E": "Severe androgenic acne flares with facial hirsutism"
+              },
+              "correct": "D",
+              "explanation": "Heavier menstrual bleeding with worse cramping is the main adverse effect of the copper IUD and the most common reason patients stop using it. Complete amenorrhea during the initial year of placement is more typical of depot medroxyprogesterone or a levonorgestrel IUD. Systemic estrogenic nausea with marked breast tenderness do not occur because the copper device contains no hormones. Marked weight gain with delayed return of fertility describes depot medroxyprogesterone rather than a copper device. Severe androgenic acne flares with facial hirsutism occur with androgenic progestins rather than copper. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 3).",
+              "boardPrep": "Step 1: copper intrauterine devices induce local endometrial inflammation and carry abnormal uterine bleeding as a key adverse effect (First Aid 2025, p.675). COMLEX: heavier periods and dysmenorrhea are the chief causes of discontinuation.",
+              "crossRef": "📎 SDL 2 → Obj 5 — estradiol and progesterone feedback on GnRH, FSH, and LH",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Complete amenorrhea during the initial year of placement is more typical of depot medroxyprogesterone or a levonorgestrel IUD.",
+                "B": "Systemic estrogenic nausea with marked breast tenderness do not occur because the copper device contains no hormones.",
+                "C": "Marked weight gain with delayed return of fertility describes depot medroxyprogesterone rather than a copper device.",
+                "E": "Severe androgenic acne flares with facial hirsutism occur with androgenic progestins rather than copper."
+              }
+            },
+            {
+              "id": "sdl19_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe which contraceptives are LARCs (Long acting reversible contraceptives) and why they are effective.",
+              "batch": 1,
+              "stem": "Which contraceptives are classified as long-acting reversible contraceptives?",
+              "choices": {
+                "A": "Intrauterine devices and the subdermal progestin implant",
+                "B": "Combined oral pills and the transdermal contraceptive patch",
+                "C": "Depot medroxyprogesterone injections and the vaginal ring",
+                "D": "Norethindrone tablets taken each day and the contraceptive sponge",
+                "E": "Tubal ligation and bilateral vasectomy procedures"
+              },
+              "correct": "A",
+              "explanation": "Long-acting reversible contraceptives consist of intrauterine devices and the etonogestrel subdermal implant. Combined oral pills and the transdermal contraceptive patch require daily or weekly user dosing and are not long-acting reversible methods. Depot medroxyprogesterone injections and the vaginal ring require scheduled repeat dosing and are not classified in this group. Norethindrone tablets taken each day and the contraceptive sponge depend on daily or per-coital use. Tubal ligation and bilateral vasectomy procedures are permanent surgical sterilization rather than reversible methods. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the three LARC methods are the levonorgestrel IUD, the copper IUD, and the etonogestrel subdermal implant.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural and non-structural causes of abnormal uterine bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Combined oral pills and the transdermal contraceptive patch require daily or weekly user dosing and are not long-acting reversible methods.",
+                "C": "Depot medroxyprogesterone injections and the vaginal ring require scheduled repeat dosing and are not classified in this group.",
+                "D": "Norethindrone tablets taken each day and the contraceptive sponge depend on daily or per-coital use.",
+                "E": "Tubal ligation and bilateral vasectomy procedures are permanent surgical sterilization rather than reversible methods."
+              }
+            },
+            {
+              "id": "sdl19_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe which contraceptives are LARCs (Long acting reversible contraceptives) and why they are effective.",
+              "batch": 1,
+              "stem": "Why do long-acting reversible contraceptives achieve much lower typical-use failure rates than oral pills, patches, rings, and injections?",
+              "choices": {
+                "A": "Higher systemic doses of ethinyl estradiol than oral pills",
+                "B": "Surgical occlusion of both fallopian tubes during placement",
+                "C": "Independence from daily or weekly patient adherence",
+                "D": "Complete immunity to uterine cavity distortion or infection",
+                "E": "Greater protection against sexually transmitted infections than condoms"
+              },
+              "correct": "C",
+              "explanation": "Long-acting reversible contraceptives achieve superior real-world efficacy because they provide independence from daily or weekly patient adherence. Higher systemic doses of ethinyl estradiol than oral pills is incorrect because these methods contain no estrogen. Surgical occlusion of both fallopian tubes during placement describes surgical sterilization rather than reversible contraception. Complete immunity to uterine cavity distortion or infection is false because active pelvic infection and cavity distortion contraindicate IUDs. Greater protection against sexually transmitted infections than condoms is incorrect because these methods do not protect against sexually transmitted infections. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: once placed, these methods eliminate daily, weekly, or monthly user adherence demands, driving much lower typical-use failure rates.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural and non-structural causes of abnormal uterine bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Higher systemic doses of ethinyl estradiol than oral pills is incorrect because these methods contain no estrogen.",
+                "B": "Surgical occlusion of both fallopian tubes during placement describes surgical sterilization rather than reversible contraception.",
+                "D": "Complete immunity to uterine cavity distortion or infection is false because active pelvic infection and cavity distortion contraindicate IUDs.",
+                "E": "Greater protection against sexually transmitted infections than condoms is incorrect because these methods do not protect against sexually transmitted infections."
+              }
+            },
+            {
+              "id": "sdl19_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe which contraceptives are LARCs (Long acting reversible contraceptives) and why they are effective.",
+              "batch": 1,
+              "stem": "What clinical feature distinguishes the etonogestrel subdermal arm implant from short-acting hormonal methods?",
+              "choices": {
+                "A": "Monthly replacement of a flexible vaginal ring",
+                "B": "Weekly application of an adhesive steroid patch",
+                "C": "Daily ingestion of a low-dose progestin tablet",
+                "D": "Multi-year protection from one placement",
+                "E": "Pericoital insertion of a cervical barrier cap"
+              },
+              "correct": "D",
+              "explanation": "The etonogestrel subdermal arm implant provides multi-year protection from one placement, distinguishing it from short-acting methods. Monthly replacement of a flexible vaginal ring requires recurring monthly user action rather than multi-year protection. Weekly application of an adhesive steroid patch depends on weekly user adherence. Daily ingestion of a low-dose progestin tablet requires strict daily timing. Pericoital insertion of a cervical barrier cap requires user placement before each act of intercourse. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: etonogestrel is a progestin delivered via subdermal implant (First Aid 2025, p.675). COMLEX: the upper-arm implant provides multi-year reversible contraception after one placement.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural and non-structural causes of abnormal uterine bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Monthly replacement of a flexible vaginal ring requires recurring monthly user action rather than multi-year protection.",
+                "B": "Weekly application of an adhesive steroid patch depends on weekly user adherence.",
+                "C": "Daily ingestion of a low-dose progestin tablet requires strict daily timing.",
+                "E": "Pericoital insertion of a cervical barrier cap requires user placement before each act of intercourse."
+              }
+            },
+            {
+              "id": "sdl19_q13",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the mechanism of action, major side effects and contraindications of emergency contraceptives (\"Plan B\"): levonorgestrel, ulipristal, and copper IUD and identify the time window, in days, for use of each emergency contraception method after unprotected intercourse.",
+              "batch": 1,
+              "stem": "What is the drug class and primary mechanism of ulipristal acetate when used for emergency contraception?",
+              "choices": {
+                "A": "Synthetic estrogen agonist that induces rapid endometrial shedding",
+                "B": "Progesterone receptor modulator delaying follicular rupture",
+                "C": "Gonadotropin-releasing hormone antagonist that halts pituitary FSH",
+                "D": "Aromatase inhibitor that lowers peripheral estradiol production",
+                "E": "Prostaglandin E1 analog that stimulates uterine smooth muscle"
+              },
+              "correct": "B",
+              "explanation": "Ulipristal acetate is a selective progesterone receptor modulator that blocks progestin binding and postpones follicular rupture when taken before ovulation, which delays or inhibits ovulation. Synthetic estrogen agonist that induces rapid endometrial shedding does not describe ulipristal. Gonadotropin-releasing hormone antagonist that halts pituitary FSH describes drugs such as elagolix or cetrorelix. Aromatase inhibitor that lowers peripheral estradiol production describes anastrozole or letrozole. Prostaglandin E1 analog that stimulates uterine smooth muscle describes misoprostol. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: ulipristal competitively blocks progesterone receptors to provide emergency contraception (First Aid 2025, p.675). COMLEX: ulipristal postpones follicular rupture and requires a prescription.",
+              "crossRef": "📎 SDL 14 → Obj 2 — progesterone receptor antagonism and reproductive pharmacology",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Synthetic estrogen agonist that induces rapid endometrial shedding does not describe ulipristal.",
+                "C": "Gonadotropin-releasing hormone antagonist that halts pituitary FSH describes drugs such as elagolix or cetrorelix.",
+                "D": "Aromatase inhibitor that lowers peripheral estradiol production describes anastrozole or letrozole.",
+                "E": "Prostaglandin E1 analog that stimulates uterine smooth muscle describes misoprostol."
+              }
+            },
+            {
+              "id": "sdl19_q14",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the mechanism of action, major side effects and contraindications of emergency contraceptives (\"Plan B\"): levonorgestrel, ulipristal, and copper IUD and identify the time window, in days, for use of each emergency contraception method after unprotected intercourse.",
+              "batch": 1,
+              "stem": "Within how many days after unprotected intercourse is oral levonorgestrel emergency contraception specifically indicated?",
+              "choices": {
+                "A": "Within one day",
+                "B": "Within seven days",
+                "C": "Within ten days",
+                "D": "Within fourteen days",
+                "E": "Within three days"
+              },
+              "correct": "E",
+              "explanation": "Oral levonorgestrel emergency contraception should be taken as soon as possible and is specifically indicated within three days, or 72 hours, of unprotected intercourse. Within one day understates the labeled 72-hour window. Within seven days exceeds the effective window for oral emergency contraception. Within ten days is far past the window for emergency contraception. Within fourteen days is past ovulation and implantation timing for emergency contraception. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: oral levonorgestrel emergency contraception is indicated within 72 hours (3 days) after unprotected sexual intercourse.",
+              "crossRef": "📎 SDL 14 → Obj 2 — progesterone receptor antagonism and reproductive pharmacology",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Within one day understates the labeled 72-hour window.",
+                "B": "Within seven days exceeds the effective window for oral emergency contraception.",
+                "C": "Within ten days is far past the window for emergency contraception.",
+                "D": "Within fourteen days is past ovulation and implantation timing for emergency contraception."
+              }
+            },
+            {
+              "id": "sdl19_q15",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the mechanism of action, major side effects and contraindications of emergency contraceptives (\"Plan B\"): levonorgestrel, ulipristal, and copper IUD and identify the time window, in days, for use of each emergency contraception method after unprotected intercourse.",
+              "batch": 1,
+              "stem": "What is the single absolute contraindication to ulipristal acetate emergency contraception?",
+              "choices": {
+                "A": "History of migraine with aura",
+                "B": "Current tobacco use after age 35",
+                "C": "Prior deep vein thrombosis",
+                "D": "Known or suspected pregnancy",
+                "E": "Controlled chronic hypertension"
+              },
+              "correct": "D",
+              "explanation": "Known or suspected pregnancy is the single absolute contraindication to ulipristal acetate because it acts as a selective progesterone receptor modulator. History of migraine with aura contraindicates estrogen-containing methods rather than ulipristal. Current tobacco use after age 35 contraindicates combined hormonal methods rather than single-dose ulipristal. Prior deep vein thrombosis contraindicates estrogen-containing methods rather than ulipristal. Controlled chronic hypertension is not an absolute contraindication to ulipristal emergency contraception. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: known or suspected pregnancy is the single absolute contraindication to ulipristal acetate emergency contraception.",
+              "crossRef": "📎 SDL 14 → Obj 2 — progesterone receptor antagonism and reproductive pharmacology",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "History of migraine with aura contraindicates estrogen-containing methods rather than ulipristal.",
+                "B": "Current tobacco use after age 35 contraindicates combined hormonal methods rather than single-dose ulipristal.",
+                "C": "Prior deep vein thrombosis contraindicates estrogen-containing methods rather than ulipristal.",
+                "E": "Controlled chronic hypertension is not an absolute contraindication to ulipristal emergency contraception."
+              }
+            },
+            {
+              "id": "sdl19_q16",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the association between oral contraceptive use and the risk of endometrial, ovarian cancer and cervical cancer.",
+              "batch": 1,
+              "stem": "How does oral contraceptive use affect a patient's risk of endometrial carcinoma?",
+              "choices": {
+                "A": "Markedly increased risk of endometrial carcinoma",
+                "B": "Decreased risk of endometrial carcinoma",
+                "C": "No measurable change in endometrial cancer risk",
+                "D": "Increased risk limited to women under age 30",
+                "E": "Protective effect lost immediately after stopping"
+              },
+              "correct": "B",
+              "explanation": "Oral contraceptive use lowers the risk of endometrial carcinoma, so the association is decreased risk of endometrial carcinoma. Markedly increased risk of endometrial carcinoma reverses the protective effect of progestin-containing oral contraceptives. No measurable change in endometrial cancer risk overlooks this established protective association. Increased risk limited to women under age 30 is false because oral contraceptives reduce endometrial cancer risk. Protective effect lost immediately after stopping is false because risk reduction does not vanish at cessation. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: combined oral contraceptives lower endometrial cancer risk compared with nonuse.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Markedly increased risk of endometrial carcinoma reverses the protective effect of progestin-containing oral contraceptives.",
+                "C": "No measurable change in endometrial cancer risk overlooks this established protective association.",
+                "D": "Increased risk limited to women under age 30 is false because oral contraceptives reduce endometrial cancer risk.",
+                "E": "Protective effect lost immediately after stopping is false because risk reduction does not vanish at cessation."
+              }
+            },
+            {
+              "id": "sdl19_q17",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the association between oral contraceptive use and the risk of endometrial, ovarian cancer and cervical cancer.",
+              "batch": 1,
+              "stem": "Among the major gynecologic malignancies covered in contraceptive counseling, which cancer does not show a protective risk reduction with combined oral contraceptive use?",
+              "choices": {
+                "A": "Cervical carcinoma",
+                "B": "Endometrial adenocarcinoma",
+                "C": "Epithelial ovarian carcinoma",
+                "D": "Endometrioid uterine cancer",
+                "E": "Serous adnexal carcinoma"
+              },
+              "correct": "A",
+              "explanation": "Among major gynecologic malignancies, cervical carcinoma does not show a protective risk reduction with oral contraceptives. Endometrial adenocarcinoma is not the malignancy identified by this contrast. Epithelial ovarian carcinoma is not the malignancy identified by this contrast. Endometrioid uterine cancer is a uterine lining malignancy which is not the malignancy identified by this contrast. Serous adnexal carcinoma is an ovarian epithelial tumor which is not the malignancy identified by this contrast. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: cervical carcinoma stands apart from the other major gynecologic malignancies in its association with combined oral contraceptive use.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Endometrial adenocarcinoma is not the malignancy identified by this contrast.",
+                "C": "Epithelial ovarian carcinoma is not the malignancy identified by this contrast.",
+                "D": "Endometrioid uterine cancer is a uterine lining malignancy which is not the malignancy identified by this contrast.",
+                "E": "Serous adnexal carcinoma is an ovarian epithelial tumor which is not the malignancy identified by this contrast."
+              }
+            },
+            {
+              "id": "sdl19_q18",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the association between oral contraceptive use and the risk of endometrial, ovarian cancer and cervical cancer.",
+              "batch": 1,
+              "stem": "How does oral contraceptive use relate to cervical cancer risk in patients infected with human papillomavirus?",
+              "choices": {
+                "A": "Strong protective reduction for decades",
+                "B": "Complete clearance of persistent viral infection",
+                "C": "Complete halt of dysplasia progression",
+                "D": "Protective reduction matching endometrial tumors",
+                "E": "Possible elevated risk of malignancy"
+              },
+              "correct": "E",
+              "explanation": "In patients infected with human papillomavirus, oral contraceptive use is associated with a possible elevated risk of malignancy of the cervix. Strong protective reduction for decades does not describe the cervical association. Complete clearance of persistent viral infection is false because oral contraceptives have no antiviral activity. Complete halt of dysplasia progression is incorrect because dysplasia can still progress. Protective reduction matching endometrial tumors confuses the opposing risk associations of these two malignancies. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: in HPV-infected oral contraceptive users, cervical malignancy risk may be slightly higher.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Strong protective reduction for decades does not describe the cervical association.",
+                "B": "Complete clearance of persistent viral infection is false because oral contraceptives have no antiviral activity.",
+                "C": "Complete halt of dysplasia progression is incorrect because dysplasia can still progress.",
+                "D": "Protective reduction matching endometrial tumors confuses the opposing risk associations of these two malignancies."
+              }
+            },
+            {
+              "id": "sdl19_q19",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain how CYP3A4 enzyme-inducing medications, including rifampin, carbamazepine, and phenytoin, and St. John’s wort can reduce the effectiveness of OCPs, and describe how to counsel patients about alternative contraception.",
+              "batch": 1,
+              "stem": "By which mechanism do certain antitubercular and antiepileptic medications reduce the effectiveness of oral contraceptives?",
+              "choices": {
+                "A": "Inhibiting hepatic CYP3A4 metabolism and raising hormone levels",
+                "B": "Blocking intestinal absorption of steroids via chelation in bile",
+                "C": "Accelerating hepatic CYP3A4 metabolism of estrogens and progestins",
+                "D": "Antagonizing pituitary progesterone receptors to trigger ovulation",
+                "E": "Displacing ethinyl estradiol from renal tubular secretion channels"
+              },
+              "correct": "C",
+              "explanation": "Potent hepatic CYP3A4 inducers such as rifampin and certain antiepileptics accelerate hepatic catabolism of estrogens and progestins, which lowers plasma hormone levels and reduces contraceptive efficacy. Inhibiting hepatic CYP3A4 metabolism and raising hormone levels reverses the interaction. Blocking intestinal absorption of steroids via chelation in bile is not the mechanism of these enzyme inducers. Antagonizing pituitary progesterone receptors to trigger ovulation does not describe how these drugs interact with oral contraceptives. Displacing ethinyl estradiol from renal tubular secretion channels is not the cause of subtherapeutic hormone levels. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 7).",
+              "boardPrep": "Step 1: potent CYP450 inducers lower blood levels of OCP substrates (First Aid 2025, p.251). COMLEX: CYP3A4 induction speeds hepatic breakdown of both estrogen and progestin.",
+              "crossRef": "📎 SDL 14 → Obj 2 — hepatic metabolism of estrogens and progestins",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Inhibiting hepatic CYP3A4 metabolism and raising hormone levels reverses the interaction.",
+                "B": "Blocking intestinal absorption of steroids via chelation in bile is not the mechanism of these enzyme inducers.",
+                "D": "Antagonizing pituitary progesterone receptors to trigger ovulation does not describe how these drugs interact with oral contraceptives.",
+                "E": "Displacing ethinyl estradiol from renal tubular secretion channels is not the cause of subtherapeutic hormone levels."
+              }
+            },
+            {
+              "id": "sdl19_q20",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain how CYP3A4 enzyme-inducing medications, including rifampin, carbamazepine, and phenytoin, and St. John’s wort can reduce the effectiveness of OCPs, and describe how to counsel patients about alternative contraception.",
+              "batch": 1,
+              "stem": "Which constituent and receptor mediate hepatic CYP3A4 induction by St. John's wort?",
+              "choices": {
+                "A": "Hypericin inhibiting the hepatic estrogen receptor",
+                "B": "Curcumin activating the peroxisome proliferator receptor",
+                "C": "Silymarin inhibiting the glucocorticoid nuclear receptor",
+                "D": "Ginkgolide activating the hepatic androgen receptor",
+                "E": "Hyperforin activating the pregnane X receptor"
+              },
+              "correct": "E",
+              "explanation": "Hyperforin in this herbal remedy activates the pregnane X receptor, inducing hepatic CYP3A4 along with CYP2C9, CYP1A2, and P-glycoprotein. Hypericin inhibiting the hepatic estrogen receptor does not explain CYP3A4 induction by St. John's wort. Curcumin activating the peroxisome proliferator receptor is an unrelated herbal compound and receptor. Silymarin inhibiting the glucocorticoid nuclear receptor does not mediate St. John's wort drug interactions. Ginkgolide activating the hepatic androgen receptor is an unrelated compound and mechanism. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 7).",
+              "boardPrep": "Step 1: St. John's wort is a hepatic CYP450 inducer (First Aid 2025, p.251). COMLEX: hyperforin activates PXR to induce CYP3A4, CYP2C9, CYP1A2, and P-glycoprotein.",
+              "crossRef": "📎 SDL 14 → Obj 2 — hepatic metabolism of estrogens and progestins",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hypericin inhibiting the hepatic estrogen receptor does not explain CYP3A4 induction by St.",
+                "B": "Curcumin activating the peroxisome proliferator receptor is an unrelated herbal compound and receptor.",
+                "C": "Silymarin inhibiting the glucocorticoid nuclear receptor does not mediate St.",
+                "D": "Ginkgolide activating the hepatic androgen receptor is an unrelated compound and mechanism."
+              }
+            },
+            {
+              "id": "sdl19_q21",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain how CYP3A4 enzyme-inducing medications, including rifampin, carbamazepine, and phenytoin, and St. John’s wort can reduce the effectiveness of OCPs, and describe how to counsel patients about alternative contraception.",
+              "batch": 1,
+              "stem": "Which medication reduces oral contraceptive efficacy through potent hepatic CYP3A4 induction?",
+              "choices": {
+                "A": "Carbamazepine antiepileptic therapy",
+                "B": "Valproic acid antiepileptic therapy",
+                "C": "Cimetidine acid-suppressant therapy",
+                "D": "Ketoconazole azole antifungal therapy",
+                "E": "Omeprazole proton-pump therapy"
+              },
+              "correct": "A",
+              "explanation": "Carbamazepine antiepileptic therapy uses a potent hepatic CYP3A4 inducer that speeds clearance of contraceptive steroids and reduces oral contraceptive efficacy. Valproic acid antiepileptic therapy inhibits rather than induces CYP450 enzymes. Cimetidine acid-suppressant therapy is a CYP450 inhibitor rather than an inducer. Ketoconazole azole antifungal therapy inhibits CYP450 enzymes and does not lower oral contraceptive levels via induction. Omeprazole proton-pump therapy is a CYP450 inhibitor rather than a CYP3A4 inducer. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 7).",
+              "boardPrep": "Step 1: carbamazepine is a CYP450 inducer that lowers levels of OCP substrates, whereas valproate, cimetidine, ketoconazole, and omeprazole are inhibitors (First Aid 2025, p.251). COMLEX: carbamazepine induces hepatic CYP3A4, whereas valproate and the listed acid-suppressing and antifungal drugs inhibit CYP enzymes.",
+              "crossRef": "📎 SDL 14 → Obj 2 — hepatic metabolism of estrogens and progestins",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Valproic acid antiepileptic therapy inhibits rather than induces CYP450 enzymes.",
+                "C": "Cimetidine acid-suppressant therapy is a CYP450 inhibitor rather than an inducer.",
+                "D": "Ketoconazole azole antifungal therapy inhibits CYP450 enzymes and does not lower oral contraceptive levels via induction.",
+                "E": "Omeprazole proton-pump therapy is a CYP450 inhibitor rather than a CYP3A4 inducer."
+              }
+            },
+            {
+              "id": "sdl19_q22",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the contraindications to estrogen-containing contraceptives, and when oral combined contraceptives are contraindicated in a patient who smokes tobacco.",
+              "batch": 2,
+              "stem": "A 39-year-old woman comes to the clinic requesting combined oral contraceptives. She has smoked one pack of cigarettes daily for 15 years and has no history of thrombosis or migraine. Blood pressure is 124/78 mm Hg, and body mass index is 25 kg/m2. Pelvic examination is unremarkable, and urine hCG testing is negative. Which contraceptive strategy is preferred for this patient?",
+              "choices": {
+                "A": "Low-dose combined oral contraceptive tablets",
+                "B": "Weekly transdermal estrogen-progestin patch",
+                "C": "Monthly combined hormonal contraceptive vaginal ring",
+                "D": "Estrogen-free progestin or nonhormonal contraception",
+                "E": "High-dose biphasic combined oral contraceptive tablets"
+              },
+              "correct": "D",
+              "explanation": "Because estrogen-containing methods carry sharply elevated myocardial infarction risk in this clinical setting, estrogen-free progestin or nonhormonal contraception is preferred. Low-dose combined oral contraceptive tablets contain ethinyl estradiol and remain inappropriate for this patient. Weekly transdermal estrogen-progestin patch delivers systemic estrogen and is inappropriate for the same reason. Monthly combined hormonal contraceptive vaginal ring also delivers systemic estrogen and should be avoided. High-dose biphasic combined oral contraceptive tablets expose the patient to even greater estrogenic cardiovascular risk. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: when vascular risk rules out estrogen, choose a contraceptive that does not contain it.",
+              "crossRef": "📎 SDL 14 → Obj 2 — contraindications and safety of estrogen and progestin therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Low-dose combined oral contraceptive tablets contain ethinyl estradiol and remain inappropriate for this patient.",
+                "B": "Weekly transdermal estrogen-progestin patch delivers systemic estrogen and is inappropriate for the same reason.",
+                "C": "Monthly combined hormonal contraceptive vaginal ring also delivers systemic estrogen and should be avoided.",
+                "E": "High-dose biphasic combined oral contraceptive tablets expose the patient to even greater estrogenic cardiovascular risk."
+              }
+            },
+            {
+              "id": "sdl19_q23",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the contraindications to estrogen-containing contraceptives, and when oral combined contraceptives are contraindicated in a patient who smokes tobacco.",
+              "batch": 2,
+              "stem": "A 29-year-old woman asks to start a combined hormonal contraceptive ring. She does not smoke and has no history of migraine or blood clots. Laboratory studies show serum AST of 164 U/L (reference range: 10–40 U/L), ALT of 210 U/L (reference range: 7–56 U/L), and total bilirubin of 2.8 mg/dL (reference range: 0.1–1.2 mg/dL). Physical examination shows mild scleral icterus and right upper quadrant tenderness. Which finding makes an estrogen-containing contraceptive contraindicated in this patient?",
+              "choices": {
+                "A": "Controlled mild intermittent bronchial asthma",
+                "B": "History of uncomplicated iron-deficiency anemia",
+                "C": "Prior laparoscopic appendectomy without complications",
+                "D": "Benign functional ovarian follicular cyst on imaging",
+                "E": "Active liver disease with impaired hepatic function"
+              },
+              "correct": "E",
+              "explanation": "Markedly elevated transaminases, hyperbilirubinemia, and scleral icterus reflect active liver disease with impaired hepatic function, which contraindicates estrogen-containing contraceptives. Controlled mild intermittent bronchial asthma is not an absolute contraindication to combined hormonal contraception. History of uncomplicated iron-deficiency anemia does not contraindicate combined hormonal rings. Prior laparoscopic appendectomy without complications has no bearing on hormonal contraceptive safety. Benign functional ovarian follicular cyst on imaging does not contraindicate combined hormonal contraception. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 1).",
+              "boardPrep": "Step 1: liver disease is a contraindication to ethinyl estradiol (First Aid 2025, p.674). COMLEX: avoid estrogen-containing contraceptives in active liver disease or impaired hepatic function.",
+              "crossRef": "📎 SDL 14 → Obj 2 — contraindications and safety of estrogen and progestin therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Controlled mild intermittent bronchial asthma is not an absolute contraindication to combined hormonal contraception.",
+                "B": "History of uncomplicated iron-deficiency anemia does not contraindicate combined hormonal rings.",
+                "C": "Prior laparoscopic appendectomy without complications has no bearing on hormonal contraceptive safety.",
+                "D": "Benign functional ovarian follicular cyst on imaging does not contraindicate combined hormonal contraception."
+              }
+            },
+            {
+              "id": "sdl19_q24",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Explain the contraindications to estrogen-containing contraceptives, and when oral combined contraceptives are contraindicated in a patient who smokes tobacco.",
+              "batch": 2,
+              "stem": "A 32-year-old woman requests combined oral contraceptives after 4 months of unpredictable intermenstrual bleeding. She has not yet undergone pelvic imaging, cervical cytology, or endometrial evaluation. Vital signs are normal, and a urine pregnancy test is negative. Serum ferritin is 42 ng/mL (reference range: 15–150 ng/mL). Why must estrogen-containing contraceptives be withheld until further workup is completed?",
+              "choices": {
+                "A": "Undiagnosed abnormal vaginal bleeding contraindicates estrogen therapy",
+                "B": "Estrogen triggers premature pituitary ovulation during abnormal bleeding",
+                "C": "Combined pills distort serum ferritin assays during anemia workup",
+                "D": "Progestin components mask positive urine pregnancy test results",
+                "E": "Oral hormones prevent visualization of the endometrium on ultrasound"
+              },
+              "correct": "A",
+              "explanation": "Estrogen-containing contraceptives must be withheld until evaluation is complete because undiagnosed abnormal vaginal bleeding contraindicates estrogen therapy. Estrogen triggers premature pituitary ovulation during abnormal bleeding reverses the suppressive feedback effect of combined oral contraceptives. Combined pills distort serum ferritin assays during anemia workup is false because oral contraceptives do not invalidate ferritin testing. Progestin components mask positive urine pregnancy test results is false because urine hCG assays are unaffected by progestins. Oral hormones prevent visualization of the endometrium on ultrasound is incorrect because ultrasound imaging remains interpretable. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: undiagnosed abnormal genital or vaginal bleeding is a contraindication to estrogen-containing contraceptives until structural or neoplastic causes are ruled out.",
+              "crossRef": "📎 SDL 14 → Obj 2 — contraindications and safety of estrogen and progestin therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Estrogen triggers premature pituitary ovulation during abnormal bleeding reverses the suppressive feedback effect of combined oral contraceptives.",
+                "C": "Combined pills distort serum ferritin assays during anemia workup is false because oral contraceptives do not invalidate ferritin testing.",
+                "D": "Progestin components mask positive urine pregnancy test results is false because urine hCG assays are unaffected by progestins.",
+                "E": "Oral hormones prevent visualization of the endometrium on ultrasound is incorrect because ultrasound imaging remains interpretable."
+              }
+            },
+            {
+              "id": "sdl19_q25",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the risks of estrogen-containing contraceptives, including those that could be life-threatening.",
+              "batch": 2,
+              "stem": "A 27-year-old woman presents to the emergency department with 2 days of unilateral right calf swelling and tenderness. She started a low-dose combined oral contraceptive 5 months ago and does not smoke. Venous duplex ultrasound confirms an acute deep vein thrombosis in the right popliteal vein. Her mother and older sister also had deep vein thromboses in their 20s. Which underlying condition most markedly amplifies venous thromboembolism risk in oral contraceptive users?",
+              "choices": {
+                "A": "Mild iron-deficiency anemia from heavy menses",
+                "B": "History of uncomplicated seasonal allergic rhinitis",
+                "C": "Benign functional ovarian follicular cyst",
+                "D": "Inherited thrombophilia such as factor V Leiden",
+                "E": "Prior mild tension headaches without aura"
+              },
+              "correct": "D",
+              "explanation": "Venous thromboembolism risk on estrogen-containing contraceptives is markedly amplified in carriers of inherited thrombophilia such as factor V Leiden, protein C deficiency, protein S deficiency, or antithrombin III deficiency. Mild iron-deficiency anemia from heavy menses does not amplify venous thrombosis risk in this way. History of uncomplicated seasonal allergic rhinitis is unrelated to coagulation risk. Benign functional ovarian follicular cyst does not create a thrombophilic state. Prior mild tension headaches without aura do not amplify venous thromboembolism risk. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: inherited thrombophilias, including factor V Leiden and protein C, protein S, or antithrombin III deficiency, markedly amplify venous thromboembolism risk during estrogen-containing contraceptive use.",
+              "crossRef": "📎 SDL 14 → Obj 4 — vascular risks of estrogenic and SERM therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mild iron-deficiency anemia from heavy menses does not amplify venous thrombosis risk in this way.",
+                "B": "History of uncomplicated seasonal allergic rhinitis is unrelated to coagulation risk.",
+                "C": "Benign functional ovarian follicular cyst does not create a thrombophilic state.",
+                "E": "Prior mild tension headaches without aura do not amplify venous thromboembolism risk."
+              }
+            },
+            {
+              "id": "sdl19_q26",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the risks of estrogen-containing contraceptives, including those that could be life-threatening.",
+              "batch": 2,
+              "stem": "A 36-year-old woman has taken combined oral contraceptives for 11 years and comes to the clinic with 3 weeks of mild right upper quadrant fullness. She has no history of viral hepatitis or heavy alcohol use. Laboratory studies show serum alkaline phosphatase of 72 U/L (reference range: 44–147 U/L) and alpha-fetoprotein of 3 ng/mL (reference range: <10 ng/mL). Abdominal CT shows a solitary, well-circumscribed hypervascular liver mass without cirrhosis or a central stellate scar. Which rare liver tumor is associated with prolonged oral contraceptive use?",
+              "choices": {
+                "A": "Hepatic angiosarcoma",
+                "B": "Hepatocellular carcinoma",
+                "C": "Benign hepatic adenoma",
+                "D": "Focal nodular hyperplasia",
+                "E": "Cavernous hepatic hemangioma"
+              },
+              "correct": "C",
+              "explanation": "Prolonged oral contraceptive use, especially in older reproductive-age women, has a well-defined association with benign hepatic adenoma, a rare liver tumor that can rupture. Hepatic angiosarcoma is a rare malignant endothelial tumor linked to arsenic or vinyl chloride rather than oral contraceptives. Hepatocellular carcinoma is a malignant tumor usually arising in cirrhosis or chronic viral hepatitis with elevated alpha-fetoprotein. Focal nodular hyperplasia typically shows a central stellate scar on imaging. Cavernous hepatic hemangioma is a venous malformation rather than an oral contraceptive-associated adenoma. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: hepatic adenoma is a rare benign liver tumor related to oral contraceptive or anabolic steroid use that may regress or rupture (First Aid 2025, p.399, p.674). COMLEX: discontinue oral contraceptives when a hepatic adenoma is found.",
+              "crossRef": "📎 SDL 14 → Obj 4 — vascular risks of estrogenic and SERM therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hepatic angiosarcoma is a rare malignant endothelial tumor linked to arsenic or vinyl chloride rather than oral contraceptives.",
+                "B": "Hepatocellular carcinoma is a malignant tumor usually arising in cirrhosis or chronic viral hepatitis with elevated alpha-fetoprotein.",
+                "D": "Focal nodular hyperplasia typically shows a central stellate scar on imaging.",
+                "E": "Cavernous hepatic hemangioma is a venous malformation rather than an oral contraceptive-associated adenoma."
+              }
+            },
+            {
+              "id": "sdl19_q27",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Discuss the risks of estrogen-containing contraceptives, including those that could be life-threatening.",
+              "batch": 2,
+              "stem": "A 41-year-old woman who smokes two packs of cigarettes daily and uses combined oral contraceptives presents to the emergency department with 45 minutes of crushing substernal chest pain radiating to her left arm. Blood pressure is 148/92 mm Hg, and heart rate is 108/min. Electrocardiography shows ST-segment elevations in leads V2 through V4. Serum troponin I is 4.6 ng/mL (reference range: <0.04 ng/mL). Which life-threatening complication of estrogen-containing contraceptives in older heavy smokers is occurring?",
+              "choices": {
+                "A": "Acute massive pulmonary thromboembolism",
+                "B": "Acute coronary myocardial infarction",
+                "C": "Acute ascending thoracic aortic dissection",
+                "D": "Acute fibrinous viral pericarditis",
+                "E": "Acute spontaneous esophageal perforation"
+              },
+              "correct": "B",
+              "explanation": "Substernal chest pain radiating to the left arm, anterior ST-segment elevations in leads V2 through V4, and markedly elevated troponin I confirm acute coronary myocardial infarction, a life-threatening risk of estrogen-containing contraceptives in older heavy smokers. Acute massive pulmonary thromboembolism typically causes hypoxemia and right heart strain rather than localized anterior ST-segment elevation. Acute ascending thoracic aortic dissection causes tearing back pain and pulse deficits rather than isolated anterior myocardial injury. Acute fibrinous viral pericarditis causes diffuse ST elevations and PR depressions rather than territorial V2 to V4 elevation. Acute spontaneous esophageal perforation follows forceful vomiting and produces pneumomediastinum rather than focal ST elevation. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 2).",
+              "boardPrep": "Step 1: ethinyl estradiol increases arterial thrombotic and cardiovascular event risk (First Aid 2025, p.674). COMLEX: myocardial infarction risk with combined oral contraceptives rises sharply with heavy smoking and vascular risk factors.",
+              "crossRef": "📎 SDL 14 → Obj 4 — vascular risks of estrogenic and SERM therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Acute massive pulmonary thromboembolism typically causes hypoxemia and right heart strain rather than localized anterior ST-segment elevation.",
+                "C": "Acute ascending thoracic aortic dissection causes tearing back pain and pulse deficits rather than isolated anterior myocardial injury.",
+                "D": "Acute fibrinous viral pericarditis causes diffuse ST elevations and PR depressions rather than territorial V2 to V4 elevation.",
+                "E": "Acute spontaneous esophageal perforation follows forceful vomiting and produces pneumomediastinum rather than focal ST elevation."
+              }
+            },
+            {
+              "id": "sdl19_q28",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the mechanism of action, clinical uses, major side effects and contraindications of barrier methods, combined oral contraceptives, progestin only pill, levonorgestrel IUD, copper IUD, etonogestrel implant, vaginal ring, depo-provera, and contraceptive patch.",
+              "batch": 2,
+              "stem": "A 26-year-old woman comes for a postpartum visit 6 weeks after an uncomplicated vaginal delivery. She is exclusively breastfeeding her infant and wants an oral contraceptive pill that will not reduce her milk supply. She has no history of breast cancer or unexplained bleeding. Physical examination is normal, and she wants fertility to return quickly when she stops the pill. Which oral contraceptive is most appropriate?",
+              "choices": {
+                "A": "Monophasic estrogen-progestin tablet",
+                "B": "Triphasic ethinyl estradiol regimen",
+                "C": "Extended-cycle combined hormone pack",
+                "D": "Daily norethindrone mini-pill",
+                "E": "High-dose conjugated estrogen tablet"
+              },
+              "correct": "D",
+              "explanation": "A daily norethindrone mini-pill is preferred during lactation because progestins preserve milk production and allow rapid return of fertility after stopping. Monophasic estrogen-progestin tablet contains estrogen, which can suppress lactation. Triphasic ethinyl estradiol regimen also delivers estrogen and is avoided when preserving milk supply. Extended-cycle combined hormone pack contains ethinyl estradiol and shares the same lactation drawback. High-dose conjugated estrogen tablet is unsuitable for breastfeeding and is not a standard contraceptive. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: the progestin-only mini-pill is safe during breastfeeding because progestins do not impair milk supply, and fertility returns quickly upon stopping.",
+              "crossRef": "📎 SDL 3 → Obj 4 — midcycle LH surge, ovulation, and cervical mucus changes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Monophasic estrogen-progestin tablet contains estrogen, which can suppress lactation.",
+                "B": "Triphasic ethinyl estradiol regimen also delivers estrogen and is avoided when preserving milk supply.",
+                "C": "Extended-cycle combined hormone pack contains ethinyl estradiol and shares the same lactation drawback.",
+                "E": "High-dose conjugated estrogen tablet is unsuitable for breastfeeding and is not a standard contraceptive."
+              }
+            },
+            {
+              "id": "sdl19_q29",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the mechanism of action, clinical uses, major side effects and contraindications of barrier methods, combined oral contraceptives, progestin only pill, levonorgestrel IUD, copper IUD, etonogestrel implant, vaginal ring, depo-provera, and contraceptive patch.",
+              "batch": 2,
+              "stem": "A 31-year-old woman started using a combined ethinyl estradiol and etonogestrel vaginal ring 4 months ago. She has no migraines, hypertension, or tobacco use, and she takes no interacting medications. At her follow-up visit, she says she stopped using the ring because of a tolerability problem during the 3-week wear cycle. Pelvic examination shows no infection or mass. Which complication is the most common reason patients stop using this contraceptive method?",
+              "choices": {
+                "A": "Rare benign hepatic tumor formation",
+                "B": "Irreversible suppression of ovulation",
+                "C": "Delayed uterine cavity wall perforation",
+                "D": "Systemic copper hypersensitivity reaction",
+                "E": "Mucosal irritation or ring expulsion"
+              },
+              "correct": "E",
+              "explanation": "Mucosal irritation or ring expulsion is the most common reason patients discontinue the contraceptive vaginal ring. Rare benign hepatic tumor formation is a rare complication of prolonged estrogen exposure rather than a common early cause of ring discontinuation. Irreversible suppression of ovulation does not occur because the ring is reversible. Delayed uterine cavity wall perforation is a rare insertion complication of intrauterine devices rather than a vaginal ring. Systemic copper hypersensitivity reaction applies to copper intrauterine devices rather than a hormonal ring. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: the contraceptive vaginal ring is worn for 3 weeks with 1 ring-free week, shares combined hormonal contraindications, and is most often discontinued for vaginal irritation or expulsion.",
+              "crossRef": "📎 SDL 3 → Obj 4 — midcycle LH surge, ovulation, and cervical mucus changes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Rare benign hepatic tumor formation is a rare complication of prolonged estrogen exposure rather than a common early cause of ring discontinuation.",
+                "B": "Irreversible suppression of ovulation does not occur because the ring is reversible.",
+                "C": "Delayed uterine cavity wall perforation is a rare insertion complication of intrauterine devices rather than a vaginal ring.",
+                "D": "Systemic copper hypersensitivity reaction applies to copper intrauterine devices rather than a hormonal ring."
+              }
+            },
+            {
+              "id": "sdl19_q30",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the mechanism of action, clinical uses, major side effects and contraindications of barrier methods, combined oral contraceptives, progestin only pill, levonorgestrel IUD, copper IUD, etonogestrel implant, vaginal ring, depo-provera, and contraceptive patch.",
+              "batch": 2,
+              "stem": "A 24-year-old woman wants a nonhormonal barrier contraceptive that also lowers her risk of sexually transmitted infections. She had hives and wheezing after dental gloves touched her lips last year. She has also had four culture-proven urinary tract infections over the past year. Pelvic examination is normal. Which barrier contraceptive is the safest choice for this patient?",
+              "choices": {
+                "A": "Male latex condom",
+                "B": "Fitted latex diaphragm",
+                "C": "Polyurethane condom",
+                "D": "Silicone cervical cap",
+                "E": "Nonoxynol-9 vaginal sponge"
+              },
+              "correct": "C",
+              "explanation": "A polyurethane condom avoids latex allergy, does not raise urinary tract infection risk, and reduces sexually transmitted infection transmission. Male latex condom is contraindicated because of her latex allergy. Fitted latex diaphragm is contraindicated by both her latex allergy and her recurrent urinary tract infections. Silicone cervical cap is contraindicated in patients with recurrent urinary tract infections and does not reliably protect against sexually transmitted infections. Nonoxynol-9 vaginal sponge does not protect against sexually transmitted infections and can irritate the vaginal lining. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: latex allergy calls for polyurethane or nitrile condoms, while recurrent UTIs or prior toxic shock syndrome rule out diaphragms, cervical caps, and sponges.",
+              "crossRef": "📎 SDL 3 → Obj 4 — midcycle LH surge, ovulation, and cervical mucus changes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Male latex condom is contraindicated because of her latex allergy.",
+                "B": "Fitted latex diaphragm is contraindicated by both her latex allergy and her recurrent urinary tract infections.",
+                "D": "Silicone cervical cap is contraindicated in patients with recurrent urinary tract infections and does not reliably protect against sexually transmitted infections.",
+                "E": "Nonoxynol-9 vaginal sponge does not protect against sexually transmitted infections and can irritate the vaginal lining."
+              }
+            },
+            {
+              "id": "sdl19_q31",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe which contraceptives are LARCs (Long acting reversible contraceptives) and why they are effective.",
+              "batch": 2,
+              "stem": "A 37-year-old woman wants long-term reversible contraception and also reports heavy menstrual bleeding for the past year. She does not want to remember a daily pill or a weekly patch. Pelvic examination and ultrasound show a normal-sized uterus with no fibroids or cavity distortion, and testing for pelvic infection is negative. Hemoglobin is 10.4 g/dL (reference range: 12.0–16.0 g/dL). Which long-term reversible method is the first-line choice to both prevent pregnancy and reduce her heavy menstrual bleeding?",
+              "choices": {
+                "A": "Levonorgestrel-releasing IUD",
+                "B": "Nonhormonal copper IUD",
+                "C": "Male nitrile barrier condom",
+                "D": "Monthly combined vaginal ring",
+                "E": "Weekly combined hormone patch"
+              },
+              "correct": "A",
+              "explanation": "The levonorgestrel-releasing IUD is a long-term reversible contraceptive that thins the endometrium and is a first-line treatment for heavy menstrual bleeding. Nonhormonal copper IUD is a long-term reversible method, but it worsens menstrual bleeding and cramping. Male nitrile barrier condom is a coital barrier method rather than a long-term reversible method. Monthly combined vaginal ring is a monthly combined method rather than a long-term reversible device. Weekly combined hormone patch is a weekly combined method rather than a long-term reversible method. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the levonorgestrel IUD locally thins the endometrium and serves as first-line therapy for heavy menstrual bleeding.",
+              "crossRef": "📎 SDL 4 → Obj 2 — management of heavy menstrual bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Nonhormonal copper IUD is a long-term reversible method, but it worsens menstrual bleeding and cramping.",
+                "C": "Male nitrile barrier condom is a coital barrier method rather than a long-term reversible method.",
+                "D": "Monthly combined vaginal ring is a monthly combined method rather than a long-term reversible device.",
+                "E": "Weekly combined hormone patch is a weekly combined method rather than a long-term reversible method."
+              }
+            },
+            {
+              "id": "sdl19_q32",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe which contraceptives are LARCs (Long acting reversible contraceptives) and why they are effective.",
+              "batch": 2,
+              "stem": "A 28-year-old woman wants the most effective nonhormonal reversible contraceptive because she prefers to avoid exogenous steroids. Her menstrual periods are light and painless, and she has no history of pelvic inflammatory disease, Wilson disease, or metal hypersensitivity. Pelvic examination shows a normal uterus and cervix, and nucleic acid testing for gonorrhea and chlamydia is negative. A urine pregnancy test is negative. Which reversible contraceptive best matches her preferences?",
+              "choices": {
+                "A": "Etonogestrel subdermal implant",
+                "B": "Progestin-releasing IUD",
+                "C": "Depot medroxyprogesterone injection",
+                "D": "Norethindrone tablet taken each day",
+                "E": "Hormone-free copper IUD"
+              },
+              "correct": "E",
+              "explanation": "A hormone-free copper IUD is a long-term reversible contraceptive that releases copper locally without exogenous hormones and is appropriate in a patient with light periods and no contraindications. Etonogestrel subdermal implant releases a synthetic progestin rather than being hormone-free. Progestin-releasing IUD releases a local progestin rather than being hormone-free. Depot medroxyprogesterone injection is a hormonal injectable and is not a long-term reversible method. Norethindrone tablet taken each day is a hormonal tablet rather than a hormone-free long-acting method. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 4).",
+              "boardPrep": "Step 1: the copper IUD is hormone-free and creates local inflammation toxic to sperm and ova (First Aid 2025, p.675). COMLEX: avoid copper IUDs in active PID, distorted uterine cavities, unexplained bleeding, Wilson disease, or copper allergy.",
+              "crossRef": "📎 SDL 4 → Obj 2 — management of heavy menstrual bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Etonogestrel subdermal implant releases a synthetic progestin rather than being hormone-free.",
+                "B": "Progestin-releasing IUD releases a local progestin rather than being hormone-free.",
+                "C": "Depot medroxyprogesterone injection is a hormonal injectable and is not a long-term reversible method.",
+                "D": "Norethindrone tablet taken each day is a hormonal tablet rather than a hormone-free long-acting method."
+              }
+            },
+            {
+              "id": "sdl19_q33",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe which contraceptives are LARCs (Long acting reversible contraceptives) and why they are effective.",
+              "batch": 2,
+              "stem": "A 25-year-old woman who has forgotten several combined oral contraceptive pills asks how switching to a hormonal intrauterine device or subdermal implant would change her real-world protection against pregnancy. She wants a reversible option that gives the highest possible reliability without surgery. Vital signs are normal, and a urine pregnancy test is negative. Pelvic examination is unremarkable. How does typical-use reliability of these two implantable or intrauterine methods compare with other categories?",
+              "choices": {
+                "A": "Comparable to male latex barrier condoms in typical use",
+                "B": "Comparable to surgical sterilization in typical use",
+                "C": "Comparable to daily oral progestin pills in typical use",
+                "D": "Comparable to quarterly depot medroxyprogesterone shots",
+                "E": "Comparable to weekly transdermal estrogen-progestin patches"
+              },
+              "correct": "B",
+              "explanation": "Once placed, these single-placement methods provide protection comparable to surgical sterilization in typical use. Comparable to male latex barrier condoms in typical use greatly underestimates the protection of these methods. Comparable to daily oral progestin pills in typical use ignores the much higher failure rate of daily pills. Comparable to quarterly depot medroxyprogesterone shots understates the protection of these methods because they outperform quarterly injections. Comparable to weekly transdermal estrogen-progestin patches is incorrect because these methods are far more effective than weekly patches. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: single-placement intrauterine and subdermal methods provide reversible typical-use reliability rivaling surgical sterilization.",
+              "crossRef": "📎 SDL 4 → Obj 2 — management of heavy menstrual bleeding in PALM-COEIN",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Comparable to male latex barrier condoms in typical use greatly underestimates the protection of these methods.",
+                "C": "Comparable to daily oral progestin pills in typical use ignores the much higher failure rate of daily pills.",
+                "D": "Comparable to quarterly depot medroxyprogesterone shots understates the protection of these methods because they outperform quarterly injections.",
+                "E": "Comparable to weekly transdermal estrogen-progestin patches is incorrect because these methods are far more effective than weekly patches."
+              }
+            },
+            {
+              "id": "sdl19_q34",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the mechanism of action, major side effects and contraindications of emergency contraceptives (\"Plan B\"): levonorgestrel, ulipristal, and copper IUD and identify the time window, in days, for use of each emergency contraception method after unprotected intercourse.",
+              "batch": 2,
+              "stem": "A 23-year-old woman comes to the clinic 4 days after unprotected sexual intercourse requesting an oral emergency contraceptive. She does not want an IUD placed today. She takes no enzyme-inducing medications and has regular 28-day menstrual cycles. A urine pregnancy test is negative. Which oral emergency contraceptive is specifically indicated within this 5-day window?",
+              "choices": {
+                "A": "Prescription ulipristal acetate",
+                "B": "Intravaginal spermicidal nonoxynol-9 foam",
+                "C": "Low-dose norethindrone maintenance pill",
+                "D": "Intramuscular depot medroxyprogesterone",
+                "E": "Oral ethinyl estradiol monotherapy"
+              },
+              "correct": "A",
+              "explanation": "Four days after unprotected intercourse, prescription ulipristal acetate is the oral emergency contraceptive indicated within the 5-day window. Intravaginal spermicidal nonoxynol-9 foam is a pericoital barrier adjunct and provides no postcoital emergency contraception. Low-dose norethindrone maintenance pill is a maintenance contraceptive rather than an emergency regimen. Intramuscular depot medroxyprogesterone is not indicated for postcoital emergency contraception. Oral ethinyl estradiol monotherapy is not an appropriate emergency contraceptive regimen. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 5).",
+              "boardPrep": "Step 1: ulipristal is an antiprogestin used for emergency contraception (First Aid 2025, p.675). COMLEX: ulipristal requires a prescription, works up to 5 days (120 hours) after unprotected intercourse, and outperforms levonorgestrel.",
+              "crossRef": "📎 SDL 3 → Obj 4 — timing of ovulation in the menstrual cycle",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Intravaginal spermicidal nonoxynol-9 foam is a pericoital barrier adjunct and provides no postcoital emergency contraception.",
+                "C": "Low-dose norethindrone maintenance pill is a maintenance contraceptive rather than an emergency regimen.",
+                "D": "Intramuscular depot medroxyprogesterone is not indicated for postcoital emergency contraception.",
+                "E": "Oral ethinyl estradiol monotherapy is not an appropriate emergency contraceptive regimen."
+              }
+            },
+            {
+              "id": "sdl19_q35",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the mechanism of action, major side effects and contraindications of emergency contraceptives (\"Plan B\"): levonorgestrel, ulipristal, and copper IUD and identify the time window, in days, for use of each emergency contraception method after unprotected intercourse.",
+              "batch": 2,
+              "stem": "A 30-year-old woman presents 4 days after a condom broke during intercourse and asks for an emergency contraceptive without exogenous hormones that will also provide long-term contraception afterward. She has no pelvic pain, abnormal vaginal discharge, or history of Wilson disease. Pelvic examination is normal, and serum hCG is undetectable. Nucleic acid testing for gonorrhea and chlamydia is negative. Which emergency contraceptive method best meets both goals?",
+              "choices": {
+                "A": "Single oral dose of levonorgestrel",
+                "B": "Single oral dose of ulipristal acetate",
+                "C": "Placement of an etonogestrel arm implant",
+                "D": "Application of a transdermal hormone patch",
+                "E": "Copper IUD placement within five days"
+              },
+              "correct": "E",
+              "explanation": "Copper IUD placement within five days of unprotected intercourse provides effective emergency contraception without exogenous hormones and continues to prevent pregnancy long term. Single oral dose of levonorgestrel is hormonal, is indicated within 72 hours, and does not provide ongoing contraception. Single oral dose of ulipristal acetate is a single-use oral drug that does not provide ongoing contraception. Placement of an etonogestrel arm implant is hormonal and is not an emergency contraceptive. Application of a transdermal hormone patch is hormonal and is not used for emergency contraception. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: a copper IUD inserted within 5 days of unprotected intercourse provides highly effective emergency contraception and ongoing protection.",
+              "crossRef": "📎 SDL 3 → Obj 4 — timing of ovulation in the menstrual cycle",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Single oral dose of levonorgestrel is hormonal, is indicated within 72 hours, and does not provide ongoing contraception.",
+                "B": "Single oral dose of ulipristal acetate is a single-use oral drug that does not provide ongoing contraception.",
+                "C": "Placement of an etonogestrel arm implant is hormonal and is not an emergency contraceptive.",
+                "D": "Application of a transdermal hormone patch is hormonal and is not used for emergency contraception."
+              }
+            },
+            {
+              "id": "sdl19_q36",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the mechanism of action, major side effects and contraindications of emergency contraceptives (\"Plan B\"): levonorgestrel, ulipristal, and copper IUD and identify the time window, in days, for use of each emergency contraception method after unprotected intercourse.",
+              "batch": 2,
+              "stem": "A 22-year-old woman receives a single 30-mg oral dose of ulipristal acetate 36 hours after unprotected intercourse. She has a negative urine pregnancy test and asks when she can restart her combined oral contraceptive pills. She takes no other medications and has no contraindications to estrogen. Physical examination is unremarkable. What counseling should she receive about resuming her combined pills?",
+              "choices": {
+                "A": "Start two combined pills immediately with the ulipristal tablet",
+                "B": "Delay restarting pills for five days after the dose",
+                "C": "Wait four weeks until her next normal menstrual period finishes",
+                "D": "Switch to barrier methods for the next six months",
+                "E": "Take a second ulipristal tablet forty-eight hours after restarting pills"
+              },
+              "correct": "B",
+              "explanation": "Patients taking ulipristal acetate should delay restarting pills for five days after the dose, because starting progestin-containing contraception sooner blunts the action of both agents. Start two combined pills immediately with the ulipristal tablet would antagonize ulipristal at progesterone receptors. Wait four weeks until her next normal menstrual period finishes leaves the patient unnecessarily unprotected after the 5-day window. Switch to barrier methods for the next six months is unnecessary once the 5-day wait ends. Take a second ulipristal tablet forty-eight hours after restarting pills would still interfere with the hormonal contraceptive. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: after ulipristal acetate emergency contraception, delay starting or restarting hormonal contraception for 5 days because earlier progestin exposure blunts both agents.",
+              "crossRef": "📎 SDL 3 → Obj 4 — timing of ovulation in the menstrual cycle",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Start two combined pills immediately with the ulipristal tablet would antagonize ulipristal at progesterone receptors.",
+                "C": "Wait four weeks until her next normal menstrual period finishes leaves the patient unnecessarily unprotected after the 5-day window.",
+                "D": "Switch to barrier methods for the next six months is unnecessary once the 5-day wait ends.",
+                "E": "Take a second ulipristal tablet forty-eight hours after restarting pills would still interfere with the hormonal contraceptive."
+              }
+            },
+            {
+              "id": "sdl19_q37",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the association between oral contraceptive use and the risk of endometrial, ovarian cancer and cervical cancer.",
+              "batch": 2,
+              "stem": "A 45-year-old woman comes for a routine preventive visit and asks about her long-term uterine malignancy risk. She took combined oral contraceptives continuously for 8 years in her 20s and 30s and stopped 12 years ago after her partner underwent vasectomy. She has no abnormal vaginal bleeding and feels well. Physical examination is unremarkable. How does her past oral contraceptive use affect her current endometrial cancer risk?",
+              "choices": {
+                "A": "Protective benefit fades within one month of stopping",
+                "B": "Past use elevates endometrial risk after ten years",
+                "C": "Protection persists for decades after stopping",
+                "D": "Protective benefit ends promptly at age forty years",
+                "E": "Past use removes protection once menopause approaches"
+              },
+              "correct": "C",
+              "explanation": "Oral contraceptive use lowers the risk of this uterine cancer, and this protective reduction persists for decades after stopping. Protective benefit fades within one month of stopping contradicts the durable post-discontinuation benefit. Past use elevates endometrial risk after ten years reverses the protective association. Protective benefit ends promptly at age forty years is false because risk reduction continues well past age 40. Past use removes protection once menopause approaches is incorrect because protection endures for decades. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: the protective reduction in uterine cancer risk from oral contraceptives persists for decades after stopping.",
+              "crossRef": "📎 SDL 15 → Obj 2 — factors that increase and decrease ovarian cancer risk",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Protective benefit fades within one month of stopping contradicts the durable post-discontinuation benefit.",
+                "B": "Past use elevates endometrial risk after ten years reverses the protective association.",
+                "D": "Protective benefit ends promptly at age forty years is false because risk reduction continues well past age 40.",
+                "E": "Past use removes protection once menopause approaches is incorrect because protection endures for decades."
+              }
+            },
+            {
+              "id": "sdl19_q38",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the association between oral contraceptive use and the risk of endometrial, ovarian cancer and cervical cancer.",
+              "batch": 2,
+              "stem": "A 38-year-old woman has been taking combined oral contraceptives for 6 months and asks how duration of therapy relates to long-term endometrial cancer risk. She does not smoke and has no contraindications to estrogen. Her blood pressure is 118/74 mm Hg, and pelvic examination is normal. Which duration of oral contraceptive use is most strongly associated with a notable shift in long-term endometrial cancer risk?",
+              "choices": {
+                "A": "Less than three months of use",
+                "B": "Five or more years of use",
+                "C": "Exactly six months of use",
+                "D": "One single menstrual cycle of use",
+                "E": "Intermittent use during menses"
+              },
+              "correct": "B",
+              "explanation": "Oral contraceptives confer notable long-term endometrial cancer risk reduction particularly with five or more years of use. Less than three months of use is too brief to achieve the long-term risk reduction described. Exactly six months of use falls well short of the multi-year threshold associated with substantial protection. One single menstrual cycle of use does not produce durable cancer risk reduction. Intermittent use during menses is neither effective contraception nor a regimen that reduces cancer risk. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: using oral contraceptives for five or more years is associated with a particularly notable reduction in endometrial cancer risk.",
+              "crossRef": "📎 SDL 15 → Obj 2 — factors that increase and decrease ovarian cancer risk",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Less than three months of use is too brief to achieve the long-term risk reduction described.",
+                "C": "Exactly six months of use falls well short of the multi-year threshold associated with substantial protection.",
+                "D": "One single menstrual cycle of use does not produce durable cancer risk reduction.",
+                "E": "Intermittent use during menses is neither effective contraception nor a regimen that reduces cancer risk."
+              }
+            },
+            {
+              "id": "sdl19_q39",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the association between oral contraceptive use and the risk of endometrial, ovarian cancer and cervical cancer.",
+              "batch": 2,
+              "stem": "A 20-year-old woman is starting combined birth control pills and asks whether she can stop using condoms now that pregnancy is prevented. She has a new sexual partner and has not completed her HPV vaccination series. She has no vaginal symptoms, and pelvic examination is normal. Which counseling point best addresses her cervical cancer risk while using these pills?",
+              "choices": {
+                "A": "Condoms remain necessary because hormonal pills do not block HPV transmission",
+                "B": "Condoms are unnecessary because combined pills block viral entry into basal cells",
+                "C": "Condoms are unnecessary because combined pills lower cervical cancer risk like ovarian cancer",
+                "D": "Combined pills clear existing high-risk HPV infection within three menstrual cycles",
+                "E": "Combined pills replace routine cervical cytology in young sexually active patients"
+              },
+              "correct": "A",
+              "explanation": "Condoms remain necessary because hormonal pills do not block HPV transmission, and lower barrier-method use is the main reason oral contraceptive users infected with HPV may have higher cervical cancer risk. Condoms are unnecessary because combined pills block viral entry into basal cells is false because hormonal pills offer no physical barrier against HPV. Condoms are unnecessary because combined pills lower cervical cancer risk like ovarian cancer is false because oral contraceptives do not protect the cervix in this way. Combined pills clear existing high-risk HPV infection within three menstrual cycles is false because hormones have no antiviral action. Combined pills replace routine cervical cytology in young sexually active patients is incorrect because screening remains essential. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: hormonal contraceptives do not prevent HPV transmission, so dual barrier protection with condoms remains important to lower cervical cancer risk.",
+              "crossRef": "📎 SDL 15 → Obj 2 — factors that increase and decrease ovarian cancer risk",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Condoms are unnecessary because combined pills block viral entry into basal cells is false because hormonal pills offer no physical barrier against HPV.",
+                "C": "Condoms are unnecessary because combined pills lower cervical cancer risk like ovarian cancer is false because oral contraceptives do not protect the cervix in this way.",
+                "D": "Combined pills clear existing high-risk HPV infection within three menstrual cycles is false because hormones have no antiviral action.",
+                "E": "Combined pills replace routine cervical cytology in young sexually active patients is incorrect because screening remains essential."
+              }
+            },
+            {
+              "id": "sdl19_q40",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain how CYP3A4 enzyme-inducing medications, including rifampin, carbamazepine, and phenytoin, and St. John’s wort can reduce the effectiveness of OCPs, and describe how to counsel patients about alternative contraception.",
+              "batch": 2,
+              "stem": "A 34-year-old woman taking combined oral contraceptives is diagnosed with active pulmonary tuberculosis and is started on a rifampin-based regimen. She takes her contraceptive pills reliably each morning and does not want to become pregnant during treatment. Vital signs are stable, and a urine pregnancy test is negative. Liver enzymes are within normal limits. What contraceptive counseling should she receive?",
+              "choices": {
+                "A": "Continue the same oral contraceptive without backup contraception",
+                "B": "Take the rifampin and oral contraceptive two hours apart without backup",
+                "C": "Use an alternate barrier method or switch to a non-interacting method",
+                "D": "Stop rifampin during the midcycle week to preserve pill hormone levels",
+                "E": "Add a herbal PXR-activating supplement to stabilize estrogen levels"
+              },
+              "correct": "C",
+              "explanation": "Rifampin is a potent hepatic CYP3A4 inducer that lowers oral contraceptive hormone levels, so she should use an alternate barrier method or switch to a non-interacting method. Continue the same oral contraceptive without backup contraception exposes her to unintended pregnancy. Take the rifampin and oral contraceptive two hours apart without backup fails because hepatic enzyme induction persists throughout dosing. Stop rifampin during the midcycle week to preserve pill hormone levels risks tuberculosis treatment failure and drug resistance. Add a herbal PXR-activating supplement to stabilize estrogen levels would worsen CYP3A4 induction rather than stabilize hormone levels. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 7).",
+              "boardPrep": "Step 1: rifampin is a potent CYP450 inducer that lowers OCP substrate levels (First Aid 2025, p.251). COMLEX: counsel patients starting rifampin to use backup barrier contraception or switch to a non-interacting contraceptive method.",
+              "crossRef": "📎 SDL 8 → Obj 5 — antimicrobial pharmacology and drug interactions",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Continue the same oral contraceptive without backup contraception exposes her to unintended pregnancy.",
+                "B": "Take the rifampin and oral contraceptive two hours apart without backup fails because hepatic enzyme induction persists throughout dosing.",
+                "D": "Stop rifampin during the midcycle week to preserve pill hormone levels risks tuberculosis treatment failure and drug resistance.",
+                "E": "Add a herbal PXR-activating supplement to stabilize estrogen levels would worsen CYP3A4 induction rather than stabilize hormone levels."
+              }
+            },
+            {
+              "id": "sdl19_q41",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain how CYP3A4 enzyme-inducing medications, including rifampin, carbamazepine, and phenytoin, and St. John’s wort can reduce the effectiveness of OCPs, and describe how to counsel patients about alternative contraception.",
+              "batch": 2,
+              "stem": "A 21-year-old woman who has taken combined oral contraceptives consistently for 2 years asks whether she can start an over-the-counter St. John's wort supplement for mild depressed mood. She takes no prescription medications and wishes to maintain reliable contraception. Vital signs are normal, and physical examination is unremarkable. Serum metabolic panel and liver enzymes are within normal limits. What clinical consequence should her clinician warn her about if she combines this herbal supplement with her current pills?",
+              "choices": {
+                "A": "Subtherapeutic hormone levels risking unintended pregnancy",
+                "B": "Supratherapeutic estrogen levels causing acute hepatic failure",
+                "C": "Excessive progestin accumulation causing prolonged amenorrhea",
+                "D": "Permanent ovarian suppression preventing future conception",
+                "E": "Delayed renal drug clearance causing hyperkalemic arrhythmia"
+              },
+              "correct": "A",
+              "explanation": "Combining St. John's wort with combined oral contraceptives induces hepatic CYP3A4 and P-glycoprotein, causing subtherapeutic hormone levels risking unintended pregnancy. Supratherapeutic estrogen levels causing acute hepatic failure reverses the direction of hormone change because induction lowers rather than raises steroid levels. Excessive progestin accumulation causing prolonged amenorrhea is false because hepatic clearance increases rather than decreases. Permanent ovarian suppression preventing future conception does not occur from enzyme induction. Delayed renal drug clearance causing hyperkalemic arrhythmia is unrelated to CYP3A4 induction. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 7).",
+              "boardPrep": "Step 1: St. John's wort is a CYP450 inducer affecting oral contraceptive substrates (First Aid 2025, p.251). COMLEX: counsel oral contraceptive users to avoid St. John's wort or use backup contraception to prevent unintended pregnancy.",
+              "crossRef": "📎 SDL 8 → Obj 5 — antimicrobial pharmacology and drug interactions",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Supratherapeutic estrogen levels causing acute hepatic failure reverses the direction of hormone change because induction lowers rather than raises steroid levels.",
+                "C": "Excessive progestin accumulation causing prolonged amenorrhea is false because hepatic clearance increases rather than decreases.",
+                "D": "Permanent ovarian suppression preventing future conception does not occur from enzyme induction.",
+                "E": "Delayed renal drug clearance causing hyperkalemic arrhythmia is unrelated to CYP3A4 induction."
+              }
+            },
+            {
+              "id": "sdl19_q42",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain how CYP3A4 enzyme-inducing medications, including rifampin, carbamazepine, and phenytoin, and St. John’s wort can reduce the effectiveness of OCPs, and describe how to counsel patients about alternative contraception.",
+              "batch": 2,
+              "stem": "A 35-year-old woman with focal epilepsy has been seizure-free for 4 years on phenytoin and requests reliable long-term contraception. She previously had breakthrough bleeding on combined oral contraceptives. She has no pelvic infection, abnormal uterine anatomy, or Wilson disease, and a urine pregnancy test is negative. Serum phenytoin level is 14 mcg/mL (reference range: 10–20 mcg/mL). Which contraceptive option best avoids failure from this drug interaction?",
+              "choices": {
+                "A": "Combined oral contraceptive",
+                "B": "Low-dose oral progestin maintenance regimen",
+                "C": "Subdermal etonogestrel upper-arm hormone implant",
+                "D": "Levonorgestrel or copper intrauterine device",
+                "E": "Weekly transdermal estrogen-progestin skin patch"
+              },
+              "correct": "D",
+              "explanation": "A levonorgestrel or copper intrauterine device provides reliable long-term contraception without failure from phenytoin-mediated hepatic enzyme induction. Combined oral contraceptive undergoes accelerated hepatic catabolism with phenytoin and has reduced efficacy. Low-dose oral progestin maintenance regimen also has reduced efficacy with CYP3A4 inducers. Subdermal etonogestrel upper-arm hormone implant has reduced efficacy with hepatic enzyme inducers. Weekly transdermal estrogen-progestin skin patch delivers systemic steroids whose hepatic clearance is increased by phenytoin. Sources: OB/GYN Exam 2 SDL 19 lecture notes (Obj 7).",
+              "boardPrep": "Step 1: phenytoin is a CYP450 inducer that reduces OCP substrate levels (First Aid 2025, p.251). COMLEX: a levonorgestrel or copper IUD is a reliable non-interacting contraceptive option for patients taking hepatic enzyme inducers.",
+              "crossRef": "📎 SDL 8 → Obj 5 — antimicrobial pharmacology and drug interactions",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Combined oral contraceptive undergoes accelerated hepatic catabolism with phenytoin and has reduced efficacy.",
+                "B": "Low-dose oral progestin maintenance regimen also has reduced efficacy with CYP3A4 inducers.",
+                "C": "Subdermal etonogestrel upper-arm hormone implant has reduced efficacy with hepatic enzyme inducers.",
+                "E": "Weekly transdermal estrogen-progestin skin patch delivers systemic steroids whose hepatic clearance is increased by phenytoin."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 20,
           "title": "SDL 20 — Fallopian Tube and Placental Histology",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl20_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the difference between the ciliated cells and the peg cells of the fallopian (uterine) tubes and their locations and direction in which the cilia move, which is towards the uterus, and the effects that estrogen and progesterone have on these cell types.",
+              "batch": 1,
+              "stem": "In which segments of the fallopian tube are ciliated columnar epithelial cells most numerous?",
+              "choices": {
+                "A": "Infundibulum and ampulla",
+                "B": "Isthmus and intramural segment",
+                "C": "Intramural segment and uterine ostium",
+                "D": "Isthmus and cervical endocanal",
+                "E": "Uterine cornu and myometrial wall"
+              },
+              "correct": "A",
+              "explanation": "Ciliated simple columnar cells are most abundant in the infundibulum and ampulla of the uterine tube, where they capture the ovulated oocyte and move it medially. Isthmus and intramural segment contain fewer ciliated cells and have thicker smooth muscle walls. Intramural segment and uterine ostium lie closest to the uterine cavity rather than the distal ciliated segments. Isthmus and cervical endocanal combine a proximal tubal zone with a cervical canal outside the tube. Uterine cornu and myometrial wall represent uterine rather than distal tubal mucosa. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: fallopian tube ciliated columnar cells are most abundant in the infundibulum and ampulla (Pawlina Ch23 p51; First Aid 2025 p.644 notes ciliated simple columnar tubal epithelium).",
+              "crossRef": "📎 SDL 2 → Obj 6 — physiologic effects of estrogen and progesterone on target organs",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Isthmus and intramural segment contain fewer ciliated cells and have thicker smooth muscle walls.",
+                "C": "Intramural segment and uterine ostium lie closest to the uterine cavity rather than the distal ciliated segments.",
+                "D": "Isthmus and cervical endocanal combine a proximal tubal zone with a cervical canal outside the tube.",
+                "E": "Uterine cornu and myometrial wall represent uterine rather than distal tubal mucosa."
+              }
+            },
+            {
+              "id": "sdl20_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the difference between the ciliated cells and the peg cells of the fallopian (uterine) tubes and their locations and direction in which the cilia move, which is towards the uterus, and the effects that estrogen and progesterone have on these cell types.",
+              "batch": 1,
+              "stem": "In which direction does the coordinated ciliary wave along the fallopian tube mucosa beat?",
+              "choices": {
+                "A": "Laterally toward the peritoneal cavity",
+                "B": "Alternately toward the ovary and cervix",
+                "C": "Radially toward the tubal submucosa",
+                "D": "Medially toward the uterine cavity",
+                "E": "Distally toward the ovarian cortex"
+              },
+              "correct": "D",
+              "explanation": "Along the tubal lining, cilia beat in a coordinated wave medially toward the uterine cavity to propel the ovum or early conceptus. Laterally toward the peritoneal cavity would move the oocyte away from the uterus and increase ectopic risk. Alternately toward the ovary and cervix is incorrect because tubal ciliary beating is unidirectional toward the uterus. Radially toward the tubal submucosa describes orientation into the wall rather than luminal transport. Distally toward the ovarian cortex reverses the physiologic direction of tubal flow. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: coordinated beating of fallopian tube cilia moves luminal fluid and the conceptus medially toward the uterine cavity.",
+              "crossRef": "📎 SDL 2 → Obj 6 — physiologic effects of estrogen and progesterone on target organs",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Laterally toward the peritoneal cavity would move the oocyte away from the uterus and increase ectopic risk.",
+                "B": "Alternately toward the ovary and cervix is incorrect because tubal ciliary beating is unidirectional toward the uterus.",
+                "C": "Radially toward the tubal submucosa describes orientation into the wall rather than luminal transport.",
+                "E": "Distally toward the ovarian cortex reverses the physiologic direction of tubal flow."
+              }
+            },
+            {
+              "id": "sdl20_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the difference between the ciliated cells and the peg cells of the fallopian (uterine) tubes and their locations and direction in which the cilia move, which is towards the uterus, and the effects that estrogen and progesterone have on these cell types.",
+              "batch": 1,
+              "stem": "What is the primary physiologic role of nonciliated peg cells in the fallopian tube epithelium?",
+              "choices": {
+                "A": "Generating peristaltic smooth muscle contractions in the tubal wall",
+                "B": "Phagocytosing degenerate granulosa cells after follicular rupture",
+                "C": "Synthesizing progesterone to maintain the early corpus luteum",
+                "D": "Forming keratinized junctions that seal the abdominal ostium",
+                "E": "Secreting nutritive luminal fluid for the ovum and early blastocyst"
+              },
+              "correct": "E",
+              "explanation": "Nonciliated peg cells are secretory cells distributed along the tubal mucosa that produce nutritive luminal fluid supporting the ovum and dividing blastocyst. Generating peristaltic smooth muscle contractions in the tubal wall is performed by the muscularis layer rather than mucosal peg cells. Phagocytosing degenerate granulosa cells after follicular rupture is a macrophage activity rather than a peg cell function. Synthesizing progesterone to maintain the early corpus luteum is an ovarian endocrine role rather than a tubal mucosal function. Forming keratinized junctions that seal the abdominal ostium does not occur in the nonkeratinizing simple columnar tubal epithelium. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: nonciliated peg cells of the fallopian tube secrete nutritive luminal fluid for the ovum and early dividing blastocyst.",
+              "crossRef": "📎 SDL 2 → Obj 6 — physiologic effects of estrogen and progesterone on target organs",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Generating peristaltic smooth muscle contractions in the tubal wall is performed by the muscularis layer rather than mucosal peg cells.",
+                "B": "Phagocytosing degenerate granulosa cells after follicular rupture is a macrophage activity rather than a peg cell function.",
+                "C": "Synthesizing progesterone to maintain the early corpus luteum is an ovarian endocrine role rather than a tubal mucosal function.",
+                "D": "Forming keratinized junctions that seal the abdominal ostium does not occur in the nonkeratinizing simple columnar tubal epithelium."
+              }
+            },
+            {
+              "id": "sdl20_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Trace how the fimbriae obtain the oocyte from the ovary, its transport through the fallopian tube, and its implantation in the endometrium.",
+              "batch": 1,
+              "stem": "How do the fimbriae of the infundibulum capture the ovulated cumulus-oocyte complex at ovulation?",
+              "choices": {
+                "A": "Negative intrauterine suction pulls the oocyte directly across the pelvis",
+                "B": "Direct vascular channels carry the oocyte from the ruptured stigma",
+                "C": "Mucous threads secreted by the ovarian cortex tether it to the ampulla",
+                "D": "Ciliary beating sweeps the oocyte into the abdominal ostium",
+                "E": "Peritoneal macrophages transport the oocyte across the serosal surface"
+              },
+              "correct": "D",
+              "explanation": "At ovulation, the fimbriae closely appose the ovarian surface and estrogen-activated cilia beat toward the abdominal ostium, so ciliary beating creates a fluid current sweeping it into the abdominal ostium. Negative intrauterine suction pulls the oocyte directly across the pelvis is inaccurate because fimbrial ciliary currents perform capture. Direct vascular channels carry the oocyte from the ruptured stigma does not occur because the oocyte enters the peritoneal surface before tubal entry. Mucous threads secreted by the ovarian cortex tether it to the ampulla is not the capture mechanism. Peritoneal macrophages transport the oocyte across the serosal surface does not move the oocyte into the tube. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: at ovulation, fimbrial cilia beat toward the abdominal ostium to sweep the cumulus-oocyte complex into the uterine tube.",
+              "crossRef": "📎 SDL 3 → Obj 4 — midcycle LH surge and ovulation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Negative intrauterine suction pulls the oocyte directly across the pelvis is inaccurate because fimbrial ciliary currents perform capture.",
+                "B": "Direct vascular channels carry the oocyte from the ruptured stigma does not occur because the oocyte enters the peritoneal surface before tubal entry.",
+                "C": "Mucous threads secreted by the ovarian cortex tether it to the ampulla is not the capture mechanism.",
+                "E": "Peritoneal macrophages transport the oocyte across the serosal surface does not move the oocyte into the tube."
+              }
+            },
+            {
+              "id": "sdl20_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Trace how the fimbriae obtain the oocyte from the ovary, its transport through the fallopian tube, and its implantation in the endometrium.",
+              "batch": 1,
+              "stem": "In which region of the fallopian tube does fertilization normally occur within 24 hours of ovulation?",
+              "choices": {
+                "A": "Intramural segment within the uterine wall",
+                "B": "Outer serosal surface of the fimbriae",
+                "C": "Ampulla near its junction with the isthmus",
+                "D": "Endocervical canal near the internal os",
+                "E": "Peritoneal pouch posterior to the ovary"
+              },
+              "correct": "C",
+              "explanation": "Fertilization normally takes place in the ampulla near its junction with the isthmus within about 24 hours after ovulation. Intramural segment within the uterine wall is reached several days later once the blastocyst enters the uterus. Outer serosal surface of the fimbriae is outside the tubal lumen where fertilization does not normally occur. Endocervical canal near the internal os lies far inferior to the site of gamete fusion. Peritoneal pouch posterior to the ovary is an ectopic site rather than the normal fertilization locus. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 2).",
+              "boardPrep": "First Aid 2025 p.651: fertilization normally occurs in the ampulla of the fallopian tube within 1 day of ovulation.",
+              "crossRef": "📎 SDL 3 → Obj 4 — midcycle LH surge and ovulation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Intramural segment within the uterine wall is reached several days later once the blastocyst enters the uterus.",
+                "B": "Outer serosal surface of the fimbriae is outside the tubal lumen where fertilization does not normally occur.",
+                "D": "Endocervical canal near the internal os lies far inferior to the site of gamete fusion.",
+                "E": "Peritoneal pouch posterior to the ovary is an ectopic site rather than the normal fertilization locus."
+              }
+            },
+            {
+              "id": "sdl20_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Trace how the fimbriae obtain the oocyte from the ovary, its transport through the fallopian tube, and its implantation in the endometrium.",
+              "batch": 1,
+              "stem": "What delays passage of the dividing conceptus into the uterine cavity during the first 3 days after ovulation?",
+              "choices": {
+                "A": "Spastic isthmic contraction and rugged mucosal folds",
+                "B": "Complete paralysis of tubal cilia until progesterone falls",
+                "C": "Occlusion of the abdominal ostium by follicular fluid clots",
+                "D": "Temporary fusion of the uterine fundus over the tubal ostia",
+                "E": "Reversed peristalsis triggered by midcycle luteinizing hormone"
+              },
+              "correct": "A",
+              "explanation": "Although the ciliary fluid current flows toward the uterus, spastic contraction of the tubal isthmus and rugged mucosal folds delay passage of the conceptus for roughly the first 3 days after ovulation. Complete paralysis of tubal cilia until progesterone falls does not occur because cilia remain active. Occlusion of the abdominal ostium by follicular fluid clots does not block distal entry into the uterine cavity. Temporary fusion of the uterine fundus over the tubal ostia is not a physiologic event. Reversed peristalsis triggered by midcycle luteinizing hormone does not account for the three-day isthmic delay. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: spastic contraction of the tubal isthmus and cryptoid mucosal folds hold the conceptus in the tube for the first 3 days post-ovulation.",
+              "crossRef": "📎 SDL 3 → Obj 4 — midcycle LH surge and ovulation",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Complete paralysis of tubal cilia until progesterone falls does not occur because cilia remain active.",
+                "C": "Occlusion of the abdominal ostium by follicular fluid clots does not block distal entry into the uterine cavity.",
+                "D": "Temporary fusion of the uterine fundus over the tubal ostia is not a physiologic event.",
+                "E": "Reversed peristalsis triggered by midcycle luteinizing hormone does not account for the three-day isthmic delay."
+              }
+            },
+            {
+              "id": "sdl20_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the implantation window, and the hormone and medication that can be used to block implantation.",
+              "batch": 1,
+              "stem": "During which days after the midcycle LH surge is the human endometrium receptive during the implantation window?",
+              "choices": {
+                "A": "Days one through three after the surge",
+                "B": "Days three through five after the surge",
+                "C": "Days six through ten after the surge",
+                "D": "Days eleven through fifteen after the surge",
+                "E": "Days sixteen through twenty after the surge"
+              },
+              "correct": "C",
+              "explanation": "The human implantation window opens on day 6 after the LH surge and closes by day 10, so receptivity spans days six through ten after the surge. Days one through three after the surge correspond to early tubal transport before uterine entry. Days three through five after the surge precede opening of the receptive endometrial phase. Days eleven through fifteen after the surge follow closure of the window. Days sixteen through twenty after the surge lie past the normal luteal receptivity period. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: the human implantation window begins on day 6 after the LH surge and closes by day 10 (Pawlina Ch23 p69; First Aid 2025 p.651 notes implantation occurs around day 6).",
+              "crossRef": "📎 SDL 14 → Obj 2 — pharmacology of progesterone receptor antagonists",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Days one through three after the surge correspond to early tubal transport before uterine entry.",
+                "B": "Days three through five after the surge precede opening of the receptive endometrial phase.",
+                "D": "Days eleven through fifteen after the surge follow closure of the window.",
+                "E": "Days sixteen through twenty after the surge lie past the normal luteal receptivity period."
+              }
+            },
+            {
+              "id": "sdl20_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the implantation window, and the hormone and medication that can be used to block implantation.",
+              "batch": 1,
+              "stem": "Which ovarian steroid balance is required to establish endometrial receptivity during the implantation window?",
+              "choices": {
+                "A": "Low estrogen-to-progesterone ratio during peak luteal progesterone",
+                "B": "High estrogen-to-progesterone ratio during peak follicular estrogen",
+                "C": "Complete withdrawal of progesterone with rising follicular estrogen",
+                "D": "Equal levels of androgen and estrogen with minimal progesterone",
+                "E": "Sustained luteinizing hormone elevation without ovarian progesterone"
+              },
+              "correct": "A",
+              "explanation": "Programmed actions of progesterone and estrogens establish endometrial receptivity, specifically requiring a low estrogen-to-progesterone ratio during peak luteal progesterone. High estrogen-to-progesterone ratio during peak follicular estrogen drives proliferative growth rather than secretory receptivity. Complete withdrawal of progesterone with rising follicular estrogen triggers breakdown rather than receptivity. Equal levels of androgen and estrogen with minimal progesterone do not prepare the endometrium for implantation. Sustained luteinizing hormone elevation without ovarian progesterone does not open the implantation window. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: endometrial receptivity requires a low estrogen-to-progesterone ratio during peak luteal progesterone secretion.",
+              "crossRef": "📎 SDL 14 → Obj 2 — pharmacology of progesterone receptor antagonists",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "High estrogen-to-progesterone ratio during peak follicular estrogen drives proliferative growth rather than secretory receptivity.",
+                "C": "Complete withdrawal of progesterone with rising follicular estrogen triggers breakdown rather than receptivity.",
+                "D": "Equal levels of androgen and estrogen with minimal progesterone do not prepare the endometrium for implantation.",
+                "E": "Sustained luteinizing hormone elevation without ovarian progesterone does not open the implantation window."
+              }
+            },
+            {
+              "id": "sdl20_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the implantation window, and the hormone and medication that can be used to block implantation.",
+              "batch": 1,
+              "stem": "Which change in the hormonal setting of the endometrium occurs when mifepristone closes the implantation window?",
+              "choices": {
+                "A": "Rise in luteal progesterone that thickens the endometrium",
+                "B": "Loss of progesterone support for endometrial receptivity",
+                "C": "Surge in luteinizing hormone that triggers ovulation",
+                "D": "Increase in endometrial estrogen receptors that favor proliferation",
+                "E": "Fall in endometrial prostaglandins that relaxes the uterus"
+              },
+              "correct": "B",
+              "explanation": "Mifepristone closes the implantation window and prevents blastocyst implantation by causing loss of progesterone support for endometrial receptivity. Rise in luteal progesterone that thickens the endometrium is the opposite of losing progesterone action. Surge in luteinizing hormone that triggers ovulation occurs at midcycle rather than during the implantation window. Increase in endometrial estrogen receptors that favor proliferation does not describe closure of the implantation window. Fall in endometrial prostaglandins that relaxes the uterus does not follow from removing progesterone support. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: mifepristone prevents blastocyst implantation by removing progesterone support for a receptive endometrium.",
+              "crossRef": "📎 SDL 14 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Rise in luteal progesterone that thickens the endometrium is the opposite of losing progesterone action.",
+                "C": "Surge in luteinizing hormone that triggers ovulation occurs at midcycle rather than during the implantation window.",
+                "D": "Increase in endometrial estrogen receptors that favor proliferation does not describe closure of the implantation window.",
+                "E": "Fall in endometrial prostaglandins that relaxes the uterus does not follow from removing progesterone support."
+              }
+            },
+            {
+              "id": "sdl20_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the structure and function of the decidua basalis, amnion, and chorion, and identify the cellular composition of the chorion.",
+              "batch": 1,
+              "stem": "Which three cellular layers make up the chorion forming the outer boundary of the chorionic cavity?",
+              "choices": {
+                "A": "Syncytiotrophoblast, cytotrophoblast, and somatic mesoderm layer",
+                "B": "Amnioblasts, epiblast floor, and extraembryonic splanchnic mesoderm",
+                "C": "Decidual stromal cells, myometrial fibers, and endometrial glands",
+                "D": "Endodermal yolk sac, hypoblast cells, and maternal spiral endothelium",
+                "E": "Cytotrophoblast, embryonic ectoderm, and maternal fibrinoid layer"
+              },
+              "correct": "A",
+              "explanation": "The chorion forms the outer wall of the extraembryonic coelom and consists of syncytiotrophoblast, cytotrophoblast, and extraembryonic somatic mesoderm. Amnioblasts, epiblast floor, and extraembryonic splanchnic mesoderm mix amnion components with yolk sac mesoderm rather than the chorion. Decidual stromal cells, myometrial fibers, and endometrial glands are maternal uterine tissues rather than fetal chorionic layers. Endodermal yolk sac, hypoblast cells, and maternal spiral endothelium do not compose the chorionic wall. Cytotrophoblast, embryonic ectoderm, and maternal fibrinoid layer omit syncytiotrophoblast and extraembryonic somatic mesoderm. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the chorion consists of three layers—syncytiotrophoblast, cytotrophoblast, and extraembryonic somatic (parietal) mesoderm.",
+              "crossRef": "📎 SDL 1 → Obj 1 — early embryologic layers and extraembryonic membranes",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Amnioblasts, epiblast floor, and extraembryonic splanchnic mesoderm mix amnion components with yolk sac mesoderm rather than the chorion.",
+                "C": "Decidual stromal cells, myometrial fibers, and endometrial glands are maternal uterine tissues rather than fetal chorionic layers.",
+                "D": "Endodermal yolk sac, hypoblast cells, and maternal spiral endothelium do not compose the chorionic wall.",
+                "E": "Cytotrophoblast, embryonic ectoderm, and maternal fibrinoid layer omit syncytiotrophoblast and extraembryonic somatic mesoderm."
+              }
+            },
+            {
+              "id": "sdl20_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the structure and function of the decidua basalis, amnion, and chorion, and identify the cellular composition of the chorion.",
+              "batch": 1,
+              "stem": "After week 8, how do chorionic villi over the decidua capsularis differ from those adjacent to the decidua basalis?",
+              "choices": {
+                "A": "Branching into chorion frondosum versus degenerating into smooth chorion laeve",
+                "B": "Fusing into the amniotic wall versus transforming into the yolk sac",
+                "C": "Invading maternal myometrium versus regressing into decidual septa",
+                "D": "Degenerating into smooth chorion laeve versus branching into chorion frondosum",
+                "E": "Forming maternal spiral arteries versus forming fetal umbilical arteries"
+              },
+              "correct": "D",
+              "explanation": "Although villi initially cover the entire chorionic sac, after 8 weeks those over the decidua capsularis regress while those next to the decidua basalis proliferate, resulting in degenerating into smooth chorion laeve versus branching into the villous chorion. Branching into chorion frondosum versus degenerating into smooth chorion laeve reverses the two poles. Fusing into the amniotic wall versus transforming into the yolk sac confuses the chorion with other extraembryonic cavities. Invading maternal myometrium versus regressing into decidual septa describes pathologic invasion and maternal septa rather than normal villous regionalization. Forming maternal spiral arteries versus forming fetal umbilical arteries assigns vascular origins inaccurately. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: villi over the decidua capsularis regress into smooth chorion laeve, whereas villi adjacent to the decidua basalis expand into chorion frondosum.",
+              "crossRef": "📎 SDL 1 → Obj 1 — early embryologic layers and extraembryonic membranes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Branching into chorion frondosum versus degenerating into smooth chorion laeve reverses the two poles.",
+                "B": "Fusing into the amniotic wall versus transforming into the yolk sac confuses the chorion with other extraembryonic cavities.",
+                "C": "Invading maternal myometrium versus regressing into decidual septa describes pathologic invasion and maternal septa rather than normal villous regionalization.",
+                "E": "Forming maternal spiral arteries versus forming fetal umbilical arteries assigns vascular origins inaccurately."
+              }
+            },
+            {
+              "id": "sdl20_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the structure and function of the decidua basalis, amnion, and chorion, and identify the cellular composition of the chorion.",
+              "batch": 1,
+              "stem": "Which cell lining and supporting layer form the wall of the amnion enclosing the amniotic cavity?",
+              "choices": {
+                "A": "Hypoblast-derived endoderm supported by extraembryonic splanchnic mesoderm",
+                "B": "Maternal decidual cells supported by uterine smooth muscle fibers",
+                "C": "Epiblast-derived amnioblasts supported by extraembryonic somatic mesoderm",
+                "D": "Outer syncytiotrophoblast supported by maternal fibrinoid stroma",
+                "E": "Fetal capillary endothelium supported by maternal spiral arterioles"
+              },
+              "correct": "C",
+              "explanation": "The amnion is the innermost fetal membrane and consists of epiblast-derived amnioblasts supported by extraembryonic somatic mesoderm. Hypoblast-derived endoderm supported by extraembryonic splanchnic mesoderm forms the yolk sac wall rather than the amnion. Maternal decidual cells supported by uterine smooth muscle fibers represent maternal uterine layers. Outer syncytiotrophoblast supported by maternal fibrinoid stroma belongs to the chorionic interface rather than the amnion. Fetal capillary endothelium supported by maternal spiral arterioles describes vascular elements rather than the amnion. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the amnion is lined by epiblast-derived amnioblasts and supported externally by extraembryonic somatic mesoderm.",
+              "crossRef": "📎 SDL 1 → Obj 1 — early embryologic layers and extraembryonic membranes",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hypoblast-derived endoderm supported by extraembryonic splanchnic mesoderm forms the yolk sac wall rather than the amnion.",
+                "B": "Maternal decidual cells supported by uterine smooth muscle fibers represent maternal uterine layers.",
+                "D": "Outer syncytiotrophoblast supported by maternal fibrinoid stroma belongs to the chorionic interface rather than the amnion.",
+                "E": "Fetal capillary endothelium supported by maternal spiral arterioles describes vascular elements rather than the amnion."
+              }
+            },
+            {
+              "id": "sdl20_q13",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the components of the placenta, including fetal and maternal portions.",
+              "batch": 1,
+              "stem": "Which structure constitutes the fetal portion of the mature placenta?",
+              "choices": {
+                "A": "Decidua basalis with the compact maternal basal plate",
+                "B": "Chorion frondosum with chorionic plate and villi",
+                "C": "Decidua capsularis with the smooth avascular chorion laeve",
+                "D": "Stratum basale with regenerating maternal endometrial glands",
+                "E": "Decidua parietalis with the underlying uterine myometrium"
+              },
+              "correct": "B",
+              "explanation": "The fetal side of the mature placenta is formed by the chorion frondosum with the chorionic plate and branching villi. Decidua basalis with the compact maternal basal plate constitutes the maternal portion of the placenta rather than the fetal portion. Decidua capsularis with the smooth avascular chorion laeve lies over the nonplacental pole of the gestation. Stratum basale with regenerating maternal endometrial glands is the deep maternal endometrial layer. Decidua parietalis with the underlying uterine myometrium lines the uterus away from the implantation site. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: the fetal portion of the mature placenta derives from the chorion frondosum, consisting of the chorionic plate and branching villi (Langman Ch8 p26).",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental steroidogenesis during pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Decidua basalis with the compact maternal basal plate constitutes the maternal portion of the placenta rather than the fetal portion.",
+                "C": "Decidua capsularis with the smooth avascular chorion laeve lies over the nonplacental pole of the gestation.",
+                "D": "Stratum basale with regenerating maternal endometrial glands is the deep maternal endometrial layer.",
+                "E": "Decidua parietalis with the underlying uterine myometrium lines the uterus away from the implantation site."
+              }
+            },
+            {
+              "id": "sdl20_q14",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the components of the placenta, including fetal and maternal portions.",
+              "batch": 1,
+              "stem": "Which two layers combine to form the basal plate on the maternal side of the placenta?",
+              "choices": {
+                "A": "Amniotic epithelium and the extraembryonic somatic mesoderm",
+                "B": "Chorionic plate and the branching umbilical arterial trunks",
+                "C": "Decidua basalis and the outer embryonic trophoblastic shell",
+                "D": "Decidua capsularis and the smooth avascular chorion laeve",
+                "E": "Fetal capillary endothelium and the villous mesenchymal core"
+              },
+              "correct": "C",
+              "explanation": "On the maternal side of the placenta facing the uterine wall, the basal plate is formed by the decidua basalis and the outer embryonic trophoblastic shell. Amniotic epithelium and the extraembryonic somatic mesoderm form the amnion on the fetal aspect. Chorionic plate and the branching umbilical arterial trunks compose the fetal surface of the placenta. Decidua capsularis and the smooth avascular chorion laeve cover the nonvillous gestational sac. Fetal capillary endothelium and the villous mesenchymal core reside inside the branching chorionic villi. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: the maternal basal plate is formed by the decidua basalis combined with the outer embryonic trophoblastic shell (Pawlina Ch23 p87).",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental steroidogenesis during pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Amniotic epithelium and the extraembryonic somatic mesoderm form the amnion on the fetal aspect.",
+                "B": "Chorionic plate and the branching umbilical arterial trunks compose the fetal surface of the placenta.",
+                "D": "Decidua capsularis and the smooth avascular chorion laeve cover the nonvillous gestational sac.",
+                "E": "Fetal capillary endothelium and the villous mesenchymal core reside inside the branching chorionic villi."
+              }
+            },
+            {
+              "id": "sdl20_q15",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the components of the placenta, including fetal and maternal portions.",
+              "batch": 1,
+              "stem": "What are the specialized fetal placental macrophages located within the mesenchymal stroma of chorionic villi?",
+              "choices": {
+                "A": "Kupffer cells",
+                "B": "Langerhans cells",
+                "C": "Sertoli cells",
+                "D": "Theca lutein cells",
+                "E": "Hofbauer cells"
+              },
+              "correct": "E",
+              "explanation": "Within the loose mesenchymal stroma of branching chorionic villi, the resident fetal placental macrophages are Hofbauer cells. Kupffer cells are resident macrophages lining hepatic sinusoids rather than placental villi. Langerhans cells are antigen-presenting dendritic cells of stratified squamous epidermis. Sertoli cells are supportive somatic cells of testicular seminiferous tubules. Theca lutein cells are ovarian steroidogenic cells of the corpus luteum. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: Hofbauer cells are the specialized fetal macrophages residing in the mesenchymal core of chorionic villi.",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental steroidogenesis during pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Kupffer cells are resident macrophages lining hepatic sinusoids rather than placental villi.",
+                "B": "Langerhans cells are antigen-presenting dendritic cells of stratified squamous epidermis.",
+                "C": "Sertoli cells are supportive somatic cells of testicular seminiferous tubules.",
+                "D": "Theca lutein cells are ovarian steroidogenic cells of the corpus luteum."
+              }
+            },
+            {
+              "id": "sdl20_q16",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the locations and functions of the cytotrophoblasts and syncytiotrophoblasts and chorionic villi.",
+              "batch": 1,
+              "stem": "How does the inner cytotrophoblast layer maintain the outer trophoblastic surface of chorionic villi?",
+              "choices": {
+                "A": "Multinucleated maternal cells migrate inward to replace lost villous cells",
+                "B": "Endothelial cells from fetal capillaries differentiate into trophoblast",
+                "C": "Mitotic cells divide and fuse into the syncytiotrophoblast",
+                "D": "Decidual stromal cells cross the intervillous space to coat the villi",
+                "E": "Amnioblasts detach from the chorionic plate to form new trophoblast"
+              },
+              "correct": "C",
+              "explanation": "Because the outer syncytiotrophoblast is not mitotically active, the inner mononucleated cytotrophoblast replenishes it as mitotically active cells divide and fuse with overlying syncytiotrophoblast. Multinucleated maternal cells migrate inward to replace lost villous cells is wrong because both trophoblast layers are fetal in origin. Endothelial cells from fetal capillaries differentiate into trophoblast confuses vascular mesoderm with trophoblastic epithelium. Decidual stromal cells cross the intervillous space to coat the villi does not occur. Amnioblasts detach from the chorionic plate to form new trophoblast confuses epiblast-derived amnion with trophoblast. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 6).",
+              "boardPrep": "First Aid 2025 p.634: cytotrophoblast is the inner mitotically active villous layer that creates cells to replenish the outer syncytiotrophoblast.",
+              "crossRef": "📎 SDL 3 → Obj 3 — corpus luteum rescue by hCG in early pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Multinucleated maternal cells migrate inward to replace lost villous cells is wrong because both trophoblast layers are fetal in origin.",
+                "B": "Endothelial cells from fetal capillaries differentiate into trophoblast confuses vascular mesoderm with trophoblastic epithelium.",
+                "D": "Decidual stromal cells cross the intervillous space to coat the villi does not occur.",
+                "E": "Amnioblasts detach from the chorionic plate to form new trophoblast confuses epiblast-derived amnion with trophoblast."
+              }
+            },
+            {
+              "id": "sdl20_q17",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the locations and functions of the cytotrophoblasts and syncytiotrophoblasts and chorionic villi.",
+              "batch": 1,
+              "stem": "Which histologic description identifies the outer syncytiotrophoblast layer covering chorionic villi?",
+              "choices": {
+                "A": "Single layer of mononucleated cuboidal cells with frequent mitoses",
+                "B": "Stratified squamous epithelium with abundant cytoplasmic keratin",
+                "C": "Pseudostratified columnar epithelium with apical motile cilia",
+                "D": "Loose mesenchymal connective tissue containing fetal capillaries",
+                "E": "Multinucleated cytoplasmic mass lacking distinct cell boundaries"
+              },
+              "correct": "E",
+              "explanation": "The outer trophoblastic surface exposed to maternal blood in the intervillous space is the syncytiotrophoblast, a multinucleated cytoplasmic mass lacking distinct cell boundaries. Single layer of mononucleated cuboidal cells with frequent mitoses describes the inner cytotrophoblast layer. Stratified squamous epithelium with abundant cytoplasmic keratin describes epidermis rather than placental villi. Pseudostratified columnar epithelium with apical motile cilia describes respiratory mucosa. Loose mesenchymal connective tissue containing fetal capillaries describes the inner stromal core of the villi. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 6).",
+              "boardPrep": "First Aid 2025 p.634: syncytiotrophoblast is the outer multinucleated layer of chorionic villi directly bathed in maternal intervillous blood.",
+              "crossRef": "📎 SDL 3 → Obj 3 — corpus luteum rescue by hCG in early pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Single layer of mononucleated cuboidal cells with frequent mitoses describes the inner cytotrophoblast layer.",
+                "B": "Stratified squamous epithelium with abundant cytoplasmic keratin describes epidermis rather than placental villi.",
+                "C": "Pseudostratified columnar epithelium with apical motile cilia describes respiratory mucosa.",
+                "D": "Loose mesenchymal connective tissue containing fetal capillaries describes the inner stromal core of the villi."
+              }
+            },
+            {
+              "id": "sdl20_q18",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the locations and functions of the cytotrophoblasts and syncytiotrophoblasts and chorionic villi.",
+              "batch": 1,
+              "stem": "Which structural milestone defines the transition from secondary to tertiary chorionic villi by the end of week 3?",
+              "choices": {
+                "A": "Initial invasion of cytotrophoblast columns into the syncytium",
+                "B": "Vascularization of the villous mesenchymal core by fetal capillaries",
+                "C": "Entry of chorionic mesenchymal connective tissue without blood vessels",
+                "D": "Complete disappearance of the syncytiotrophoblast surface microvilli",
+                "E": "Direct anastomosis between maternal spiral arteries and fetal veins"
+              },
+              "correct": "B",
+              "explanation": "Chorionic villi progress from primary to secondary to tertiary stages, and tertiary villi are defined by vascularization of the villous mesenchymal core by fetal capillaries by the end of week 3. Initial invasion of cytotrophoblast columns into the syncytium defines primary villi. Entry of chorionic mesenchymal connective tissue without blood vessels defines secondary villi around day 16. Complete disappearance of the syncytiotrophoblast surface microvilli does not occur because microvilli expand exchange surface area. Direct anastomosis between maternal spiral arteries and fetal veins violates the intact placental barrier that prevents blood mixing. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: primary villi have a cytotrophoblast core, secondary villi gain a mesenchymal core, and tertiary villi gain fetal capillaries by the end of week 3.",
+              "crossRef": "📎 SDL 3 → Obj 3 — corpus luteum rescue by hCG in early pregnancy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Initial invasion of cytotrophoblast columns into the syncytium defines primary villi.",
+                "C": "Entry of chorionic mesenchymal connective tissue without blood vessels defines secondary villi around day 16.",
+                "D": "Complete disappearance of the syncytiotrophoblast surface microvilli does not occur because microvilli expand exchange surface area.",
+                "E": "Direct anastomosis between maternal spiral arteries and fetal veins violates the intact placental barrier that prevents blood mixing."
+              }
+            },
+            {
+              "id": "sdl20_q19",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain the importance of the decidua basalis, and how risk of abnormal placentation can occur.",
+              "batch": 1,
+              "stem": "How does an intact decidua basalis protect the uterus from abnormal placental attachment?",
+              "choices": {
+                "A": "Secreting proteolytic enzymes that digest fetal chorionic villi",
+                "B": "Sealing maternal spiral arteries so intervillous blood flow ceases",
+                "C": "Replacing uterine smooth muscle with dense avascular scar tissue",
+                "D": "Preventing fetal trophoblast from producing chorionic hormones",
+                "E": "Stromal barrier limiting invasion and creating a cleavage plane"
+              },
+              "correct": "E",
+              "explanation": "An intact decidua basalis prevents deep myometrial invasion by acting as a stromal barrier regulating invasion and forming a cleavage plane that permits clean placental separation after delivery. Secreting proteolytic enzymes that digest fetal chorionic villi reverses the invasive role of trophoblast. Sealing maternal spiral arteries so intervillous blood flow ceases would starve the fetus rather than protect the uterine wall. Replacing uterine smooth muscle with dense avascular scar tissue actually increases abnormal placentation risk rather than preventing it. Preventing fetal trophoblast from producing chorionic hormones is not a decidual function. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.657: intact decidua basalis limits trophoblast invasion and creates a clean cleavage plane; scarred or absent decidua predisposes to abnormally deep placental attachment.",
+              "crossRef": "📎 SDL 4 → Obj 3 — histologic layers of the endometrium",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Secreting proteolytic enzymes that digest fetal chorionic villi reverses the invasive role of trophoblast.",
+                "B": "Sealing maternal spiral arteries so intervillous blood flow ceases would starve the fetus rather than protect the uterine wall.",
+                "C": "Replacing uterine smooth muscle with dense avascular scar tissue actually increases abnormal placentation risk rather than preventing it.",
+                "D": "Preventing fetal trophoblast from producing chorionic hormones is not a decidual function."
+              }
+            },
+            {
+              "id": "sdl20_q20",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain the importance of the decidua basalis, and how risk of abnormal placentation can occur.",
+              "batch": 1,
+              "stem": "Which maternal history factor most commonly disrupts the decidua basalis and predisposes to abnormal placental adherence?",
+              "choices": {
+                "A": "Uncomplicated first-trimester spontaneous vaginal spotting",
+                "B": "Prior cesarean delivery or uterine surgery scarring",
+                "C": "Prior bilateral tubal ligation without uterine cavity entry",
+                "D": "Use of combined oral contraceptives prior to conception",
+                "E": "History of benign cervical nabothian cysts on colposcopy"
+              },
+              "correct": "B",
+              "explanation": "Abnormal placental adherence develops when decidual tissue is focally absent or disrupted, most commonly due to prior cesarean delivery or uterine surgery scarring the endometrium. Uncomplicated first-trimester spontaneous vaginal spotting does not create endometrial scarring. Prior bilateral tubal ligation without uterine cavity entry leaves the endometrial lining intact. Use of combined oral contraceptives prior to conception does not damage the decidua basalis. History of benign cervical nabothian cysts on colposcopy involves the cervix rather than the endometrial implantation site. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.657: prior cesarean delivery or uterine surgery scars the endometrium and impairs normal decidualization, predisposing to abnormal placental adherence.",
+              "crossRef": "📎 SDL 4 → Obj 3 — histologic layers of the endometrium",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Uncomplicated first-trimester spontaneous vaginal spotting does not create endometrial scarring.",
+                "C": "Prior bilateral tubal ligation without uterine cavity entry leaves the endometrial lining intact.",
+                "D": "Use of combined oral contraceptives prior to conception does not damage the decidua basalis.",
+                "E": "History of benign cervical nabothian cysts on colposcopy involves the cervix rather than the endometrial implantation site."
+              }
+            },
+            {
+              "id": "sdl20_q21",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain the importance of the decidua basalis, and how risk of abnormal placentation can occur.",
+              "batch": 1,
+              "stem": "Which depth of chorionic villous invasion defines placenta increta on uterine pathology?",
+              "choices": {
+                "A": "Villi attaching directly to myometrium without entering muscle",
+                "B": "Villi perforating the full uterine wall into adjacent bladder",
+                "C": "Villi confined normally within the decidual cleavage zone",
+                "D": "Villi penetrating deep into the myometrial muscle layer",
+                "E": "Villi implanting inside the distal fallopian tube ampulla"
+              },
+              "correct": "D",
+              "explanation": "Within the abnormal placentation spectrum, placenta increta is defined by villi penetrating deep into the myometrial muscle layer. Villi attaching directly to myometrium without entering muscle represents a more superficial subtype. Villi perforating the full uterine wall into adjacent bladder represents a deeper full-thickness subtype. Villi confined normally within the decidual cleavage zone describes normal placentation. Villi implanting inside the distal fallopian tube ampulla describes an ectopic tubal pregnancy rather than placenta increta. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.657: placenta increta is defined by chorionic villi invading partially or deeply into the myometrial muscle layer.",
+              "crossRef": "📎 SDL 4 → Obj 3 — histologic layers of the endometrium",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Villi attaching directly to myometrium without entering muscle represents a more superficial subtype.",
+                "B": "Villi perforating the full uterine wall into adjacent bladder represents a deeper full-thickness subtype.",
+                "C": "Villi confined normally within the decidual cleavage zone describes normal placentation.",
+                "E": "Villi implanting inside the distal fallopian tube ampulla describes an ectopic tubal pregnancy rather than placenta increta."
+              }
+            },
+            {
+              "id": "sdl20_q22",
+              "objective": 8,
+              "objectiveLabel": "Objective 8 — Describe the postpartum changes of the decidua basalis and the mechanism in which lochia occurs.",
+              "batch": 1,
+              "stem": "What physiologic mechanism induces separation of the placenta, fetal membranes, and intervening decidua after childbirth?",
+              "choices": {
+                "A": "Continued myometrial contractions shrinking uterine surface",
+                "B": "Sudden estrogen surge dissolving the chorionic basal plate",
+                "C": "Rapid apoptosis of myometrial fibers beneath the implantation site",
+                "D": "Neutrophilic enzymatic digestion of the entire stratum basale",
+                "E": "Immediate arterial thrombosis of the internal iliac trunks"
+              },
+              "correct": "A",
+              "explanation": "Following delivery of the newborn, continued myometrial contractions reducing uterine luminal surface area shear the noncontractile placenta, membranes, and intervening decidua away from the uterine wall. Sudden estrogen surge dissolving the chorionic basal plate is incorrect because estrogen levels drop steeply after placental separation. Rapid apoptosis of myometrial fibers beneath the implantation site does not separate the placenta. Neutrophilic enzymatic digestion of the entire stratum basale would cause scarring rather than physiologic separation. Immediate arterial thrombosis of the internal iliac trunks does not occur in normal childbirth. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 8).",
+              "boardPrep": "COMLEX: continued postpartum myometrial contractions shrink the uterine luminal surface area, shearing off the placenta, membranes, and intervening decidua.",
+              "crossRef": "📎 SDL 4 → Obj 5 — acute postpartum endometritis and retained tissue",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Sudden estrogen surge dissolving the chorionic basal plate is incorrect because estrogen levels drop steeply after placental separation.",
+                "C": "Rapid apoptosis of myometrial fibers beneath the implantation site does not separate the placenta.",
+                "D": "Neutrophilic enzymatic digestion of the entire stratum basale would cause scarring rather than physiologic separation.",
+                "E": "Immediate arterial thrombosis of the internal iliac trunks does not occur in normal childbirth."
+              }
+            },
+            {
+              "id": "sdl20_q23",
+              "objective": 8,
+              "objectiveLabel": "Objective 8 — Describe the postpartum changes of the decidua basalis and the mechanism in which lochia occurs.",
+              "batch": 1,
+              "stem": "By which postpartum time point is endometrial regeneration normally complete across most of the uterine cavity outside the placental site?",
+              "choices": {
+                "A": "End of the first forty-eight hours postpartum",
+                "B": "End of the first week postpartum",
+                "C": "End of the tenth week postpartum",
+                "D": "End of the third week postpartum",
+                "E": "End of the fourth month postpartum"
+              },
+              "correct": "D",
+              "explanation": "After physiologic placental delivery, remaining endometrial glands and stroma regenerate so that epithelialization is complete across most of the uterine cavity by the end of the third week postpartum. End of the first forty-eight hours postpartum is far too early for full cavity regeneration. End of the first week postpartum corresponds to early postpartum uterine discharge. End of the tenth week postpartum exceeds normal endometrial cavity regeneration. End of the fourth month postpartum is well past completion of normal postpartum endometrial regeneration. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 8).",
+              "boardPrep": "COMLEX: postpartum endometrial regeneration finishes across most of the uterine cavity by the end of the third week.",
+              "crossRef": "📎 SDL 4 → Obj 5 — acute postpartum endometritis and retained tissue",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "End of the first forty-eight hours postpartum is far too early for full cavity regeneration.",
+                "B": "End of the first week postpartum corresponds to early postpartum uterine discharge.",
+                "C": "End of the tenth week postpartum exceeds normal endometrial cavity regeneration.",
+                "E": "End of the fourth month postpartum is well past completion of normal postpartum endometrial regeneration."
+              }
+            },
+            {
+              "id": "sdl20_q24",
+              "objective": 8,
+              "objectiveLabel": "Objective 8 — Describe the postpartum changes of the decidua basalis and the mechanism in which lochia occurs.",
+              "batch": 1,
+              "stem": "From which residual uterine tissue does the postpartum endometrium regenerate after delivery of the placenta?",
+              "choices": {
+                "A": "Retained fetal syncytiotrophoblast lining the intervillous spaces",
+                "B": "Remaining endometrial glands and stroma of the decidua basalis",
+                "C": "Proliferating smooth muscle cells of the outer uterine serosa",
+                "D": "Migrating squamous epithelium from the ectocervical mucosa",
+                "E": "Residual extraembryonic mesoderm from the delivered chorion"
+              },
+              "correct": "B",
+              "explanation": "After the placenta and superficial decidua separate, the lining is restored by remaining endometrial glands and stroma of the decidua basalis. Retained fetal syncytiotrophoblast lining the intervillous spaces is shed with the placenta rather than rebuilding maternal endometrium. Proliferating smooth muscle cells of the outer uterine serosa does not regenerate mucosal glands. Migrating squamous epithelium from the ectocervical mucosa does not replace columnar endometrial lining. Residual extraembryonic mesoderm from the delivered chorion is fetal tissue expelled at delivery. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 8).",
+              "boardPrep": "COMLEX: remaining endometrial glands and stroma of the decidua basalis regenerate the postpartum uterine lining.",
+              "crossRef": "📎 SDL 4 → Obj 5 — acute postpartum endometritis and retained tissue",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Retained fetal syncytiotrophoblast lining the intervillous spaces is shed with the placenta rather than rebuilding maternal endometrium.",
+                "C": "Proliferating smooth muscle cells of the outer uterine serosa does not regenerate mucosal glands.",
+                "D": "Migrating squamous epithelium from the ectocervical mucosa does not replace columnar endometrial lining.",
+                "E": "Residual extraembryonic mesoderm from the delivered chorion is fetal tissue expelled at delivery."
+              }
+            },
+            {
+              "id": "sdl20_q25",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the difference between the ciliated cells and the peg cells of the fallopian (uterine) tubes and their locations and direction in which the cilia move, which is towards the uterus, and the effects that estrogen and progesterone have on these cell types.",
+              "batch": 2,
+              "stem": "A 29-year-old woman undergoes opportunistic bilateral salpingectomy during a laparoscopic procedure performed on cycle day 13 just before ovulation. Serum estradiol is 290 pg/mL (reference range, midcycle peak: 150–400 pg/mL), and serum progesterone is 0.7 ng/mL (reference range, follicular phase: <1.0 ng/mL). Microscopic examination of the infundibulum shows tall columnar mucosa approximately 30 micrometers high with abundant apical cilia. Which hormonal effect accounts for this epithelial appearance?",
+              "choices": {
+                "A": "Progesterone stimulates ciliogenesis and suppresses secretory peg cells",
+                "B": "Follicle-stimulating hormone directly induces apical keratinization of cilia",
+                "C": "Estrogen stimulates ciliogenesis and activates fimbrial ciliary beating",
+                "D": "Androstenedione converts nonciliated cells into stratified squamous mucosa",
+                "E": "Oxytocin triggers abrupt shedding of ciliated cells before follicular rupture"
+              },
+              "correct": "C",
+              "explanation": "Around ovulation, peak estradiol drives tubal epithelial hypertrophy, so estrogen stimulates ciliogenesis and activates fimbrial ciliary beating. Progesterone stimulates ciliogenesis and suppresses secretory peg cells reverses the actions of estrogen and progesterone on tubal epithelium. Follicle-stimulating hormone directly induces apical keratinization of cilia is false because tubal mucosa is nonkeratinizing and responds to ovarian steroids. Androstenedione converts nonciliated cells into stratified squamous mucosa does not occur in normal fallopian tubes. Oxytocin triggers abrupt shedding of ciliated cells before follicular rupture is inaccurate because ciliary activity peaks at ovulation. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: rising follicular-phase estrogen promotes tubal ciliogenesis and activates ciliary beating on the fimbriae.",
+              "crossRef": "📎 SDL 8 → Obj 4 — ascending pelvic inflammatory disease and tubal damage",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Progesterone stimulates ciliogenesis and suppresses secretory peg cells reverses the actions of estrogen and progesterone on tubal epithelium.",
+                "B": "Follicle-stimulating hormone directly induces apical keratinization of cilia is false because tubal mucosa is nonkeratinizing and responds to ovarian steroids.",
+                "D": "Androstenedione converts nonciliated cells into stratified squamous mucosa does not occur in normal fallopian tubes.",
+                "E": "Oxytocin triggers abrupt shedding of ciliated cells before follicular rupture is inaccurate because ciliary activity peaks at ovulation."
+              }
+            },
+            {
+              "id": "sdl20_q26",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the difference between the ciliated cells and the peg cells of the fallopian (uterine) tubes and their locations and direction in which the cilia move, which is towards the uterus, and the effects that estrogen and progesterone have on these cell types.",
+              "batch": 2,
+              "stem": "A 33-year-old woman undergoes laparoscopic salpingectomy for sterilization on cycle day 22 of a regular 28-day cycle. Serum progesterone is 16.4 ng/mL (reference range, mid-luteal phase: 5–20 ng/mL), and serum estradiol is 95 pg/mL (reference range, luteal phase: 40–210 pg/mL). Histology of the tubal ampulla reveals prominent nonciliated cells bulging into the lumen with abundant apical secretory granules. Which steroid action explains this luteal-phase shift in mucosal composition?",
+              "choices": {
+                "A": "Estrogen replaces ciliated cells with dense fibrous submucosal stroma",
+                "B": "Progesterone expands peg cells and drives luminal secretion",
+                "C": "Progesterone destroys secretory cells to thicken the muscularis wall",
+                "D": "Luteinizing hormone induces squamous metaplasia across the ampulla",
+                "E": "Prolactin transforms tubal mucosa into mucus-secreting endocervical glands"
+              },
+              "correct": "B",
+              "explanation": "During the luteal phase, corpus luteum progesterone shifts the single tubal epithelial population toward a secretory state, so progesterone increases secretory peg cells and stimulates tubal secretions. Estrogen replaces ciliated cells with dense fibrous submucosal stroma is false because estrogen promotes ciliogenesis rather than fibrosis. Progesterone destroys secretory cells to thicken the muscularis wall reverses progesterone stimulation of peg cells. Luteinizing hormone induces squamous metaplasia across the ampulla does not occur in normal tubal cycling. Prolactin transforms tubal mucosa into mucus-secreting endocervical glands is incorrect. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: luteal-phase progesterone expands nonciliated peg cells and stimulates tubal secretions during the luteal phase.",
+              "crossRef": "📎 SDL 8 → Obj 4 — ascending pelvic inflammatory disease and tubal damage",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Estrogen replaces ciliated cells with dense fibrous submucosal stroma is false because estrogen promotes ciliogenesis rather than fibrosis.",
+                "C": "Progesterone destroys secretory cells to thicken the muscularis wall reverses progesterone stimulation of peg cells.",
+                "D": "Luteinizing hormone induces squamous metaplasia across the ampulla does not occur in normal tubal cycling.",
+                "E": "Prolactin transforms tubal mucosa into mucus-secreting endocervical glands is incorrect."
+              }
+            },
+            {
+              "id": "sdl20_q27",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Describe the difference between the ciliated cells and the peg cells of the fallopian (uterine) tubes and their locations and direction in which the cilia move, which is towards the uterus, and the effects that estrogen and progesterone have on these cell types.",
+              "batch": 2,
+              "stem": "A 26-year-old woman with chronic pelvic pain undergoes diagnostic laparoscopy and tubal biopsy just before the onset of menses. Pathology compares her specimen with an archived midcycle control and notes that her tubal epithelial cells measure roughly 15 micrometers in height, about half the height seen around ovulation. Both specimens show a single simple columnar epithelial lineage without dysplasia. Which normal cyclic pattern explains this height reduction?",
+              "choices": {
+                "A": "Permanent deciliation after the first ovulatory menstrual cycle",
+                "B": "Luteal-phase hypertrophy followed by follicular-phase necrosis",
+                "C": "Irreversible mucosal thinning caused by ascending bacterial infection",
+                "D": "Follicular-phase hypertrophy followed by luteal atrophy",
+                "E": "Constant epithelial height independent of ovarian steroid cycling"
+              },
+              "correct": "D",
+              "explanation": "Fallopian tube epithelial cells represent functional states of a single cell type that undergo follicular-phase hypertrophy followed by luteal-phase epithelial atrophy, shrinking to roughly half their ovulatory 30-micrometer height just before menstruation. Permanent deciliation after the first ovulatory menstrual cycle is false because ciliated cells regenerate each cycle. Luteal-phase hypertrophy followed by follicular-phase necrosis reverses the cyclic phase pattern. Irreversible mucosal thinning caused by ascending bacterial infection is absent in normal cycling mucosa. Constant epithelial height independent of ovarian steroid cycling contradicts hormone-driven tubal remodeling. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 1).",
+              "boardPrep": "COMLEX: tubal epithelial cells hypertrophy to ~30 micrometers around ovulation and atrophy to roughly half that height just before menses.",
+              "crossRef": "📎 SDL 8 → Obj 4 — ascending pelvic inflammatory disease and tubal damage",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Permanent deciliation after the first ovulatory menstrual cycle is false because ciliated cells regenerate each cycle.",
+                "B": "Luteal-phase hypertrophy followed by follicular-phase necrosis reverses the cyclic phase pattern.",
+                "C": "Irreversible mucosal thinning caused by ascending bacterial infection is absent in normal cycling mucosa.",
+                "E": "Constant epithelial height independent of ovarian steroid cycling contradicts hormone-driven tubal remodeling."
+              }
+            },
+            {
+              "id": "sdl20_q28",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Trace how the fimbriae obtain the oocyte from the ovary, its transport through the fallopian tube, and its implantation in the endometrium.",
+              "batch": 2,
+              "stem": "A 31-year-old woman undergoing an infertility workup has normal bilateral tubal patency on hysterosalpingography. Her clinician explains that after fertilization, the dividing conceptus remains in the fallopian tube for roughly 3 days before entering the uterine cavity on days 4 to 5 after ovulation as a 100-cell blastocyst. Mid-luteal serum hormone testing shows a corpus luteum steroid level of 12.5 ng/mL (reference range, luteal phase: 5–20 ng/mL), up from 0.8 ng/mL (reference range, follicular phase: <1.0 ng/mL). What physiologic change permits the conceptus to pass through the terminal 2 cm of the tube into the uterus?",
+              "choices": {
+                "A": "Estrogen triggering tetanic contraction of the uterine fundus",
+                "B": "Oxytocin dilating the abdominal ostium of the infundibulum",
+                "C": "Prostaglandin lysing the muscular wall of the intramural tube",
+                "D": "Luteinizing hormone halting peristaltic waves throughout the ampulla",
+                "E": "Progesterone activating smooth muscle receptors to relax the isthmus"
+              },
+              "correct": "E",
+              "explanation": "Rising corpus luteum progesterone induces and activates progesterone receptors on tubal smooth muscle, relaxing the previously spastic isthmus so the blastocyst enters the uterus on days 4 to 5, matching progesterone activating smooth muscle receptors to relax the isthmus. Estrogen triggering tetanic contraction of the uterine fundus would oppose uterine entry. Oxytocin dilating the abdominal ostium of the infundibulum acts at the ovarian end rather than the uterine junction. Prostaglandin lysing the muscular wall of the intramural tube does not occur physiologically. Luteinizing hormone halting peristaltic waves throughout the ampulla does not release isthmic spasm. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: rising luteal progesterone activates tubal smooth muscle receptors to relax the spastic isthmus, allowing the blastocyst to enter the uterus on days 4 to 5.",
+              "crossRef": "📎 SDL 8 → Obj 4 — tubal scarring and ectopic pregnancy risk",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Estrogen triggering tetanic contraction of the uterine fundus would oppose uterine entry.",
+                "B": "Oxytocin dilating the abdominal ostium of the infundibulum acts at the ovarian end rather than the uterine junction.",
+                "C": "Prostaglandin lysing the muscular wall of the intramural tube does not occur physiologically.",
+                "D": "Luteinizing hormone halting peristaltic waves throughout the ampulla does not release isthmic spasm."
+              }
+            },
+            {
+              "id": "sdl20_q29",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Trace how the fimbriae obtain the oocyte from the ovary, its transport through the fallopian tube, and its implantation in the endometrium.",
+              "batch": 2,
+              "stem": "A 27-year-old woman conceives spontaneously and enters the uterine cavity phase of early embryogenesis on day 5 after ovulation. Before attaching to the uterine epithelium, the blastocyst floats freely inside the uterine lumen for 1 to 2 days while continuing cellular division. Vital signs are normal, and serum progesterone is 13.8 ng/mL (reference range, mid-luteal phase: 5–20 ng/mL). What nutrient source sustains the free-floating blastocyst during this luminal pre-attachment interval?",
+              "choices": {
+                "A": "Nutritive secretions from endometrial glands",
+                "B": "Maternal arterial blood flowing through spiral arteries",
+                "C": "Fetal blood flowing through the umbilical cord",
+                "D": "Amniotic fluid produced by epiblast-derived amnioblasts",
+                "E": "Luteal follicular fluid carried from the ruptured stigma"
+              },
+              "correct": "A",
+              "explanation": "While floating freely in the uterine lumen for 1 to 2 days prior to attachment, the blastocyst is nourished by endometrial glandular secretions termed uterine milk. Maternal arterial blood flowing through spiral arteries perfuses intervillous spaces much later after implantation and placental development. Fetal blood flowing through the umbilical cord does not nourish the blastocyst while it floats in the lumen. Amniotic fluid produced by epiblast-derived amnioblasts appears after implantation rather than nourishing a free luminal blastocyst. Luteal follicular fluid carried from the ruptured stigma does not sustain the blastocyst in the uterus. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: while floating freely in the uterine cavity for 1 to 2 days before attachment, the blastocyst is nourished by endometrial glandular secretions (\"uterine milk\").",
+              "crossRef": "📎 SDL 8 → Obj 4 — tubal scarring and ectopic pregnancy risk",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Maternal arterial blood flowing through spiral arteries perfuses intervillous spaces much later after implantation and placental development.",
+                "C": "Fetal blood flowing through the umbilical cord does not nourish the blastocyst while it floats in the lumen.",
+                "D": "Amniotic fluid produced by epiblast-derived amnioblasts appears after implantation rather than nourishing a free luminal blastocyst.",
+                "E": "Luteal follicular fluid carried from the ruptured stigma does not sustain the blastocyst in the uterus."
+              }
+            },
+            {
+              "id": "sdl20_q30",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Trace how the fimbriae obtain the oocyte from the ovary, its transport through the fallopian tube, and its implantation in the endometrium.",
+              "batch": 2,
+              "stem": "A 24-year-old woman undergoing in vitro fertilization reviews early implantation histology with her reproductive endocrinologist. After attaching to the endometrium around day 6, the invading syncytiotrophoblast secretes proteolytic enzymes to digest and penetrate the superficial endometrial epithelium and stroma. By day 11, the conceptus is completely embedded inside the endometrium. Which structure seals the endometrial surface penetration defect by day 9 after ovulation?",
+              "choices": {
+                "A": "Keratinized squamous plug migrating from the endocervix",
+                "B": "Fibrin coagulum sealing the entry opening",
+                "C": "Hyaline cartilage cap secreted by the inner cell mass",
+                "D": "Dense collagenous scar formed by myometrial smooth muscle",
+                "E": "Persistent zona pellucida fragment sealing the stroma"
+              },
+              "correct": "B",
+              "explanation": "As the blastocyst burrows into the endometrial stroma, a fibrin coagulum covering the surface epithelial defect seals the penetration site by day 9 before complete embedding by day 11. Keratinized squamous plug migrating from the endocervix is anatomically unrelated to the fundal implantation site. Hyaline cartilage cap secreted by the inner cell mass does not form during early implantation. Dense collagenous scar formed by myometrial smooth muscle is pathologic rather than part of normal implantation. Persistent zona pellucida fragment sealing the stroma is incorrect because the zona pellucida disappears before attachment. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 2).",
+              "boardPrep": "COMLEX: a fibrin coagulum closes the endometrial surface defect by day 9, and the blastocyst is completely embedded by day 11.",
+              "crossRef": "📎 SDL 8 → Obj 4 — tubal scarring and ectopic pregnancy risk",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Keratinized squamous plug migrating from the endocervix is anatomically unrelated to the fundal implantation site.",
+                "C": "Hyaline cartilage cap secreted by the inner cell mass does not form during early implantation.",
+                "D": "Dense collagenous scar formed by myometrial smooth muscle is pathologic rather than part of normal implantation.",
+                "E": "Persistent zona pellucida fragment sealing the stroma is incorrect because the zona pellucida disappears before attachment."
+              }
+            },
+            {
+              "id": "sdl20_q31",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the implantation window, and the hormone and medication that can be used to block implantation.",
+              "batch": 2,
+              "stem": "A 28-year-old woman with unexplained infertility undergoes ovulation tracking with urinary luteinizing hormone tests. She has regular menstrual cycles, and a transvaginal ultrasound shows a normal uterine cavity. Her physician explains that the uterine lining permits a pregnancy to become established during only a short interval of each cycle. Serum progesterone on that day is 14.2 ng/mL (reference range, mid-luteal phase: 5–20 ng/mL), and her vital signs are within normal limits. Which endometrial function characterizes this interval?",
+              "choices": {
+                "A": "Directing ciliated transport of the ovulated oocyte",
+                "B": "Triggering release of the oocyte from the ovary",
+                "C": "Inducing shedding of the functional endometrial layer",
+                "D": "Permitting blastocyst attachment and invasion",
+                "E": "Supporting regeneration after menstrual shedding"
+              },
+              "correct": "D",
+              "explanation": "The interval is the brief period during which the uterine endometrium is receptive, permitting blastocyst attachment and invasion. Directing ciliated transport of the ovulated oocyte is a function of fallopian tube epithelial cells. Triggering release of the oocyte from the ovary is an effect of the luteinizing hormone surge. Inducing shedding of the functional endometrial layer occurs at menstruation after the endometrium loses hormonal support. Supporting regeneration after menstrual shedding describes the proliferative phase under estrogen, before this interval. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: the implantation window is the short interval in which the uterine endometrium allows a blastocyst to attach and invade.",
+              "crossRef": "📎 SDL 19 → Obj 5 — emergency contraception and progesterone modulation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Directing ciliated transport of the ovulated oocyte is a function of fallopian tube epithelial cells.",
+                "B": "Triggering release of the oocyte from the ovary is an effect of the luteinizing hormone surge.",
+                "C": "Inducing shedding of the functional endometrial layer occurs at menstruation after the endometrium loses hormonal support.",
+                "E": "Supporting regeneration after menstrual shedding describes the proliferative phase under estrogen, before this interval."
+              }
+            },
+            {
+              "id": "sdl20_q32",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the implantation window, and the hormone and medication that can be used to block implantation.",
+              "batch": 2,
+              "stem": "A 30-year-old woman at 6 weeks gestation confirmed by transvaginal ultrasound elects medical termination of an intrauterine pregnancy. Her hemoglobin is 12.6 g/dL (reference range: 12.0–16.0 g/dL), and she has no ectopic pregnancy or coagulopathy. She receives an oral antiprogesterone drug in the clinic to disrupt progesterone-mediated endometrial maintenance. Which medication is paired with that drug to induce myometrial contractions and complete uterine evacuation?",
+              "choices": {
+                "A": "Misoprostol",
+                "B": "Bromocriptine",
+                "C": "Letrozole",
+                "D": "Leuprolide",
+                "E": "Raloxifene"
+              },
+              "correct": "A",
+              "explanation": "When used to terminate an established early pregnancy, the antiprogesterone drug disrupts progesterone-mediated endometrial maintenance and is combined with misoprostol, a prostaglandin analog, to induce myometrial contractions. Bromocriptine lowers pituitary prolactin rather than stimulating myometrial contractions. Letrozole inhibits aromatase and peripheral estrogen synthesis rather than causing uterine contractions. Leuprolide suppresses gonadotropins with continuous dosing rather than expelling early pregnancy tissue. Raloxifene modulates estrogen receptors in bone and breast without inducing myometrial expulsion. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: an antiprogesterone drug followed by the prostaglandin analog misoprostol disrupts endometrial maintenance and induces myometrial contractions for early medical termination.",
+              "crossRef": "📎 SDL 19 → Obj 5 — emergency contraception and progesterone modulation",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Bromocriptine lowers pituitary prolactin rather than stimulating myometrial contractions.",
+                "C": "Letrozole inhibits aromatase and peripheral estrogen synthesis rather than causing uterine contractions.",
+                "D": "Leuprolide suppresses gonadotropins with continuous dosing rather than expelling early pregnancy tissue.",
+                "E": "Raloxifene modulates estrogen receptors in bone and breast without inducing myometrial expulsion."
+              }
+            },
+            {
+              "id": "sdl20_q33",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Describe the implantation window, and the hormone and medication that can be used to block implantation.",
+              "batch": 2,
+              "stem": "A 34-year-old woman with recurrent early implantation failure undergoes mid-luteal endocrine testing on day 8 after her urinary LH surge. Serum progesterone is 2.1 ng/mL (reference range, mid-luteal phase: 5–20 ng/mL), whereas serum estradiol is 215 pg/mL (reference range, luteal phase: 40–210 pg/mL). Transvaginal ultrasound shows a normal uterine cavity without fibroids or polyps, and tubal patency is confirmed. Deficient secretion from which ovarian structure accounts for this failure to establish a receptive endometrium?",
+              "choices": {
+                "A": "The developing primordial ovarian follicle",
+                "B": "The outer ovarian surface germinal epithelium",
+                "C": "The fibrous stromal capsule of the ovarian hilum",
+                "D": "The remnant paramesonephric duct epithelium",
+                "E": "The corpus luteum of the ovary"
+              },
+              "correct": "E",
+              "explanation": "Opening the implantation window requires peak mid-luteal progesterone secretion supplied by the corpus luteum of the ovary, so premature luteal insufficiency prevents endometrial receptivity. The developing primordial ovarian follicle is quiescent and does not secrete mid-luteal progesterone. The outer ovarian surface germinal epithelium is simple cuboidal lining without steroidogenic function. The fibrous stromal capsule of the ovarian hilum provides structural support rather than luteal progesterone. The remnant paramesonephric duct epithelium is not an ovarian progesterone-secreting structure. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 3).",
+              "boardPrep": "COMLEX: peak mid-luteal progesterone secreted by the corpus luteum establishes endometrial receptivity during the implantation window.",
+              "crossRef": "📎 SDL 19 → Obj 5 — emergency contraception and progesterone modulation",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The developing primordial ovarian follicle is quiescent and does not secrete mid-luteal progesterone.",
+                "B": "The outer ovarian surface germinal epithelium is simple cuboidal lining without steroidogenic function.",
+                "C": "The fibrous stromal capsule of the ovarian hilum provides structural support rather than luteal progesterone.",
+                "D": "The remnant paramesonephric duct epithelium is not an ovarian progesterone-secreting structure."
+              }
+            },
+            {
+              "id": "sdl20_q34",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the structure and function of the decidua basalis, amnion, and chorion, and identify the cellular composition of the chorion.",
+              "batch": 2,
+              "stem": "A 25-year-old woman at 7 weeks gestation undergoes surgical management for a missed abortion, and endometrial tissue directly underlying the implantation site is sent to pathology. Microscopic examination reveals enlarged, pale polygonal stromal cells arranged in compact sheets beneath the trophoblastic shell. Serum beta-hCG prior to the procedure was 18,400 mIU/mL (reference range, 7 weeks: 7,650–229,000 mIU/mL). Which stored cytoplasmic nutrients give these transformed decidual cells their characteristic pale appearance for early embryonic nutrition?",
+              "choices": {
+                "A": "Abundant intracellular glycogen and lipids",
+                "B": "Dense hemosiderin, bilirubin, and iron-laden ferritin",
+                "C": "Packed keratin filaments, desmosomes, and melanin",
+                "D": "Calcified hydroxyapatite crystals and collagen fibers",
+                "E": "Concentrated secretory immunoglobulins and mucin"
+              },
+              "correct": "A",
+              "explanation": "Under sequential estrogen, progesterone, and implantation signaling, endometrial stromal cells transform into large pale decidual cells containing abundant intracellular glycogen and lipids (along with proteins and minerals) that provide trophoblastic nutrition during the first 8 weeks. Dense hemosiderin, bilirubin, and iron-laden ferritin reflect hemorrhage breakdown rather than decidual storage. Packed keratin filaments, desmosomes, and melanin characterize stratified squamous epidermis. Calcified hydroxyapatite crystals and collagen fibers belong to mineralized bone rather than decidual stroma. Concentrated secretory immunoglobulins and mucin are glandular secretions rather than decidual stromal reserves. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: decidual cells enlarge and store glycogen, lipids, proteins, and minerals to provide early trophoblastic nutrition during the first 8 weeks.",
+              "crossRef": "📎 SDL 4 → Obj 3 — secretory endometrial transformation in the luteal phase",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Dense hemosiderin, bilirubin, and iron-laden ferritin reflect hemorrhage breakdown rather than decidual storage.",
+                "C": "Packed keratin filaments, desmosomes, and melanin characterize stratified squamous epidermis.",
+                "D": "Calcified hydroxyapatite crystals and collagen fibers belong to mineralized bone rather than decidual stroma.",
+                "E": "Concentrated secretory immunoglobulins and mucin are glandular secretions rather than decidual stromal reserves."
+              }
+            },
+            {
+              "id": "sdl20_q35",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the structure and function of the decidua basalis, amnion, and chorion, and identify the cellular composition of the chorion.",
+              "batch": 2,
+              "stem": "A 36-year-old woman at 39 weeks gestation presents for a routine prenatal visit and reports mild pelvic girdle looseness. Sterile cervical examination shows a soft, anterior cervix that is 2 cm dilated and 60% effaced. Vital signs are normal, and fetal heart tones are 140/min. Which hormone synthesized by the decidua basalis helps soften the cervix and pelvic ligaments in preparation for parturition?",
+              "choices": {
+                "A": "Inhibin",
+                "B": "Aldosterone",
+                "C": "Calcitonin",
+                "D": "Somatostatin",
+                "E": "Relaxin"
+              },
+              "correct": "E",
+              "explanation": "In addition to supplying maternal blood and early nutrition, the decidua basalis synthesizes relaxin to soften the cervix and pelvic ligaments before parturition. Inhibin suppresses pituitary FSH secretion rather than remodeling pelvic ligaments. Aldosterone regulates renal sodium retention rather than cervical softening. Calcitonin lowers serum calcium without softening the cervix. Somatostatin inhibits gastrointestinal and pituitary hormone release rather than preparing the cervix for labor. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the decidua basalis synthesizes relaxin to soften the cervix and pelvic ligaments prior to parturition.",
+              "crossRef": "📎 SDL 4 → Obj 3 — secretory endometrial transformation in the luteal phase",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Inhibin suppresses pituitary FSH secretion rather than remodeling pelvic ligaments.",
+                "B": "Aldosterone regulates renal sodium retention rather than cervical softening.",
+                "C": "Calcitonin lowers serum calcium without softening the cervix.",
+                "D": "Somatostatin inhibits gastrointestinal and pituitary hormone release rather than preparing the cervix for labor."
+              }
+            },
+            {
+              "id": "sdl20_q36",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Describe the structure and function of the decidua basalis, amnion, and chorion, and identify the cellular composition of the chorion.",
+              "batch": 2,
+              "stem": "A 22-year-old woman at 10 weeks gestation undergoes a first-trimester transvaginal ultrasound showing a live embryo floating inside a thin, translucent fluid-filled sac. Maternal serum hemoglobin is 12.1 g/dL (reference range: 12.0–16.0 g/dL), and she has no vaginal bleeding. The sonographer distinguishes the delicate inner layer immediately surrounding the embryo from the thicker outer gestational wall. Which fetal structure directly encloses this fluid-filled cavity?",
+              "choices": {
+                "A": "Decidua basalis",
+                "B": "Chorion frondosum",
+                "C": "Amniotic membrane",
+                "D": "Decidua parietalis",
+                "E": "Maternal basal plate"
+              },
+              "correct": "C",
+              "explanation": "The amniotic membrane is the innermost fetal membrane directly enveloping the embryo and enclosing the fluid-filled amniotic cavity. Decidua basalis is the maternal endometrial layer beneath the implantation site rather than the inner fetal sac. Chorion frondosum forms the villous outer fetal placenta rather than the innermost membrane lining the amniotic fluid. Decidua parietalis lines the uterine wall away from the implantation site. Maternal basal plate is the maternal surface of the mature placenta facing the myometrium. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 4).",
+              "boardPrep": "COMLEX: the amnion is the innermost fetal membrane enclosing the fluid-filled amniotic cavity around the developing embryo and fetus.",
+              "crossRef": "📎 SDL 4 → Obj 3 — secretory endometrial transformation in the luteal phase",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Decidua basalis is the maternal endometrial layer beneath the implantation site rather than the inner fetal sac.",
+                "B": "Chorion frondosum forms the villous outer fetal placenta rather than the innermost membrane lining the amniotic fluid.",
+                "D": "Decidua parietalis lines the uterine wall away from the implantation site.",
+                "E": "Maternal basal plate is the maternal surface of the mature placenta facing the myometrium."
+              }
+            },
+            {
+              "id": "sdl20_q37",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the components of the placenta, including fetal and maternal portions.",
+              "batch": 2,
+              "stem": "A 32-year-old woman delivers a healthy term newborn by uncomplicated spontaneous vaginal delivery. Gross inspection of the maternal surface of the delivered placenta shows 18 discrete, intact fleshy lobules separated by shallow grooves, confirming complete delivery with no missing fragments. Maternal postpartum hemoglobin is 11.4 g/dL (reference range: 12.0–16.0 g/dL). Which maternal structures project inward to subdivide the fetal placenta into these cotyledons?",
+              "choices": {
+                "A": "Muscular trabeculae extending from the uterine myometrium",
+                "B": "Fibrous cords branching from the fetal umbilical vein",
+                "C": "Epithelial folds descending from the amniotic epithelium",
+                "D": "Wedge-like decidual septa projecting from decidua basalis",
+                "E": "Cartilaginous ridges projecting from the chorionic plate"
+              },
+              "correct": "D",
+              "explanation": "Outgrowths of the decidua basalis project inward as wedge-like decidual septa arising from the decidua basalis, dividing the fetal placenta into 15 to 25 cotyledons. Muscular trabeculae extending from the uterine myometrium do not partition the placenta into cotyledons. Fibrous cords branching from the fetal umbilical vein do not form the maternal surface grooves. Epithelial folds descending from the amniotic epithelium lie on the fetal surface rather than forming maternal septa. Cartilaginous ridges projecting from the chorionic plate do not exist in placental anatomy. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: wedge-like placental (decidual) septa projecting from the decidua basalis subdivide the fetal placenta into 15 to 25 cotyledons.",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental syncytiotrophoblast hormone production",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Muscular trabeculae extending from the uterine myometrium do not partition the placenta into cotyledons.",
+                "B": "Fibrous cords branching from the fetal umbilical vein do not form the maternal surface grooves.",
+                "C": "Epithelial folds descending from the amniotic epithelium lie on the fetal surface rather than forming maternal septa.",
+                "E": "Cartilaginous ridges projecting from the chorionic plate do not exist in placental anatomy."
+              }
+            },
+            {
+              "id": "sdl20_q38",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the components of the placenta, including fetal and maternal portions.",
+              "batch": 2,
+              "stem": "A 35-year-old woman delivers a term infant, and the obstetrician inspects the smooth, glistening fetal surface of the placenta where the umbilical cord inserts centrally. Large blood vessels fan out visibly beneath the amnion across the chorionic plate before dipping into the main stem villi. Umbilical cord arterial pH is 7.28 (reference range: 7.20–7.38). Which vascular arrangement characterizes the fetal vessels on the chorionic plate?",
+              "choices": {
+                "A": "Single umbilical artery branching radially and paired veins entering the cord",
+                "B": "Paired umbilical arteries branching and fetal veins converging",
+                "C": "Maternal spiral arteries coursing directly into the fetal umbilical cord",
+                "D": "Paired umbilical veins branching radially into maternal endometrial veins",
+                "E": "Single fetal vein dividing into capillaries without arterial companions"
+              },
+              "correct": "B",
+              "explanation": "On the fetal chorionic plate, paired umbilical arteries branching radially and veins converging into one vein carry deoxygenated fetal blood out to the stem villi and return oxygenated blood to the fetus. Single umbilical artery branching radially and paired veins entering the cord reverses the normal three-vessel cord anatomy. Maternal spiral arteries coursing directly into the fetal umbilical cord is false because maternal and fetal circulations do not mix. Paired umbilical veins branching radially into maternal endometrial veins violates the placental barrier. Single fetal vein dividing into capillaries without arterial companions omits the paired umbilical arteries. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 5).",
+              "boardPrep": "COMLEX: on the chorionic plate, paired umbilical arteries branch radially into stem villi while fetal veins converge into a single umbilical vein.",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental syncytiotrophoblast hormone production",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Single umbilical artery branching radially and paired veins entering the cord reverses the normal three-vessel cord anatomy.",
+                "C": "Maternal spiral arteries coursing directly into the fetal umbilical cord is false because maternal and fetal circulations do not mix.",
+                "D": "Paired umbilical veins branching radially into maternal endometrial veins violates the placental barrier.",
+                "E": "Single fetal vein dividing into capillaries without arterial companions omits the paired umbilical arteries."
+              }
+            },
+            {
+              "id": "sdl20_q39",
+              "objective": 5,
+              "objectiveLabel": "Objective 5 — Describe the components of the placenta, including fetal and maternal portions.",
+              "batch": 2,
+              "stem": "A 19-year-old primigravida delivers at 39 weeks gestation, and placental pathology is reviewed for teaching. Histologic sections of the basal plate show maternal arterial conduits penetrating directly through the decidua basalis to eject oxygenated maternal blood under high pressure into the intervillous spaces surrounding the chorionic villi. Maternal hematocrit is 36% (reference range: 36%–46%). Which maternal vessels deliver blood through the basal plate into these intervillous spaces?",
+              "choices": {
+                "A": "Fetal umbilical arteries",
+                "B": "Maternal ovarian arteries",
+                "C": "Endometrial spiral arteries",
+                "D": "Fetal chorionic veins",
+                "E": "Maternal uterine lymphatics"
+              },
+              "correct": "C",
+              "explanation": "Maternal oxygenated blood enters the intervillous spaces under high pressure through 80 to 100 endometrial spiral arteries penetrating the basal plate, bathes the chorionic villi, and drains via endometrial veins. Fetal umbilical arteries carry deoxygenated fetal blood into the chorionic villi rather than delivering maternal blood. Maternal ovarian arteries supply the adnexa rather than penetrating the placental basal plate directly. Fetal chorionic veins return oxygenated fetal blood toward the umbilical vein. Maternal uterine lymphatics do not supply arterial perfusion to the intervillous spaces. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 5).",
+              "boardPrep": "First Aid 2025 p.634: maternal blood enters the intervillous spaces via endometrial spiral arteries penetrating the decidua basalis and drains through endometrial veins.",
+              "crossRef": "📎 SDL 14 → Obj 1 — placental syncytiotrophoblast hormone production",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Fetal umbilical arteries carry deoxygenated fetal blood into the chorionic villi rather than delivering maternal blood.",
+                "B": "Maternal ovarian arteries supply the adnexa rather than penetrating the placental basal plate directly.",
+                "D": "Fetal chorionic veins return oxygenated fetal blood toward the umbilical vein.",
+                "E": "Maternal uterine lymphatics do not supply arterial perfusion to the intervillous spaces."
+              }
+            },
+            {
+              "id": "sdl20_q40",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the locations and functions of the cytotrophoblasts and syncytiotrophoblasts and chorionic villi.",
+              "batch": 2,
+              "stem": "A 37-year-old woman at 22 weeks gestation undergoes placental pathology evaluation following a second-trimester delivery. Compared with a first-trimester specimen showing two thick, continuous trophoblastic layers, the chorionic villi now display a markedly thinned inner mononucleated cytotrophoblast layer beneath the outer syncytiotrophoblast. Maternal serum glucose is 88 mg/dL (reference range, fasting: 70–99 mg/dL). What physiologic purpose does this thinning of the cytotrophoblast layer beginning in the fourth month serve?",
+              "choices": {
+                "A": "Facilitating transplacental diffusion across the villous barrier",
+                "B": "Halting syncytiotrophoblast hormone secretion during mid-pregnancy",
+                "C": "Permitting direct mixing of maternal and fetal erythrocytes in villi",
+                "D": "Eliminating fetal capillaries from the tertiary villous stroma",
+                "E": "Triggering premature separation of the basal plate from myometrium"
+              },
+              "correct": "A",
+              "explanation": "Beginning in the fourth month, the cytotrophoblast layer thins markedly (without becoming completely discontinuous), narrowing the placental barrier and facilitating transplacental diffusion between maternal and fetal blood. Halting syncytiotrophoblast hormone secretion during mid-pregnancy is false because placental endocrine output rises throughout gestation. Permitting direct mixing of maternal and fetal erythrocytes in villi does not occur because the barrier remains intact. Eliminating fetal capillaries from the tertiary villous stroma is false because fetal vessels expand to increase exchange. Triggering premature separation of the basal plate from myometrium is pathologic abruption rather than normal maturation. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: starting in the fourth month, thinning of the inner cytotrophoblast layer reduces diffusion distance across the placental barrier.",
+              "crossRef": "📎 SDL 14 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Halting syncytiotrophoblast hormone secretion during mid-pregnancy is false because placental endocrine output rises throughout gestation.",
+                "C": "Permitting direct mixing of maternal and fetal erythrocytes in villi does not occur because the barrier remains intact.",
+                "D": "Eliminating fetal capillaries from the tertiary villous stroma is false because fetal vessels expand to increase exchange.",
+                "E": "Triggering premature separation of the basal plate from myometrium is pathologic abruption rather than normal maturation."
+              }
+            },
+            {
+              "id": "sdl20_q41",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the locations and functions of the cytotrophoblasts and syncytiotrophoblasts and chorionic villi.",
+              "batch": 2,
+              "stem": "A 23-year-old woman with a very early intrauterine pregnancy at day 14 after ovulation undergoes hysterectomy for an unrelated invasive cervical malignancy, allowing histologic study of the implantation site. Microscopy shows outer syncytiotrophoblast actively eroding maternal endometrial stroma and dilated maternal sinusoids, creating interconnecting blood-filled spaces around the conceptus. Serum beta-hCG is 110 mIU/mL (reference range, nonpregnant: <5 mIU/mL). Which structures formed by this syncytiotrophoblastic erosion establish primitive uteroplacental circulation by the end of week 2?",
+              "choices": {
+                "A": "Mature umbilical arteries filled with fetal blood",
+                "B": "Amniotic cysts lined by epiblast-derived amnioblasts",
+                "C": "Trophoblastic lacunae filled with pooled blood",
+                "D": "Decidual septa dividing the placenta into cotyledons",
+                "E": "Nabothian cysts obstructed by endocervical mucin"
+              },
+              "correct": "C",
+              "explanation": "During week 2, syncytiotrophoblast erodes maternal endometrium and sinusoids to form trophoblastic lacunae filled with maternal blood, establishing primitive uteroplacental circulation. Mature umbilical arteries filled with fetal blood develop later when tertiary villi vascularize. Amniotic cysts lined by epiblast-derived amnioblasts are unrelated to maternal sinusoid erosion. Decidual septa dividing the placenta into cotyledons form later in placental maturation. Nabothian cysts obstructed by endocervical mucin are benign cervical findings unrelated to implantation. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 6).",
+              "boardPrep": "COMLEX: syncytiotrophoblast erodes maternal endometrial sinusoids to form blood-filled trophoblastic lacunae, establishing primitive uteroplacental circulation by the end of week 2.",
+              "crossRef": "📎 SDL 14 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mature umbilical arteries filled with fetal blood develop later when tertiary villi vascularize.",
+                "B": "Amniotic cysts lined by epiblast-derived amnioblasts are unrelated to maternal sinusoid erosion.",
+                "D": "Decidual septa dividing the placenta into cotyledons form later in placental maturation.",
+                "E": "Nabothian cysts obstructed by endocervical mucin are benign cervical findings unrelated to implantation."
+              }
+            },
+            {
+              "id": "sdl20_q42",
+              "objective": 6,
+              "objectiveLabel": "Objective 6 — Describe the locations and functions of the cytotrophoblasts and syncytiotrophoblasts and chorionic villi.",
+              "batch": 2,
+              "stem": "A 38-year-old woman at 36 weeks gestation delivers a healthy infant, and postpartum microscopy confirms intact tertiary villi covered by a microvillus-rich outer syncytiotrophoblast bathing in maternal intervillous blood. Fasting maternal glucose is 92 mg/dL (reference range: 70–99 mg/dL), and blood pressure is 118/72 mm Hg. In addition to secreting hCG and estrogens, which major endocrine products does the syncytiotrophoblast release directly into maternal blood to maintain pregnancy and alter maternal metabolism?",
+              "choices": {
+                "A": "Follicle-stimulating hormone and pituitary oxytocin",
+                "B": "Thyroid-stimulating hormone and parathyroid hormone",
+                "C": "Pituitary prolactin and adrenal aldosterone",
+                "D": "Progesterone and human placental lactogen",
+                "E": "Luteinizing hormone and ovarian anti-Müllerian hormone"
+              },
+              "correct": "D",
+              "explanation": "The syncytiotrophoblast is the major endocrine tissue of the placenta, secreting hCG, estrogens, progesterone and human chorionic somatomammotropin (hPL), leptin, EGF, and prostaglandins directly into maternal blood. Follicle-stimulating hormone and pituitary oxytocin are secreted by the pituitary rather than placental syncytiotrophoblast. Thyroid-stimulating hormone and parathyroid hormone arise from the pituitary and parathyroid glands. Pituitary prolactin and adrenal aldosterone originate outside the placenta. Luteinizing hormone and ovarian anti-Müllerian hormone are not major placental syncytiotrophoblast hormones. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 6).",
+              "boardPrep": "First Aid 2025 p.634: syncytiotrophoblast is the primary endocrine layer of the placenta, secreting hCG, progesterone, estrogens, and human placental lactogen (hCS/hPL).",
+              "crossRef": "📎 SDL 14 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Follicle-stimulating hormone and pituitary oxytocin are secreted by the pituitary rather than placental syncytiotrophoblast.",
+                "B": "Thyroid-stimulating hormone and parathyroid hormone arise from the pituitary and parathyroid glands.",
+                "C": "Pituitary prolactin and adrenal aldosterone originate outside the placenta.",
+                "E": "Luteinizing hormone and ovarian anti-Müllerian hormone are not major placental syncytiotrophoblast hormones."
+              }
+            },
+            {
+              "id": "sdl20_q43",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain the importance of the decidua basalis, and how risk of abnormal placentation can occur.",
+              "batch": 2,
+              "stem": "A 39-year-old woman (G4P3) delivers at 36 weeks gestation. After delivery of the infant, the placenta fails to separate spontaneously, and attempted manual extraction provokes severe postpartum hemorrhage requiring emergency hysterectomy. Hemoglobin drops to 7.8 g/dL (reference range: 12.0–16.0 g/dL). Pathology shows absent decidua basalis with chorionic villi apposed directly to fibrin at the myometrial surface. Which diagnosis matches these findings?",
+              "choices": {
+                "A": "Placenta increta",
+                "B": "Transmural percreta subtype",
+                "C": "Placental abruption",
+                "D": "Vasa previa",
+                "E": "Placenta accreta"
+              },
+              "correct": "E",
+              "explanation": "Because chorionic villi attach directly to fibrin at the myometrial surface over absent decidua, the diagnosis is placenta accreta. Placenta increta involves a greater depth of invasion. Transmural percreta subtype represents the deepest form of abnormal attachment. Placental abruption is premature separation of a normally implanted placenta rather than morbid adherence. Vasa previa involves unprotected fetal vessels crossing the internal cervical os. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.657: placenta accreta attaches directly to myometrium without invading muscle, causing retained placenta and severe postpartum hemorrhage.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Placenta increta involves a greater depth of invasion.",
+                "B": "Transmural percreta subtype represents the deepest form of abnormal attachment.",
+                "C": "Placental abruption is premature separation of a normally implanted placenta rather than morbid adherence.",
+                "D": "Vasa previa involves unprotected fetal vessels crossing the internal cervical os."
+              }
+            },
+            {
+              "id": "sdl20_q44",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain the importance of the decidua basalis, and how risk of abnormal placentation can occur.",
+              "batch": 2,
+              "stem": "A 40-year-old woman (G5P4) presents at 34 weeks gestation with painless gross hematuria. Hemoglobin is 9.6 g/dL (reference range: 12.0–16.0 g/dL), and urinalysis shows >50 red blood cells per high-power field (reference range: 0–2/HPF). Pelvic MRI reveals placental tissue extending completely through the anterior uterine myometrium and serosa to invade the posterior wall of the urinary bladder. Which subtype of abnormal placentation is present?",
+              "choices": {
+                "A": "Superficial accreta subtype",
+                "B": "Placenta percreta",
+                "C": "Placenta increta",
+                "D": "Circumvallate placenta",
+                "E": "Succenturiate placenta"
+              },
+              "correct": "B",
+              "explanation": "Penetration of chorionic villi completely through the entire uterine wall with attachment to adjacent pelvic structures such as the urinary bladder defines placenta percreta. Superficial accreta subtype is a shallower form of abnormal attachment. Placenta increta is an intermediate form of abnormal attachment. Circumvallate placenta is an abnormal chorionic plate ring rather than transmural bladder invasion. Succenturiate placenta is an accessory placental lobe rather than full-thickness wall invasion. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.657: placenta percreta perforates completely through myometrium and serosa into adjacent organs such as the bladder, causing hematuria and uterine rupture risk.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Superficial accreta subtype is a shallower form of abnormal attachment.",
+                "C": "Placenta increta is an intermediate form of abnormal attachment.",
+                "D": "Circumvallate placenta is an abnormal chorionic plate ring rather than transmural bladder invasion.",
+                "E": "Succenturiate placenta is an accessory placental lobe rather than full-thickness wall invasion."
+              }
+            },
+            {
+              "id": "sdl20_q45",
+              "objective": 7,
+              "objectiveLabel": "Objective 7 — Explain the importance of the decidua basalis, and how risk of abnormal placentation can occur.",
+              "batch": 2,
+              "stem": "A 41-year-old woman (G3P2) with two prior cesarean deliveries undergoes a routine anatomy ultrasound at 24 weeks gestation. She has no abdominal pain or contractions, and maternal hemoglobin is 11.8 g/dL (reference range: 12.0–16.0 g/dL). Sonography shows chorionic tissue implanted low in the uterus over the prior hysterotomy scar, completely overlying the lower uterine exit, with loss of the normal retroplacental clear zone. Besides prior uterine surgery, which coexisting implantation abnormality strongly elevates her risk of morbidly adherent villi?",
+              "choices": {
+                "A": "Placenta previa across the internal os",
+                "B": "Normal fundal placental implantation site",
+                "C": "Isolated velamentous umbilical cord insertion",
+                "D": "Benign bilobed accessory placental cotyledon",
+                "E": "Physiologic third-trimester Braxton Hicks tone"
+              },
+              "correct": "A",
+              "explanation": "Placenta previa overlying the internal os is a major predisposing condition for abnormally deep placental attachment when decidual tissue is deficient or scarred. Normal fundal placental implantation site rests on intact decidua basalis and carries low risk. Isolated velamentous umbilical cord insertion affects cord vessel insertion rather than myometrial villous invasion. Benign bilobed accessory placental cotyledon does not itself disrupt the decidua basalis. Physiologic third-trimester Braxton Hicks tone represents harmless uterine contractions rather than a placentation risk factor. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 7).",
+              "boardPrep": "First Aid 2025 p.657: placenta previa and prior uterine scarring is a major risk factor for abnormally deep placental attachment.",
+              "crossRef": "📎 SDL 4 → Obj 2 — structural causes of abnormal uterine bleeding",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Normal fundal placental implantation site rests on intact decidua basalis and carries low risk.",
+                "C": "Isolated velamentous umbilical cord insertion affects cord vessel insertion rather than myometrial villous invasion.",
+                "D": "Benign bilobed accessory placental cotyledon does not itself disrupt the decidua basalis.",
+                "E": "Physiologic third-trimester Braxton Hicks tone represents harmless uterine contractions rather than a placentation risk factor."
+              }
+            },
+            {
+              "id": "sdl20_q46",
+              "objective": 8,
+              "objectiveLabel": "Objective 8 — Describe the postpartum changes of the decidua basalis and the mechanism in which lochia occurs.",
+              "batch": 2,
+              "stem": "A 21-year-old primiparous woman has just delivered a vigorous term infant vaginally without lacerations. Her uterus is firm and contracting rhythmically below the umbilicus, with minimal vaginal bleeding and stable blood pressure of 116/72 mm Hg. Maternal hemoglobin prior to delivery was 12.4 g/dL (reference range: 12.0–16.0 g/dL). Under normal physiology, approximately how long after birth are the separated placenta, membranes, and intervening decidual tissue delivered?",
+              "choices": {
+                "A": "Approximately thirty seconds after birth",
+                "B": "Approximately four hours after birth",
+                "C": "Approximately twenty-four hours after birth",
+                "D": "Approximately thirty minutes after birth",
+                "E": "Approximately seven days after birth"
+              },
+              "correct": "D",
+              "explanation": "Continued myometrial contractions induce separation of the fetal placenta, membranes, and intervening decidual tissue, which are normally delivered approximately thirty minutes after birth. Approximately thirty seconds after birth is too brief for physiologic placental separation and expulsion. Approximately four hours after birth represents markedly retained placenta rather than normal timing. Approximately twenty-four hours after birth would reflect severe retention with high hemorrhage and infection risk. Approximately seven days after birth corresponds to the end of the lochia rubra week rather than placental delivery. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 8).",
+              "boardPrep": "COMLEX: continued postpartum myometrial contractions separate and normally deliver the placenta, membranes, and intervening decidua about 30 minutes after birth.",
+              "crossRef": "📎 SDL 4 → Obj 3 — endometrial regeneration from the stratum basale",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Approximately thirty seconds after birth is too brief for physiologic placental separation and expulsion.",
+                "B": "Approximately four hours after birth represents markedly retained placenta rather than normal timing.",
+                "C": "Approximately twenty-four hours after birth would reflect severe retention with high hemorrhage and infection risk.",
+                "E": "Approximately seven days after birth corresponds to the end of the lochia rubra week rather than placental delivery."
+              }
+            },
+            {
+              "id": "sdl20_q47",
+              "objective": 8,
+              "objectiveLabel": "Objective 8 — Describe the postpartum changes of the decidua basalis and the mechanism in which lochia occurs.",
+              "batch": 2,
+              "stem": "A 42-year-old woman comes for a routine postpartum visit 4 weeks after an uncomplicated term vaginal delivery. She is afebrile, her uterus is nontender and well involuted, and hemoglobin is 12.2 g/dL (reference range: 12.0–16.0 g/dL). She asks why light spotting can still arise from the former placental attachment site after most of the uterine lining has already finished regenerating. How much additional time beyond general uterine lining regeneration is normally required for complete healing at the placental attachment site?",
+              "choices": {
+                "A": "Approximately forty-eight additional hours",
+                "B": "Approximately three additional weeks",
+                "C": "Approximately six additional months",
+                "D": "Approximately twelve additional weeks",
+                "E": "Approximately twelve additional months"
+              },
+              "correct": "B",
+              "explanation": "After general endometrial regeneration finishes across most of the uterine cavity, the former placental attachment site typically requires approximately three additional weeks for complete healing. Approximately forty-eight additional hours underestimates healing of the large vascular placental bed. Approximately six additional months far exceeds normal postpartum involution. Approximately twelve additional weeks overestimates normal placental site epithelialization. Approximately twelve additional months is far longer than physiologic endometrial healing. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 8).",
+              "boardPrep": "COMLEX: complete endometrial regeneration at the placental attachment site typically requires about 3 additional weeks beyond healing of the rest of the uterine cavity.",
+              "crossRef": "📎 SDL 4 → Obj 3 — endometrial regeneration from the stratum basale",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Approximately forty-eight additional hours underestimates healing of the large vascular placental bed.",
+                "C": "Approximately six additional months far exceeds normal postpartum involution.",
+                "D": "Approximately twelve additional weeks overestimates normal placental site epithelialization.",
+                "E": "Approximately twelve additional months is far longer than physiologic endometrial healing."
+              }
+            },
+            {
+              "id": "sdl20_q48",
+              "objective": 8,
+              "objectiveLabel": "Objective 8 — Describe the postpartum changes of the decidua basalis and the mechanism in which lochia occurs.",
+              "batch": 2,
+              "stem": "A 20-year-old woman calls the clinic 4 days after an uncomplicated spontaneous vaginal delivery because she has noticed moderate red-brown vaginal discharge. She is afebrile with a temperature of 37.0 C (reference range: 36.5–37.5 C), has no uterine tenderness or foul odor, and her white blood cell count at discharge was 10.2 x 10^3/uL (reference range: 4.5–11.0 x 10^3/uL). Her uterine fundus is firm and midline below the umbilicus. Which normal postpartum process accounts for this red-brown discharge during the first week after delivery?",
+              "choices": {
+                "A": "Acute bacterial endometritis with purulent myometrial necrosis",
+                "B": "Delayed postpartum hemorrhage from retained placental tissue",
+                "C": "Lochia rubra from shedding of retained decidual remnants",
+                "D": "Early ovulatory menstrual bleeding driven by progesterone withdrawal",
+                "E": "Subinvolution caused by necrotic uterine leiomyoma degeneration"
+              },
+              "correct": "C",
+              "explanation": "During the first week after childbirth, retained remnants of the decidua are shed from the healing uterine cavity, producing red-brown discharge known as lochia rubra from shedding of retained decidual remnants. Acute bacterial endometritis with purulent myometrial necrosis presents with fever, uterine tenderness, and foul-smelling discharge. Delayed postpartum hemorrhage from retained placental tissue causes heavy bright bleeding and hemodynamic instability rather than normal moderate discharge. Early ovulatory menstrual bleeding driven by progesterone withdrawal does not occur at 4 days postpartum. Subinvolution caused by necrotic uterine leiomyoma degeneration presents with a boggy enlarged uterus and pain rather than a firm nontender fundus. Sources: OB/GYN Exam 2 SDL 20 lecture notes (Obj 8).",
+              "boardPrep": "COMLEX: lochia rubra is the normal red-brown uterine discharge during the first week postpartum caused by shedding of retained decidual remnants.",
+              "crossRef": "📎 SDL 4 → Obj 3 — endometrial regeneration from the stratum basale",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Acute bacterial endometritis with purulent myometrial necrosis presents with fever, uterine tenderness, and foul-smelling discharge.",
+                "B": "Delayed postpartum hemorrhage from retained placental tissue causes heavy bright bleeding and hemodynamic instability rather than normal moderate discharge.",
+                "D": "Early ovulatory menstrual bleeding driven by progesterone withdrawal does not occur at 4 days postpartum.",
+                "E": "Subinvolution caused by necrotic uterine leiomyoma degeneration presents with a boggy enlarged uterus and pain rather than a firm nontender fundus."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 21,
