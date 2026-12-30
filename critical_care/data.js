@@ -3798,32 +3798,2738 @@ window.QUIZ_DATA = {
         {
           "sdlNumber": 7,
           "title": "SDL 7 — Dermatology - Retinoids, Topical Corticosteroids, and Topical Antimicrobials",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl07_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate the mechanisms and therapeutic roles of topical retinoids, topical corticosteroids, and common topical antimicrobials.",
+              "batch": 1,
+              "stem": "A 22-year-old woman with mild comedonal acne starts topical tretinoin. Which of the following best describes how topical retinoids act?",
+              "choices": {
+                "A": "They bind intracellular corticosteroid receptors in epidermal cells",
+                "B": "They block bacterial folate synthesis in the pilosebaceous unit",
+                "C": "They bind intracellular retinoid receptors and normalize keratinocyte differentiation",
+                "D": "They bind the 50S ribosomal subunit and inhibit bacterial protein synthesis",
+                "E": "They inhibit DNA gyrase and topoisomerase IV in Gram-positive cocci"
+              },
+              "correct": "C",
+              "explanation": "Retinoids are vitamin A derivatives that bind intracellular retinoid receptors to regulate gene expression. They normalize keratinocyte differentiation, reduce keratinocyte hyperproliferation and epidermal cell cohesion, and accelerate epidermal cell turnover, which gives them strong comedolytic activity. Binding intracellular corticosteroid receptors is not how topical retinoids act. Blocking bacterial folate synthesis is not how topical retinoids act. Binding the 50S ribosomal subunit is not how topical retinoids act. Inhibiting DNA gyrase and topoisomerase IV is not how topical retinoids act. Sources: Critical Care SDL 07 notes (topical retinoids, mechanism).",
+              "boardPrep": "Step 1: topical retinoids act through intracellular retinoid receptors to normalize keratinocyte differentiation. COMLEX: retinoids expel open comedones and convert closed comedones into open ones.",
+              "crossRef": "📎 SDL 6 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Binding intracellular corticosteroid receptors is not how topical retinoids act.",
+                "B": "Blocking bacterial folate synthesis is not how topical retinoids act.",
+                "D": "Binding the 50S ribosomal subunit is not how topical retinoids act.",
+                "E": "Inhibiting DNA gyrase and topoisomerase IV is not how topical retinoids act."
+              }
+            },
+            {
+              "id": "sdl07_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate the mechanisms and therapeutic roles of topical retinoids, topical corticosteroids, and common topical antimicrobials.",
+              "batch": 1,
+              "stem": "A 29-year-old man with plaque psoriasis is prescribed a topical corticosteroid. Which of the following best describes the action of topical corticosteroids?",
+              "choices": {
+                "A": "They bind retinoid receptors and accelerate epidermal cell turnover",
+                "B": "They inhibit bacterial dihydrofolate reductase",
+                "C": "They inhibit dephosphorylation of the lipid carrier used in cell wall synthesis",
+                "D": "They inhibit calcineurin and block activation of T cells",
+                "E": "They suppress inflammatory cytokines and inhibit leukocyte migration into tissue"
+              },
+              "correct": "E",
+              "explanation": "Upon binding intracellular corticosteroid receptors, topical corticosteroids suppress inflammatory cytokine and chemokine production and inhibit leukocyte adhesion and extravasation into tissue. This produces anti-inflammatory, immunosuppressive, vasoconstrictive, and antimitotic effects on the epidermis. Binding retinoid receptors and accelerating epidermal cell turnover is not how topical corticosteroids act. Inhibiting bacterial dihydrofolate reductase is not how topical corticosteroids act. Inhibiting dephosphorylation of the cell wall lipid carrier is not how topical corticosteroids act. Inhibiting calcineurin and blocking T-cell activation is not how topical corticosteroids act. Sources: Critical Care SDL 07 notes (topical corticosteroids, mechanism).",
+              "boardPrep": "Step 1: topical corticosteroids suppress inflammatory cytokines and leukocyte migration into skin. COMLEX: topical corticosteroids are a mainstay for plaque psoriasis, atopic dermatitis, and other inflammatory dermatoses.",
+              "crossRef": "📎 SDL 6 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Binding retinoid receptors and accelerating epidermal cell turnover is not how topical corticosteroids act.",
+                "B": "Inhibiting bacterial dihydrofolate reductase is not how topical corticosteroids act.",
+                "C": "Inhibiting dephosphorylation of the cell wall lipid carrier is not how topical corticosteroids act.",
+                "D": "Inhibiting calcineurin and blocking T-cell activation is not how topical corticosteroids act."
+              }
+            },
+            {
+              "id": "sdl07_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate the mechanisms and therapeutic roles of topical retinoids, topical corticosteroids, and common topical antimicrobials.",
+              "batch": 1,
+              "stem": "A 34-year-old woman uses benzoyl peroxide for acne vulgaris. Which of the following best describes how benzoyl peroxide acts against Cutibacterium acnes?",
+              "choices": {
+                "A": "It binds the 50S ribosomal subunit and inhibits bacterial protein synthesis",
+                "B": "It inhibits bacterial DNA gyrase and is bacteriostatic against anaerobes",
+                "C": "It blocks fungal ergosterol synthesis in the follicular epithelium",
+                "D": "Its oxidizing activity is directly bactericidal without inducing bacterial resistance",
+                "E": "It chelates bacterial iron and prevents follicular colonization"
+              },
+              "correct": "D",
+              "explanation": "Benzoyl peroxide penetrates follicular openings and converts to benzoic acid. Its oxidizing activity is directly bactericidal against Cutibacterium acnes without inducing bacterial resistance, and it provides mild comedolytic and anti-inflammatory effects. Binding the 50S ribosomal subunit is not how benzoyl peroxide acts against Cutibacterium acnes. Benzoyl peroxide acts by oxidizing activity, not by inhibiting DNA gyrase. Benzoyl peroxide acts on Cutibacterium acnes, not by blocking fungal ergosterol synthesis. Benzoyl peroxide kills bacteria by oxidizing activity, not by chelating iron. Sources: Critical Care SDL 07 notes (benzoyl peroxide).",
+              "boardPrep": "Step 1: benzoyl peroxide is bactericidal against Cutibacterium acnes and does not induce resistance. COMLEX: benzoyl peroxide is often combined with a topical antibiotic to limit resistance.",
+              "crossRef": "📎 SDL 6 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Binding the 50S ribosomal subunit is not how benzoyl peroxide acts against Cutibacterium acnes.",
+                "B": "Benzoyl peroxide acts by oxidizing activity, not by inhibiting DNA gyrase.",
+                "C": "Benzoyl peroxide acts on Cutibacterium acnes, not by blocking fungal ergosterol synthesis.",
+                "E": "Benzoyl peroxide kills bacteria by oxidizing activity, not by chelating iron."
+              }
+            },
+            {
+              "id": "sdl07_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for treating acne or inflammatory dermatoses using disease severity and medication safety.",
+              "batch": 1,
+              "stem": "A 19-year-old man has mild to moderate acne vulgaris and asks why combination topical therapy is preferred. Which of the following best explains the preference for combination topical therapy over monotherapy?",
+              "choices": {
+                "A": "It targets multiple pathogenic mechanisms and limits bacterial resistance",
+                "B": "A single topical antibiotic covers the four acne drivers",
+                "C": "Topical antibiotic monotherapy prevents resistant organisms",
+                "D": "Clinical improvement is optimal after 1 week of therapy",
+                "E": "Treatment acts on follicular keratinization as its single target"
+              },
+              "correct": "A",
+              "explanation": "For mild to moderate acne, combination topical therapy targeting multiple pathogenic mechanisms is preferred over monotherapy because it improves efficacy, reduces side effects, and limits bacterial resistance. Examples include pairing benzoyl peroxide with clindamycin or adapalene. A single topical antibiotic does not cover every acne driver, which is why combination therapy is preferred. Topical antibiotic monotherapy promotes resistant organisms, which is one reason combination therapy is preferred. Optimal clinical improvement typically requires 8 to 12 weeks of therapy, not 1 week. Acne treatment addresses sebum production, bacterial growth, and inflammation as well as follicular keratinization. Sources: Critical Care SDL 07 notes (mild to moderate acne).",
+              "boardPrep": "Step 1: combination topical therapy for acne targets several pathogenic steps and limits resistance. COMLEX: acne is driven by sebum, abnormal keratinization, Cutibacterium acnes, and inflammation.",
+              "crossRef": "📎 SDL 6 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "A single topical antibiotic does not cover every acne driver, which is why combination therapy is preferred.",
+                "C": "Topical antibiotic monotherapy promotes resistant organisms, which is one reason combination therapy is preferred.",
+                "D": "Optimal clinical improvement typically requires 8 to 12 weeks of therapy, not 1 week.",
+                "E": "Acne treatment addresses sebum production, bacterial growth, and inflammation as well as follicular keratinization."
+              }
+            },
+            {
+              "id": "sdl07_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for treating acne or inflammatory dermatoses using disease severity and medication safety.",
+              "batch": 1,
+              "stem": "A 45-year-old woman has mild atopic dermatitis on the face and in skin folds. Which of the following corticosteroid choices matches this site and severity?",
+              "choices": {
+                "A": "A very-high-potency topical corticosteroid",
+                "B": "A high-potency topical corticosteroid under occlusion",
+                "C": "A low-potency topical corticosteroid",
+                "D": "An oral corticosteroid continued after the rash clears",
+                "E": "A high-potency topical corticosteroid applied to the eyelids"
+              },
+              "correct": "C",
+              "explanation": "A low-potency topical corticosteroid matches this patient's mild atopic dermatitis. A very-high-potency topical corticosteroid is too potent for this patient's mild disease. A high-potency topical corticosteroid under occlusion is too potent for this patient's mild disease. An oral corticosteroid continued after the rash clears is unnecessary for this patient. A high-potency topical corticosteroid applied to the eyelids is too potent for this patient's mild disease. Sources: Critical Care SDL 07 notes (matching potency to anatomic site).",
+              "boardPrep": "Step 1: a low-potency topical corticosteroid matches this patient's mild atopic dermatitis.",
+              "crossRef": "📎 SDL 6 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A very-high-potency topical corticosteroid is too potent for this patient's mild disease.",
+                "B": "A high-potency topical corticosteroid under occlusion is too potent for this patient's mild disease.",
+                "D": "An oral corticosteroid continued after the rash clears is unnecessary for this patient.",
+                "E": "A high-potency topical corticosteroid applied to the eyelids is too potent for this patient's mild disease."
+              }
+            },
+            {
+              "id": "sdl07_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for treating acne or inflammatory dermatoses using disease severity and medication safety.",
+              "batch": 1,
+              "stem": "A 27-year-old man has severe nodular acne that has not responded to standard therapy. Which of the following is reserved for this presentation?",
+              "choices": {
+                "A": "Over-the-counter salicylic acid",
+                "B": "Oral isotretinoin",
+                "C": "Topical adapalene",
+                "D": "Topical benzoyl peroxide",
+                "E": "Topical metronidazole"
+              },
+              "correct": "B",
+              "explanation": "Oral isotretinoin is reserved strictly for severe nodular or cystic acne recalcitrant to standard therapy because of its systemic toxicities. It inhibits sebaceous gland size and function. Salicylic acid is an over-the-counter option for mild comedonal acne, not severe nodular acne. Topical adapalene is a first-line agent for mild to moderate acne, not the drug reserved for severe nodular acne. Benzoyl peroxide is used in topical acne regimens, not reserved for severe nodular acne that has failed standard therapy. Topical metronidazole is used for papulopustular rosacea, not severe nodular acne. Sources: Critical Care SDL 07 notes (moderate to severe inflammatory or recalcitrant nodular acne).",
+              "boardPrep": "Step 1: oral isotretinoin is reserved for severe recalcitrant nodular or cystic acne. COMLEX: isotretinoin has systemic toxicities.",
+              "crossRef": "📎 SDL 6 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Salicylic acid is an over-the-counter option for mild comedonal acne, not severe nodular acne.",
+                "C": "Topical adapalene is a first-line agent for mild to moderate acne, not the drug reserved for severe nodular acne.",
+                "D": "Benzoyl peroxide is used in topical acne regimens, not reserved for severe nodular acne that has failed standard therapy.",
+                "E": "Topical metronidazole is used for papulopustular rosacea, not severe nodular acne."
+              }
+            },
+            {
+              "id": "sdl07_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict local and systemic adverse effects, including retinoid teratogenicity and corticosteroid-related skin changes.",
+              "batch": 1,
+              "stem": "A 24-year-old woman is being considered for oral isotretinoin. Which of the following adverse effects is the critical systemic risk of this drug?",
+              "choices": {
+                "A": "Hypothalamic-pituitary-adrenal axis suppression",
+                "B": "Cushingoid body habitus with facial rounding",
+                "C": "Growth retardation in a young child",
+                "D": "Severe birth defects from teratogenicity",
+                "E": "Clostridioides difficile colitis"
+              },
+              "correct": "D",
+              "explanation": "Retinoic acids regulate mammalian embryogenesis, and excessive systemic exposure causes severe birth defects. Patients of childbearing potential must participate in the mandatory iPLEDGE REMS program. Hypothalamic-pituitary-adrenal axis suppression is not the critical systemic risk of oral isotretinoin. A cushingoid body habitus is not the critical systemic risk of oral isotretinoin. Growth retardation is not the critical systemic risk of oral isotretinoin. Clostridioides difficile colitis is not the critical systemic risk of oral isotretinoin. Sources: Critical Care SDL 07 notes (retinoid teratogenicity).",
+              "boardPrep": "Step 1: teratogenicity is the critical systemic risk of oral isotretinoin. COMLEX: isotretinoin requires contraception and pregnancy testing through iPLEDGE.",
+              "crossRef": "📎 SDL 6 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hypothalamic-pituitary-adrenal axis suppression is not the critical systemic risk of oral isotretinoin.",
+                "B": "A cushingoid body habitus is not the critical systemic risk of oral isotretinoin.",
+                "C": "Growth retardation is not the critical systemic risk of oral isotretinoin.",
+                "E": "Clostridioides difficile colitis is not the critical systemic risk of oral isotretinoin."
+              }
+            },
+            {
+              "id": "sdl07_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict local and systemic adverse effects, including retinoid teratogenicity and corticosteroid-related skin changes.",
+              "batch": 1,
+              "stem": "A 58-year-old man has used a potent topical anti-inflammatory cream on the forearms for many months. The treated skin is depressed, shiny, and wrinkled, with telangiectases and purpura. Which of the following adverse effects explains these skin changes?",
+              "choices": {
+                "A": "Photosensitivity from a topical retinoid",
+                "B": "Skin atrophy from prolonged corticosteroid use",
+                "C": "Hypopigmentation of the treated skin",
+                "D": "Hypertrichosis limited to untreated skin",
+                "E": "Allergic contact dermatitis from neomycin"
+              },
+              "correct": "B",
+              "explanation": "Prolonged or potent topical corticosteroid use causes skin atrophy, seen as depressed, shiny, wrinkled cigarette-paper skin with telangiectases, purpura, and ecchymosis. Other local effects include striae, corticoid rosacea, perioral dermatitis, steroid acne, and hypopigmentation. Photosensitivity does not explain depressed, shiny, wrinkled skin with telangiectases and purpura. Hypopigmentation does not produce depressed, shiny, wrinkled skin with telangiectases and purpura. Hypertrichosis can occur with topical corticosteroids, but it does not explain depressed, shiny, wrinkled skin with telangiectases. Allergic contact dermatitis from neomycin does not explain these skin changes. Sources: Critical Care SDL 07 notes (topical corticosteroid local skin changes).",
+              "boardPrep": "Step 1: prolonged potent topical corticosteroids cause skin atrophy. COMLEX: atrophic corticosteroid skin is depressed, shiny, and wrinkled, with telangiectases and purpura.",
+              "crossRef": "📎 SDL 6 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Photosensitivity does not explain depressed, shiny, wrinkled skin with telangiectases and purpura.",
+                "C": "Hypopigmentation does not produce depressed, shiny, wrinkled skin with telangiectases and purpura.",
+                "D": "Hypertrichosis can occur with topical corticosteroids, but it does not explain depressed, shiny, wrinkled skin with telangiectases.",
+                "E": "Allergic contact dermatitis from neomycin does not explain these skin changes."
+              }
+            },
+            {
+              "id": "sdl07_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict local and systemic adverse effects, including retinoid teratogenicity and corticosteroid-related skin changes.",
+              "batch": 1,
+              "stem": "A 33-year-old woman using benzoyl peroxide notices that her pillowcases and towels have lost their color. Which of the following adverse effects of benzoyl peroxide explains this?",
+              "choices": {
+                "A": "Bleaching of fabrics and hair",
+                "B": "Steroid acne at the application site",
+                "C": "Hypertriglyceridemia with risk of pancreatitis",
+                "D": "Bloody diarrhea from Clostridioides difficile",
+                "E": "Hypothalamic-pituitary-adrenal axis suppression"
+              },
+              "correct": "A",
+              "explanation": "Benzoyl peroxide causes dryness, irritation, rare contact sensitization in about 1 percent of users, and bleaching of hair, clothing, and bedding. Steroid acne does not explain the loss of color in this patient's pillowcases and towels. Hypertriglyceridemia does not explain the loss of color in this patient's pillowcases and towels. Bloody diarrhea from Clostridioides difficile does not explain the loss of color in this patient's pillowcases and towels. Hypothalamic-pituitary-adrenal axis suppression does not explain the loss of color in this patient's pillowcases and towels. Sources: Critical Care SDL 07 notes (topical antimicrobial local effects).",
+              "boardPrep": "Step 1: benzoyl peroxide can bleach hair, clothing, and bedding. COMLEX: local irritation from benzoyl peroxide is common, and contact sensitization is rare.",
+              "crossRef": "📎 SDL 6 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Steroid acne does not explain the loss of color in this patient's pillowcases and towels.",
+                "C": "Hypertriglyceridemia does not explain the loss of color in this patient's pillowcases and towels.",
+                "D": "Bloody diarrhea from Clostridioides difficile does not explain the loss of color in this patient's pillowcases and towels.",
+                "E": "Hypothalamic-pituitary-adrenal axis suppression does not explain the loss of color in this patient's pillowcases and towels."
+              }
+            },
+            {
+              "id": "sdl07_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Apply patient-specific contraindications to identify a safer dermatologic medication in a focused vignette.",
+              "batch": 1,
+              "stem": "A 26-year-old woman who is pregnant has acne vulgaris. Which of the following is a safer selection for her acne?",
+              "choices": {
+                "A": "Tazarotene",
+                "B": "Oral isotretinoin",
+                "C": "Oral doxycycline",
+                "D": "Tretinoin",
+                "E": "Azelaic acid"
+              },
+              "correct": "E",
+              "explanation": "Topical azelaic acid, which also helps post-inflammatory hyperpigmentation, is a safer selection for this patient's acne. Tazarotene is contraindicated because of teratogenicity in this patient. Oral isotretinoin is contraindicated in this patient. Oral doxycycline is avoided in this patient. Tretinoin should be avoided in this patient. Sources: Critical Care SDL 07 notes (pregnant patient with acne).",
+              "boardPrep": "Step 1: topical azelaic acid is a safer acne choice for this patient.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Tazarotene is contraindicated because of teratogenicity in this patient.",
+                "B": "Oral isotretinoin is contraindicated in this patient.",
+                "C": "Oral doxycycline is avoided in this patient.",
+                "D": "Tretinoin should be avoided in this patient."
+              }
+            },
+            {
+              "id": "sdl07_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Apply patient-specific contraindications to identify a safer dermatologic medication in a focused vignette.",
+              "batch": 1,
+              "stem": "A 4-year-old child has moderate atopic dermatitis on the face and flexural creases. Which of the following is a safer selection for this child?",
+              "choices": {
+                "A": "Clobetasol propionate under an occlusive dressing",
+                "B": "A short course of low-potency hydrocortisone",
+                "C": "Halobetasol propionate applied to the face",
+                "D": "Augmented betamethasone dipropionate on the eyelids",
+                "E": "A very-high-potency corticosteroid continued after clearance"
+              },
+              "correct": "B",
+              "explanation": "A safer selection is a short course of hydrocortisone. Clobetasol propionate under occlusion carries high risks of facial skin atrophy, corticoid rosacea, HPA-axis suppression, and growth retardation for this child. Halobetasol propionate carries high risks for this child. Augmented betamethasone dipropionate carries high risks for this child. A very-high-potency corticosteroid continued after clearance carries high risks for this child. Sources: Critical Care SDL 07 notes (pediatric atopic dermatitis).",
+              "boardPrep": "Step 1: a short course of low-potency hydrocortisone is a safer selection for this child. COMLEX: children need lower total corticosteroid exposure because of systemic toxicity and growth risk.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Clobetasol propionate under occlusion carries high risks of facial skin atrophy, corticoid rosacea, HPA-axis suppression, and growth retardation for this child.",
+                "C": "Halobetasol propionate carries high risks for this child.",
+                "D": "Augmented betamethasone dipropionate carries high risks for this child.",
+                "E": "A very-high-potency corticosteroid continued after clearance carries high risks for this child."
+              }
+            },
+            {
+              "id": "sdl07_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Apply patient-specific contraindications to identify a safer dermatologic medication in a focused vignette.",
+              "batch": 1,
+              "stem": "A 41-year-old man applied an over-the-counter triple antibiotic ointment to a superficial crusted lesion and developed worsening erythema, pruritus, and vesicles. Which of the following is a safer topical switch?",
+              "choices": {
+                "A": "Mupirocin",
+                "B": "Neomycin",
+                "C": "Triple antibiotic ointment",
+                "D": "Neomycin-polymyxin B ointment",
+                "E": "Bacitracin"
+              },
+              "correct": "A",
+              "explanation": "Neomycin and bacitracin frequently cause allergic contact dermatitis. After a reaction to triple antibiotic ointment, a safer switch is topical mupirocin or ozenoxacin. Neomycin is a common cause of allergic contact dermatitis and is an offending agent in this reaction. Another course of the triple antibiotic ointment would continue exposure to the offending agents. Neomycin-polymyxin B ointment still contains neomycin and would continue exposure to an offending agent. Bacitracin is a common cause of allergic contact dermatitis and would continue exposure to an offending agent. Sources: Critical Care SDL 07 notes (contact dermatitis to wound ointment).",
+              "boardPrep": "Step 1: after contact dermatitis from triple antibiotic ointment, switch to mupirocin or ozenoxacin. COMLEX: neomycin and bacitracin are common causes of allergic contact dermatitis.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Neomycin is a common cause of allergic contact dermatitis and is an offending agent in this reaction.",
+                "C": "Another course of the triple antibiotic ointment would continue exposure to the offending agents.",
+                "D": "Neomycin-polymyxin B ointment still contains neomycin and would continue exposure to an offending agent.",
+                "E": "Bacitracin is a common cause of allergic contact dermatitis and would continue exposure to an offending agent."
+              }
+            },
+            {
+              "id": "sdl07_q13",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate the mechanisms and therapeutic roles of topical retinoids, topical corticosteroids, and common topical antimicrobials.",
+              "batch": 2,
+              "stem": "A 31-year-old man has honey-crusted lesions around the nose, and impetigo is diagnosed. Topical mupirocin is prescribed. Which of the following best describes the action and coverage of mupirocin?",
+              "choices": {
+                "A": "It inhibits bacterial dihydrofolate reductase and covers Pseudomonas aeruginosa",
+                "B": "It inhibits DNA gyrase and covers Gram-negative rods",
+                "C": "It inhibits bacterial protein synthesis and covers Staphylococcus aureus and MRSA",
+                "D": "It inhibits cell wall lipid-carrier dephosphorylation and covers anaerobes",
+                "E": "It binds fungal ergosterol and covers dermatophytes"
+              },
+              "correct": "C",
+              "explanation": "Mupirocin is a protein synthesis inhibitor active against Staphylococcus aureus, including MRSA, and group A beta-hemolytic streptococci. It is also used intranasally for MRSA decolonization. Inhibiting bacterial dihydrofolate reductase and covering Pseudomonas aeruginosa is not the action and coverage of mupirocin. Inhibiting DNA gyrase and covering Gram-negative rods is not the action and coverage of mupirocin. Inhibiting cell wall lipid-carrier dephosphorylation is not the action of mupirocin. Mupirocin is an antibacterial protein synthesis inhibitor, not an antifungal. Sources: Critical Care SDL 07 notes (gram-positive topical agents).",
+              "boardPrep": "Step 1: mupirocin inhibits protein synthesis and covers Staphylococcus aureus, including MRSA, and group A streptococci. COMLEX: intranasal mupirocin is used for MRSA decolonization.",
+              "crossRef": "📎 SDL 6 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Inhibiting bacterial dihydrofolate reductase and covering Pseudomonas aeruginosa is not the action and coverage of mupirocin.",
+                "B": "Inhibiting DNA gyrase and covering Gram-negative rods is not the action and coverage of mupirocin.",
+                "D": "Inhibiting cell wall lipid-carrier dephosphorylation is not the action of mupirocin.",
+                "E": "Mupirocin is an antibacterial protein synthesis inhibitor, not an antifungal."
+              }
+            },
+            {
+              "id": "sdl07_q14",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate the mechanisms and therapeutic roles of topical retinoids, topical corticosteroids, and common topical antimicrobials.",
+              "batch": 2,
+              "stem": "A 67-year-old woman applies a double antibiotic ointment containing bacitracin and polymyxin B to a minor skin abrasion. Which of the following best describes the action of polymyxin B?",
+              "choices": {
+                "A": "It inhibits protein synthesis in Staphylococcus aureus",
+                "B": "It inhibits DNA gyrase A and topoisomerase IV",
+                "C": "It inhibits dephosphorylation of a cell wall lipid carrier",
+                "D": "It disrupts Gram-negative cell membranes",
+                "E": "It blocks bacterial folate synthesis in the skin"
+              },
+              "correct": "D",
+              "explanation": "Polymyxin B disrupts Gram-negative cell membranes. Double ointments with bacitracin and polymyxin B, and triple ointments with neomycin, bacitracin, and polymyxin B, are used for minor skin trauma. Inhibiting protein synthesis in Staphylococcus aureus is not the action of polymyxin B. Inhibiting DNA gyrase A and topoisomerase IV is not the action of polymyxin B. Inhibiting dephosphorylation of a cell wall lipid carrier is not the action of polymyxin B. Blocking bacterial folate synthesis is not the action of polymyxin B. Sources: Critical Care SDL 07 notes (gram-negative and combination agents).",
+              "boardPrep": "Step 1: polymyxin B disrupts Gram-negative cell membranes. COMLEX: double and triple antibiotic ointments are used for minor skin trauma.",
+              "crossRef": "📎 SDL 6 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Inhibiting protein synthesis in Staphylococcus aureus is not the action of polymyxin B.",
+                "B": "Inhibiting DNA gyrase A and topoisomerase IV is not the action of polymyxin B.",
+                "C": "Inhibiting dephosphorylation of a cell wall lipid carrier is not the action of polymyxin B.",
+                "E": "Blocking bacterial folate synthesis is not the action of polymyxin B."
+              }
+            },
+            {
+              "id": "sdl07_q15",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate the mechanisms and therapeutic roles of topical retinoids, topical corticosteroids, and common topical antimicrobials.",
+              "batch": 2,
+              "stem": "A 52-year-old man has papulopustular rosacea and is prescribed topical ivermectin. Which of the following best describes the action of ivermectin in rosacea?",
+              "choices": {
+                "A": "It blocks bacterial folate synthesis in the skin",
+                "B": "It is anti-inflammatory and lethal to Demodex mites",
+                "C": "It inhibits Cutibacterium acnes protein synthesis and lightens pigmentation",
+                "D": "It inhibits bacterial dihydrofolate reductase",
+                "E": "It suppresses sebum production by shrinking sebaceous glands"
+              },
+              "correct": "B",
+              "explanation": "Topical metronidazole, which acts through anti-inflammatory and immunosuppressive effects, and ivermectin, which is anti-inflammatory and lethal to Demodex mites, are used for papulopustular rosacea. Blocking bacterial folate synthesis is not how ivermectin acts in rosacea. Inhibiting Cutibacterium acnes protein synthesis and lightening hyperpigmentation is not how ivermectin acts in rosacea. Inhibiting bacterial dihydrofolate reductase is not how ivermectin acts in rosacea. Suppressing sebum production by shrinking sebaceous glands is not how ivermectin acts in rosacea. Sources: Critical Care SDL 07 notes (rosacea agents).",
+              "boardPrep": "Step 1: ivermectin is anti-inflammatory and lethal to Demodex mites in rosacea. COMLEX: topical metronidazole and ivermectin are used for papulopustular rosacea.",
+              "crossRef": "📎 SDL 6 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Blocking bacterial folate synthesis is not how ivermectin acts in rosacea.",
+                "C": "Inhibiting Cutibacterium acnes protein synthesis and lightening hyperpigmentation is not how ivermectin acts in rosacea.",
+                "D": "Inhibiting bacterial dihydrofolate reductase is not how ivermectin acts in rosacea.",
+                "E": "Suppressing sebum production by shrinking sebaceous glands is not how ivermectin acts in rosacea."
+              }
+            },
+            {
+              "id": "sdl07_q16",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for treating acne or inflammatory dermatoses using disease severity and medication safety.",
+              "batch": 2,
+              "stem": "An 18-year-old woman with mild to moderate acne is prescribed adapalene as part of a two-drug topical regimen that also includes benzoyl peroxide. Which of the following properties of adapalene supports this pairing?",
+              "choices": {
+                "A": "Adapalene is photochemically stable with benzoyl peroxide",
+                "B": "Adapalene is inactivated when both are applied together",
+                "C": "Adapalene is an oral retinoid reserved for severe nodular acne",
+                "D": "Adapalene increases systemic absorption of benzoyl peroxide",
+                "E": "Adapalene is a keratolytic beta-hydroxy acid sold over the counter"
+              },
+              "correct": "A",
+              "explanation": "One example of a two-drug topical acne regimen is pairing benzoyl peroxide with adapalene, which is photochemically stable with benzoyl peroxide. Adapalene is photochemically stable with benzoyl peroxide, so the combination is usable. Adapalene is a topical retinoid used for mild to moderate acne, not an oral retinoid. Adapalene is photochemically stable with benzoyl peroxide; it does not act by increasing benzoyl peroxide absorption. Salicylic acid is the keratolytic beta-hydroxy acid sold over the counter, not adapalene. Sources: Critical Care SDL 07 notes (mild to moderate acne).",
+              "boardPrep": "Step 1: adapalene can be paired with benzoyl peroxide because it is photochemically stable with it. COMLEX: adapalene can be used in a two-drug topical acne regimen with benzoyl peroxide.",
+              "crossRef": "📎 SDL 6 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Adapalene is photochemically stable with benzoyl peroxide, so the combination is usable.",
+                "C": "Adapalene is a topical retinoid used for mild to moderate acne, not an oral retinoid.",
+                "D": "Adapalene is photochemically stable with benzoyl peroxide; it does not act by increasing benzoyl peroxide absorption.",
+                "E": "Salicylic acid is the keratolytic beta-hydroxy acid sold over the counter, not adapalene."
+              }
+            },
+            {
+              "id": "sdl07_q17",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for treating acne or inflammatory dermatoses using disease severity and medication safety.",
+              "batch": 2,
+              "stem": "A 39-year-old woman has atopic dermatitis on the eyelids and face that has needed repeated topical corticosteroid courses. A steroid-sparing topical is planned to avoid long-term corticosteroid toxicity. Which of the following is a steroid-sparing topical option for this site?",
+              "choices": {
+                "A": "Clobetasol propionate ointment",
+                "B": "Tacrolimus ointment",
+                "C": "Halobetasol propionate cream",
+                "D": "Augmented betamethasone dipropionate ointment",
+                "E": "Fluocinonide cream under occlusion"
+              },
+              "correct": "B",
+              "explanation": "To avoid long-term corticosteroid toxicity on sensitive sites or in children, nonsteroidal topicals are used. These include topical calcineurin inhibitors such as tacrolimus ointment and pimecrolimus cream, and the topical PDE4 inhibitor crisaborole for mild-to-moderate atopic dermatitis. Clobetasol is a very-high-potency corticosteroid, not a steroid-sparing agent. Halobetasol is a very-high-potency corticosteroid, not a steroid-sparing agent. Augmented betamethasone dipropionate is a very-high-potency corticosteroid, not a steroid-sparing agent. Fluocinonide is a high-potency corticosteroid, and occlusion increases absorption on sensitive skin. Sources: Critical Care SDL 07 notes (steroid-sparing therapy).",
+              "boardPrep": "Step 1: topical calcineurin inhibitors are steroid-sparing options for atopic dermatitis on sensitive sites. COMLEX: calcineurin inhibitors carry a black box warning about long-term animal tumorigenicity and should not be used with occlusion.",
+              "crossRef": "📎 SDL 6 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Clobetasol is a very-high-potency corticosteroid, not a steroid-sparing agent.",
+                "C": "Halobetasol is a very-high-potency corticosteroid, not a steroid-sparing agent.",
+                "D": "Augmented betamethasone dipropionate is a very-high-potency corticosteroid, not a steroid-sparing agent.",
+                "E": "Fluocinonide is a high-potency corticosteroid, and occlusion increases absorption on sensitive skin."
+              }
+            },
+            {
+              "id": "sdl07_q18",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for treating acne or inflammatory dermatoses using disease severity and medication safety.",
+              "batch": 2,
+              "stem": "A 61-year-old man with plaque psoriasis on the elbows has cleared after a course of a high-potency topical corticosteroid. Which of the following is the next step in topical corticosteroid management?",
+              "choices": {
+                "A": "Continued high-potency corticosteroid maintenance",
+                "B": "An occlusive dressing for maintenance",
+                "C": "A switch to a very-high-potency corticosteroid for maintenance",
+                "D": "Continued high-potency corticosteroid use on nearby skin for maintenance",
+                "E": "Reduce the potency of maintenance therapy"
+              },
+              "correct": "E",
+              "explanation": "High- or very-high-potency corticosteroids are reserved for thick, hyperkeratotic areas such as stubborn psoriatic plaques. Once remission is achieved, therapy should be stepped down. Once remission is achieved, therapy should be stepped down, not continued at high potency for maintenance. Occlusion increases absorption and is not the maintenance step after clearance. Maintenance after remission uses a lower potency, not a very-high-potency corticosteroid. Continuing the high-potency corticosteroid on nearby skin is not the next step after the elbow plaques have cleared. Sources: Critical Care SDL 07 notes (matching potency to anatomic site and disease severity).",
+              "boardPrep": "Step 1: after remission, step down the potency of maintenance therapy. COMLEX: potency is matched to site and severity, then reduced once the disease is controlled.",
+              "crossRef": "📎 SDL 6 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Once remission is achieved, therapy should be stepped down, not continued at high potency for maintenance.",
+                "B": "Occlusion increases absorption and is not the maintenance step after clearance.",
+                "C": "Maintenance after remission uses a lower potency, not a very-high-potency corticosteroid.",
+                "D": "Continuing the high-potency corticosteroid on nearby skin is not the next step after the elbow plaques have cleared."
+              }
+            },
+            {
+              "id": "sdl07_q19",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict local and systemic adverse effects, including retinoid teratogenicity and corticosteroid-related skin changes.",
+              "batch": 2,
+              "stem": "A 23-year-old woman taking oral acitretin for pustular psoriasis drinks alcohol. Which of the following explains why alcohol is dangerous with acitretin?",
+              "choices": {
+                "A": "Alcohol converts acitretin into etretinate that persists in fat for years",
+                "B": "Alcohol slows the elimination of unchanged acitretin",
+                "C": "Alcohol raises plasma acitretin by inhibiting its metabolism",
+                "D": "Alcohol increases conversion of acitretin into a water-soluble metabolite",
+                "E": "Alcohol displaces acitretin from plasma protein binding sites"
+              },
+              "correct": "A",
+              "explanation": "Alcohol converts acitretin into etretinate, which persists in subcutaneous fat for years. Women taking acitretin must avoid pregnancy and blood donation for at least 3 years after discontinuation and strictly avoid ethanol during and for 2 months after therapy. The danger of alcohol with acitretin is conversion to etretinate, which persists in fat for years, not slower elimination of unchanged acitretin. Alcohol converts acitretin into etretinate, which persists in subcutaneous fat for years; the danger is not a rise in plasma acitretin from inhibited metabolism. Conversion of acitretin into a water-soluble metabolite is not the interaction that makes alcohol dangerous with acitretin. The interaction is metabolic conversion to etretinate, not displacement of acitretin from plasma proteins. Sources: Critical Care SDL 07 notes (acitretin teratogenicity).",
+              "boardPrep": "Step 1: alcohol converts acitretin to etretinate, which persists in fat for years. COMLEX: pregnancy is avoided for at least 3 years after acitretin is stopped.",
+              "crossRef": "📎 SDL 6 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "The danger of alcohol with acitretin is conversion to etretinate, which persists in fat for years, not slower elimination of unchanged acitretin.",
+                "C": "Alcohol converts acitretin into etretinate, which persists in subcutaneous fat for years; the danger is not a rise in plasma acitretin from inhibited metabolism.",
+                "D": "Conversion of acitretin into a water-soluble metabolite is not the interaction that makes alcohol dangerous with acitretin.",
+                "E": "The interaction is metabolic conversion to etretinate, not displacement of acitretin from plasma proteins."
+              }
+            },
+            {
+              "id": "sdl07_q20",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict local and systemic adverse effects, including retinoid teratogenicity and corticosteroid-related skin changes.",
+              "batch": 2,
+              "stem": "A 48-year-old man applies a potent topical anti-inflammatory agent over a large area under occlusion for several weeks. He develops central weight gain, facial rounding, and easy bruising. Which of the following adverse effects explains this presentation?",
+              "choices": {
+                "A": "Hypervitaminosis A-like mucocutaneous dryness",
+                "B": "Pseudotumor cerebri with raised intracranial pressure",
+                "C": "Iatrogenic Cushing syndrome",
+                "D": "Hepatotoxicity with elevated transaminases",
+                "E": "Propylene glycol toxicity in a pediatric patient"
+              },
+              "correct": "C",
+              "explanation": "Extensive, prolonged application of topical corticosteroids, especially high-potency agents or use under occlusion, can suppress the hypothalamic-pituitary-adrenal axis and cause iatrogenic Cushing syndrome. Children require much lower total exposure to develop systemic toxicity and are at particular risk for growth retardation. Hypervitaminosis A-like mucocutaneous dryness does not explain central weight gain, facial rounding, and easy bruising. Pseudotumor cerebri does not explain central weight gain, facial rounding, and easy bruising. Hepatotoxicity does not explain central weight gain, facial rounding, and easy bruising. Propylene glycol toxicity does not explain central weight gain, facial rounding, and easy bruising. Sources: Critical Care SDL 07 notes (topical corticosteroid systemic effects).",
+              "boardPrep": "Step 1: extensive high-potency topical corticosteroids, especially under occlusion, can cause iatrogenic Cushing syndrome. COMLEX: systemic absorption can also suppress the HPA axis.",
+              "crossRef": "📎 SDL 6 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hypervitaminosis A-like mucocutaneous dryness does not explain central weight gain, facial rounding, and easy bruising.",
+                "B": "Pseudotumor cerebri does not explain central weight gain, facial rounding, and easy bruising.",
+                "D": "Hepatotoxicity does not explain central weight gain, facial rounding, and easy bruising.",
+                "E": "Propylene glycol toxicity does not explain central weight gain, facial rounding, and easy bruising."
+              }
+            },
+            {
+              "id": "sdl07_q21",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict local and systemic adverse effects, including retinoid teratogenicity and corticosteroid-related skin changes.",
+              "batch": 2,
+              "stem": "A 70-year-old woman using topical clindamycin for acne develops bloody diarrhea, and Clostridioides difficile colitis is diagnosed. Which of the following explains how a topical antibiotic could cause this?",
+              "choices": {
+                "A": "Residual clindamycin was ingested from the hands and reached the colon",
+                "B": "Topical clindamycin changed the skin flora, and those organisms colonized the colon",
+                "C": "Topical clindamycin reached the colon by local spread through the abdominal wall",
+                "D": "Topical clindamycin reaches the systemic circulation after application",
+                "E": "Topical clindamycin damaged the colonic mucosa by direct contact with the skin"
+              },
+              "correct": "D",
+              "explanation": "Approximately 10 percent of topical clindamycin is absorbed, with rare reports of bloody diarrhea and Clostridioides difficile pseudomembranous colitis. Ingestion of residual clindamycin from the hands is not how topical clindamycin causes this colitis. A change in skin flora with colonization of the colon does not explain colitis caused by topical clindamycin. Local spread through the abdominal wall is not how topical clindamycin causes this colitis. Direct contact with the skin does not damage the colonic mucosa and does not explain this colitis. Sources: Critical Care SDL 07 notes (topical antimicrobial systemic effects).",
+              "boardPrep": "Step 1: topical clindamycin is partly absorbed and has rarely been linked to Clostridioides difficile colitis. COMLEX: a topical antibiotic can still have a systemic adverse effect.",
+              "crossRef": "📎 SDL 6 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Ingestion of residual clindamycin from the hands is not how topical clindamycin causes this colitis.",
+                "B": "A change in skin flora with colonization of the colon does not explain colitis caused by topical clindamycin.",
+                "C": "Local spread through the abdominal wall is not how topical clindamycin causes this colitis.",
+                "E": "Direct contact with the skin does not damage the colonic mucosa and does not explain this colitis."
+              }
+            },
+            {
+              "id": "sdl07_q22",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Apply patient-specific contraindications to identify a safer dermatologic medication in a focused vignette.",
+              "batch": 2,
+              "stem": "A 55-year-old man with severe plaque psoriasis has alcohol use disorder and elevated transaminases. Systemic therapy is needed. Which of the following is a safer systemic selection?",
+              "choices": {
+                "A": "Acitretin",
+                "B": "Methotrexate",
+                "C": "Oral isotretinoin",
+                "D": "High-dose oral corticosteroid",
+                "E": "Apremilast"
+              },
+              "correct": "E",
+              "explanation": "In a patient with chronic alcohol use or elevated transaminases who needs systemic therapy for severe psoriasis, acitretin and methotrexate are contraindicated. Acitretin is strictly contraindicated with ethanol, and it causes hepatotoxicity. The primary long-term risk of methotrexate is liver damage. Safer selections are apremilast or targeted biologics after appropriate infectious screening. Acitretin is contraindicated with alcohol use, and acitretin causes hepatotoxicity. Methotrexate has liver damage as its primary long-term risk and requires periodic liver tests. Oral isotretinoin is not a safer systemic selection for severe psoriasis. The safer systemic selections listed for this patient are apremilast or targeted biologics, not an oral corticosteroid. Sources: Critical Care SDL 07 notes (liver disease or alcohol use and severe psoriasis).",
+              "boardPrep": "Step 1: apremilast or a targeted biologic is safer than acitretin or methotrexate when liver disease or alcohol use is present. COMLEX: check liver risk before choosing systemic psoriasis therapy.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Acitretin is contraindicated with alcohol use, and acitretin causes hepatotoxicity.",
+                "B": "Methotrexate has liver damage as its primary long-term risk and requires periodic liver tests.",
+                "C": "Oral isotretinoin is not a safer systemic selection for severe psoriasis.",
+                "D": "The safer systemic selections listed for this patient are apremilast or targeted biologics, not an oral corticosteroid."
+              }
+            },
+            {
+              "id": "sdl07_q23",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Apply patient-specific contraindications to identify a safer dermatologic medication in a focused vignette.",
+              "batch": 2,
+              "stem": "A 37-year-old woman with severe psoriasis plans to become pregnant within the next 3 years. Which of the following is a safer option than acitretin for her psoriasis?",
+              "choices": {
+                "A": "Oral methotrexate",
+                "B": "Topical calcipotriene",
+                "C": "Oral isotretinoin",
+                "D": "Topical tazarotene over a large body area",
+                "E": "Oral doxycycline"
+              },
+              "correct": "B",
+              "explanation": "Topical calcipotriene is a safer option for this patient's psoriasis. This choice is not a safer option for this patient's psoriasis. This choice is not suitable for treating this patient's psoriasis. This choice is not an appropriate treatment for this patient. This choice would not be appropriate for this patient's psoriasis. Sources: Critical Care SDL 07 notes (psoriasis and planned pregnancy).",
+              "boardPrep": "Step 1: topical calcipotriene is a safer option for this patient's psoriasis.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "This choice is not a safer option for this patient's psoriasis.",
+                "C": "This choice is not suitable for treating this patient's psoriasis.",
+                "D": "This choice is not an appropriate treatment for this patient.",
+                "E": "This choice would not be appropriate for this patient's psoriasis."
+              }
+            },
+            {
+              "id": "sdl07_q24",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Apply patient-specific contraindications to identify a safer dermatologic medication in a focused vignette.",
+              "batch": 2,
+              "stem": "A 42-year-old woman who is pregnant has plaque psoriasis on the trunk. Which of the following is a safer selection?",
+              "choices": {
+                "A": "Topical calcitriol",
+                "B": "Oral acitretin",
+                "C": "Topical tazarotene",
+                "D": "Clobetasol propionate under occlusion",
+                "E": "Oral methotrexate"
+              },
+              "correct": "A",
+              "explanation": "Topical calcitriol is a safer selection for this patient. This choice is not a safer selection for this patient. This choice is not an appropriate treatment for this patient. Clobetasol propionate under occlusion is not a safer selection for this patient. This choice is not suitable for this patient's psoriasis. Sources: Critical Care SDL 07 notes (psoriasis and pregnancy).",
+              "boardPrep": "Step 1: topical calcitriol is a safer selection for this patient.",
+              "crossRef": "📎 SDL 5 → Obj 4",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "This choice is not a safer selection for this patient.",
+                "C": "This choice is not an appropriate treatment for this patient.",
+                "D": "Clobetasol propionate under occlusion is not a safer selection for this patient.",
+                "E": "This choice is not suitable for this patient's psoriasis."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 8,
           "title": "SDL 8 — Pulmonary - Beta2-Agonists, Antimuscarinics, and Methylxanthines",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl08_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare short- and long-acting beta2-agonists, muscarinic antagonists, and methylxanthines by receptor target, onset, duration, therapeutic role, and major adverse effects.",
+              "batch": 1,
+              "stem": "A 24-year-old man with asthma uses inhaled albuterol for wheezing. Which of the following best describes the receptor action of short-acting beta2-agonists?",
+              "choices": {
+                "A": "They block M3 muscarinic receptors and reduce acetylcholine signaling",
+                "B": "They inhibit phosphodiesterase and prevent cAMP breakdown",
+                "C": "They activate Gs-coupled beta2 receptors and raise intracellular cAMP",
+                "D": "They activate Gi-coupled beta2 receptors and lower intracellular cAMP",
+                "E": "They activate leukotriene receptors on airway smooth muscle"
+              },
+              "correct": "C",
+              "explanation": "Short-acting beta2-agonists selectively activate beta2-adrenergic receptors on airway smooth muscle. These are Gs protein-coupled receptors that stimulate adenylyl cyclase and raise intracellular cAMP, which relaxes bronchial smooth muscle. Blocking M3 muscarinic receptors is not the receptor action of these beta2-agonists. Inhibiting phosphodiesterase is not the receptor action of these beta2-agonists. Beta2 receptors are not Gi-coupled, and these agonists do not lower cAMP. Activating leukotriene receptors is not the receptor action of these beta2-agonists. Sources: Critical Care SDL 08 notes (SABA receptor target and mechanism).",
+              "boardPrep": "Step 1: beta2-agonists raise cAMP through Gs-coupled receptors and relax airway smooth muscle. COMLEX: elevated cAMP also inhibits mast cell mediator release and enhances mucociliary transport.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Blocking M3 muscarinic receptors is not the receptor action of these beta2-agonists.",
+                "B": "Inhibiting phosphodiesterase is not the receptor action of these beta2-agonists.",
+                "D": "Beta2 receptors are not Gi-coupled, and these agonists do not lower cAMP.",
+                "E": "Activating leukotriene receptors is not the receptor action of these beta2-agonists."
+              }
+            },
+            {
+              "id": "sdl08_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare short- and long-acting beta2-agonists, muscarinic antagonists, and methylxanthines by receptor target, onset, duration, therapeutic role, and major adverse effects.",
+              "batch": 1,
+              "stem": "A 37-year-old woman with COPD uses inhaled tiotropium once daily. Which of the following best describes the receptor target of tiotropium?",
+              "choices": {
+                "A": "Activation of beta2-adrenergic receptors",
+                "B": "Inhibition of phosphodiesterase in bronchial muscle",
+                "C": "Antagonism of adenosine receptors",
+                "D": "Blockade of histamine H1 receptors",
+                "E": "Competitive antagonism at M3 muscarinic receptors"
+              },
+              "correct": "E",
+              "explanation": "Muscarinic antagonists act as competitive antagonists at postganglionic muscarinic receptors, preferentially M3 receptors, on airway smooth muscle and submucosal glands. Activating beta2-adrenergic receptors is not the receptor target of tiotropium. Inhibiting phosphodiesterase is not the receptor target of tiotropium. Antagonism of adenosine receptors is not the receptor target of tiotropium. Muscarinic antagonists block acetylcholine at muscarinic receptors, not histamine at H1 receptors. Sources: Critical Care SDL 08 notes (muscarinic antagonists, receptor target).",
+              "boardPrep": "Step 1: muscarinic antagonists block M3 receptors and reduce vagal bronchoconstriction. COMLEX: muscarinic antagonists also reduce vagally mediated mucus secretion.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Activating beta2-adrenergic receptors is not the receptor target of tiotropium.",
+                "B": "Inhibiting phosphodiesterase is not the receptor target of tiotropium.",
+                "C": "Antagonism of adenosine receptors is not the receptor target of tiotropium.",
+                "D": "Muscarinic antagonists block acetylcholine at muscarinic receptors, not histamine at H1 receptors."
+              }
+            },
+            {
+              "id": "sdl08_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare short- and long-acting beta2-agonists, muscarinic antagonists, and methylxanthines by receptor target, onset, duration, therapeutic role, and major adverse effects.",
+              "batch": 1,
+              "stem": "A 58-year-old man with refractory COPD takes oral theophylline as add-on therapy. Which of the following best describes a proposed mechanism of theophylline?",
+              "choices": {
+                "A": "Nonselective phosphodiesterase inhibition that prevents cAMP breakdown",
+                "B": "Selective activation of beta2-adrenergic receptors in the bronchi",
+                "C": "Inhibition of acetylcholine release from airway nerves",
+                "D": "Stimulation of presynaptic M2 autoreceptors on cholinergic nerves",
+                "E": "Direct opening of potassium channels in bronchial muscle"
+              },
+              "correct": "A",
+              "explanation": "Theophylline acts through multiple proposed mechanisms, including nonselective inhibition of phosphodiesterase, which prevents cAMP and cGMP breakdown. PDE3 inhibition contributes to airway smooth muscle relaxation, and PDE4 inhibition contributes to anti-inflammatory effects. Selective activation of beta2-adrenergic receptors is not a proposed mechanism of theophylline. Inhibition of acetylcholine release from airway nerves is not a proposed mechanism of theophylline. Theophylline does not stimulate presynaptic M2 autoreceptors. Theophylline is not described as opening airway potassium channels. Sources: Critical Care SDL 08 notes (methylxanthines, mechanism).",
+              "boardPrep": "Step 1: theophylline inhibits phosphodiesterase and prevents breakdown of cAMP. COMLEX: theophylline also antagonizes adenosine receptors.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Selective activation of beta2-adrenergic receptors is not a proposed mechanism of theophylline.",
+                "C": "Inhibition of acetylcholine release from airway nerves is not a proposed mechanism of theophylline.",
+                "D": "Theophylline does not stimulate presynaptic M2 autoreceptors.",
+                "E": "Theophylline is not described as opening airway potassium channels."
+              }
+            },
+            {
+              "id": "sdl08_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Relate airway smooth muscle tone, airflow obstruction, and respiratory findings in asthma or COPD to the pharmacologic rationale for bronchodilator selection.",
+              "batch": 1,
+              "stem": "A 19-year-old woman with asthma has sudden wheezing and chest tightness. Which of the following bronchodilators is required to reverse this acute bronchospasm quickly?",
+              "choices": {
+                "A": "Inhaled salmeterol by dry powder inhaler",
+                "B": "An inhaled short-acting beta2-agonist",
+                "C": "Oral extended-release theophylline",
+                "D": "Inhaled tiotropium by dry powder inhaler",
+                "E": "Oral roflumilast tablets"
+              },
+              "correct": "B",
+              "explanation": "Because acute asthma symptoms are driven by rapid smooth muscle constriction from mast cell mediators and vagal reflexes, a rapid-onset inhaled short-acting beta2-agonist such as albuterol, or an inhaled corticosteroid with formoterol, is required to reverse bronchospasm. This is a maintenance option, not the quick-relief choice this question asks for. Oral theophylline is reserved for refractory disease and is not rescue therapy for this patient. Tiotropium is a once-daily maintenance inhaler, not rescue therapy for this patient. Roflumilast is a COPD maintenance drug, not a treatment for this patient's asthma. Sources: Critical Care SDL 08 notes (asthma, rationale for bronchodilator selection).",
+              "boardPrep": "Step 1: acute bronchospasm is reversed with a rapid-onset inhaled short-acting beta2-agonist. COMLEX: short-acting beta2-agonists are rescue therapy in asthma and in all stages of COPD.",
+              "crossRef": "📎 SDL 3 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "This is a maintenance option, not the quick-relief choice this question asks for.",
+                "C": "Oral theophylline is reserved for refractory disease and is not rescue therapy for this patient.",
+                "D": "Tiotropium is a once-daily maintenance inhaler, not rescue therapy for this patient.",
+                "E": "Roflumilast is a COPD maintenance drug, not a treatment for this patient's asthma."
+              }
+            },
+            {
+              "id": "sdl08_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Relate airway smooth muscle tone, airflow obstruction, and respiratory findings in asthma or COPD to the pharmacologic rationale for bronchodilator selection.",
+              "batch": 1,
+              "stem": "A 46-year-old man has persistent asthma symptoms despite an inhaled corticosteroid. Which of the following describes how a long-acting beta2-agonist is used in asthma?",
+              "choices": {
+                "A": "As scheduled monotherapy without an inhaled corticosteroid",
+                "B": "As the preferred rescue inhaler in place of a short-acting beta2-agonist",
+                "C": "As add-on therapy reserved for severe COPD with chronic bronchitis",
+                "D": "As adjunctive controller therapy combined with an inhaled corticosteroid",
+                "E": "As oral therapy used when inhaled bronchodilators are insufficient"
+              },
+              "correct": "D",
+              "explanation": "In asthma, long-acting beta2-agonists are used strictly as adjunctive controller therapy in combination with an inhaled corticosteroid. Monotherapy is contraindicated because it masks underlying bronchial inflammation and increases the risk of asthma-related death. Long-acting beta2-agonist monotherapy is contraindicated in asthma because it masks bronchial inflammation and increases the risk of asthma-related death. In asthma a LABA is not used alone as a rescue inhaler. Add-on therapy reserved for severe COPD with chronic bronchitis is not how a long-acting beta2-agonist is used in asthma. Oral therapy is not how an inhaled long-acting beta2-agonist is used in asthma. Sources: Critical Care SDL 08 notes (LABA therapeutic role).",
+              "boardPrep": "Step 1: in asthma, a long-acting beta2-agonist is added to an inhaled corticosteroid and is not used alone. COMLEX: an inhaled corticosteroid is the controller foundation in persistent asthma.",
+              "crossRef": "📎 SDL 3 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Long-acting beta2-agonist monotherapy is contraindicated in asthma because it masks bronchial inflammation and increases the risk of asthma-related death.",
+                "B": "In asthma a LABA is not used alone as a rescue inhaler.",
+                "C": "Add-on therapy reserved for severe COPD with chronic bronchitis is not how a long-acting beta2-agonist is used in asthma.",
+                "E": "Oral therapy is not how an inhaled long-acting beta2-agonist is used in asthma."
+              }
+            },
+            {
+              "id": "sdl08_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Relate airway smooth muscle tone, airflow obstruction, and respiratory findings in asthma or COPD to the pharmacologic rationale for bronchodilator selection.",
+              "batch": 1,
+              "stem": "A 66-year-old man with COPD has progressive airflow obstruction and chronic cough. Which of the following explains why inhaled muscarinic antagonists are a foundation of maintenance therapy for him?",
+              "choices": {
+                "A": "Baseline vagal cholinergic tone is a major reversible cause of airway constriction in COPD",
+                "B": "COPD is driven mainly by reversible eosinophilic airway inflammation",
+                "C": "Muscarinic antagonists treat the underlying mucosal inflammation of COPD",
+                "D": "Muscarinic antagonists are more effective than beta2-agonists for acute asthma rescue",
+                "E": "COPD bronchoconstriction is driven mainly by beta2-receptor downregulation"
+              },
+              "correct": "A",
+              "explanation": "In COPD, baseline resting vagal cholinergic tone is a major reversible determinant of airway smooth muscle constriction and mucus secretion. Because this tone is fully targetable without inducing cardiac beta1 stimulation or tolerance, inhaled muscarinic antagonists and long-acting beta2-agonists are the foundation of maintenance therapy. Eosinophilic Type 2 airway inflammation characterizes asthma, not the dominant mechanism in COPD. Bronchodilators do not treat underlying mucosal inflammation. In asthma, the baseline effect of antimuscarinics is no greater than that of beta2-agonists. Beta2-receptor downregulation can follow frequent beta2-agonist use and is not the reason muscarinic antagonists are used in COPD. Sources: Critical Care SDL 08 notes (COPD, rationale for bronchodilator selection).",
+              "boardPrep": "Step 1: high resting vagal tone makes muscarinic antagonists a maintenance foundation in COPD. COMLEX: COPD obstruction is largely irreversible, but vagal tone is a reversible target.",
+              "crossRef": "📎 SDL 3 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Eosinophilic Type 2 airway inflammation characterizes asthma, not the dominant mechanism in COPD.",
+                "C": "Bronchodilators do not treat underlying mucosal inflammation.",
+                "D": "In asthma, the baseline effect of antimuscarinics is no greater than that of beta2-agonists.",
+                "E": "Beta2-receptor downregulation can follow frequent beta2-agonist use and is not the reason muscarinic antagonists are used in COPD."
+              }
+            },
+            {
+              "id": "sdl08_q07",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare short- and long-acting beta2-agonists, muscarinic antagonists, and methylxanthines by receptor target, onset, duration, therapeutic role, and major adverse effects.",
+              "batch": 2,
+              "stem": "A 62-year-old woman with COPD is prescribed inhaled salmeterol for maintenance. She asks whether she can use it when wheezing starts suddenly. Which of the following onset features of salmeterol answers her question?",
+              "choices": {
+                "A": "Salmeterol has a delayed onset and is not used for acute rescue",
+                "B": "Salmeterol has an onset of 1 to 5 minutes and is used for acute rescue",
+                "C": "Salmeterol acts within minutes and lasts 3 to 6 hours",
+                "D": "Salmeterol is given orally and has a slower onset than inhaled drugs",
+                "E": "Salmeterol reaches its peak effect within 15 minutes"
+              },
+              "correct": "A",
+              "explanation": "Salmeterol has a delayed onset and cannot be used for acute rescue. Traditional long-acting beta2-agonists provide bronchodilation for at least 12 hours. Formoterol, in contrast, has both a rapid onset and a 12-hour duration. Salmeterol does not have an onset of 1 to 5 minutes and is not used for acute rescue. Salmeterol does not act within minutes or last only 3 to 6 hours. Salmeterol is an inhaled long-acting beta2-agonist, not an oral drug. Salmeterol has a delayed onset, so it does not reach its peak effect within 15 minutes. Sources: Critical Care SDL 08 notes (LABA onset and duration).",
+              "boardPrep": "Step 1: salmeterol has a delayed onset and is not an acute rescue drug. COMLEX: formoterol differs from salmeterol by having a rapid onset.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Salmeterol does not have an onset of 1 to 5 minutes and is not used for acute rescue.",
+                "C": "Salmeterol does not act within minutes or last only 3 to 6 hours.",
+                "D": "Salmeterol is an inhaled long-acting beta2-agonist, not an oral drug.",
+                "E": "Salmeterol has a delayed onset, so it does not reach its peak effect within 15 minutes."
+              }
+            },
+            {
+              "id": "sdl08_q08",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare short- and long-acting beta2-agonists, muscarinic antagonists, and methylxanthines by receptor target, onset, duration, therapeutic role, and major adverse effects.",
+              "batch": 2,
+              "stem": "A 71-year-old man with COPD uses inhaled ipratropium. Which of the following properties of inhaled muscarinic antagonists limits their systemic anticholinergic effects?",
+              "choices": {
+                "A": "They are highly lipophilic and stored in airway membranes",
+                "B": "They are rapidly metabolized by CYP1A2 in the liver",
+                "C": "They cross the blood-brain barrier and are cleared centrally",
+                "D": "They are permanently charged and poorly absorbed",
+                "E": "They are bound to plasma proteins and kept out of tissues"
+              },
+              "correct": "D",
+              "explanation": "Because inhaled muscarinic antagonists are permanently charged quaternary ammonium compounds, they have poor systemic absorption and do not cross the blood-brain barrier. Systemic anticholinergic toxicity is therefore minimal. Lipophilic membrane retention is not the property that limits systemic effects of inhaled muscarinic antagonists. Rapid CYP1A2 metabolism is not the property that limits systemic effects of inhaled muscarinic antagonists. Inhaled muscarinic antagonists do not cross the blood-brain barrier. Poor systemic absorption, not plasma protein binding, limits systemic effects of inhaled muscarinic antagonists. Sources: Critical Care SDL 08 notes (muscarinic antagonists, onset and duration).",
+              "boardPrep": "Step 1: inhaled muscarinic antagonists are charged and poorly absorbed, so systemic effects are limited. COMLEX: dry mouth is the most common adverse effect of inhaled muscarinic antagonists.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Lipophilic membrane retention is not the property that limits systemic effects of inhaled muscarinic antagonists.",
+                "B": "Rapid CYP1A2 metabolism is not the property that limits systemic effects of inhaled muscarinic antagonists.",
+                "C": "Inhaled muscarinic antagonists do not cross the blood-brain barrier.",
+                "E": "Poor systemic absorption, not plasma protein binding, limits systemic effects of inhaled muscarinic antagonists."
+              }
+            },
+            {
+              "id": "sdl08_q09",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare short- and long-acting beta2-agonists, muscarinic antagonists, and methylxanthines by receptor target, onset, duration, therapeutic role, and major adverse effects.",
+              "batch": 2,
+              "stem": "A 54-year-old woman taking theophylline starts a macrolide antibiotic for pneumonia. Which of the following interactions is expected?",
+              "choices": {
+                "A": "The macrolide lowers theophylline levels and reduces its effect",
+                "B": "Theophylline raises macrolide levels and increases antibiotic toxicity",
+                "C": "The macrolide blocks theophylline absorption in the gut",
+                "D": "Theophylline induces macrolide metabolism and shortens its effect",
+                "E": "The macrolide raises theophylline levels toward the toxic range"
+              },
+              "correct": "E",
+              "explanation": "Theophylline is a CYP1A2 and CYP3A4 substrate, and inhibitors such as macrolide and fluoroquinolone antibiotics raise theophylline levels to toxic ranges. Theophylline has a narrow therapeutic index that requires serum concentration monitoring. Macrolides inhibit theophylline metabolism and raise, rather than lower, theophylline levels. The interaction raises theophylline levels, not macrolide levels. The interaction is metabolic inhibition, not blocked gut absorption. Theophylline is a CYP1A2 and CYP3A4 substrate, not an inducer of macrolide metabolism. Sources: Critical Care SDL 08 notes (methylxanthines, adverse effects).",
+              "boardPrep": "Step 1: macrolides can raise theophylline levels into the toxic range. COMLEX: theophylline toxicity can cause arrhythmias and seizures.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Macrolides inhibit theophylline metabolism and raise, rather than lower, theophylline levels.",
+                "B": "The interaction raises theophylline levels, not macrolide levels.",
+                "C": "The interaction is metabolic inhibition, not blocked gut absorption.",
+                "D": "Theophylline is a CYP1A2 and CYP3A4 substrate, not an inducer of macrolide metabolism."
+              }
+            },
+            {
+              "id": "sdl08_q10",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Relate airway smooth muscle tone, airflow obstruction, and respiratory findings in asthma or COPD to the pharmacologic rationale for bronchodilator selection.",
+              "batch": 2,
+              "stem": "A 28-year-old man arrives in the emergency department with a severe asthma exacerbation and marked airflow obstruction. He is receiving nebulized albuterol. Which of the following additions provides additive bronchodilation and reduces hospitalizations?",
+              "choices": {
+                "A": "Adding oral theophylline",
+                "B": "Adding inhaled salmeterol",
+                "C": "Adding inhaled ipratropium",
+                "D": "Adding oral roflumilast",
+                "E": "Adding inhaled tiotropium"
+              },
+              "correct": "C",
+              "explanation": "In severe acute asthma exacerbations presenting to emergency care with marked airflow obstruction, adding ipratropium to a short-acting beta2-agonist provides additive bronchodilation and reduces hospitalization rates. Oral theophylline is add-on therapy for refractory disease, not the adjunct described for severe acute asthma. Salmeterol is a maintenance bronchodilator, not the adjunct described for severe acute asthma. Roflumilast is used to reduce exacerbations in severe COPD with chronic bronchitis, not severe acute asthma. Tiotropium is an add-on maintenance option, not the adjunct described for severe acute asthma. Sources: Critical Care SDL 08 notes (asthma, severe acute exacerbations).",
+              "boardPrep": "Step 1: in severe acute asthma, adding ipratropium to a short-acting beta2-agonist reduces hospitalizations.",
+              "crossRef": "📎 SDL 3 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Oral theophylline is add-on therapy for refractory disease, not the adjunct described for severe acute asthma.",
+                "B": "Salmeterol is a maintenance bronchodilator, not the adjunct described for severe acute asthma.",
+                "D": "Roflumilast is used to reduce exacerbations in severe COPD with chronic bronchitis, not severe acute asthma.",
+                "E": "Tiotropium is an add-on maintenance option, not the adjunct described for severe acute asthma."
+              }
+            },
+            {
+              "id": "sdl08_q11",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Relate airway smooth muscle tone, airflow obstruction, and respiratory findings in asthma or COPD to the pharmacologic rationale for bronchodilator selection.",
+              "batch": 2,
+              "stem": "A 69-year-old woman with COPD has ongoing breathlessness despite one maintenance inhaler. Which of the following regimens is used next?",
+              "choices": {
+                "A": "Two long-acting beta2-agonists given together on a fixed schedule",
+                "B": "A long-acting muscarinic antagonist plus a long-acting beta2-agonist",
+                "C": "Two long-acting muscarinic antagonists given together on a fixed schedule",
+                "D": "An as-needed rescue inhaler plus oral theophylline",
+                "E": "An inhaled corticosteroid plus oral roflumilast added for exacerbations"
+              },
+              "correct": "B",
+              "explanation": "For persistent dyspnea or an inadequate response to a single long-acting agent, combining a long-acting muscarinic antagonist with a long-acting beta2-agonist uses both pathways at once. Two long-acting beta2-agonists act on the same pathway and do not add muscarinic blockade. Two long-acting muscarinic antagonists act on the same pathway and do not add beta2-driven relaxation. This combination is not the pairing described for persistent dyspnea on a single long-acting agent. Inhaled corticosteroids are less effective in COPD, and this pairing is not the combination described for persistent dyspnea. Sources: Critical Care SDL 08 notes (COPD, combination bronchodilators).",
+              "boardPrep": "Step 1: combining a long-acting muscarinic antagonist with a long-acting beta2-agonist targets both pathways of airway tone. COMLEX: the combination targets both pathways of airway tone.",
+              "crossRef": "📎 SDL 3 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Two long-acting beta2-agonists act on the same pathway and do not add muscarinic blockade.",
+                "C": "Two long-acting muscarinic antagonists act on the same pathway and do not add beta2-driven relaxation.",
+                "D": "This combination is not the pairing described for persistent dyspnea on a single long-acting agent.",
+                "E": "Inhaled corticosteroids are less effective in COPD, and this pairing is not the combination described for persistent dyspnea."
+              }
+            },
+            {
+              "id": "sdl08_q12",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Relate airway smooth muscle tone, airflow obstruction, and respiratory findings in asthma or COPD to the pharmacologic rationale for bronchodilator selection.",
+              "batch": 2,
+              "stem": "A 64-year-old man with newly diagnosed COPD has minimal symptoms and a low risk of exacerbations. Which of the following bronchodilator plans fits this presentation?",
+              "choices": {
+                "A": "An as-needed short-acting bronchodilator",
+                "B": "A scheduled long-acting bronchodilator as the rescue plan",
+                "C": "Oral theophylline as initial maintenance therapy",
+                "D": "Oral roflumilast as initial therapy",
+                "E": "A long-acting muscarinic antagonist plus an inhaled corticosteroid"
+              },
+              "correct": "A",
+              "explanation": "Patients with COPD who have minimal symptoms and low exacerbation risk, Group A, can be managed with an as-needed short-acting bronchodilator, either a short-acting beta2-agonist or a short-acting muscarinic antagonist. A scheduled long-acting agent is not the plan described for minimal symptoms and low exacerbation risk. Theophylline is reserved as add-on therapy in refractory disease, not initial therapy for minimal symptoms. Roflumilast is added in severe chronic bronchitis with exacerbations, not used as initial therapy for minimal symptoms. Inhaled corticosteroids are reserved as an adjunct in COPD with recurrent exacerbations, hospitalizations, elevated eosinophils, or asthma overlap. Sources: Critical Care SDL 08 notes (COPD, Group A).",
+              "boardPrep": "Step 1: COPD with minimal symptoms and low exacerbation risk can be managed with an as-needed short-acting bronchodilator.",
+              "crossRef": "📎 SDL 3 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "A scheduled long-acting agent is not the plan described for minimal symptoms and low exacerbation risk.",
+                "C": "Theophylline is reserved as add-on therapy in refractory disease, not initial therapy for minimal symptoms.",
+                "D": "Roflumilast is added in severe chronic bronchitis with exacerbations, not used as initial therapy for minimal symptoms.",
+                "E": "Inhaled corticosteroids are reserved as an adjunct in COPD with recurrent exacerbations, hospitalizations, elevated eosinophils, or asthma overlap."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 9,
           "title": "SDL 9 — Pulmonary - Inhaled Corticosteroids, Leukotriene Modifiers, and Biologics",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl09_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Categorize inhaled corticosteroids, leukotriene modifiers, mast-cell stabilizers, and biologic agents by molecular target and role in controlling airway inflammation.",
+              "batch": 1,
+              "stem": "A 26-year-old woman with persistent asthma starts inhaled fluticasone. Which of the following best describes the molecular target of fluticasone?",
+              "choices": {
+                "A": "CysLT1 receptors on airway smooth muscle and inflammatory cells",
+                "B": "5-Lipoxygenase, the enzyme that converts arachidonic acid to leukotrienes",
+                "C": "Delayed chloride channels that regulate mast cell degranulation",
+                "D": "Intracellular glucocorticoid receptors that alter gene transcription",
+                "E": "Circulating free IgE before it attaches to mast cell receptors"
+              },
+              "correct": "D",
+              "explanation": "Glucocorticoids diffuse across cell membranes and bind intracellular glucocorticoid receptors. The steroid-receptor complex moves to the nucleus and binds glucocorticoid response elements in DNA, altering gene transcription. CysLT1 receptors are not the molecular target of inhaled corticosteroids. 5-Lipoxygenase is not the molecular target of inhaled corticosteroids. Delayed chloride channels are not the molecular target of inhaled corticosteroids. Circulating free IgE is not the molecular target of inhaled corticosteroids. Sources: Critical Care SDL 09 notes (inhaled corticosteroids, molecular target).",
+              "boardPrep": "Step 1: inhaled corticosteroids act through intracellular glucocorticoid receptors to change gene transcription. COMLEX: corticosteroids increase anti-inflammatory proteins and repress pro-inflammatory cytokines.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "CysLT1 receptors are not the molecular target of inhaled corticosteroids.",
+                "B": "5-Lipoxygenase is not the molecular target of inhaled corticosteroids.",
+                "C": "Delayed chloride channels are not the molecular target of inhaled corticosteroids.",
+                "E": "Circulating free IgE is not the molecular target of inhaled corticosteroids."
+              }
+            },
+            {
+              "id": "sdl09_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Categorize inhaled corticosteroids, leukotriene modifiers, mast-cell stabilizers, and biologic agents by molecular target and role in controlling airway inflammation.",
+              "batch": 1,
+              "stem": "A 34-year-old man with mild persistent asthma takes montelukast. Which of the following best describes the molecular target of montelukast?",
+              "choices": {
+                "A": "Intracellular glucocorticoid receptors in airway cells",
+                "B": "The CysLT1 receptor for cysteinyl leukotrienes",
+                "C": "The enzyme 5-lipoxygenase in inflammatory cells",
+                "D": "Delayed chloride channels in mast cell membranes",
+                "E": "The IL-5 receptor on circulating eosinophils"
+              },
+              "correct": "B",
+              "explanation": "Leukotriene receptor antagonists such as montelukast and zafirlukast selectively and competitively antagonize the cysteinyl leukotriene type-1 receptor on airway smooth muscle and inflammatory cells, blocking the actions of LTC4, LTD4, and LTE4. Intracellular glucocorticoid receptors are not the molecular target of montelukast. 5-Lipoxygenase is not the molecular target of montelukast. Delayed chloride channels are not the molecular target of montelukast. The IL-5 receptor is not the molecular target of montelukast. Sources: Critical Care SDL 09 notes (leukotriene receptor antagonists).",
+              "boardPrep": "Step 1: montelukast blocks the CysLT1 receptor. COMLEX: leukotriene receptor antagonists block the effects of the cysteinyl leukotrienes.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Intracellular glucocorticoid receptors are not the molecular target of montelukast.",
+                "C": "5-Lipoxygenase is not the molecular target of montelukast.",
+                "D": "Delayed chloride channels are not the molecular target of montelukast.",
+                "E": "The IL-5 receptor is not the molecular target of montelukast."
+              }
+            },
+            {
+              "id": "sdl09_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Categorize inhaled corticosteroids, leukotriene modifiers, mast-cell stabilizers, and biologic agents by molecular target and role in controlling airway inflammation.",
+              "batch": 1,
+              "stem": "A 9-year-old boy uses nebulized cromolyn before exercise. Which of the following best describes how cromolyn acts?",
+              "choices": {
+                "A": "It alters delayed chloride channels and inhibits mast cell degranulation",
+                "B": "It binds intracellular glucocorticoid receptors and alters gene transcription",
+                "C": "It blocks the CysLT1 receptor on airway smooth muscle",
+                "D": "It inhibits 5-lipoxygenase and reduces leukotriene synthesis",
+                "E": "It binds circulating free IgE and prevents mast cell sensitization"
+              },
+              "correct": "A",
+              "explanation": "Mast-cell stabilizers such as cromolyn sodium alter the function of delayed chloride channels in cell membranes to inhibit mast cell degranulation and inflammatory cell activation. Used prophylactically, cromolyn prevents antigen-stimulated release of histamine, leukotrienes, and platelet-activating factor. Binding intracellular glucocorticoid receptors is not how cromolyn acts. Blocking the CysLT1 receptor is not how cromolyn acts. Inhibiting 5-lipoxygenase is not how cromolyn acts. Binding circulating free IgE is not how cromolyn acts. Sources: Critical Care SDL 09 notes (mast-cell stabilizers).",
+              "boardPrep": "Step 1: cromolyn acts on delayed chloride channels to inhibit mast cell degranulation. COMLEX: cromolyn is used prophylactically and does not treat an acute asthma attack.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Binding intracellular glucocorticoid receptors is not how cromolyn acts.",
+                "C": "Blocking the CysLT1 receptor is not how cromolyn acts.",
+                "D": "Inhibiting 5-lipoxygenase is not how cromolyn acts.",
+                "E": "Binding circulating free IgE is not how cromolyn acts."
+              }
+            },
+            {
+              "id": "sdl09_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for controller selection in asthma using symptom frequency, exacerbation history, reliever use, and inflammatory phenotype.",
+              "batch": 1,
+              "stem": "A 22-year-old woman has asthma symptoms less than twice a month. Which of the following is the preferred controller approach for her infrequent symptoms?",
+              "choices": {
+                "A": "High-dose maintenance ICS-LABA taken daily",
+                "B": "LABA monotherapy taken on a daily schedule",
+                "C": "A short burst of oral prednisone after each episode",
+                "D": "Biologic add-on therapy directed at eosinophils",
+                "E": "Low-dose ICS-formoterol taken as needed"
+              },
+              "correct": "E",
+              "explanation": "For infrequent symptoms, less than twice a month, preferred therapy is low-dose ICS-formoterol as needed. Pairing an inhaled corticosteroid with the rapid-onset long-acting beta2-agonist formoterol provides immediate bronchodilation while delivering anti-inflammatory protection during flares. High-dose maintenance ICS-LABA is used for severe persistent symptoms, not infrequent symptoms. LABA monotherapy is contraindicated in asthma. A systemic corticosteroid burst is not the preferred approach for infrequent symptoms. Biologic therapy is add-on treatment for severe asthma, not infrequent symptoms. Sources: Critical Care SDL 09 notes (infrequent symptoms).",
+              "boardPrep": "Step 1: infrequent asthma symptoms are treated with low-dose ICS-formoterol as needed. COMLEX: all patients with asthma should have access to an ICS-containing controller.",
+              "crossRef": "📎 SDL 8 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "High-dose maintenance ICS-LABA is used for severe persistent symptoms, not infrequent symptoms.",
+                "B": "LABA monotherapy is contraindicated in asthma.",
+                "C": "A systemic corticosteroid burst is not the preferred approach for infrequent symptoms.",
+                "D": "Biologic therapy is add-on treatment for severe asthma, not infrequent symptoms."
+              }
+            },
+            {
+              "id": "sdl09_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for controller selection in asthma using symptom frequency, exacerbation history, reliever use, and inflammatory phenotype.",
+              "batch": 1,
+              "stem": "A 41-year-old man has moderate persistent asthma symptoms on most days of the week. Which of the following controller strategies is preferred for moderate persistent symptoms?",
+              "choices": {
+                "A": "A doubled inhaled corticosteroid dose without a LABA",
+                "B": "LABA monotherapy without an inhaled corticosteroid",
+                "C": "Maintenance ICS-formoterol plus ICS-formoterol as needed",
+                "D": "As-needed SABA without an inhaled corticosteroid",
+                "E": "A biologic agent as initial controller therapy"
+              },
+              "correct": "C",
+              "explanation": "For moderate persistent symptoms, preferred therapy is single maintenance and reliever therapy using low-dose maintenance ICS-formoterol plus low-dose ICS-formoterol as needed. Adding a LABA to an inhaled corticosteroid improves asthma control more effectively than doubling the inhaled corticosteroid dose. LABA monotherapy is contraindicated in asthma because it leaves airway inflammation unchecked. Patients using SABA relievers more than occasionally need an inhaled corticosteroid controller, not SABA alone. Biologic agents are add-on therapy for severe uncontrolled asthma, not initial therapy for moderate persistent symptoms. Sources: Critical Care SDL 09 notes (moderate persistent symptoms).",
+              "boardPrep": "Step 1: moderate persistent asthma is treated with maintenance and as-needed ICS-formoterol. COMLEX: adding a LABA controls asthma better than doubling the inhaled corticosteroid dose.",
+              "crossRef": "📎 SDL 8 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Adding a LABA to an inhaled corticosteroid improves asthma control more effectively than doubling the inhaled corticosteroid dose.",
+                "B": "LABA monotherapy is contraindicated in asthma because it leaves airway inflammation unchecked.",
+                "D": "Patients using SABA relievers more than occasionally need an inhaled corticosteroid controller, not SABA alone.",
+                "E": "Biologic agents are add-on therapy for severe uncontrolled asthma, not initial therapy for moderate persistent symptoms."
+              }
+            },
+            {
+              "id": "sdl09_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for controller selection in asthma using symptom frequency, exacerbation history, reliever use, and inflammatory phenotype.",
+              "batch": 1,
+              "stem": "A 55-year-old woman has an acute severe asthma exacerbation that does not respond to inhaled bronchodilators. Which of the following is used to resolve the severe airway inflammation?",
+              "choices": {
+                "A": "A step down to a lower inhaled corticosteroid dose",
+                "B": "A short burst of systemic corticosteroids",
+                "C": "Cromolyn started during the acute attack",
+                "D": "LABA monotherapy added during the attack",
+                "E": "Montelukast as the treatment for the acute attack"
+              },
+              "correct": "B",
+              "explanation": "Acute severe exacerbations unresponsive to inhaled bronchodilators require a short 5- to 10-day burst of systemic corticosteroids, such as oral prednisone or intravenous methylprednisolone, to resolve severe airway inflammation. Stepping down is considered after sustained control, not during an acute severe exacerbation. Cromolyn has no role in treating acute asthma attacks. LABA monotherapy is contraindicated in asthma. Montelukast is a controller alternative, not the treatment described for an acute severe exacerbation. Sources: Critical Care SDL 09 notes (exacerbation history).",
+              "boardPrep": "Step 1: an acute severe asthma exacerbation that does not respond to bronchodilators is treated with a short systemic corticosteroid burst. COMLEX: systemic corticosteroids treat severe airway inflammation during an exacerbation.",
+              "crossRef": "📎 SDL 8 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Stepping down is considered after sustained control, not during an acute severe exacerbation.",
+                "C": "Cromolyn has no role in treating acute asthma attacks.",
+                "D": "LABA monotherapy is contraindicated in asthma.",
+                "E": "Montelukast is a controller alternative, not the treatment described for an acute severe exacerbation."
+              }
+            },
+            {
+              "id": "sdl09_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects and explain how inhaler technique, adherence, and clinical response affect controller effectiveness and safety.",
+              "batch": 1,
+              "stem": "A 48-year-old man using an inhaled corticosteroid develops white plaques in the mouth. Which of the following adverse effects of inhaled corticosteroids explains this finding?",
+              "choices": {
+                "A": "Hepatotoxicity requiring liver enzyme monitoring",
+                "B": "Neuropsychiatric events such as agitation and nightmares",
+                "C": "Anaphylaxis after administration of the inhaled dose",
+                "D": "Oropharyngeal candidiasis from local immunosuppression",
+                "E": "Dysphonia from direct effects on the vocal cords"
+              },
+              "correct": "D",
+              "explanation": "Local oropharyngeal deposition of inhaled corticosteroids causes oropharyngeal candidiasis through local immunosuppression that disrupts normal oral flora. It also causes dysphonia from direct effects on the vocal cords. Hepatotoxicity is not the adverse effect of inhaled corticosteroids that explains these plaques. Neuropsychiatric events are not the adverse effect of inhaled corticosteroids that explains these plaques. Anaphylaxis is not the adverse effect of inhaled corticosteroids that explains these plaques. Dysphonia is a local adverse effect of inhaled corticosteroids, but it causes hoarseness rather than white plaques. Sources: Critical Care SDL 09 notes (inhaled corticosteroid adverse effects).",
+              "boardPrep": "Step 1: inhaled corticosteroids can cause oropharyngeal candidiasis. COMLEX: rinsing the mouth after inhalation helps prevent candidiasis.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Hepatotoxicity is not the adverse effect of inhaled corticosteroids that explains these plaques.",
+                "B": "Neuropsychiatric events are not the adverse effect of inhaled corticosteroids that explains these plaques.",
+                "C": "Anaphylaxis is not the adverse effect of inhaled corticosteroids that explains these plaques.",
+                "E": "Dysphonia is a local adverse effect of inhaled corticosteroids, but it causes hoarseness rather than white plaques."
+              }
+            },
+            {
+              "id": "sdl09_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects and explain how inhaler technique, adherence, and clinical response affect controller effectiveness and safety.",
+              "batch": 1,
+              "stem": "A 17-year-old girl is prescribed montelukast for asthma and allergic rhinitis. Which of the following adverse effects carries an FDA boxed warning for montelukast?",
+              "choices": {
+                "A": "Serious neuropsychiatric events such as suicidality",
+                "B": "Hepatotoxicity requiring liver enzyme monitoring",
+                "C": "Oropharyngeal candidiasis from local immunosuppression",
+                "D": "Anaphylaxis requiring observation after each dose",
+                "E": "Peripheral eosinophilia after starting therapy"
+              },
+              "correct": "A",
+              "explanation": "Montelukast carries an FDA boxed warning for serious neuropsychiatric events, including agitation, aggression, depression, nightmares or behavioral changes in children, and suicidality. Hepatotoxicity is not the adverse effect that carries a boxed warning for montelukast. Oropharyngeal candidiasis is not the adverse effect that carries a boxed warning for montelukast. Anaphylaxis is not the adverse effect that carries a boxed warning for montelukast. Peripheral eosinophilia is not the adverse effect that carries a boxed warning for montelukast. Sources: Critical Care SDL 09 notes (leukotriene modifier adverse effects).",
+              "boardPrep": "Step 1: montelukast has a boxed warning for serious neuropsychiatric events. COMLEX: mood and behavior changes during montelukast therapy should prompt review of the drug.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Hepatotoxicity is not the adverse effect that carries a boxed warning for montelukast.",
+                "C": "Oropharyngeal candidiasis is not the adverse effect that carries a boxed warning for montelukast.",
+                "D": "Anaphylaxis is not the adverse effect that carries a boxed warning for montelukast.",
+                "E": "Peripheral eosinophilia is not the adverse effect that carries a boxed warning for montelukast."
+              }
+            },
+            {
+              "id": "sdl09_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects and explain how inhaler technique, adherence, and clinical response affect controller effectiveness and safety.",
+              "batch": 1,
+              "stem": "A 63-year-old woman uses a dry powder inhaler for her asthma controller. Which of the following inhalation techniques is required for a dry powder inhaler?",
+              "choices": {
+                "A": "Inhale slowly and deeply while dispersing the powder",
+                "B": "Exhale into the device before inhaling the dose",
+                "C": "Inhale quickly and deeply to disperse the dose",
+                "D": "Hold the breath for less than 1 second after inhaling",
+                "E": "Inhale through the nose to reduce throat deposition"
+              },
+              "correct": "C",
+              "explanation": "Dry powder inhalers require the opposite inspiratory flow from metered-dose inhalers. Patients must inhale quickly and deeply to disperse the powder into the lungs. A slow, deep inhalation while actuating the device is the technique for a metered-dose inhaler, not a dry powder inhaler. Patients exhale fully before inhaling, not into the device. Metered-dose inhaler users hold the breath for at least 5 seconds, and a very short hold is not the dry powder technique. Controller inhalers are inhaled through the mouth, not the nose. Sources: Critical Care SDL 09 notes (inhaler technique).",
+              "boardPrep": "Step 1: a dry powder inhaler requires a quick, deep inhalation. COMLEX: metered-dose inhalers instead require a slow, deep inhalation.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A slow, deep inhalation while actuating the device is the technique for a metered-dose inhaler, not a dry powder inhaler.",
+                "B": "Patients exhale fully before inhaling, not into the device.",
+                "D": "Metered-dose inhaler users hold the breath for at least 5 seconds, and a very short hold is not the dry powder technique.",
+                "E": "Controller inhalers are inhaled through the mouth, not the nose."
+              }
+            },
+            {
+              "id": "sdl09_q10",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Categorize inhaled corticosteroids, leukotriene modifiers, mast-cell stabilizers, and biologic agents by molecular target and role in controlling airway inflammation.",
+              "batch": 2,
+              "stem": "A 31-year-old woman with severe asthma starts omalizumab. Which of the following best describes the molecular target of omalizumab?",
+              "choices": {
+                "A": "IL-5, which it neutralizes to deplete eosinophils",
+                "B": "The IL-4 receptor alpha chain shared by IL-4 and IL-13",
+                "C": "Circulating free IgE before it binds mast cell receptors",
+                "D": "Thymic stromal lymphopoietin released by airway epithelium",
+                "E": "Intracellular glucocorticoid receptors in airway cells"
+              },
+              "correct": "C",
+              "explanation": "Omalizumab is a humanized IgG1 antibody against IgE. It binds the receptor-binding portion of circulating free IgE, preventing IgE from attaching to high-affinity receptors on mast cells, basophils, and dendritic cells, without cross-linking already-bound IgE. Neutralizing IL-5 is not the molecular target of omalizumab. Binding the IL-4 receptor alpha chain is not the molecular target of omalizumab. Inhibiting thymic stromal lymphopoietin is not the molecular target of omalizumab. Binding intracellular glucocorticoid receptors is not the molecular target of omalizumab. Sources: Critical Care SDL 09 notes (omalizumab).",
+              "boardPrep": "Step 1: omalizumab binds circulating free IgE. COMLEX: omalizumab prevents IgE from attaching to receptors on mast cells, basophils, and dendritic cells.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Neutralizing IL-5 is not the molecular target of omalizumab.",
+                "B": "Binding the IL-4 receptor alpha chain is not the molecular target of omalizumab.",
+                "D": "Inhibiting thymic stromal lymphopoietin is not the molecular target of omalizumab.",
+                "E": "Binding intracellular glucocorticoid receptors is not the molecular target of omalizumab."
+              }
+            },
+            {
+              "id": "sdl09_q11",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Categorize inhaled corticosteroids, leukotriene modifiers, mast-cell stabilizers, and biologic agents by molecular target and role in controlling airway inflammation.",
+              "batch": 2,
+              "stem": "A 52-year-old man with severe asthma starts mepolizumab as add-on maintenance therapy. Which of the following best describes how mepolizumab controls airway inflammation?",
+              "choices": {
+                "A": "It binds circulating free IgE and prevents receptor attachment",
+                "B": "It blocks the IL-4 receptor alpha chain and Type 2 signaling",
+                "C": "It inhibits thymic stromal lymphopoietin from airway epithelium",
+                "D": "It blocks the CysLT1 receptor on airway smooth muscle",
+                "E": "It neutralizes IL-5 and depletes circulating and airway eosinophils"
+              },
+              "correct": "E",
+              "explanation": "Mepolizumab neutralizes IL-5 and depletes circulating and airway tissue eosinophils. Binding circulating free IgE is not how mepolizumab controls airway inflammation. Blocking the IL-4 receptor alpha chain is not how mepolizumab controls airway inflammation. Inhibiting thymic stromal lymphopoietin is not how mepolizumab controls airway inflammation. Blocking the CysLT1 receptor is not how mepolizumab controls airway inflammation. Sources: Critical Care SDL 09 notes (anti-IL-5 biologics).",
+              "boardPrep": "Step 1: mepolizumab neutralizes IL-5 and depletes eosinophils. COMLEX: mepolizumab is used as add-on maintenance therapy for severe asthma.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Binding circulating free IgE is not how mepolizumab controls airway inflammation.",
+                "B": "Blocking the IL-4 receptor alpha chain is not how mepolizumab controls airway inflammation.",
+                "C": "Inhibiting thymic stromal lymphopoietin is not how mepolizumab controls airway inflammation.",
+                "D": "Blocking the CysLT1 receptor is not how mepolizumab controls airway inflammation."
+              }
+            },
+            {
+              "id": "sdl09_q12",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Categorize inhaled corticosteroids, leukotriene modifiers, mast-cell stabilizers, and biologic agents by molecular target and role in controlling airway inflammation.",
+              "batch": 2,
+              "stem": "A 28-year-old man comes to an outpatient allergy clinic because of 5 months of daily coughing and shortness of breath at night. He has chronic nasal congestion and eczema, and he continues to use his albuterol inhaler most days despite taking a high-dose inhaled fluticasone and salmeterol combination. He reports no recent fever or change in sputum. His temperature is 36.6°C, pulse is 76/min, respirations are 16/min, blood pressure is 118/74 mm Hg, and oxygen saturation is 98% on room air. Nasal polyps are seen on examination, and the lungs have mild bilateral wheezing. The physician plans to prescribe an additional biologic. Which of the following agents blocks signaling by both IL-4 and IL-13 through the shared IL-4Rα?",
+              "choices": {
+                "A": "Mepolizumab",
+                "B": "Dupilumab",
+                "C": "Benralizumab",
+                "D": "Tezepelumab",
+                "E": "Reslizumab"
+              },
+              "correct": "B",
+              "explanation": "The physician is choosing an agent that blocks IL-4 and IL-13 signaling for this patient. Dupilumab binds the IL-4 receptor alpha chain shared by IL-4 and IL-13 and blocks downstream Type 2 inflammatory signaling. Mepolizumab does not act on the shared IL-4Rα to control this patient's asthma. Benralizumab does not block both IL-4 and IL-13 signaling in this patient. Tezepelumab does not directly block both IL-4 and IL-13 signaling in this patient. Reslizumab does not block both IL-4 and IL-13 signaling in this patient. Sources: Critical Care SDL 09 notes (dupilumab).",
+              "boardPrep": "Step 1: dupilumab blocks signaling by both IL-4 and IL-13. COMLEX: blocking the shared receptor stops downstream Type 2 signaling.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mepolizumab does not act on the shared IL-4Rα to control this patient's asthma.",
+                "C": "Benralizumab does not block both IL-4 and IL-13 signaling in this patient.",
+                "D": "Tezepelumab does not directly block both IL-4 and IL-13 signaling in this patient.",
+                "E": "Reslizumab does not block both IL-4 and IL-13 signaling in this patient."
+              }
+            },
+            {
+              "id": "sdl09_q13",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for controller selection in asthma using symptom frequency, exacerbation history, reliever use, and inflammatory phenotype.",
+              "batch": 2,
+              "stem": "A 57-year-old woman has severe asthma that remains uncontrolled on ICS-LABA, without elevated eosinophils or IgE. Which of the following is effective without biomarker restrictions?",
+              "choices": {
+                "A": "Omalizumab",
+                "B": "Mepolizumab",
+                "C": "Benralizumab",
+                "D": "Tezepelumab",
+                "E": "Dupilumab"
+              },
+              "correct": "D",
+              "explanation": "In severe uncontrolled asthma lacking elevated eosinophils or IgE, tezepelumab is effective without biomarker restrictions. Omalizumab is not the biologic described as effective without biomarker restrictions. Mepolizumab is not the biologic described as effective without biomarker restrictions. Benralizumab is not the biologic described as effective without biomarker restrictions. Dupilumab is not the biologic described as effective without biomarker restrictions. Sources: Critical Care SDL 09 notes (T2-low phenotype).",
+              "boardPrep": "Step 1: tezepelumab is effective in severe asthma without elevated eosinophils or IgE. COMLEX: tezepelumab does not require eosinophil or IgE biomarkers.",
+              "crossRef": "📎 SDL 8 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Omalizumab is not the biologic described as effective without biomarker restrictions.",
+                "B": "Mepolizumab is not the biologic described as effective without biomarker restrictions.",
+                "C": "Benralizumab is not the biologic described as effective without biomarker restrictions.",
+                "E": "Dupilumab is not the biologic described as effective without biomarker restrictions."
+              }
+            },
+            {
+              "id": "sdl09_q14",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for controller selection in asthma using symptom frequency, exacerbation history, reliever use, and inflammatory phenotype.",
+              "batch": 2,
+              "stem": "A 49-year-old man comes to a pulmonary clinic because of three asthma exacerbations during the past 8 months. He takes a high-dose inhaled fluticasone and salmeterol combination every day, and his inhaler technique is correct. He has frequent daytime symptoms between exacerbations. Today he feels at his usual baseline and has no fever or purulent sputum. His temperature is 36.7°C, pulse is 78/min, respirations are 17/min, blood pressure is 126/78 mm Hg, and oxygen saturation is 97% on room air. Examination shows mild expiratory wheezes without crackles. The physician selects an oral maintenance drug that reduces exacerbations equally in eosinophilic and non-eosinophilic asthma. Which of the following drugs should the physician prescribe?",
+              "choices": {
+                "A": "Daily montelukast",
+                "B": "Extended-release zileuton",
+                "C": "Low-dose azithromycin",
+                "D": "Twice-daily zafirlukast",
+                "E": "Long-term prednisone"
+              },
+              "correct": "C",
+              "explanation": "Low-dose azithromycin is an add-on for patients whose asthma remains uncontrolled on an inhaled corticosteroid and a long-acting beta2-agonist. It reduces exacerbations equally in eosinophilic and non-eosinophilic asthma. Daily montelukast does not meet this patient's need for an add-on that works equally well in both asthma phenotypes. Extended-release zileuton would not give this patient the equal exacerbation benefit across both asthma phenotypes that the physician wants. Twice-daily zafirlukast is not an add-on that reduces exacerbations equally across both asthma phenotypes, as requested for this patient. Long-term prednisone would unnecessarily expose this patient to systemic corticosteroid toxicity. Sources: Critical Care SDL 09 notes (T2-low phenotype).",
+              "boardPrep": "Step 1: low-dose azithromycin reduces exacerbations in both eosinophilic and non-eosinophilic asthma.",
+              "crossRef": "📎 SDL 8 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Daily montelukast does not meet this patient's need for an add-on that works equally well in both asthma phenotypes.",
+                "B": "Extended-release zileuton would not give this patient the equal exacerbation benefit across both asthma phenotypes that the physician wants.",
+                "D": "Twice-daily zafirlukast is not an add-on that reduces exacerbations equally across both asthma phenotypes, as requested for this patient.",
+                "E": "Long-term prednisone would unnecessarily expose this patient to systemic corticosteroid toxicity."
+              }
+            },
+            {
+              "id": "sdl09_q15",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for controller selection in asthma using symptom frequency, exacerbation history, reliever use, and inflammatory phenotype.",
+              "batch": 2,
+              "stem": "A 61-year-old woman comes to a pulmonary clinic because of chest tightness and dyspnea on stairs for 4 months. She takes a medium-dose inhaled budesonide and formoterol combination every day and demonstrates correct inhaler technique. She has never smoked and has not had a recent exacerbation. Her temperature is 36.6°C, pulse is 72/min, respirations are 18/min, blood pressure is 130/82 mm Hg, and oxygen saturation is 96% on room air. The expiratory phase is prolonged on lung examination. Spirometry shows airflow obstruction with an FEV1 of 64% of predicted, similar to the value measured 3 months ago. The physician plans to add a maintenance bronchodilator for her persistent airflow obstruction. Which of the following is the most appropriate addition?",
+              "choices": {
+                "A": "Inhaled tiotropium",
+                "B": "Inhaled salmeterol",
+                "C": "Inhaled vilanterol",
+                "D": "Scheduled inhaled albuterol",
+                "E": "Scheduled inhaled levalbuterol"
+              },
+              "correct": "A",
+              "explanation": "This patient has persistent airflow obstruction despite taking her inhaled corticosteroid and long-acting beta2-agonist correctly every day. Adding tiotropium, a long-acting muscarinic antagonist, provides additional bronchodilation. Inhaled salmeterol would duplicate the long-acting beta2-agonist this patient already takes. Inhaled vilanterol belongs to the same drug class as the long-acting beta2-agonist already in this patient's regimen. Scheduled inhaled albuterol would provide brief bronchodilation, which would not control this patient's persistent airflow obstruction throughout the day. Scheduled inhaled levalbuterol would not give this patient sustained bronchodilation for her persistent airflow obstruction. Sources: Critical Care SDL 09 notes (symptom frequency and reliever use).",
+              "boardPrep": "Step 1: tiotropium can be added to inhaled controller therapy for persistent airflow obstruction in asthma.",
+              "crossRef": "📎 SDL 8 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Inhaled salmeterol would duplicate the long-acting beta2-agonist this patient already takes.",
+                "C": "Inhaled vilanterol belongs to the same drug class as the long-acting beta2-agonist already in this patient's regimen.",
+                "D": "Scheduled inhaled albuterol would provide brief bronchodilation, which would not control this patient's persistent airflow obstruction throughout the day.",
+                "E": "Scheduled inhaled levalbuterol would not give this patient sustained bronchodilation for her persistent airflow obstruction."
+              }
+            },
+            {
+              "id": "sdl09_q16",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects and explain how inhaler technique, adherence, and clinical response affect controller effectiveness and safety.",
+              "batch": 2,
+              "stem": "A 46-year-old man comes to an outpatient clinic to begin add-on therapy for asthma. He has had recurrent wheezing and nocturnal cough for 4 months despite using an inhaled corticosteroid and a long-acting beta2-agonist as directed. His temperature is 36.7°C, pulse is 74/min, respirations are 15/min, blood pressure is 128/80 mm Hg, and oxygen saturation is 98% on room air. Lung examination shows mild expiratory wheezing. Which of the following biologics calls for observation of this patient after each dose because of the risk of anaphylaxis?",
+              "choices": {
+                "A": "Benralizumab",
+                "B": "Dupilumab",
+                "C": "Reslizumab",
+                "D": "Tezepelumab",
+                "E": "Mepolizumab"
+              },
+              "correct": "C",
+              "explanation": "Reslizumab carries a small risk of anaphylaxis, so this patient requires observation after administration. Although benralizumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient. Although dupilumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient. Although tezepelumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient. Although mepolizumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient. Sources: Critical Care SDL 09 notes (biologic adverse effects).",
+              "boardPrep": "Step 1: reslizumab requires observation after administration for anaphylaxis.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Although benralizumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient.",
+                "B": "Although dupilumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient.",
+                "D": "Although tezepelumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient.",
+                "E": "Although mepolizumab can very rarely cause anaphylaxis, observation after each dose is specifically recommended for reslizumab in this patient."
+              }
+            },
+            {
+              "id": "sdl09_q17",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects and explain how inhaler technique, adherence, and clinical response affect controller effectiveness and safety.",
+              "batch": 2,
+              "stem": "A 36-year-old woman has poorly controlled asthma despite a prescribed inhaled corticosteroid. Which of the following should be checked first before stepping up therapy?",
+              "choices": {
+                "A": "Whether symptoms have been stable long enough to step down therapy",
+                "B": "Whether the patient takes the inhaler consistently and correctly",
+                "C": "Whether lung function has returned to the patient's personal best",
+                "D": "Whether fractional exhaled nitric oxide supports adding a biologic",
+                "E": "Whether a written asthma action plan has been reviewed"
+              },
+              "correct": "B",
+              "explanation": "An inadequate clinical response warrants checking adherence and inhaler technique first, before stepping up therapy such as adding a LABA or biologic. A T2-low phenotype can also explain poor responsiveness to inhaled corticosteroids. Stepping down is considered after sustained stability, not when control is inadequate. Lung function helps guide therapy adjustments, but it is not the first check before stepping up therapy. Biomarkers guide biologic selection in severe asthma, but they are not the first check before stepping up therapy. A written action plan supports self-management, but reviewing it is not the first check before stepping up therapy. Sources: Critical Care SDL 09 notes (clinical response).",
+              "boardPrep": "Step 1: check adherence and inhaler technique before stepping up asthma therapy. COMLEX: poor technique lowers the amount of drug that reaches the airways.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Stepping down is considered after sustained stability, not when control is inadequate.",
+                "C": "Lung function helps guide therapy adjustments, but it is not the first check before stepping up therapy.",
+                "D": "Biomarkers guide biologic selection in severe asthma, but they are not the first check before stepping up therapy.",
+                "E": "A written action plan supports self-management, but reviewing it is not the first check before stepping up therapy."
+              }
+            },
+            {
+              "id": "sdl09_q18",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects and explain how inhaler technique, adherence, and clinical response affect controller effectiveness and safety.",
+              "batch": 2,
+              "stem": "A 58-year-old man is about to start mepolizumab. Which of the following preventive measures is recommended before this therapy?",
+              "choices": {
+                "A": "Liver enzyme monitoring before and during therapy",
+                "B": "Bone density screening before starting mepolizumab",
+                "C": "Avoiding therapy if baseline eosinophils exceed 1500 per microliter",
+                "D": "Zoster vaccination before the first dose of therapy",
+                "E": "Slow taper of the inhaled corticosteroid before starting"
+              },
+              "correct": "D",
+              "explanation": "Mepolizumab is associated with herpes zoster reactivation, so zoster vaccination should be considered before starting therapy in adults aged 50 or older. Liver enzyme monitoring is not the preventive measure recommended before this therapy. Bone density screening is not the preventive measure recommended before this therapy. Avoiding initiation when baseline eosinophils exceed 1500 per microliter is not the preventive measure recommended before this therapy. A slow taper applies when moving from chronic oral corticosteroids to inhaled corticosteroids, not before mepolizumab. Sources: Critical Care SDL 09 notes (biologic adverse effects).",
+              "boardPrep": "Step 1: consider zoster vaccination before mepolizumab in adults 50 or older. COMLEX: mepolizumab is linked to herpes zoster reactivation.",
+              "crossRef": "📎 SDL 8 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Liver enzyme monitoring is not the preventive measure recommended before this therapy.",
+                "B": "Bone density screening is not the preventive measure recommended before this therapy.",
+                "C": "Avoiding initiation when baseline eosinophils exceed 1500 per microliter is not the preventive measure recommended before this therapy.",
+                "E": "A slow taper applies when moving from chronic oral corticosteroids to inhaled corticosteroids, not before mepolizumab."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 10,
           "title": "SDL 10 — Endocrine - Growth Hormone, Somatostatin, Dopamine Agonists, and ADH Drugs",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl10_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare growth hormone, somatostatin analogs, dopamine agonists, vasopressin analogs, and GnRH agents by hormone target, receptor mechanism, and expected physiologic effect.",
+              "batch": 1,
+              "stem": "A 9-year-old boy with short stature receives recombinant human growth hormone. Which of the following best describes the receptor mechanism of growth hormone?",
+              "choices": {
+                "A": "It activates Gi-coupled receptors and lowers intracellular cAMP",
+                "B": "It activates Gs-coupled receptors and raises intracellular cAMP",
+                "C": "It dimerizes cytokine receptors and activates JAK/STAT signaling",
+                "D": "It activates Gq-coupled receptors and raises intracellular calcium",
+                "E": "It binds intracellular receptors that move to the nucleus"
+              },
+              "correct": "C",
+              "explanation": "Growth hormone binds two distinct sites on cell-surface cytokine receptors of the JAK/STAT superfamily. Binding induces receptor dimerization, activating receptor-associated Janus kinases to phosphorylate the receptor and STAT proteins, which dimerize and translocate to the nucleus to regulate gene transcription. Lowering intracellular cAMP through Gi-coupled receptors is not the mechanism of growth hormone. Raising intracellular cAMP through Gs-coupled receptors is not the mechanism of growth hormone. Raising intracellular calcium through Gq-coupled receptors is not the mechanism of growth hormone. Growth hormone binds cell-surface receptors, not intracellular receptors. Sources: Critical Care SDL 10 notes (growth hormone, receptor mechanism).",
+              "boardPrep": "Step 1: growth hormone signals through cytokine receptors and the JAK/STAT pathway. COMLEX: growth hormone acts directly on peripheral tissues and indirectly through IGF-1.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Lowering intracellular cAMP through Gi-coupled receptors is not the mechanism of growth hormone.",
+                "B": "Raising intracellular cAMP through Gs-coupled receptors is not the mechanism of growth hormone.",
+                "D": "Raising intracellular calcium through Gq-coupled receptors is not the mechanism of growth hormone.",
+                "E": "Growth hormone binds cell-surface receptors, not intracellular receptors."
+              }
+            },
+            {
+              "id": "sdl10_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare growth hormone, somatostatin analogs, dopamine agonists, vasopressin analogs, and GnRH agents by hormone target, receptor mechanism, and expected physiologic effect.",
+              "batch": 1,
+              "stem": "A 48-year-old woman receives octreotide. Which of the following best describes the receptor mechanism of somatostatin analogs?",
+              "choices": {
+                "A": "They activate Gi-coupled receptors and lower intracellular cAMP",
+                "B": "They dimerize cytokine receptors and activate JAK/STAT signaling",
+                "C": "They activate Gs-coupled receptors and raise intracellular cAMP",
+                "D": "They activate Gq-coupled receptors and raise intracellular calcium",
+                "E": "They bind nuclear receptors and change gene transcription directly"
+              },
+              "correct": "A",
+              "explanation": "Somatostatin analogs bind plasma-membrane somatostatin G protein-coupled receptors linked to inhibitory Gi proteins, inhibiting adenylyl cyclase and lowering intracellular cAMP. Dimerizing cytokine receptors and activating JAK/STAT signaling is not the mechanism of somatostatin analogs. Somatostatin analogs lower, rather than raise, intracellular cAMP. Somatostatin analogs act through Gi-coupled receptors, not Gq-coupled receptors. Somatostatin analogs bind plasma-membrane receptors, not nuclear receptors. Sources: Critical Care SDL 10 notes (somatostatin analogs, receptor mechanism).",
+              "boardPrep": "Step 1: somatostatin analogs act through Gi-coupled receptors and lower cAMP.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Dimerizing cytokine receptors and activating JAK/STAT signaling is not the mechanism of somatostatin analogs.",
+                "C": "Somatostatin analogs lower, rather than raise, intracellular cAMP.",
+                "D": "Somatostatin analogs act through Gi-coupled receptors, not Gq-coupled receptors.",
+                "E": "Somatostatin analogs bind plasma-membrane receptors, not nuclear receptors."
+              }
+            },
+            {
+              "id": "sdl10_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare growth hormone, somatostatin analogs, dopamine agonists, vasopressin analogs, and GnRH agents by hormone target, receptor mechanism, and expected physiologic effect.",
+              "batch": 1,
+              "stem": "A 32-year-old woman with hyperprolactinemia takes cabergoline. Which of the following best describes the receptor mechanism of dopamine agonists?",
+              "choices": {
+                "A": "They block D2 receptors and raise prolactin secretion",
+                "B": "They activate D2 receptors and increase potassium conductance",
+                "C": "They activate Gs-coupled receptors and raise intracellular cAMP",
+                "D": "They dimerize cytokine receptors and activate JAK/STAT signaling",
+                "E": "They bind intracellular receptors and change gene transcription"
+              },
+              "correct": "B",
+              "explanation": "Cabergoline and bromocriptine are ergot derivatives that activate Gi-coupled dopamine D2 receptors. This inhibits adenylyl cyclase and increases potassium conductance. Dopamine agonists activate, rather than block, D2 receptors, and they inhibit prolactin secretion. Dopamine agonists lower, rather than raise, intracellular cAMP. Dimerizing cytokine receptors is not the mechanism of dopamine agonists. Binding intracellular receptors is not the mechanism of dopamine agonists. Sources: Critical Care SDL 10 notes (dopamine agonists, receptor mechanism).",
+              "boardPrep": "Step 1: dopamine agonists activate D2 receptors and lower cAMP. COMLEX: dopamine agonists potently inhibit prolactin secretion.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Dopamine agonists activate, rather than block, D2 receptors, and they inhibit prolactin secretion.",
+                "C": "Dopamine agonists lower, rather than raise, intracellular cAMP.",
+                "D": "Dimerizing cytokine receptors is not the mechanism of dopamine agonists.",
+                "E": "Binding intracellular receptors is not the mechanism of dopamine agonists."
+              }
+            },
+            {
+              "id": "sdl10_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for therapy in acromegaly, growth hormone deficiency, central diabetes insipidus, or gonadotropin-dependent disorders using hormone and fluid-balance findings.",
+              "batch": 1,
+              "stem": "A 45-year-old man has acromegaly from a pituitary adenoma, with persistently elevated IGF-1. Surgery is not an option. Which of the following is the first-line drug class used to inhibit GH release and normalize IGF-1?",
+              "choices": {
+                "A": "Growth hormone preparations",
+                "B": "Dopamine agonists",
+                "C": "Vasopressin analogs",
+                "D": "Somatostatin analogs",
+                "E": "Recombinant IGF-1 preparations"
+              },
+              "correct": "D",
+              "explanation": "When surgery or radiotherapy is suboptimal or contraindicated, somatostatin analogs such as octreotide, lanreotide, and pasireotide bind pituitary somatostatin receptors, inhibit GH release, normalize IGF-1, and may shrink GH-secreting adenomas. Growth hormone preparations would add to the excess GH in acromegaly. Dopamine agonists reduce GH release modestly and are not the first-line drug class for this patient. Vasopressin analogs do not inhibit GH release or normalize IGF-1 in acromegaly. Recombinant IGF-1 preparations do not inhibit GH release or normalize IGF-1 in acromegaly. Sources: Critical Care SDL 10 notes (acromegaly).",
+              "boardPrep": "Step 1: somatostatin analogs inhibit GH release and normalize IGF-1 in acromegaly. COMLEX: acromegaly is driven by excess GH and persistently elevated IGF-1.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Growth hormone preparations would add to the excess GH in acromegaly.",
+                "B": "Dopamine agonists reduce GH release modestly and are not the first-line drug class for this patient.",
+                "C": "Vasopressin analogs do not inhibit GH release or normalize IGF-1 in acromegaly.",
+                "E": "Recombinant IGF-1 preparations do not inhibit GH release or normalize IGF-1 in acromegaly."
+              }
+            },
+            {
+              "id": "sdl10_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for therapy in acromegaly, growth hormone deficiency, central diabetes insipidus, or gonadotropin-dependent disorders using hormone and fluid-balance findings.",
+              "batch": 1,
+              "stem": "A 7-year-old girl has subnormal height velocity and a blunted GH response on stimulation testing. Her epiphyseal plates are open. Which of the following replaces endogenous GH and restores IGF-1 production?",
+              "choices": {
+                "A": "Octreotide",
+                "B": "Pegvisomant",
+                "C": "Desmopressin",
+                "D": "Leuprolide",
+                "E": "Somatropin"
+              },
+              "correct": "E",
+              "explanation": "Somatropin, or weekly long-acting somapacitan or lonapegsomatropin, replaces endogenous GH to restore hepatic and epiphyseal IGF-1 production. This normalizes linear growth if started before epiphyseal plate fusion, increases bone and muscle mass, and reduces adiposity. Octreotide does not replace GH in this patient. Pegvisomant does not replace GH in this patient. Desmopressin does not replace GH or restore IGF-1 production. Leuprolide does not replace GH in this patient. Sources: Critical Care SDL 10 notes (growth hormone deficiency).",
+              "boardPrep": "Step 1: somatropin replaces GH in GH deficiency. COMLEX: GH replacement normalizes linear growth when started before epiphyseal closure.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Octreotide does not replace GH in this patient.",
+                "B": "Pegvisomant does not replace GH in this patient.",
+                "C": "Desmopressin does not replace GH or restore IGF-1 production.",
+                "D": "Leuprolide does not replace GH in this patient."
+              }
+            },
+            {
+              "id": "sdl10_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for therapy in acromegaly, growth hormone deficiency, central diabetes insipidus, or gonadotropin-dependent disorders using hormone and fluid-balance findings.",
+              "batch": 1,
+              "stem": "A 39-year-old man develops polyuria with dilute urine, polydipsia, and hypernatremia after pituitary surgery. The collecting duct remains responsive to exogenous hormone. Which of the following is the treatment of choice?",
+              "choices": {
+                "A": "Desmopressin",
+                "B": "Somatropin",
+                "C": "Octreotide",
+                "D": "Vasopressin",
+                "E": "Leuprolide"
+              },
+              "correct": "A",
+              "explanation": "Desmopressin is the treatment of choice for central diabetes insipidus. It restores water permeability, increases urine osmolality, and resolves polyuria, polydipsia, and hypernatremia. Somatropin does not restore collecting duct water reabsorption. Octreotide does not treat central diabetes insipidus. Vasopressin has prominent V1a-mediated vasoconstriction and is not the treatment of choice for this patient. Leuprolide does not treat central diabetes insipidus. Sources: Critical Care SDL 10 notes (central diabetes insipidus).",
+              "boardPrep": "Step 1: desmopressin is the treatment of choice for central diabetes insipidus. COMLEX: central diabetes insipidus reflects loss of vasopressin secretion, and the collecting duct still responds to exogenous hormone.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Somatropin does not restore collecting duct water reabsorption.",
+                "C": "Octreotide does not treat central diabetes insipidus.",
+                "D": "Vasopressin has prominent V1a-mediated vasoconstriction and is not the treatment of choice for this patient.",
+                "E": "Leuprolide does not treat central diabetes insipidus."
+              }
+            },
+            {
+              "id": "sdl10_q07",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare growth hormone, somatostatin analogs, dopamine agonists, vasopressin analogs, and GnRH agents by hormone target, receptor mechanism, and expected physiologic effect.",
+              "batch": 2,
+              "stem": "A 56-year-old woman is treated for central diabetes insipidus, and her urine volume falls while urine osmolality rises. Which of the following receptor actions explains this effect?",
+              "choices": {
+                "A": "V1a receptor activation raises calcium and constricts vascular smooth muscle",
+                "B": "Gi-coupled receptor activation lowers cAMP in pituitary cells",
+                "C": "V2 receptor activation raises cAMP and inserts aquaporin-2 channels",
+                "D": "Nuclear receptors move to the nucleus and change gene transcription",
+                "E": "Cytokine receptor dimerization activates JAK/STAT signaling"
+              },
+              "correct": "C",
+              "explanation": "V2 receptors on renal collecting tubules couple to Gs to activate adenylyl cyclase and raise cAMP, promoting translocation of aquaporin-2 water channels into the apical membrane. V2 stimulation increases collecting duct water permeability, reducing urine volume and raising urine osmolality. V1a-mediated vasoconstriction does not explain this patient's fall in urine volume. Lowering cAMP in pituitary cells does not explain increased collecting duct water reabsorption. Nuclear receptor signaling does not explain the antidiuretic effect. JAK/STAT signaling does not explain insertion of aquaporin-2 channels. Sources: Critical Care SDL 10 notes (vasopressin analogs, receptor mechanism).",
+              "boardPrep": "Step 1: V2 receptor activation inserts aquaporin-2 channels and increases water reabsorption.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "V1a-mediated vasoconstriction does not explain this patient's fall in urine volume.",
+                "B": "Lowering cAMP in pituitary cells does not explain increased collecting duct water reabsorption.",
+                "D": "Nuclear receptor signaling does not explain the antidiuretic effect.",
+                "E": "JAK/STAT signaling does not explain insertion of aquaporin-2 channels."
+              }
+            },
+            {
+              "id": "sdl10_q08",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare growth hormone, somatostatin analogs, dopamine agonists, vasopressin analogs, and GnRH agents by hormone target, receptor mechanism, and expected physiologic effect.",
+              "batch": 2,
+              "stem": "A 67-year-old man starts depot leuprolide for advanced prostate cancer. Which of the following describes the effect of continuous GnRH agonist administration?",
+              "choices": {
+                "A": "An initial hormone flare followed by suppression of LH and FSH",
+                "B": "Immediate suppression of LH and FSH without an initial hormone flare",
+                "C": "Sustained stimulation of LH and FSH throughout treatment",
+                "D": "Direct blockade of androgen receptors in prostate tissue",
+                "E": "Stimulation of GH secretion from pituitary somatotrophs"
+              },
+              "correct": "A",
+              "explanation": "Continuous or depot GnRH agonists produce a biphasic response. An initial 7- to 10-day agonist flare transiently raises LH, FSH, testosterone, and estrogen. This is followed by GnRH receptor downregulation that suppresses LH and FSH, inducing hypogonadotropic hypogonadism. Continuous GnRH agonists do not suppress LH and FSH immediately, because the initial flare comes first. Continuous GnRH agonists suppress LH and FSH after the initial flare, rather than stimulating them throughout treatment. Continuous GnRH agonists act on pituitary gonadotrophs, not directly on androgen receptors. Continuous GnRH agonists act on gonadotrophs, not somatotrophs. Sources: Critical Care SDL 10 notes (GnRH agents).",
+              "boardPrep": "Step 1: continuous GnRH agonists cause a flare, then suppress LH and FSH. COMLEX: the flare can worsen symptoms in metastatic prostate cancer.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Continuous GnRH agonists do not suppress LH and FSH immediately, because the initial flare comes first.",
+                "C": "Continuous GnRH agonists suppress LH and FSH after the initial flare, rather than stimulating them throughout treatment.",
+                "D": "Continuous GnRH agonists act on pituitary gonadotrophs, not directly on androgen receptors.",
+                "E": "Continuous GnRH agonists act on gonadotrophs, not somatotrophs."
+              }
+            },
+            {
+              "id": "sdl10_q09",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Compare growth hormone, somatostatin analogs, dopamine agonists, vasopressin analogs, and GnRH agents by hormone target, receptor mechanism, and expected physiologic effect.",
+              "batch": 2,
+              "stem": "A 71-year-old man with metastatic prostate cancer starts degarelix. Which of the following describes the effect of this drug?",
+              "choices": {
+                "A": "It causes an initial hormone flare before suppressing LH and FSH",
+                "B": "It blocks GnRH receptors and suppresses LH and FSH immediately",
+                "C": "It stimulates LH and FSH when given in pulses",
+                "D": "It increases testosterone by stimulating pituitary gonadotrophs",
+                "E": "It blocks androgen receptors without changing LH secretion"
+              },
+              "correct": "B",
+              "explanation": "GnRH receptor antagonists competitively block pituitary GnRH receptors to immediately suppress LH and FSH release and lower gonadal steroids without an initial hormone flare. A GnRH receptor antagonist does not cause an initial hormone flare. This drug does not stimulate LH and FSH, whether given in pulses or continuously. GnRH antagonists lower, rather than increase, testosterone. GnRH antagonists block pituitary GnRH receptors and reduce LH secretion. Sources: Critical Care SDL 10 notes (GnRH antagonists).",
+              "boardPrep": "Step 1: GnRH antagonists suppress LH and FSH without a flare. COMLEX: degarelix is a GnRH antagonist used in prostate cancer.",
+              "crossRef": "📎 SDL 3 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A GnRH receptor antagonist does not cause an initial hormone flare.",
+                "C": "This drug does not stimulate LH and FSH, whether given in pulses or continuously.",
+                "D": "GnRH antagonists lower, rather than increase, testosterone.",
+                "E": "GnRH antagonists block pituitary GnRH receptors and reduce LH secretion."
+              }
+            },
+            {
+              "id": "sdl10_q10",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for therapy in acromegaly, growth hormone deficiency, central diabetes insipidus, or gonadotropin-dependent disorders using hormone and fluid-balance findings.",
+              "batch": 2,
+              "stem": "A 50-year-old woman with acromegaly still has elevated IGF-1 despite first-line medical therapy. Which of the following agents normalizes IGF-1 by blocking GH receptor signaling?",
+              "choices": {
+                "A": "Somatropin",
+                "B": "Mecasermin",
+                "C": "Cabergoline",
+                "D": "Pegvisomant",
+                "E": "Desmopressin"
+              },
+              "correct": "D",
+              "explanation": "Pegvisomant, a pegylated GH receptor antagonist, allows GH receptor dimerization without the conformational change needed for signal transduction. It normalizes IGF-1 in up to 97 percent of patients. Because it does not suppress pituitary GH secretion, yearly pituitary MRI monitors for adenoma growth. Somatropin does not block GH receptor signaling in this patient. Mecasermin does not block GH receptor signaling in this patient. Cabergoline suppresses GH release modestly and does not block the GH receptor. Desmopressin acts on vasopressin receptors and does not block the GH receptor. Sources: Critical Care SDL 10 notes (acromegaly, pegvisomant).",
+              "boardPrep": "Step 1: pegvisomant blocks GH receptor signaling and normalizes IGF-1. COMLEX: pegvisomant does not suppress pituitary GH secretion.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Somatropin does not block GH receptor signaling in this patient.",
+                "B": "Mecasermin does not block GH receptor signaling in this patient.",
+                "C": "Cabergoline suppresses GH release modestly and does not block the GH receptor.",
+                "E": "Desmopressin acts on vasopressin receptors and does not block the GH receptor."
+              }
+            },
+            {
+              "id": "sdl10_q11",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for therapy in acromegaly, growth hormone deficiency, central diabetes insipidus, or gonadotropin-dependent disorders using hormone and fluid-balance findings.",
+              "batch": 2,
+              "stem": "A 6-year-old boy has severe growth failure from GH receptor mutations, so GH cannot signal. Which of the following bypasses the defective GH receptor and directly stimulates growth?",
+              "choices": {
+                "A": "Mecasermin",
+                "B": "Somatropin",
+                "C": "Octreotide",
+                "D": "Pegvisomant",
+                "E": "Somapacitan"
+              },
+              "correct": "A",
+              "explanation": "In patients with severe GH resistance caused by GH receptor or post-receptor mutations or neutralizing antibodies, mecasermin, recombinant IGF-1, bypasses the defective GH receptor to directly stimulate growth. Somatropin does not bypass this patient's defective GH receptor. Octreotide does not stimulate growth. Pegvisomant does not stimulate growth in this patient. Somapacitan is a long-acting GH and requires a functioning GH receptor. Sources: Critical Care SDL 10 notes (growth hormone deficiency, GH resistance).",
+              "boardPrep": "Step 1: mecasermin bypasses a defective GH receptor. COMLEX: severe GH resistance is treated with recombinant IGF-1.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Somatropin does not bypass this patient's defective GH receptor.",
+                "C": "Octreotide does not stimulate growth.",
+                "D": "Pegvisomant does not stimulate growth in this patient.",
+                "E": "Somapacitan is a long-acting GH and requires a functioning GH receptor."
+              }
+            },
+            {
+              "id": "sdl10_q12",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the pharmacologic rationale for therapy in acromegaly, growth hormone deficiency, central diabetes insipidus, or gonadotropin-dependent disorders using hormone and fluid-balance findings.",
+              "batch": 2,
+              "stem": "A 74-year-old man with metastatic prostate cancer is about to start a continuous GnRH agonist. Which of the following is co-administered initially?",
+              "choices": {
+                "A": "A dopamine receptor agonist",
+                "B": "A long-acting somatostatin analog",
+                "C": "A selective vasopressin analog",
+                "D": "A pulsatile GnRH receptor agonist",
+                "E": "An androgen receptor antagonist"
+              },
+              "correct": "E",
+              "explanation": "In metastatic prostate cancer, an androgen receptor antagonist such as flutamide, bicalutamide, or nilutamide is co-administered initially to prevent bone pain, spinal cord compression, or urinary obstruction. A dopamine receptor agonist is not co-administered initially with this therapy. A long-acting somatostatin analog is not co-administered initially with this therapy. A selective vasopressin analog is not co-administered initially with this therapy. A pulsatile GnRH receptor agonist is not co-administered initially with this therapy. Sources: Critical Care SDL 10 notes (gonadotropin-dependent disorders).",
+              "boardPrep": "Step 1: an androgen receptor antagonist is given initially with a continuous GnRH agonist in metastatic prostate cancer.",
+              "crossRef": "📎 SDL 23 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A dopamine receptor agonist is not co-administered initially with this therapy.",
+                "B": "A long-acting somatostatin analog is not co-administered initially with this therapy.",
+                "C": "A selective vasopressin analog is not co-administered initially with this therapy.",
+                "D": "A pulsatile GnRH receptor agonist is not co-administered initially with this therapy."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 11,
           "title": "SDL 11 — Endocrine - Thyroid Pharmacotherapy: Propylthiouracil, Methimazole, and Levothyroxine",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl11_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Analyze how thyroid hormone replacement, thionamides, iodide, and radioactive iodine alter thyroid hormone synthesis, release, conversion, or physiologic replacement.",
+              "batch": 1,
+              "stem": "A 45-year-old woman takes levothyroxine once daily. Which of the following best describes how levothyroxine provides thyroid hormone replacement?",
+              "choices": {
+                "A": "It supplies synthetic T4 that is converted to T3 in target cells",
+                "B": "It supplies synthetic T3 that binds nuclear receptors within hours",
+                "C": "It supplies a 4:1 mixture of T4 and T3 from animal thyroid glands",
+                "D": "It stimulates the thyroid gland to synthesize more endogenous T4",
+                "E": "It blocks peripheral conversion of T4 to inactive reverse T3"
+              },
+              "correct": "A",
+              "explanation": "Levothyroxine is synthetic T4 and provides physiologic replacement for endogenous T4. It provides stable, uniform hormone levels with a 7-day half-life that permits once-daily dosing and gradual intracellular conversion to T3. Inside target cells, 5'-deiodinase converts T4 to T3, and T3 binds nuclear thyroid receptors. Levothyroxine supplies T4, not preformed T3, and its onset is gradual rather than within hours. Levothyroxine is synthetic T4 alone, not a T4 and T3 mixture from animal glands. Levothyroxine replaces hormone that the gland no longer makes; it does not stimulate glandular synthesis. Levothyroxine is converted to active T3 and does not act by blocking conversion to reverse T3. Sources: Critical Care SDL 11 notes (levothyroxine, physiologic replacement).",
+              "boardPrep": "Step 1: levothyroxine is synthetic T4, given once daily, and is converted to T3 in target cells. COMLEX: T3 binds nuclear thyroid receptors to regulate gene transcription and basal metabolic rate.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Levothyroxine supplies T4, not preformed T3, and its onset is gradual rather than within hours.",
+                "C": "Levothyroxine is synthetic T4 alone, not a T4 and T3 mixture from animal glands.",
+                "D": "Levothyroxine replaces hormone that the gland no longer makes; it does not stimulate glandular synthesis.",
+                "E": "Levothyroxine is converted to active T3 and does not act by blocking conversion to reverse T3."
+              }
+            },
+            {
+              "id": "sdl11_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Analyze how thyroid hormone replacement, thionamides, iodide, and radioactive iodine alter thyroid hormone synthesis, release, conversion, or physiologic replacement.",
+              "batch": 1,
+              "stem": "A 38-year-old man with Graves disease starts a thioamide. Which of the following best describes the action of thioamides in the thyroid gland?",
+              "choices": {
+                "A": "They block iodide uptake by the sodium/iodide symporter",
+                "B": "They destroy stored thyroid hormone already present in colloid",
+                "C": "They damage thyroid follicular cells through oxidative injury",
+                "D": "They stimulate proteolysis of thyroglobulin and speed hormone release",
+                "E": "They inhibit thyroid peroxidase and block organification and coupling"
+              },
+              "correct": "E",
+              "explanation": "Thioamides concentrate inside the thyroid gland and inhibit thyroid peroxidase-catalyzed reactions. This blocks iodide organification, meaning oxidation of iodide and iodination of tyrosines, and blocks coupling of MIT and DIT into T4 and T3. They do not block iodide uptake by the sodium/iodide symporter and have no effect on hormone already stored in colloid, so improvement is delayed 3 to 4 weeks until preformed stores are depleted. Thioamides do not block iodide uptake by the sodium/iodide symporter. Thioamides have no effect on thyroid hormone already synthesized and stored in colloid thyroglobulin. Thioamides do not damage thyroid follicular cells through oxidative injury. Thioamides do not stimulate proteolysis of thyroglobulin or speed hormone release. Sources: Critical Care SDL 11 notes (thioamides, mechanism).",
+              "boardPrep": "Step 1: thioamides inhibit thyroid peroxidase and block organification and coupling. COMLEX: clinical improvement is delayed 3 to 4 weeks because stored hormone is unaffected.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Thioamides do not block iodide uptake by the sodium/iodide symporter.",
+                "B": "Thioamides have no effect on thyroid hormone already synthesized and stored in colloid thyroglobulin.",
+                "C": "Thioamides do not damage thyroid follicular cells through oxidative injury.",
+                "D": "Thioamides do not stimulate proteolysis of thyroglobulin or speed hormone release."
+              }
+            },
+            {
+              "id": "sdl11_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Analyze how thyroid hormone replacement, thionamides, iodide, and radioactive iodine alter thyroid hormone synthesis, release, conversion, or physiologic replacement.",
+              "batch": 1,
+              "stem": "A 29-year-old woman takes propylthiouracil. Which of the following additional actions does propylthiouracil have?",
+              "choices": {
+                "A": "It stimulates peripheral 5'-deiodinase and raises conversion of T4 to T3",
+                "B": "It blocks the sodium/iodide symporter in thyroid follicular cells",
+                "C": "It releases stored T4 and T3 from thyroglobulin in the colloid",
+                "D": "It inhibits peripheral 5'-deiodinase and lowers conversion of T4 to T3",
+                "E": "It binds nuclear thyroid receptors and blocks T3-mediated transcription"
+              },
+              "correct": "D",
+              "explanation": "Propylthiouracil, unlike methimazole, also inhibits peripheral 5'-deiodinase. This blocks the extrathyroidal conversion of T4 to the more active T3. T3 is 3 to 4 times more potent than T4, and roughly 80 percent of circulating T3 is produced peripherally from T4. Propylthiouracil inhibits, rather than stimulates, peripheral 5'-deiodinase. Propylthiouracil does not block the sodium/iodide symporter. Propylthiouracil does not release stored hormone from thyroglobulin. Propylthiouracil does not bind nuclear thyroid receptors. Sources: Critical Care SDL 11 notes (propylthiouracil, peripheral conversion).",
+              "boardPrep": "Step 1: propylthiouracil inhibits peripheral 5'-deiodinase and lowers T4-to-T3 conversion. COMLEX: roughly 80 percent of circulating T3 is produced peripherally from T4.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Propylthiouracil inhibits, rather than stimulates, peripheral 5'-deiodinase.",
+                "B": "Propylthiouracil does not block the sodium/iodide symporter.",
+                "C": "Propylthiouracil does not release stored hormone from thyroglobulin.",
+                "E": "Propylthiouracil does not bind nuclear thyroid receptors."
+              }
+            },
+            {
+              "id": "sdl11_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Interpret thyroid-function tests and clinical findings to explain pharmacologic selection for hypothyroidism, Graves disease, or thyrotoxicosis.",
+              "batch": 1,
+              "stem": "A 52-year-old woman has fatigue, cold intolerance, and weight gain. Her TSH is 14.2 mIU/L (reference range 0.4–4.0 mIU/L) and free T4 is 0.5 ng/dL (reference range 0.8–1.8 ng/dL). Which of the following is the drug of choice for routine replacement?",
+              "choices": {
+                "A": "Levothyroxine",
+                "B": "Liothyronine",
+                "C": "Liotrix",
+                "D": "Desiccated thyroid",
+                "E": "Methimazole"
+              },
+              "correct": "A",
+              "explanation": "Primary hypothyroidism produces an elevated TSH and low free T4, with bradycardia, cold intolerance, weight gain, fatigue, and mental slowing. Levothyroxine is the drug of choice for routine replacement. It is titrated every 6 to 8 weeks, when steady state is reached, to normalize TSH toward a target of 0.5 to 2.5 mIU/L and resolve symptoms. Liothyronine is not the drug of choice for routine replacement. Liotrix is a fixed T4/T3 combination; levothyroxine is preferred over combination products for initial therapy. Desiccated thyroid is not recommended for initial therapy because of variable potency and protein antigenicity. Methimazole lowers thyroid hormone production and would worsen hypothyroidism. Sources: Critical Care SDL 11 notes (hypothyroidism, routine replacement).",
+              "boardPrep": "Step 1: levothyroxine is the drug of choice for routine replacement in hypothyroidism. COMLEX: titrate every 6 to 8 weeks to normalize TSH.",
+              "crossRef": "📎 SDL 12 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Liothyronine is not the drug of choice for routine replacement.",
+                "C": "Liotrix is a fixed T4/T3 combination; levothyroxine is preferred over combination products for initial therapy.",
+                "D": "Desiccated thyroid is not recommended for initial therapy because of variable potency and protein antigenicity.",
+                "E": "Methimazole lowers thyroid hormone production and would worsen hypothyroidism."
+              }
+            },
+            {
+              "id": "sdl11_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Interpret thyroid-function tests and clinical findings to explain pharmacologic selection for hypothyroidism, Graves disease, or thyrotoxicosis.",
+              "batch": 1,
+              "stem": "A 34-year-old woman who is not pregnant has Graves disease with a suppressed TSH of 0.01 mIU/L (reference range 0.4–4.0 mIU/L) and an elevated free T4 of 3.1 ng/dL (reference range 0.8–1.8 ng/dL). Which of the following is the preferred first-line antithyroid drug?",
+              "choices": {
+                "A": "Propylthiouracil",
+                "B": "Methimazole",
+                "C": "Potassium iodide",
+                "D": "Liothyronine",
+                "E": "Levothyroxine"
+              },
+              "correct": "B",
+              "explanation": "Graves disease is driven by TSH-receptor-stimulating autoantibodies that cause autonomous hormone overproduction, suppressing TSH and raising free T4 and T3. Methimazole is preferred over propylthiouracil in most patients because it is roughly 10 times more potent, allows once-daily dosing because of prolonged intrathyroidal residence, and carries a lower risk of severe hepatotoxicity. Propylthiouracil is not the preferred first-line antithyroid drug in most patients. Potassium iodide acts for only a few days before the gland escapes blockade, so it is reserved for short-term therapy. Liothyronine adds active thyroid hormone and would worsen hyperthyroidism. Levothyroxine adds thyroid hormone and would worsen hyperthyroidism. Sources: Critical Care SDL 11 notes (Graves disease, first-line antithyroid drug).",
+              "boardPrep": "Step 1: methimazole is the preferred first-line antithyroid drug for Graves disease in most patients. COMLEX: methimazole is more potent than propylthiouracil and can be dosed once daily.",
+              "crossRef": "📎 SDL 12 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Propylthiouracil is not the preferred first-line antithyroid drug in most patients.",
+                "C": "Potassium iodide acts for only a few days before the gland escapes blockade, so it is reserved for short-term therapy.",
+                "D": "Liothyronine adds active thyroid hormone and would worsen hyperthyroidism.",
+                "E": "Levothyroxine adds thyroid hormone and would worsen hyperthyroidism."
+              }
+            },
+            {
+              "id": "sdl11_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Interpret thyroid-function tests and clinical findings to explain pharmacologic selection for hypothyroidism, Graves disease, or thyrotoxicosis.",
+              "batch": 1,
+              "stem": "A 41-year-old man with untreated Graves disease has fever, severe tachycardia, and agitation, and thyroid storm is diagnosed. Which of the following is preferred to block new thyroid hormone synthesis in this emergency?",
+              "choices": {
+                "A": "Methimazole",
+                "B": "Potassium iodide",
+                "C": "Propylthiouracil",
+                "D": "Propranolol",
+                "E": "Levothyroxine"
+              },
+              "correct": "C",
+              "explanation": "Thyroid storm is a life-threatening exacerbation of thyrotoxicosis with hyperthermia, severe tachycardia, chest pain, and agitation, and it requires simultaneous multi-step blockade. For this patient, high-dose propylthiouracil loading followed by frequent maintenance dosing is the preferred way to block new hormone synthesis in thyroid storm. Methimazole is not the agent preferred in thyroid storm. Potassium iodide is given after the thioamide in thyroid storm, not as the preferred agent. Propranolol would not block new thyroid hormone synthesis in this patient with thyroid storm. Levothyroxine adds thyroid hormone and is not used to treat thyroid storm. Sources: Critical Care SDL 11 notes (thyroid storm).",
+              "boardPrep": "Step 1: propylthiouracil is the preferred thioamide in thyroid storm. COMLEX: thyroid storm care also includes beta-blockade, iodide given after the thioamide, and hydrocortisone.",
+              "crossRef": "📎 SDL 12 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Methimazole is not the agent preferred in thyroid storm.",
+                "B": "Potassium iodide is given after the thioamide in thyroid storm, not as the preferred agent.",
+                "D": "Propranolol would not block new thyroid hormone synthesis in this patient with thyroid storm.",
+                "E": "Levothyroxine adds thyroid hormone and is not used to treat thyroid storm."
+              }
+            },
+            {
+              "id": "sdl11_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects, contraindications, and interactions using pregnancy status, cardiac comorbidity, and risks such as agranulocytosis or hepatotoxicity.",
+              "batch": 1,
+              "stem": "A 27-year-old woman who is 8 weeks pregnant has newly diagnosed Graves disease and needs antithyroid treatment. Which of the following is recommended during the first trimester?",
+              "choices": {
+                "A": "Methimazole",
+                "B": "Radioactive iodine",
+                "C": "Potassium iodide",
+                "D": "Propylthiouracil",
+                "E": "Liothyronine"
+              },
+              "correct": "D",
+              "explanation": "Both thioamides cross the placenta and can cause fetal hypothyroidism. Propylthiouracil is recommended during the first trimester because it is more strongly protein-bound, which means less placental transfer, and because it avoids methimazole-associated congenital malformations. Because of maternal hepatotoxicity risk, therapy is switched to methimazole for the second and third trimesters. Propylthiouracil should be kept below 300 mg/day to protect fetal thyroid function. Methimazole is associated with congenital malformations and is avoided in the first trimester. Radioactive iodine crosses the placenta and destroys the fetal thyroid, so it is strictly contraindicated in pregnancy. Potassium iodide is used short term and is not the recommended first-trimester antithyroid agent. Liothyronine replaces thyroid hormone and does not treat hyperthyroidism. Sources: Critical Care SDL 11 notes (thioamides in pregnancy).",
+              "boardPrep": "Step 1: propylthiouracil is recommended for hyperthyroidism in the first trimester of pregnancy. COMLEX: switch to methimazole in the second and third trimesters.",
+              "crossRef": "📎 SDL 12 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Methimazole is associated with congenital malformations and is avoided in the first trimester.",
+                "B": "Radioactive iodine crosses the placenta and destroys the fetal thyroid, so it is strictly contraindicated in pregnancy.",
+                "C": "Potassium iodide is used short term and is not the recommended first-trimester antithyroid agent.",
+                "E": "Liothyronine replaces thyroid hormone and does not treat hyperthyroidism."
+              }
+            },
+            {
+              "id": "sdl11_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects, contraindications, and interactions using pregnancy status, cardiac comorbidity, and risks such as agranulocytosis or hepatotoxicity.",
+              "batch": 1,
+              "stem": "A 63-year-old woman taking methimazole for 6 weeks develops fever and a sore throat, and her granulocyte count is 300 cells/mm3 (reference range 1,500–8,000 cells/mm3). Which of the following is the immediate next step for the methimazole?",
+              "choices": {
+                "A": "Continue methimazole at a lower dose",
+                "B": "Discontinue methimazole immediately",
+                "C": "Switch from methimazole to propylthiouracil",
+                "D": "Hold methimazole for a few days and then restart it",
+                "E": "Add a broad-spectrum antibiotic and continue methimazole"
+              },
+              "correct": "B",
+              "explanation": "Agranulocytosis, a granulocyte count below 500 cells/mm3, occurs in 0.1 to 0.5 percent of patients taking thioamides. It occurs most often within the first 90 days, in older patients, and with methimazole doses above 40 mg/day. Management requires immediate drug discontinuation, broad-spectrum antibiotics for infection, and G-CSF if needed. Cross-sensitivity between propylthiouracil and methimazole is approximately 50 percent, so switching to the other thioamide after a severe reaction should be avoided. Agranulocytosis requires stopping the thioamide, not continuing it at a lower dose. Cross-sensitivity between the thioamides is about 50 percent, so switching to propylthiouracil should be avoided. Holding methimazole briefly and restarting it does not remove the cause of the agranulocytosis. Adding an antibiotic does not make it safe to continue methimazole during agranulocytosis. Sources: Critical Care SDL 11 notes (agranulocytosis).",
+              "boardPrep": "Step 1: thioamide-induced agranulocytosis requires immediate drug discontinuation. COMLEX: do not switch to the other thioamide, because cross-sensitivity is about 50 percent.",
+              "crossRef": "📎 SDL 12 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Agranulocytosis requires stopping the thioamide, not continuing it at a lower dose.",
+                "C": "Cross-sensitivity between the thioamides is about 50 percent, so switching to propylthiouracil should be avoided.",
+                "D": "Holding methimazole briefly and restarting it does not remove the cause of the agranulocytosis.",
+                "E": "Adding an antibiotic does not make it safe to continue methimazole during agranulocytosis."
+              }
+            },
+            {
+              "id": "sdl11_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects, contraindications, and interactions using pregnancy status, cardiac comorbidity, and risks such as agranulocytosis or hepatotoxicity.",
+              "batch": 1,
+              "stem": "A 58-year-old man takes levothyroxine and wants to start calcium carbonate. How should the calcium be timed relative to levothyroxine?",
+              "choices": {
+                "A": "Take calcium together with levothyroxine at the same time",
+                "B": "Take calcium 30 minutes after levothyroxine with breakfast",
+                "C": "Separate calcium from levothyroxine by at least 4 hours",
+                "D": "Take calcium 1 hour before levothyroxine with coffee",
+                "E": "Take levothyroxine with a high-fiber meal and calcium"
+              },
+              "correct": "C",
+              "explanation": "Calcium carbonate, ferrous sulfate, aluminum hydroxide, proton pump inhibitors, sucralfate, bile acid sequestrants, soy, coffee, and fiber reduce oral T4 absorption. Levothyroxine should be taken on an empty stomach, 30 to 60 minutes before meals or at bedtime, and separated by at least 4 hours from calcium or iron. Calcium reduces levothyroxine absorption, so the two should not be taken together. Thirty minutes is too short a separation, and food with breakfast also reduces absorption. One hour is too short a separation, and coffee reduces levothyroxine absorption. Fiber reduces levothyroxine absorption, and calcium taken with it adds to the reduction. Sources: Critical Care SDL 11 notes (impaired levothyroxine absorption).",
+              "boardPrep": "Step 1: separate calcium or iron from levothyroxine by at least 4 hours. COMLEX: take levothyroxine on an empty stomach.",
+              "crossRef": "📎 SDL 12 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Calcium reduces levothyroxine absorption, so the two should not be taken together.",
+                "B": "Thirty minutes is too short a separation, and food with breakfast also reduces absorption.",
+                "D": "One hour is too short a separation, and coffee reduces levothyroxine absorption.",
+                "E": "Fiber reduces levothyroxine absorption, and calcium taken with it adds to the reduction."
+              }
+            },
+            {
+              "id": "sdl11_q10",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Analyze how thyroid hormone replacement, thionamides, iodide, and radioactive iodine alter thyroid hormone synthesis, release, conversion, or physiologic replacement.",
+              "batch": 2,
+              "stem": "A 49-year-old woman with a large hyperplastic goiter from Graves disease receives saturated solution of potassium iodide for 10 days before thyroidectomy. Besides transiently inhibiting organification, which of the following effects of iodide is most important for this use?",
+              "choices": {
+                "A": "It blocks iodide uptake through the sodium/iodide symporter for several weeks",
+                "B": "It damages thyroid follicular cells through oxidative injury",
+                "C": "It blocks proteolysis and release of preformed T4 and T3 from thyroglobulin",
+                "D": "It suppresses hormone synthesis and release for several weeks without escape",
+                "E": "It increases the vascularity and fragility of the hyperplastic gland"
+              },
+              "correct": "C",
+              "explanation": "At pharmacologic concentrations, iodide acutely inhibits iodide organification, the Wolff-Chaikoff effect, and, more importantly, blocks the proteolysis and release of preformed T4 and T3 from thyroglobulin. Iodide also reduces the size, vascularity, and fragility of a hyperplastic thyroid gland. The blockade is transient, and synthesis and release escape after several days, so iodides are reserved for short-term therapy, with symptom improvement within 2 to 7 days. Iodide does not block the sodium/iodide symporter, and its effect lasts days rather than weeks. Iodide does not damage thyroid follicular cells through oxidative injury. The iodide blockade is transient, and synthesis and release escape after several days. Iodide reduces, rather than increases, the size, vascularity, and fragility of a hyperplastic gland. Sources: Critical Care SDL 11 notes (iodides).",
+              "boardPrep": "Step 1: pharmacologic iodide blocks release of preformed thyroid hormone and reduces gland vascularity. COMLEX: iodide is given before thyroidectomy to decrease gland vascularity.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Iodide does not block the sodium/iodide symporter, and its effect lasts days rather than weeks.",
+                "B": "Iodide does not damage thyroid follicular cells through oxidative injury.",
+                "D": "The iodide blockade is transient, and synthesis and release escape after several days.",
+                "E": "Iodide reduces, rather than increases, the size, vascularity, and fragility of a hyperplastic gland."
+              }
+            },
+            {
+              "id": "sdl11_q11",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Analyze how thyroid hormone replacement, thionamides, iodide, and radioactive iodine alter thyroid hormone synthesis, release, conversion, or physiologic replacement.",
+              "batch": 2,
+              "stem": "A 55-year-old man with Graves disease receives oral radioactive iodine (I-131). Which of the following best describes how I-131 acts on the thyroid?",
+              "choices": {
+                "A": "It inhibits thyroid peroxidase and blocks coupling of iodotyrosines",
+                "B": "It is trapped by follicular cells and destroys thyroid tissue with beta particles",
+                "C": "It blocks release of preformed hormone and acts within 2 to 7 days",
+                "D": "It emits gamma rays that destroy surrounding extrathyroidal tissues",
+                "E": "It blocks peripheral conversion of T4 to T3 in extrathyroidal tissues"
+              },
+              "correct": "B",
+              "explanation": "Oral I-131 is actively transported and concentrated by thyroid follicular cells identically to stable iodide. Once trapped, it emits beta particles that selectively destroy thyroid parenchyma without harming surrounding extrathyroidal tissues. This leads to gland shrinkage and a euthyroid or hypothyroid state over 6 to 12 weeks. I-131 does not act by inhibiting thyroid peroxidase. I-131 does not act by blocking hormone release, and its effect develops over 6 to 12 weeks. I-131 emits beta particles that act on the thyroid without harming surrounding extrathyroidal tissues. I-131 acts within the thyroid gland, not by blocking peripheral T4-to-T3 conversion. Sources: Critical Care SDL 11 notes (radioactive iodine).",
+              "boardPrep": "Step 1: I-131 is trapped by follicular cells and destroys thyroid parenchyma with beta particles. COMLEX: the effect develops over 6 to 12 weeks.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "I-131 does not act by inhibiting thyroid peroxidase.",
+                "C": "I-131 does not act by blocking hormone release, and its effect develops over 6 to 12 weeks.",
+                "D": "I-131 emits beta particles that act on the thyroid without harming surrounding extrathyroidal tissues.",
+                "E": "I-131 acts within the thyroid gland, not by blocking peripheral T4-to-T3 conversion."
+              }
+            },
+            {
+              "id": "sdl11_q12",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Analyze how thyroid hormone replacement, thionamides, iodide, and radioactive iodine alter thyroid hormone synthesis, release, conversion, or physiologic replacement.",
+              "batch": 2,
+              "stem": "A 72-year-old woman receives liothyronine. Which of the following best describes the properties of liothyronine?",
+              "choices": {
+                "A": "It supplies T4 with a 7-day half-life and gradual conversion to T3",
+                "B": "It supplies a 4:1 T4:T3 mixture recommended for initial replacement",
+                "C": "It inhibits thyroid peroxidase and lowers thyroid hormone synthesis",
+                "D": "It supplies T3 directly and activates nuclear receptors rapidly",
+                "E": "It blocks nuclear thyroid receptors and lowers metabolic rate"
+              },
+              "correct": "D",
+              "explanation": "Liothyronine is synthetic T3. It directly supplies the active hormone, but its 24-hour half-life, multiple daily doses, and sharp peak T3 elevations limit its use. Liothyronine supplies T3, not T4, and has a 24-hour half-life rather than a 7-day half-life. Liothyronine is T3 alone, and T4:T3 mixtures are not recommended for initial replacement. Liothyronine adds thyroid hormone and does not inhibit thyroid peroxidase. Liothyronine activates, rather than blocks, nuclear thyroid receptors. Sources: Critical Care SDL 11 notes (liothyronine).",
+              "boardPrep": "Step 1: liothyronine supplies T3 directly. COMLEX: liothyronine has a 24-hour half-life and produces sharp peak T3 elevations.",
+              "crossRef": "📎 SDL 12 → Obj 1",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Liothyronine supplies T3, not T4, and has a 24-hour half-life rather than a 7-day half-life.",
+                "B": "Liothyronine is T3 alone, and T4:T3 mixtures are not recommended for initial replacement.",
+                "C": "Liothyronine adds thyroid hormone and does not inhibit thyroid peroxidase.",
+                "E": "Liothyronine activates, rather than blocks, nuclear thyroid receptors."
+              }
+            },
+            {
+              "id": "sdl11_q13",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Interpret thyroid-function tests and clinical findings to explain pharmacologic selection for hypothyroidism, Graves disease, or thyrotoxicosis.",
+              "batch": 2,
+              "stem": "A 76-year-old man with longstanding hypothyroidism is found hypothermic and difficult to arouse, and myxedema coma is diagnosed. Which of the following is the most appropriate treatment for this emergency?",
+              "choices": {
+                "A": "Levothyroxine tablets",
+                "B": "Methimazole",
+                "C": "Propylthiouracil",
+                "D": "Desiccated thyroid",
+                "E": "Liothyronine"
+              },
+              "correct": "E",
+              "explanation": "Myxedema coma is severe, decompensated hypothyroidism with hypothermia, organ slowing, and altered mental status, and it is a medical emergency. It is managed with liothyronine or intravenous thyroid hormone. Levothyroxine tablets are not used as emergency treatment for this patient's myxedema coma. Methimazole lowers thyroid hormone production and is not used in myxedema coma. Propylthiouracil lowers thyroid hormone production and is not used in myxedema coma. Desiccated thyroid is not recommended for initial therapy and is not the emergency treatment for myxedema coma. Sources: Critical Care SDL 11 notes (myxedema coma).",
+              "boardPrep": "Step 1: myxedema coma is treated with liothyronine or intravenous thyroid hormone.",
+              "crossRef": "📎 SDL 12 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Levothyroxine tablets are not used as emergency treatment for this patient's myxedema coma.",
+                "B": "Methimazole lowers thyroid hormone production and is not used in myxedema coma.",
+                "C": "Propylthiouracil lowers thyroid hormone production and is not used in myxedema coma.",
+                "D": "Desiccated thyroid is not recommended for initial therapy and is not the emergency treatment for myxedema coma."
+              }
+            },
+            {
+              "id": "sdl11_q14",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Interpret thyroid-function tests and clinical findings to explain pharmacologic selection for hypothyroidism, Graves disease, or thyrotoxicosis.",
+              "batch": 2,
+              "stem": "A 31-year-old woman has a tender thyroid after a viral illness. Her TSH is 0.05 mIU/L (reference range 0.4–4.0 mIU/L) and free T4 is 2.4 ng/dL (reference range 0.8–1.8 ng/dL), and subacute thyroiditis is diagnosed. Why are thioamides not useful in this condition?",
+              "choices": {
+                "A": "The excess hormone is released from damaged follicles",
+                "B": "The gland synthesizes excess new hormone deep in the colloid",
+                "C": "Thioamides are inactivated by the viral infection of the gland",
+                "D": "Thioamides stimulate release of stored hormone from the colloid",
+                "E": "The gland takes up too little iodide for thioamides to be concentrated"
+              },
+              "correct": "A",
+              "explanation": "Subacute thyroiditis is caused by viral, autoimmune, or drug-induced follicular destruction, which causes transient release of preformed hormone rather than increased synthesis. Because new hormone synthesis is not elevated, thioamides are ineffective. Management is supportive, with propranolol for tachycardia and aspirin or NSAIDs, or corticosteroids in severe cases, for pain and inflammation. In subacute thyroiditis, new hormone synthesis is not elevated. Thioamides fail here because of the disease mechanism, not because the virus inactivates them. Thioamides do not stimulate release of stored hormone. Thioamides are ineffective because synthesis is not increased, not because of low iodide uptake. Sources: Critical Care SDL 11 notes (subacute thyroiditis).",
+              "boardPrep": "Step 1: thioamides are ineffective in subacute thyroiditis because hormone is released, not newly synthesized. COMLEX: treatment is supportive with propranolol and anti-inflammatory drugs.",
+              "crossRef": "📎 SDL 12 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "In subacute thyroiditis, new hormone synthesis is not elevated.",
+                "C": "Thioamides fail here because of the disease mechanism, not because the virus inactivates them.",
+                "D": "Thioamides do not stimulate release of stored hormone.",
+                "E": "Thioamides are ineffective because synthesis is not increased, not because of low iodide uptake."
+              }
+            },
+            {
+              "id": "sdl11_q15",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Interpret thyroid-function tests and clinical findings to explain pharmacologic selection for hypothyroidism, Graves disease, or thyrotoxicosis.",
+              "batch": 2,
+              "stem": "A 68-year-old man with Graves disease and coronary artery disease is scheduled for radioactive iodine. Which of the following should be done before I-131 is given?",
+              "choices": {
+                "A": "Give I-131 first and start methimazole afterward if symptoms worsen",
+                "B": "Start levothyroxine to protect the myocardium before giving I-131",
+                "C": "Give propylthiouracil and continue it through the day of I-131",
+                "D": "Give methimazole to reach a euthyroid state and a beta-blocker for heart rate",
+                "E": "Give saturated solution of potassium iodide on the morning of I-131"
+              },
+              "correct": "D",
+              "explanation": "Radioactive iodine is preferred for most adults over 21 years of age. In elderly patients, severe thyrotoxicosis, or underlying heart disease, patients are first rendered euthyroid with methimazole, which is stopped 2 to 3 days before I-131 to allow uptake, then restarted 3 to 5 days later and tapered. Patients with underlying heart disease should be stabilized with methimazole and beta-blockers before I-131 to prevent radiation-induced thyroiditis from precipitating cardiac decompensation. Patients with heart disease are stabilized before I-131, not treated after symptoms worsen. Levothyroxine increases myocardial oxygen demand and is not used to prepare a hyperthyroid patient for I-131. This patient should stop antithyroid medication 2 to 3 days before I-131 to allow uptake. Iodide given at the time of I-131 would compete with I-131 uptake. Sources: Critical Care SDL 11 notes (definitive ablation, cardiac comorbidity).",
+              "boardPrep": "Step 1: older patients and those with heart disease are made euthyroid with methimazole and given beta-blockers before I-131. COMLEX: about 80 percent of patients need lifelong levothyroxine after I-131.",
+              "crossRef": "📎 SDL 12 → Obj 2",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Patients with heart disease are stabilized before I-131, not treated after symptoms worsen.",
+                "B": "Levothyroxine increases myocardial oxygen demand and is not used to prepare a hyperthyroid patient for I-131.",
+                "C": "This patient should stop antithyroid medication 2 to 3 days before I-131 to allow uptake.",
+                "E": "Iodide given at the time of I-131 would compete with I-131 uptake."
+              }
+            },
+            {
+              "id": "sdl11_q16",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects, contraindications, and interactions using pregnancy status, cardiac comorbidity, and risks such as agranulocytosis or hepatotoxicity.",
+              "batch": 2,
+              "stem": "A 30-year-old woman who is breastfeeding has Graves disease, and definitive therapy is being planned. Why is radioactive iodine contraindicated while she is nursing?",
+              "choices": {
+                "A": "Radioiodine passes into breast milk and can suppress the infant's thyroid",
+                "B": "Radioiodine is excreted in urine and does not enter breast milk",
+                "C": "Radioiodine stops milk production in the nursing mother",
+                "D": "Radioiodine worsens maternal Graves disease during lactation",
+                "E": "Lactation reduces thyroid uptake of radioiodine"
+              },
+              "correct": "A",
+              "explanation": "Radioactive iodine is contraindicated in nursing mothers because radioiodine passes into breast milk and causes infant thyroid suppression and up to a 10-fold increased risk of thyroid cancer. It is also strictly contraindicated in pregnancy because it crosses the placenta and destroys the fetal thyroid. Radioiodine is not confined to urine; it passes into breast milk. Stopping milk production is not the reason radioiodine is contraindicated during nursing. Worsening maternal Graves disease is not the reason radioiodine is contraindicated during nursing. Reduced thyroid uptake is not the reason radioiodine is contraindicated during nursing. Sources: Critical Care SDL 11 notes (radioactive iodine, lactation).",
+              "boardPrep": "Step 1: radioactive iodine is contraindicated during lactation because it passes into breast milk. COMLEX: radioiodine can suppress the infant thyroid.",
+              "crossRef": "📎 SDL 12 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Radioiodine is not confined to urine; it passes into breast milk.",
+                "C": "Stopping milk production is not the reason radioiodine is contraindicated during nursing.",
+                "D": "Worsening maternal Graves disease is not the reason radioiodine is contraindicated during nursing.",
+                "E": "Reduced thyroid uptake is not the reason radioiodine is contraindicated during nursing."
+              }
+            },
+            {
+              "id": "sdl11_q17",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects, contraindications, and interactions using pregnancy status, cardiac comorbidity, and risks such as agranulocytosis or hepatotoxicity.",
+              "batch": 2,
+              "stem": "A 74-year-old woman with coronary artery disease needs thyroid hormone replacement. How should levothyroxine be started?",
+              "choices": {
+                "A": "Start the full replacement dose and recheck TSH in 6 to 8 weeks",
+                "B": "Start liothyronine at a high dose for rapid correction",
+                "C": "Start 12.5 to 25 mcg/day and increase slowly every 2 weeks",
+                "D": "Start levothyroxine and increase the dose every 2 days",
+                "E": "Start full thyroid correction before any planned revascularization"
+              },
+              "correct": "C",
+              "explanation": "Thyroid hormones increase heart rate, myocardial oxygen demand, and arrhythmia risk. In elderly patients or those with coronary artery disease, hypothyroidism protects the ischemic myocardium from excessive metabolic demand. Levothyroxine must be initiated at 12.5 to 25 mcg/day and increased slowly every 2 weeks, and liothyronine should be used cautiously because of peak-T3 cardiotoxicity. If angina or arrhythmias occur, the dose must be reduced or stopped immediately, and if coronary revascularization is indicated, surgery should precede thyroid correction. A full starting dose can raise myocardial oxygen demand too quickly in coronary artery disease. Liothyronine should be used cautiously because of peak-T3 cardiotoxicity. The dose is increased every 2 weeks, not every 2 days. Starting full thyroid correction before planned revascularization would sharply increase myocardial oxygen demand in this patient with coronary artery disease. Sources: Critical Care SDL 11 notes (levothyroxine, cardiac comorbidity).",
+              "boardPrep": "Step 1: in older adults or patients with coronary artery disease, start levothyroxine at 12.5 to 25 mcg/day and increase slowly. COMLEX: revascularization, if indicated, comes before thyroid correction.",
+              "crossRef": "📎 SDL 12 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "A full starting dose can raise myocardial oxygen demand too quickly in coronary artery disease.",
+                "B": "Liothyronine should be used cautiously because of peak-T3 cardiotoxicity.",
+                "D": "The dose is increased every 2 weeks, not every 2 days.",
+                "E": "Starting full thyroid correction before planned revascularization would sharply increase myocardial oxygen demand in this patient with coronary artery disease."
+              }
+            },
+            {
+              "id": "sdl11_q18",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict adverse effects, contraindications, and interactions using pregnancy status, cardiac comorbidity, and risks such as agranulocytosis or hepatotoxicity.",
+              "batch": 2,
+              "stem": "A 60-year-old man taking a stable dose of levothyroxine starts rifampin for tuberculosis. What change in his levothyroxine requirement is expected?",
+              "choices": {
+                "A": "A decreased levothyroxine dose requirement",
+                "B": "An increased levothyroxine dose requirement",
+                "C": "No change in the levothyroxine dose requirement",
+                "D": "An increased requirement caused by reduced gut absorption",
+                "E": "A decreased requirement caused by slower T4 clearance"
+              },
+              "correct": "B",
+              "explanation": "Hepatic CYP450 enzyme inducers, including phenytoin, carbamazepine, phenobarbital, primidone, and rifampin, accelerate T4 and T3 metabolism and increase levothyroxine dose requirements. Rifampin speeds, rather than slows, thyroid hormone metabolism, so the dose requirement rises. Rifampin does not leave the levothyroxine dose requirement unchanged. Rifampin raises the dose requirement by accelerating clearance, not by reducing gut absorption. Rifampin accelerates, rather than slows, T4 clearance. Sources: Critical Care SDL 11 notes (accelerated thyroid hormone clearance).",
+              "boardPrep": "Step 1: CYP450 inducers such as rifampin increase levothyroxine dose requirements. COMLEX: enzyme inducers accelerate thyroid hormone clearance.",
+              "crossRef": "📎 SDL 12 → Obj 3",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Rifampin speeds, rather than slows, thyroid hormone metabolism, so the dose requirement rises.",
+                "C": "Rifampin does not leave the levothyroxine dose requirement unchanged.",
+                "D": "Rifampin raises the dose requirement by accelerating clearance, not by reducing gut absorption.",
+                "E": "Rifampin accelerates, rather than slows, T4 clearance."
+              }
+            }
+          ]
         },
         {
           "sdlNumber": 12,
           "title": "SDL 12 — Endocrine: Corticosteroids and Adrenal Antagonists",
-          "questions": []
+          "questions": [
+            {
+              "id": "sdl12_q01",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate glucocorticoid and mineralocorticoid actions by receptor-mediated physiologic effects.",
+              "batch": 1,
+              "stem": "A 40-year-old woman starts prednisone for an inflammatory condition. Which of the following best describes how glucocorticoids act at the cellular level?",
+              "choices": {
+                "A": "They bind cell-surface receptors that open ligand-gated ion channels within seconds",
+                "B": "They bind Gs-coupled membrane receptors and raise intracellular cAMP",
+                "C": "They bind intracellular receptors that move to the nucleus and regulate gene transcription",
+                "D": "They bind receptor tyrosine kinases and activate phosphorylation cascades",
+                "E": "They bind DNA directly without a receptor protein"
+              },
+              "correct": "C",
+              "explanation": "Glucocorticoids are lipophilic steroid hormones that diffuse across cell membranes to bind specific intracellular cytoplasmic glucocorticoid receptors. Ligand binding releases stabilizing chaperone proteins such as hsp90, allowing the hormone-receptor complex to dimerize, recruit coactivators or corepressors, and translocate to the nucleus to bind DNA response elements and regulate gene transcription over hours to days. Glucocorticoids diffuse into the cell and bind cytoplasmic receptors, not cell-surface ion channels. Glucocorticoid receptors are intracellular, not Gs-coupled membrane receptors. Glucocorticoids do not act through receptor tyrosine kinases. Glucocorticoids act through a receptor protein that then binds DNA response elements. Sources: Critical Care SDL 12 notes (receptor mechanism).",
+              "boardPrep": "Step 1: glucocorticoids bind intracellular receptors that regulate gene transcription in the nucleus. COMLEX: genomic glucocorticoid effects develop over hours to days.",
+              "crossRef": "📎 SDL 11 → Obj 1 — endocrine comparison: adrenal steroids and thyroid hormone replacement",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Glucocorticoids diffuse into the cell and bind cytoplasmic receptors, not cell-surface ion channels.",
+                "B": "Glucocorticoid receptors are intracellular, not Gs-coupled membrane receptors.",
+                "D": "Glucocorticoids do not act through receptor tyrosine kinases.",
+                "E": "Glucocorticoids act through a receptor protein that then binds DNA response elements."
+              }
+            },
+            {
+              "id": "sdl12_q02",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate glucocorticoid and mineralocorticoid actions by receptor-mediated physiologic effects.",
+              "batch": 1,
+              "stem": "A 55-year-old man has excess aldosterone activity. Which of the following best describes the mineralocorticoid effect on renal principal cells?",
+              "choices": {
+                "A": "Increased ENaC and Na+/K+-ATPase, with sodium retention and potassium loss",
+                "B": "Decreased expression of ENaC, with sodium loss and potassium retention",
+                "C": "Increased expression of ENaC, with sodium excretion and potassium reabsorption",
+                "D": "Inhibition of Na+/K+-ATPase, with loss of sodium and water",
+                "E": "Blockade of aquaporins, with excretion of free water"
+              },
+              "correct": "A",
+              "explanation": "In principal cells of the renal distal convoluted tubule and cortical collecting tubule, mineralocorticoid receptor activation increases expression of epithelial sodium channels (ENaC) and Na+/K+-ATPase. This drives reabsorption of sodium, bicarbonate, and water loosely coupled to urinary excretion of potassium and hydrogen ions. Mineralocorticoid receptor activation increases, rather than decreases, ENaC expression. Mineralocorticoid receptor activation drives sodium reabsorption and potassium excretion. Mineralocorticoid receptor activation increases Na+/K+-ATPase expression. Mineralocorticoid action is on sodium channels and pumps, not aquaporin blockade. Sources: Critical Care SDL 12 notes (mineralocorticoid effects).",
+              "boardPrep": "Step 1: aldosterone increases ENaC and Na+/K+-ATPase, so sodium is reabsorbed and potassium is excreted.",
+              "crossRef": "📎 SDL 11 → Obj 1 — endocrine comparison: adrenal steroids and thyroid hormone replacement",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Mineralocorticoid receptor activation increases, rather than decreases, ENaC expression.",
+                "C": "Mineralocorticoid receptor activation drives sodium reabsorption and potassium excretion.",
+                "D": "Mineralocorticoid receptor activation increases Na+/K+-ATPase expression.",
+                "E": "Mineralocorticoid action is on sodium channels and pumps, not aquaporin blockade."
+              }
+            },
+            {
+              "id": "sdl12_q03",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate glucocorticoid and mineralocorticoid actions by receptor-mediated physiologic effects.",
+              "batch": 1,
+              "stem": "A 33-year-old woman has normal cortisol levels that do not activate renal mineralocorticoid receptors. Which of the following explains why physiologic cortisol does not overwhelm renal mineralocorticoid signaling?",
+              "choices": {
+                "A": "Renal mineralocorticoid receptors bind cortisol with much lower affinity than aldosterone",
+                "B": "Renal epithelial 11-beta-hydroxysteroid dehydrogenase type 2 converts cortisol to cortisone",
+                "C": "Cortisol is converted to aldosterone before it reaches the kidney",
+                "D": "Renal epithelial cells lack mineralocorticoid receptors",
+                "E": "Cortisol is bound to albumin and stays outside renal epithelial cells"
+              },
+              "correct": "B",
+              "explanation": "Mineralocorticoid receptors bind aldosterone and cortisol with equal affinity. Renal and colonic epithelial cells express 11-beta-hydroxysteroid dehydrogenase type 2, which converts cortisol into cortisone, which has minimal mineralocorticoid receptor affinity. This keeps physiologic cortisol levels from overwhelming renal mineralocorticoid signaling. Mineralocorticoid receptors bind aldosterone and cortisol with equal affinity. Cortisol is converted to cortisone, not to aldosterone, in renal epithelial cells. Renal epithelial cells express mineralocorticoid receptors. Cortisol does enter renal epithelial cells. Sources: Critical Care SDL 12 notes (receptor distribution and tissue specificity).",
+              "boardPrep": "Step 1: renal 11-beta-hydroxysteroid dehydrogenase type 2 converts cortisol to cortisone. COMLEX: cortisone has minimal mineralocorticoid receptor affinity.",
+              "crossRef": "📎 SDL 11 → Obj 1 — endocrine comparison: adrenal steroids and thyroid hormone replacement",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Mineralocorticoid receptors bind aldosterone and cortisol with equal affinity.",
+                "C": "Cortisol is converted to cortisone, not to aldosterone, in renal epithelial cells.",
+                "D": "Renal epithelial cells express mineralocorticoid receptors.",
+                "E": "Cortisol does enter renal epithelial cells."
+              }
+            },
+            {
+              "id": "sdl12_q04",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the mechanisms of corticosteroids in adrenal insufficiency, refractory septic shock, and inflammatory disease, and of steroid synthesis inhibitors in cortisol excess.",
+              "batch": 1,
+              "stem": "A 46-year-old man with primary adrenal insufficiency has fatigue, salt craving, hypotension, hyponatremia, and hyperkalemia. Which of the following replacement regimens is appropriate?",
+              "choices": {
+                "A": "Dexamethasone as the glucocorticoid replacement",
+                "B": "Fludrocortisone as the mineralocorticoid replacement",
+                "C": "Hydrocortisone plus fludrocortisone",
+                "D": "Ketoconazole plus metyrapone",
+                "E": "Mifepristone plus hydrocortisone"
+              },
+              "correct": "C",
+              "explanation": "Chronic primary adrenal insufficiency is caused by destruction of the adrenal cortex, with combined deficiency of cortisol and aldosterone. Lifelong replacement requires hydrocortisone, typically 20 to 30 mg/day, often split two-thirds in the morning and one-third in the afternoon to mimic diurnal cortisol secretion. It is paired with fludrocortisone, 0.05 to 0.2 mg/day, to maintain intravascular volume and electrolyte balance. Dexamethasone by itself leaves this patient's salt craving, hyponatremia, and hyperkalemia uncorrected. At usual doses, fludrocortisone replaces mineralocorticoid activity but does not provide adequate glucocorticoid replacement. Ketoconazole and metyrapone lower cortisol synthesis and would worsen adrenal insufficiency. Mifepristone blocks glucocorticoid receptors and would worsen adrenal insufficiency. Sources: Critical Care SDL 12 notes (chronic primary adrenal insufficiency).",
+              "boardPrep": "Step 1: primary adrenal insufficiency is replaced with hydrocortisone plus fludrocortisone. COMLEX: primary insufficiency lacks both cortisol and aldosterone.",
+              "crossRef": "📎 SDL 11 → Obj 2 — endocrine comparison: selecting adrenal and thyroid hormone therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Dexamethasone by itself leaves this patient's salt craving, hyponatremia, and hyperkalemia uncorrected.",
+                "B": "At usual doses, fludrocortisone replaces mineralocorticoid activity but does not provide adequate glucocorticoid replacement.",
+                "D": "Ketoconazole and metyrapone lower cortisol synthesis and would worsen adrenal insufficiency.",
+                "E": "Mifepristone blocks glucocorticoid receptors and would worsen adrenal insufficiency."
+              }
+            },
+            {
+              "id": "sdl12_q05",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the mechanisms of corticosteroids in adrenal insufficiency, refractory septic shock, and inflammatory disease, and of steroid synthesis inhibitors in cortisol excess.",
+              "batch": 1,
+              "stem": "A 61-year-old woman has secondary adrenal insufficiency from pituitary ACTH deficiency. Which of the following replacement regimens is required?",
+              "choices": {
+                "A": "Mineralocorticoid replacement with fludrocortisone",
+                "B": "Glucocorticoid plus mineralocorticoid replacement",
+                "C": "Metyrapone to stimulate ACTH release",
+                "D": "Ketoconazole to reduce cortisol synthesis",
+                "E": "Glucocorticoid replacement with hydrocortisone"
+              },
+              "correct": "E",
+              "explanation": "Secondary or tertiary adrenal insufficiency, from pituitary ACTH or hypothalamic CRH deficiency, preserves aldosterone regulation via angiotensin II. It requires glucocorticoid replacement with hydrocortisone. Aldosterone regulation is preserved in secondary insufficiency, so mineralocorticoid replacement is not required. Secondary insufficiency requires glucocorticoid replacement, and aldosterone regulation is preserved. Metyrapone inhibits cortisol synthesis and does not replace glucocorticoid activity. Ketoconazole lowers cortisol synthesis and would worsen adrenal insufficiency. Sources: Critical Care SDL 12 notes (secondary adrenal insufficiency).",
+              "boardPrep": "Step 1: secondary adrenal insufficiency is treated with glucocorticoid replacement using hydrocortisone. COMLEX: aldosterone regulation by angiotensin II is preserved when the problem is pituitary or hypothalamic.",
+              "crossRef": "📎 SDL 11 → Obj 2 — endocrine comparison: selecting adrenal and thyroid hormone therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Aldosterone regulation is preserved in secondary insufficiency, so mineralocorticoid replacement is not required.",
+                "B": "Secondary insufficiency requires glucocorticoid replacement, and aldosterone regulation is preserved.",
+                "C": "Metyrapone inhibits cortisol synthesis and does not replace glucocorticoid activity.",
+                "D": "Ketoconazole lowers cortisol synthesis and would worsen adrenal insufficiency."
+              }
+            },
+            {
+              "id": "sdl12_q06",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the mechanisms of corticosteroids in adrenal insufficiency, refractory septic shock, and inflammatory disease, and of steroid synthesis inhibitors in cortisol excess.",
+              "batch": 1,
+              "stem": "A 70-year-old man in septic shock remains hypotensive despite fluids and vasopressors. Which of the following best explains the benefit of glucocorticoids in shock?",
+              "choices": {
+                "A": "They increase nitric oxide synthase transcription and dilate resistance vessels",
+                "B": "They restore vascular smooth muscle responsiveness to catecholamines",
+                "C": "They increase proinflammatory cytokine production and raise vascular tone",
+                "D": "They block catecholamine receptors on vascular smooth muscle",
+                "E": "They reduce intravascular volume by increasing renal sodium excretion"
+              },
+              "correct": "B",
+              "explanation": "Glucocorticoids are indicated in shock primarily because of their permissive effect on vascular smooth muscle. In the absence of adequate cortisol, vascular smooth muscle responsiveness to catecholamines is blunted, and glucocorticoids restore it. Glucocorticoids also suppress proinflammatory cytokine production, such as TNF-alpha and IL-1, and inhibit gene transcription of nitric oxide synthase, helping counter excessive inflammatory vasodilation. Glucocorticoids inhibit, rather than increase, gene transcription of nitric oxide synthase. Glucocorticoids suppress, rather than increase, proinflammatory cytokine production. Glucocorticoids restore responsiveness to catecholamines and do not block catecholamine receptors. Glucocorticoids do not restore blood pressure by increasing renal sodium excretion. Sources: Critical Care SDL 12 notes (refractory septic shock).",
+              "boardPrep": "Step 1: glucocorticoids restore vascular responsiveness to catecholamines in shock. COMLEX: physiologic cortisol is required for vascular smooth muscle responsiveness to catecholamines.",
+              "crossRef": "📎 SDL 11 → Obj 2 — endocrine comparison: selecting adrenal and thyroid hormone therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Glucocorticoids inhibit, rather than increase, gene transcription of nitric oxide synthase.",
+                "C": "Glucocorticoids suppress, rather than increase, proinflammatory cytokine production.",
+                "D": "Glucocorticoids restore responsiveness to catecholamines and do not block catecholamine receptors.",
+                "E": "Glucocorticoids do not restore blood pressure by increasing renal sodium excretion."
+              }
+            },
+            {
+              "id": "sdl12_q07",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict complications of chronic systemic corticosteroid exposure and abrupt withdrawal, including adrenal suppression and hemodynamic instability.",
+              "batch": 1,
+              "stem": "A 50-year-old woman has taken prednisone at a dose equivalent to more than 100 mg of hydrocortisone daily for 6 weeks. She has moon facies, a buffalo hump, and purple striae. Which of the following complications does this presentation represent?",
+              "choices": {
+                "A": "Glaucoma and elevated intraocular pressure during therapy",
+                "B": "Primary adrenal insufficiency from adrenal destruction",
+                "C": "Steroid-induced diabetes mellitus during ongoing therapy",
+                "D": "Peptic ulceration of the stomach or duodenal mucosa",
+                "E": "Cushing syndrome from exogenous glucocorticoid therapy"
+              },
+              "correct": "E",
+              "explanation": "Adverse effects of systemic glucocorticoids are strongly dose- and duration-dependent. Daily doses equivalent to 100 mg of hydrocortisone or more for longer than 2 weeks produce, in most patients, iatrogenic Cushing syndrome. Metabolic and cushingoid changes include centripetal fat redistribution such as moon facies, buffalo hump, and supraclavicular and visceral fat, along with purple striae, skin thinning, and easy bruising. Glaucoma does not produce moon facies, a buffalo hump, and purple striae. Primary adrenal insufficiency causes weight loss and hypotension, not cushingoid fat redistribution. Steroid-induced diabetes mellitus does not produce moon facies, a buffalo hump, and purple striae. Peptic ulceration does not produce moon facies, a buffalo hump, and purple striae. Sources: Critical Care SDL 12 notes (chronic systemic corticosteroid exposure).",
+              "boardPrep": "Step 1: prolonged high-dose systemic glucocorticoids produce iatrogenic Cushing syndrome. COMLEX: cushingoid changes include moon facies, buffalo hump, and purple striae.",
+              "crossRef": "📎 SDL 7 → Obj 3 — corticosteroid skin effects",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Glaucoma does not produce moon facies, a buffalo hump, and purple striae.",
+                "B": "Primary adrenal insufficiency causes weight loss and hypotension, not cushingoid fat redistribution.",
+                "C": "Steroid-induced diabetes mellitus does not produce moon facies, a buffalo hump, and purple striae.",
+                "D": "Peptic ulceration does not produce moon facies, a buffalo hump, and purple striae."
+              }
+            },
+            {
+              "id": "sdl12_q08",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict complications of chronic systemic corticosteroid exposure and abrupt withdrawal, including adrenal suppression and hemodynamic instability.",
+              "batch": 1,
+              "stem": "A 67-year-old man has taken daily systemic glucocorticoids for 3 years. Which of the following is the most common long-term complication of this therapy?",
+              "choices": {
+                "A": "Acute pancreatitis",
+                "B": "Posterior subcapsular cataract",
+                "C": "Aseptic necrosis of the hip",
+                "D": "Osteoporosis",
+                "E": "Peptic ulceration"
+              },
+              "correct": "D",
+              "explanation": "Osteoporosis is the most common long-term complication of systemic glucocorticoid therapy. It is driven by reduced intestinal calcium absorption, increased renal calcium excretion, osteoblast inhibition, and decreased sex hormones. Acute pancreatitis is a rare complication of systemic glucocorticoids. Posterior subcapsular cataract is an ocular complication, but it is not the most common long-term complication. Aseptic necrosis of the hip is a musculoskeletal complication, but it is not the most common long-term complication. Peptic ulceration is a gastrointestinal complication, but it is not the most common long-term complication. Sources: Critical Care SDL 12 notes (musculoskeletal complications).",
+              "boardPrep": "Step 1: osteoporosis is the most common long-term complication of systemic glucocorticoids. COMLEX: glucocorticoids reduce calcium absorption, increase renal calcium loss, and inhibit osteoblasts.",
+              "crossRef": "📎 SDL 7 → Obj 3 — corticosteroid skin effects",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Acute pancreatitis is a rare complication of systemic glucocorticoids.",
+                "B": "Posterior subcapsular cataract is an ocular complication, but it is not the most common long-term complication.",
+                "C": "Aseptic necrosis of the hip is a musculoskeletal complication, but it is not the most common long-term complication.",
+                "E": "Peptic ulceration is a gastrointestinal complication, but it is not the most common long-term complication."
+              }
+            },
+            {
+              "id": "sdl12_q09",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict complications of chronic systemic corticosteroid exposure and abrupt withdrawal, including adrenal suppression and hemodynamic instability.",
+              "batch": 1,
+              "stem": "A 44-year-old woman stops long-term prednisone abruptly. She develops vomiting, fever, postural hypotension, and hypoglycemia. Which of the following explains this presentation?",
+              "choices": {
+                "A": "The atrophied adrenal cortex cannot mount a cortisol response",
+                "B": "The adrenal cortex overproduces cortisol after the drug is stopped",
+                "C": "The pituitary increases ACTH enough to cause cortisol excess",
+                "D": "The drug withdrawal increases mineralocorticoid receptor sensitivity",
+                "E": "The liver accelerates clearance of endogenous cortisol"
+              },
+              "correct": "A",
+              "explanation": "Systemic corticosteroid therapy exceeding 2 weeks suppresses hypothalamic CRH and pituitary ACTH via negative feedback, resulting in adrenal cortical atrophy. Abrupt discontinuation, or failure to increase doses during acute physiologic stress, leaves the atrophied adrenal cortex unable to mount a cortisol response, precipitating potentially fatal acute adrenal insufficiency. Patients develop nausea, vomiting, fever, dehydration, postural hypotension, circulatory shock, and hypoglycemia. Abrupt discontinuation leaves cortisol deficient, not excessive. After prolonged therapy the suppressed axis cannot raise cortisol, and the presentation is cortisol deficiency. The presentation reflects cortisol deficiency, not increased mineralocorticoid receptor sensitivity. The presentation is caused by an inability to produce cortisol, not by faster cortisol clearance. Sources: Critical Care SDL 12 notes (HPA-axis suppression and abrupt withdrawal).",
+              "boardPrep": "Step 1: abrupt withdrawal after prolonged corticosteroids can cause acute adrenal crisis. COMLEX: the atrophied adrenal cortex cannot mount a cortisol response.",
+              "crossRef": "📎 SDL 7 → Obj 3 — corticosteroid skin effects",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Abrupt discontinuation leaves cortisol deficient, not excessive.",
+                "C": "After prolonged therapy the suppressed axis cannot raise cortisol, and the presentation is cortisol deficiency.",
+                "D": "The presentation reflects cortisol deficiency, not increased mineralocorticoid receptor sensitivity.",
+                "E": "The presentation is caused by an inability to produce cortisol, not by faster cortisol clearance."
+              }
+            },
+            {
+              "id": "sdl12_q10",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Relate patient-specific risk factors to the rationale for prophylaxis, monitoring, and dose adjustment during corticosteroid therapy.",
+              "batch": 1,
+              "stem": "A 66-year-old postmenopausal woman is starting long-term systemic glucocorticoid therapy. Which of the following measures reduces her risk of fracture?",
+              "choices": {
+                "A": "Fludrocortisone therapy started with the glucocorticoid",
+                "B": "Doubling the daily dose of the systemic glucocorticoid",
+                "C": "Ketoconazole added to the glucocorticoid regimen",
+                "D": "Calcium and vitamin D plus a bisphosphonate",
+                "E": "Mifepristone added to the glucocorticoid regimen"
+              },
+              "correct": "D",
+              "explanation": "For patients at risk of osteoporosis, including postmenopausal women, older adults, and those on chronic therapy, provide calcium and vitamin D supplementation, encourage adequate dietary protein, monitor bone mineral density with DEXA, and initiate bisphosphonates such as alendronate, risedronate, or zoledronic acid to counter osteoclast-mediated bone loss and fracture risk. Starting fludrocortisone does not reduce her risk of fracture. Doubling the glucocorticoid dose does not reduce her risk of fracture. Adding ketoconazole does not reduce her risk of fracture. Adding mifepristone does not reduce her risk of fracture. Sources: Critical Care SDL 12 notes (osteoporosis risk).",
+              "boardPrep": "Step 1: patients at risk of glucocorticoid-induced osteoporosis receive calcium, vitamin D, and a bisphosphonate. COMLEX: monitor bone mineral density with DEXA during chronic therapy.",
+              "crossRef": "📎 SDL 11 → Obj 3 — endocrine comparison: adrenal and thyroid therapy risks and monitoring",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Starting fludrocortisone does not reduce her risk of fracture.",
+                "B": "Doubling the glucocorticoid dose does not reduce her risk of fracture.",
+                "C": "Adding ketoconazole does not reduce her risk of fracture.",
+                "E": "Adding mifepristone does not reduce her risk of fracture."
+              }
+            },
+            {
+              "id": "sdl12_q11",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Relate patient-specific risk factors to the rationale for prophylaxis, monitoring, and dose adjustment during corticosteroid therapy.",
+              "batch": 1,
+              "stem": "A 29-year-old woman who is pregnant needs systemic glucocorticoid therapy for maternal disease. Which of the following is preferred?",
+              "choices": {
+                "A": "Betamethasone",
+                "B": "Prednisone",
+                "C": "Dexamethasone",
+                "D": "Hydrocortisone",
+                "E": "Fludrocortisone"
+              },
+              "correct": "B",
+              "explanation": "When systemic glucocorticoid therapy is needed for maternal disease, prednisone is preferred because it is a prodrug not activated by the fetal liver. Placental enzymes convert active maternal prednisolone back to inactive prednisone, limiting fetal exposure. Fluorinated agents such as betamethasone or dexamethasone cross the placenta and are used deliberately when fetal lung maturation is required in preterm labor. Betamethasone is fluorinated and crosses the placenta, and it is used deliberately for fetal lung maturation. Dexamethasone is fluorinated and crosses the placenta, and it is used deliberately for fetal lung maturation. Hydrocortisone is not the glucocorticoid preferred for maternal disease in pregnancy. Fludrocortisone is a mineralocorticoid and is not used as systemic glucocorticoid therapy for maternal disease. Sources: Critical Care SDL 12 notes (pregnancy).",
+              "boardPrep": "Step 1: prednisone is preferred when systemic glucocorticoid therapy is needed for maternal disease in pregnancy. COMLEX: the placenta converts prednisolone back to inactive prednisone.",
+              "crossRef": "📎 SDL 11 → Obj 3 — endocrine comparison: adrenal and thyroid therapy risks and monitoring",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Betamethasone is fluorinated and crosses the placenta, and it is used deliberately for fetal lung maturation.",
+                "C": "Dexamethasone is fluorinated and crosses the placenta, and it is used deliberately for fetal lung maturation.",
+                "D": "Hydrocortisone is not the glucocorticoid preferred for maternal disease in pregnancy.",
+                "E": "Fludrocortisone is a mineralocorticoid and is not used as systemic glucocorticoid therapy for maternal disease."
+              }
+            },
+            {
+              "id": "sdl12_q12",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Relate patient-specific risk factors to the rationale for prophylaxis, monitoring, and dose adjustment during corticosteroid therapy.",
+              "batch": 1,
+              "stem": "A 72-year-old man with heart failure needs systemic glucocorticoid therapy. Which of the following choices reduces the risk of fluid retention?",
+              "choices": {
+                "A": "Dexamethasone",
+                "B": "Hydrocortisone",
+                "C": "Cortisone",
+                "D": "Fludrocortisone",
+                "E": "Aldosterone"
+              },
+              "correct": "A",
+              "explanation": "In patients with heart disease, hypertension, renal disease, liver disease, or hypoproteinemia, even modest sodium retention can precipitate edema or heart failure. Dexamethasone has virtually no salt-retaining potency, so it reduces the risk of fluid retention in this patient. Hydrocortisone does not reduce the risk of fluid retention in this patient with heart failure. Cortisone does not reduce the risk of fluid retention in this patient with heart failure. Fludrocortisone does not reduce the risk of fluid retention in this patient with heart failure. Aldosterone does not reduce the risk of fluid retention in this patient with heart failure. Sources: Critical Care SDL 12 notes (heart failure and sodium retention).",
+              "boardPrep": "Step 1: in heart failure, choose a glucocorticoid with virtually no salt-retaining potency, such as dexamethasone.",
+              "crossRef": "📎 SDL 11 → Obj 3 — endocrine comparison: adrenal and thyroid therapy risks and monitoring",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Hydrocortisone does not reduce the risk of fluid retention in this patient with heart failure.",
+                "C": "Cortisone does not reduce the risk of fluid retention in this patient with heart failure.",
+                "D": "Fludrocortisone does not reduce the risk of fluid retention in this patient with heart failure.",
+                "E": "Aldosterone does not reduce the risk of fluid retention in this patient with heart failure."
+              }
+            },
+            {
+              "id": "sdl12_q13",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate glucocorticoid and mineralocorticoid actions by receptor-mediated physiologic effects.",
+              "batch": 2,
+              "stem": "A 48-year-old man on long-term dexamethasone develops hyperglycemia and muscle wasting. Which of the following glucocorticoid effects on intermediary metabolism explains these findings?",
+              "choices": {
+                "A": "Inhibition of hepatic gluconeogenesis and stimulation of muscle protein synthesis",
+                "B": "Stimulation of insulin release and increased glucose uptake into muscle",
+                "C": "Inhibition of lipolysis and prevention of fat redistribution",
+                "D": "Increased intestinal calcium absorption and stimulation of osteoblasts",
+                "E": "Stimulation of hepatic gluconeogenesis and skeletal muscle protein catabolism"
+              },
+              "correct": "E",
+              "explanation": "Glucocorticoids stimulate hepatic gluconeogenesis by inducing phosphoenolpyruvate carboxykinase and glucose-6-phosphatase, and they stimulate glycogen synthesis. They promote skeletal muscle protein catabolism, releasing amino acids and creating a negative nitrogen balance, and they stimulate lipolysis and fat redistribution. Glucocorticoids stimulate, rather than inhibit, hepatic gluconeogenesis and promote muscle protein catabolism. Increasing insulin release and glucose uptake would not explain this patient's hyperglycemia. Glucocorticoids stimulate lipolysis and cause fat redistribution. Glucocorticoids antagonize vitamin D-mediated intestinal calcium absorption and inhibit osteoblasts. Sources: Critical Care SDL 12 notes (glucocorticoid intermediary metabolism).",
+              "boardPrep": "Step 1: glucocorticoids stimulate hepatic gluconeogenesis and muscle protein breakdown.",
+              "crossRef": "📎 SDL 11 → Obj 1 — endocrine comparison: adrenal steroids and thyroid hormone replacement",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Glucocorticoids stimulate, rather than inhibit, hepatic gluconeogenesis and promote muscle protein catabolism.",
+                "B": "Increasing insulin release and glucose uptake would not explain this patient's hyperglycemia.",
+                "C": "Glucocorticoids stimulate lipolysis and cause fat redistribution.",
+                "D": "Glucocorticoids antagonize vitamin D-mediated intestinal calcium absorption and inhibit osteoblasts."
+              }
+            },
+            {
+              "id": "sdl12_q14",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate glucocorticoid and mineralocorticoid actions by receptor-mediated physiologic effects.",
+              "batch": 2,
+              "stem": "A 36-year-old woman receives a systemic glucocorticoid, and her circulating neutrophil count rises while lymphocytes, eosinophils, and monocytes fall. Which of the following explains the rise in circulating neutrophils?",
+              "choices": {
+                "A": "Stimulation of neutrophil adhesion to endothelium in inflamed tissue",
+                "B": "Increased release of histamine from mast cells and basophils",
+                "C": "Inhibition of leukocyte adhesion and extravasation into inflamed tissue",
+                "D": "Increased production of prostaglandins and leukotrienes",
+                "E": "Stimulation of lymphocyte proliferation in lymphoid tissue"
+              },
+              "correct": "C",
+              "explanation": "Glucocorticoids inhibit leukocyte adhesion and extravasation into inflamed tissue. This causes a transient rise in circulating neutrophils alongside reductions in circulating lymphocytes, monocytes, eosinophils, and basophils. Chronic use induces lymphoid tissue involution. Glucocorticoids inhibit, rather than stimulate, leukocyte adhesion and extravasation. Increasing histamine release does not explain the rise in circulating neutrophils. Increasing prostaglandin and leukotriene production does not explain the rise in circulating neutrophils. Glucocorticoids reduce circulating lymphocytes and cause lymphoid tissue involution with chronic use. Sources: Critical Care SDL 12 notes (anti-inflammatory and immunosuppressive actions).",
+              "boardPrep": "Step 1: glucocorticoids raise circulating neutrophils by blocking their exit into tissue. COMLEX: circulating lymphocytes, monocytes, eosinophils, and basophils fall.",
+              "crossRef": "📎 SDL 11 → Obj 1 — endocrine comparison: adrenal steroids and thyroid hormone replacement",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Glucocorticoids inhibit, rather than stimulate, leukocyte adhesion and extravasation.",
+                "B": "Increasing histamine release does not explain the rise in circulating neutrophils.",
+                "D": "Increasing prostaglandin and leukotriene production does not explain the rise in circulating neutrophils.",
+                "E": "Glucocorticoids reduce circulating lymphocytes and cause lymphoid tissue involution with chronic use."
+              }
+            },
+            {
+              "id": "sdl12_q15",
+              "objective": 1,
+              "objectiveLabel": "Objective 1 — Differentiate glucocorticoid and mineralocorticoid actions by receptor-mediated physiologic effects.",
+              "batch": 2,
+              "stem": "A 25-year-old man receives a glucocorticoid, and pituitary ACTH falls within minutes. Which of the following best describes this effect?",
+              "choices": {
+                "A": "A rapid nongenomic effect mediated by putative membrane-associated receptors",
+                "B": "Increased clearance of circulating ACTH from the blood by the liver",
+                "C": "A mineralocorticoid receptor effect in renal principal cells",
+                "D": "Inhibition of adrenal cortisol synthesis developing over several hours",
+                "E": "Stimulation of hypothalamic CRH release"
+              },
+              "correct": "A",
+              "explanation": "Glucocorticoids mediate rapid nongenomic effects, such as fast negative feedback on pituitary ACTH within minutes, via putative membrane-associated receptors. Increased clearance of circulating ACTH does not explain this pituitary response to a glucocorticoid. The rapid fall in ACTH is a pituitary feedback effect, not a renal mineralocorticoid effect. Inhibiting adrenal cortisol synthesis does not explain a fall in pituitary ACTH within minutes. Glucocorticoids suppress, rather than stimulate, hypothalamic CRH. Sources: Critical Care SDL 12 notes (nongenomic effects).",
+              "boardPrep": "Step 1: rapid glucocorticoid feedback on ACTH is a nongenomic effect. COMLEX: nongenomic effects occur within minutes through putative membrane-associated receptors.",
+              "crossRef": "📎 SDL 11 → Obj 1 — endocrine comparison: adrenal steroids and thyroid hormone replacement",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Increased clearance of circulating ACTH does not explain this pituitary response to a glucocorticoid.",
+                "C": "The rapid fall in ACTH is a pituitary feedback effect, not a renal mineralocorticoid effect.",
+                "D": "Inhibiting adrenal cortisol synthesis does not explain a fall in pituitary ACTH within minutes.",
+                "E": "Glucocorticoids suppress, rather than stimulate, hypothalamic CRH."
+              }
+            },
+            {
+              "id": "sdl12_q16",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the mechanisms of corticosteroids in adrenal insufficiency, refractory septic shock, and inflammatory disease, and of steroid synthesis inhibitors in cortisol excess.",
+              "batch": 2,
+              "stem": "A 57-year-old woman with known adrenal insufficiency develops pneumonia and then circulatory shock. Which of the following is the immediate steroid treatment?",
+              "choices": {
+                "A": "Her usual oral fludrocortisone dose",
+                "B": "Parenteral stress-dose hydrocortisone with fluids",
+                "C": "Oral hydrocortisone at the usual daily dose",
+                "D": "Oral dexamethasone starting at the next morning dose",
+                "E": "Oral prednisone on an alternate-day schedule"
+              },
+              "correct": "B",
+              "explanation": "In adrenal insufficiency, minor infectious, traumatic, or surgical stressors can precipitate circulatory shock and death. Immediate parenteral stress-dose hydrocortisone alongside electrolyte and fluid resuscitation restores vascular tone, blood glucose, and intravascular volume. Continuing her usual oral fludrocortisone does not treat this patient's circulatory shock. Oral maintenance hydrocortisone does not provide the immediate stress dose needed in circulatory shock. Oral maintenance dexamethasone does not provide the immediate stress dose needed in circulatory shock. Alternate-day oral prednisone does not provide the immediate stress dose needed in circulatory shock. Sources: Critical Care SDL 12 notes (acute adrenal insufficiency).",
+              "boardPrep": "Step 1: acute adrenal crisis is treated with immediate parenteral stress-dose hydrocortisone plus fluid and electrolyte resuscitation. COMLEX: stressors can precipitate shock in adrenal insufficiency.",
+              "crossRef": "📎 SDL 11 → Obj 2 — endocrine comparison: selecting adrenal and thyroid hormone therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Continuing her usual oral fludrocortisone does not treat this patient's circulatory shock.",
+                "C": "Oral maintenance hydrocortisone does not provide the immediate stress dose needed in circulatory shock.",
+                "D": "Oral maintenance dexamethasone does not provide the immediate stress dose needed in circulatory shock.",
+                "E": "Alternate-day oral prednisone does not provide the immediate stress dose needed in circulatory shock."
+              }
+            },
+            {
+              "id": "sdl12_q17",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the mechanisms of corticosteroids in adrenal insufficiency, refractory septic shock, and inflammatory disease, and of steroid synthesis inhibitors in cortisol excess.",
+              "batch": 2,
+              "stem": "A 39-year-old man with rheumatoid arthritis starts pharmacologic-dose prednisone. Which of the following best describes how glucocorticoids suppress inflammation?",
+              "choices": {
+                "A": "They bind the mineralocorticoid receptor and increase sodium reabsorption",
+                "B": "They activate phospholipase A2 and increase prostaglandin synthesis",
+                "C": "They increase transcription of proinflammatory cytokines and chemokines",
+                "D": "They bind the glucocorticoid receptor and inhibit NF-kappaB signaling",
+                "E": "They destabilize mast cell membranes and increase histamine release"
+              },
+              "correct": "D",
+              "explanation": "In inflammatory and autoimmune disease, pharmacologic doses of glucocorticoids suppress both acute vascular exudation and chronic cell-mediated immunity. By binding the glucocorticoid receptor and inhibiting NF-kappaB, they downregulate inflammatory cytokines and chemokines, block phospholipase A2 and COX-2-mediated eicosanoid production, and stabilize mast cells and basophils. The anti-inflammatory effect is mediated by the glucocorticoid receptor, not by mineralocorticoid receptor sodium handling. Glucocorticoids block, rather than activate, phospholipase A2 and reduce prostaglandin synthesis. Increasing proinflammatory cytokines and chemokines would promote, not suppress, inflammation in this patient. Glucocorticoids stabilize, rather than destabilize, mast cell membranes. Sources: Critical Care SDL 12 notes (inflammatory and autoimmune disease).",
+              "boardPrep": "Step 1: glucocorticoids inhibit NF-kappaB and downregulate inflammatory cytokines. COMLEX: glucocorticoids also block phospholipase A2 and COX-2-mediated eicosanoid production.",
+              "crossRef": "📎 SDL 11 → Obj 2 — endocrine comparison: selecting adrenal and thyroid hormone therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "The anti-inflammatory effect is mediated by the glucocorticoid receptor, not by mineralocorticoid receptor sodium handling.",
+                "B": "Glucocorticoids block, rather than activate, phospholipase A2 and reduce prostaglandin synthesis.",
+                "C": "Increasing proinflammatory cytokines and chemokines would promote, not suppress, inflammation in this patient.",
+                "E": "Glucocorticoids stabilize, rather than destabilize, mast cell membranes."
+              }
+            },
+            {
+              "id": "sdl12_q18",
+              "objective": 2,
+              "objectiveLabel": "Objective 2 — Explain the mechanisms of corticosteroids in adrenal insufficiency, refractory septic shock, and inflammatory disease, and of steroid synthesis inhibitors in cortisol excess.",
+              "batch": 2,
+              "stem": "A 43-year-old woman with Cushing syndrome is pregnant, and surgery is not yet feasible. Which of the following adrenal synthesis inhibitors can be used?",
+              "choices": {
+                "A": "Ketoconazole",
+                "B": "Mitotane",
+                "C": "Mifepristone",
+                "D": "Aminoglutethimide",
+                "E": "Metyrapone"
+              },
+              "correct": "E",
+              "explanation": "Metyrapone selectively inhibits 11-beta-hydroxylase (P450c11), blocking conversion of 11-deoxycortisol to cortisol. It is the adrenal synthesis inhibitor usable in pregnant women with Cushing syndrome, though precursor diversion into 11-deoxycorticosterone and androgens can cause salt and water retention and hirsutism. Ketoconazole is not an adrenal synthesis inhibitor used in pregnancy. Mitotane is not an adrenal synthesis inhibitor used in pregnancy. Mifepristone is a glucocorticoid receptor antagonist and is not an adrenal synthesis inhibitor used in pregnancy. Aminoglutethimide is not an adrenal synthesis inhibitor used in pregnancy. Sources: Critical Care SDL 12 notes (metyrapone).",
+              "boardPrep": "Step 1: metyrapone inhibits 11-beta-hydroxylase and can be used for Cushing syndrome in pregnancy. COMLEX: precursor diversion can cause salt retention and hirsutism.",
+              "crossRef": "📎 SDL 11 → Obj 2 — endocrine comparison: selecting adrenal and thyroid hormone therapy",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Ketoconazole is not an adrenal synthesis inhibitor used in pregnancy.",
+                "B": "Mitotane is not an adrenal synthesis inhibitor used in pregnancy.",
+                "C": "Mifepristone is a glucocorticoid receptor antagonist and is not an adrenal synthesis inhibitor used in pregnancy.",
+                "D": "Aminoglutethimide is not an adrenal synthesis inhibitor used in pregnancy."
+              }
+            },
+            {
+              "id": "sdl12_q19",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict complications of chronic systemic corticosteroid exposure and abrupt withdrawal, including adrenal suppression and hemodynamic instability.",
+              "batch": 2,
+              "stem": "A 53-year-old man stops prednisone after 4 months of daily therapy. How long can recovery of normal HPA-axis responsiveness take?",
+              "choices": {
+                "A": "2 to 12 days",
+                "B": "2 to 12 months",
+                "C": "2 to 12 hours",
+                "D": "2 to 12 weeks, accelerated by exogenous ACTH",
+                "E": "Under 1 week"
+              },
+              "correct": "B",
+              "explanation": "After prolonged corticosteroid therapy is stopped, recovery of normal HPA-axis responsiveness takes 2 to 12 months, and plasma cortisol may take an additional 6 to 9 months to normalize. Exogenous ACTH does not accelerate recovery. Recovery takes months, not days. Recovery takes months, not hours. Recovery takes 2 to 12 months, and exogenous ACTH does not accelerate recovery. HPA-axis recovery in this patient takes months, not under 1 week. Sources: Critical Care SDL 12 notes (adrenal suppression).",
+              "boardPrep": "Step 1: HPA-axis recovery after prolonged corticosteroids takes 2 to 12 months. COMLEX: exogenous ACTH does not accelerate recovery.",
+              "crossRef": "📎 SDL 7 → Obj 3 — corticosteroid skin effects",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Recovery takes months, not days.",
+                "C": "Recovery takes months, not hours.",
+                "D": "Recovery takes 2 to 12 months, and exogenous ACTH does not accelerate recovery.",
+                "E": "HPA-axis recovery in this patient takes months, not under 1 week."
+              }
+            },
+            {
+              "id": "sdl12_q20",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict complications of chronic systemic corticosteroid exposure and abrupt withdrawal, including adrenal suppression and hemodynamic instability.",
+              "batch": 2,
+              "stem": "A 59-year-old woman on chronic prednisone develops anorexia, nausea, weight loss, lethargy, myalgia, and postural hypotension while the dose is being tapered slowly. Which of the following best describes this presentation?",
+              "choices": {
+                "A": "Glucocorticoid withdrawal syndrome",
+                "B": "Aseptic necrosis of the femoral head",
+                "C": "Steroid-induced diabetes mellitus",
+                "D": "Posterior subcapsular cataract formation",
+                "E": "Proximal myopathy from long-acting glucocorticoid use"
+              },
+              "correct": "A",
+              "explanation": "Even during slow tapering, patients may experience rebound flare of their underlying inflammatory disease or glucocorticoid withdrawal syndrome. Withdrawal syndrome includes anorexia, nausea, weight loss, lethargy, myalgia or arthralgia, and postural hypotension. Aseptic necrosis causes joint pain, not this presentation. Steroid-induced diabetes causes hyperglycemia, not this cluster of withdrawal symptoms. Posterior subcapsular cataract is an ocular complication, not this systemic presentation. Proximal myopathy causes muscle weakness, not anorexia, nausea, weight loss, and postural hypotension. Sources: Critical Care SDL 12 notes (withdrawal).",
+              "boardPrep": "Step 1: glucocorticoid withdrawal syndrome can occur even during slow tapering. COMLEX: symptoms include anorexia, nausea, weight loss, lethargy, myalgia, and postural hypotension.",
+              "crossRef": "📎 SDL 7 → Obj 3 — corticosteroid skin effects",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Aseptic necrosis causes joint pain, not this presentation.",
+                "C": "Steroid-induced diabetes causes hyperglycemia, not this cluster of withdrawal symptoms.",
+                "D": "Posterior subcapsular cataract is an ocular complication, not this systemic presentation.",
+                "E": "Proximal myopathy causes muscle weakness, not anorexia, nausea, weight loss, and postural hypotension."
+              }
+            },
+            {
+              "id": "sdl12_q21",
+              "objective": 3,
+              "objectiveLabel": "Objective 3 — Predict complications of chronic systemic corticosteroid exposure and abrupt withdrawal, including adrenal suppression and hemodynamic instability.",
+              "batch": 2,
+              "stem": "A 64-year-old man has taken high doses of a systemic corticosteroid for several months. He develops peripheral edema, hypertension, and hypokalemic hypochloremic alkalosis. Which of the following explains these findings?",
+              "choices": {
+                "A": "Glucocorticoid withdrawal causing sodium loss and hyperkalemia",
+                "B": "Suppression of aldosterone causing urinary sodium loss",
+                "C": "Mineralocorticoid activity causing sodium and water retention",
+                "D": "Osteoblast inhibition causing fluid retention",
+                "E": "Reduced gastric acid secretion causing metabolic alkalosis"
+              },
+              "correct": "C",
+              "explanation": "The corticosteroid this patient received has mineralocorticoid activity, which causes sodium and water retention, peripheral edema, hypertension, and hypokalemic hypochloremic alkalosis. Glucocorticoid withdrawal does not explain this patient's edema and hypertension during ongoing therapy. Suppression of aldosterone would cause sodium loss, which does not explain this patient's edema and hypertension. Osteoblast inhibition contributes to bone loss, not fluid retention. Glucocorticoids stimulate, rather than reduce, gastric acid secretion. Sources: Critical Care SDL 12 notes (mineralocorticoid adverse effects).",
+              "boardPrep": "Step 1: the agent this patient received has mineralocorticoid activity, which can cause edema, hypertension, and hypokalemic alkalosis.",
+              "crossRef": "📎 SDL 7 → Obj 3 — corticosteroid skin effects",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Glucocorticoid withdrawal does not explain this patient's edema and hypertension during ongoing therapy.",
+                "B": "Suppression of aldosterone would cause sodium loss, which does not explain this patient's edema and hypertension.",
+                "D": "Osteoblast inhibition contributes to bone loss, not fluid retention.",
+                "E": "Glucocorticoids stimulate, rather than reduce, gastric acid secretion."
+              }
+            },
+            {
+              "id": "sdl12_q22",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Relate patient-specific risk factors to the rationale for prophylaxis, monitoring, and dose adjustment during corticosteroid therapy.",
+              "batch": 2,
+              "stem": "A 62-year-old woman with HPA-axis suppression from chronic prednisone develops a minor febrile illness. Which of the following stress-dose adjustments is appropriate?",
+              "choices": {
+                "A": "Double the glucocorticoid dose for 24 to 48 hours",
+                "B": "Halve the glucocorticoid dose for 24 to 48 hours",
+                "C": "Stop the glucocorticoid until the illness resolves",
+                "D": "Increase the dose tenfold for 7 to 10 days",
+                "E": "Switch to alternate-day dosing during the illness"
+              },
+              "correct": "A",
+              "explanation": "Patients with HPA-axis suppression require stress-dose supplementation. The dose is doubled for 24 to 48 hours for minor illness or stress, and increased up to tenfold for 48 to 72 hours for major surgery or trauma. Minor illness calls for an increased, not a halved, dose. Stopping the glucocorticoid during illness can precipitate adrenal crisis. A tenfold increase is used for major surgery or trauma, and for 48 to 72 hours. Alternate-day dosing is a strategy for stable chronic conditions, not for stress during illness. Sources: Critical Care SDL 12 notes (stress-dose supplementation).",
+              "boardPrep": "Step 1: minor illness in a patient with HPA-axis suppression calls for doubling the glucocorticoid dose for 24 to 48 hours. COMLEX: major surgery or trauma calls for up to a tenfold increase for 48 to 72 hours.",
+              "crossRef": "📎 SDL 11 → Obj 3 — endocrine comparison: adrenal and thyroid therapy risks and monitoring",
+              "isHighYield": true,
+              "whyNot": {
+                "B": "Minor illness calls for an increased, not a halved, dose.",
+                "C": "Stopping the glucocorticoid during illness can precipitate adrenal crisis.",
+                "D": "A tenfold increase is used for major surgery or trauma, and for 48 to 72 hours.",
+                "E": "Alternate-day dosing is a strategy for stable chronic conditions, not for stress during illness."
+              }
+            },
+            {
+              "id": "sdl12_q23",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Relate patient-specific risk factors to the rationale for prophylaxis, monitoring, and dose adjustment during corticosteroid therapy.",
+              "batch": 2,
+              "stem": "A 75-year-old man in the ICU is critically ill, at high risk for stress-related mucosal bleeding, and receiving corticosteroids. He can take enteral medications. Which of the following prophylactic measures is appropriate?",
+              "choices": {
+                "A": "An oral antacid as needed",
+                "B": "An oral proton pump inhibitor",
+                "C": "An oral prokinetic agent",
+                "D": "An oral stool softener",
+                "E": "An oral antiemetic agent"
+              },
+              "correct": "B",
+              "explanation": "Corticosteroids should be used cautiously in patients with prior peptic ulcer disease, with monitoring for GI bleeding. In critically ill patients at high risk for stress-related mucosal bleeding, administer antisecretory prophylaxis with an oral PPI, or an IV PPI or continuous-infusion H2 antagonist if the patient cannot take enteral medications. An as-needed antacid is not the prophylactic measure for this critically ill patient. A prokinetic agent does not prevent stress-related mucosal bleeding. A stool softener does not prevent stress-related mucosal bleeding. An antiemetic does not prevent stress-related mucosal bleeding. Sources: Critical Care SDL 12 notes (peptic ulcer risk and critical illness).",
+              "boardPrep": "Step 1: critically ill patients at high risk for stress-related mucosal bleeding receive an oral PPI when they can take enteral medications. COMLEX: use an IV PPI or continuous H2 antagonist if enteral medications are not possible.",
+              "crossRef": "📎 SDL 11 → Obj 3 — endocrine comparison: adrenal and thyroid therapy risks and monitoring",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "An as-needed antacid is not the prophylactic measure for this critically ill patient.",
+                "C": "A prokinetic agent does not prevent stress-related mucosal bleeding.",
+                "D": "A stool softener does not prevent stress-related mucosal bleeding.",
+                "E": "An antiemetic does not prevent stress-related mucosal bleeding."
+              }
+            },
+            {
+              "id": "sdl12_q24",
+              "objective": 4,
+              "objectiveLabel": "Objective 4 — Relate patient-specific risk factors to the rationale for prophylaxis, monitoring, and dose adjustment during corticosteroid therapy.",
+              "batch": 2,
+              "stem": "A 58-year-old woman with type 2 diabetes starts systemic glucocorticoid therapy. Which of the following adjustments is appropriate?",
+              "choices": {
+                "A": "Reduce antidiabetic therapy and recheck hemoglobin A1c in three months",
+                "B": "Continue antidiabetic therapy and recheck glucose after three months",
+                "C": "Add fludrocortisone and continue the current antidiabetic therapy",
+                "D": "Monitor blood glucose closely and escalate antidiabetic therapy as needed",
+                "E": "Switch to alternate-day dosing and stop monitoring blood glucose"
+              },
+              "correct": "D",
+              "explanation": "In patients with diabetes mellitus or prediabetes, monitor blood glucose and urine glucose closely, anticipate corticosteroid-induced insulin resistance, and proactively escalate antidiabetic therapy, often with insulin. Reducing antidiabetic therapy and waiting three months leaves this patient's rising glucose unmanaged. Waiting three months delays detection of worsening glucose control in this patient. Adding fludrocortisone does not manage this patient's glucose control. Alternate-day dosing does not make it safe to stop glucose monitoring in this patient. Sources: Critical Care SDL 12 notes (diabetes mellitus).",
+              "boardPrep": "Step 1: monitor glucose closely and escalate antidiabetic therapy during glucocorticoid therapy in diabetes. COMLEX: glucocorticoids cause insulin resistance.",
+              "crossRef": "📎 SDL 11 → Obj 3 — endocrine comparison: adrenal and thyroid therapy risks and monitoring",
+              "isHighYield": true,
+              "whyNot": {
+                "A": "Reducing antidiabetic therapy and waiting three months leaves this patient's rising glucose unmanaged.",
+                "B": "Waiting three months delays detection of worsening glucose control in this patient.",
+                "C": "Adding fludrocortisone does not manage this patient's glucose control.",
+                "E": "Alternate-day dosing does not make it safe to stop glucose monitoring in this patient."
+              }
+            }
+          ]
         }
       ]
     },
