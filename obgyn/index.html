@@ -31,9 +31,14 @@
   title: 'OB/GYN/Breast Question Bank',
   storageKey: 'obgyn',
   // Course sessions are titled "OB/GYN/Breast NN". The block starts 2027-01-04.
-  // Exam 1 (2027-01-11) is SDLs 1–12. SDLs 13–19 are posted without titles, and
-  // later exams are unknown: append them in data.js. An empty questions array
-  // renders as "coming soon".
+  // Exam 1 (2027-01-11) is SDLs 1–12. Exam 2 (2027-01-19) is SDLs 13–24.
+  // Exam 3 (SDLs 27–36) and Exam 4 (SDLs 37–48) are titled skeletons until
+  // questions land. The shared Final Exam Simulation uses the last exam that
+  // already has questions: 50% that exam, 50% pooled from every earlier exam.
+  // An empty questions array renders as "coming soon".
+  // One-click Final Exam presets (shared/app.js, finalPresets). Left empty
+  // until a professor distribution is announced, same as Gastro and Nephro.
+  finalPresets: []
 };</script>
 </body>
 </html>

@@ -33,10 +33,15 @@
   // The block starts 2027-02-22. Exam 1 (2027-03-01) is SDLs 1–12.
   // Exam 2 is the final (2027-03-05), SDLs 13–24. Questions are in data.js;
   // an empty questions array renders as "coming soon".
+  // The shared Final Exam Simulation uses the last exam that already has
+  // questions: 50% that exam, 50% pooled from every earlier exam. Until the
+  // Final has questions, only Exam 1 is filled, so the card stays hidden
+  // the same way a one-exam block hides it.
   examNames: { 2: 'Final' },
   // One-click Final Exam presets (shared/app.js, finalPresets). perSdl maps an exam
   // number to the [min, max] questions drawn from EACH of its SDLs; every run picks a
-  // count in that range per SDL. Fill in once the professor's distribution is known.
+  // count in that range per SDL. Left empty until a professor distribution is announced,
+  // same as Gastro and Nephro.
   finalPresets: []
 };</script>
 </body>

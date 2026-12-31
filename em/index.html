@@ -34,10 +34,14 @@
   // Exam 2 is the final, Monday 2027-02-22 (SDLs 14–40). Sessions have no titles yet,
   // so data.js lists the exams and their dates with empty sdls arrays. Append an SDL
   // object when a session is titled. An empty questions array renders as "coming soon".
+  // The shared Final Exam Simulation uses the last exam that already has
+  // questions: 50% that exam, 50% pooled from every earlier exam. The card
+  // stays hidden until two exams have questions.
   examNames: { 2: 'Final' },
   // One-click Final Exam presets (shared/app.js, finalPresets). perSdl maps an exam
   // number to the [min, max] questions drawn from EACH of its SDLs; every run picks a
-  // count in that range per SDL. Fill in once the professor's distribution is known.
+  // count in that range per SDL. Left empty until a professor distribution is announced,
+  // same as Gastro and Nephro.
   finalPresets: []
 };</script>
 </body>
