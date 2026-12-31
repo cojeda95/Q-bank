@@ -2344,9 +2344,10 @@ function renderHome() {
 
   const settings = loadSettings();
 
-  // A block can be published as a skeleton (every SDL titled, no questions yet),
-  // so the final needs questions in the last exam, not just more than one exam.
-  const showFinalExamCard = DATA.exams.length > 1 && allQuestionsForExam(lastExamNumber()).length > 0;
+  // A block can be published as a skeleton (every SDL titled, no questions yet).
+  // The final needs two exams that already have questions: a latest week and at
+  // least one earlier week. A trailing empty exam does not hide that card.
+  const showFinalExamCard = examsWithRegularQuestions().length > 1 && allQuestionsForExam(lastExamNumber()).length > 0;
 
   const resumeSnap = loadExamSessionSnapshot();
   const resumeHtml = resumeSnap ? (() => {
@@ -3399,9 +3400,20 @@ function buildCustomExamQuestions(examNumber, { pctCurrent, batchMode, total, ha
    block in the whole dataset (not whichever exam the user is browsing) and a
    50/50 default split instead of 70/30, matching the real final's cumulative
    structure: 50% from the most recent week's material, 50% from every week
-   before it, not weighted toward "just the last exam" either. */
+   before it, not weighted toward "just the last exam" either.
+   The last exam is the highest exam number that already has regular questions,
+   so a later skeleton exam (SDLs titled, questions still empty) does not
+   replace a published week as the "most recent" half of the mix. */
+function examHasRegularQuestions(exam) {
+  return !!(exam && exam.sdls && exam.sdls.some(sdl => (sdl.questions || []).some(q => !isTrialQ(q))));
+}
+function examsWithRegularQuestions() {
+  return DATA.exams.filter(examHasRegularQuestions);
+}
 function lastExamNumber() {
-  return Math.max(...DATA.exams.map(e => e.examNumber));
+  const withQ = examsWithRegularQuestions();
+  const pool = withQ.length ? withQ : DATA.exams;
+  return Math.max(...pool.map(e => e.examNumber));
 }
 
 /* ── Final Exam presets (one click, configured per block) ──────────────────
